@@ -460,6 +460,16 @@ Claude), report on **both**, since they're separate systems:
   ```
   Inspect each frame across: (1) early scene setups, (2) dense formula derivations/proofs, (3) graphs and parameter sweeps, (4) multi-card grids, and (5) outro text. A video is certified complete only after 100% of extracted frames pass inspection.
 
+### 16. Git Branching Strategy & Role Separation (`release` vs `research`)
+- **`release` Branch:**
+  - **Role:** Dedicated exclusively to the execution of production tracks, master video generation (Python Manim), acoustic transcription, YouTube upload packages, LinkedIn articles, volume launches, and dashboard tracking (`STATUS.md`).
+  - **Hard Constraint:** Strictly **no experimental research**, unverified pipeline prototyping, or untested tooling on this branch. Only production-certified pipelines are run here.
+- **`research` Branch:**
+  - **Role:** Dedicated to R&D and pipeline optimization.
+  - **Focus:** Optimizing video generation workflows, evaluating new AI video/image models (ZeroGPU quota efficiency, resolution, prompt fidelity), experimenting with storylines, creative lyric structures, faceless visual styles, and music generation methods.
+  - **Promotion:** Innovations and pipeline optimizations must be validated and tested on `research` before merging into `main` and production (`release`).
+- Full guidelines codified in [.agents/rules/branching-strategy.md](file:///e:/Workspace/AI%20Music%20Studio/.agents/rules/branching-strategy.md).
+
 ---
 
 ## Analytics Toolkit (`_tools/analytics/`)

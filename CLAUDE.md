@@ -471,6 +471,17 @@ When the user asks for the status of token/quota/budget exhaustion (Hugging Face
 - **Claude:** The agent cannot query its own token usage/cost. Tell the user to run the built-in `/cost` slash command in the Claude Code CLI, which reports the current session's token usage, cost, and duration directly from the harness.
 - Do not present either as a single combined "budget" figure — they are unrelated systems with unrelated reset schedules; report them as two separate answers.
 
+### 13. Git Branching Strategy & Roles (`release` vs `research`)
+- **`release` Branch:**
+  - **Role:** Production and release engineering only.
+  - **Focus:** Authoring official lyrics, master audio transcription/profiling, generating 1080p60 Manim videos, YouTube upload packages, LinkedIn newsletter articles, volume launches, and updating `STATUS.md`.
+  - **Constraint:** Strictly **no experimental research** or exploratory prototyping on this branch.
+- **`research` Branch:**
+  - **Role:** R&D, pipeline optimization, and creative experimentation.
+  - **Focus:** Optimizing video generation workflows, testing new image/video/audio AI models, benchmarking ZeroGPU efficiency, exploring novel storylines, prompts, faceless visual styles, and music generation techniques.
+  - **Merging:** Research optimizations are promoted to `main` and `release` only after thorough validation.
+- Details in [.agents/rules/branching-strategy.md](.agents/rules/branching-strategy.md).
+
 ## Windows Shell & Terminal Commands
 
 The environment is Windows with PowerShell. Terminal execution rules:
