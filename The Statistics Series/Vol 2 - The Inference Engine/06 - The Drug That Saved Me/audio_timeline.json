@@ -1,0 +1,2829 @@
+{
+  "track_info": {
+    "audio_path": "e:\\Workspace\\AI Music Studio\\The Statistics Series\\Vol 2 - The Inference Engine\\06 - The Drug That Saved Me\\The Drug That Saved Me.mp3",
+    "duration_sec": 181.91,
+    "tempo_bpm": 119.68,
+    "total_beats": 358
+  },
+  "segments": [
+    {
+      "id": 1,
+      "start": 4.26,
+      "end": 7.38,
+      "text": "In 1916, I flew for the Royal Flying Corps.",
+      "words": [
+        {
+          "word": " In",
+          "start": 4.26,
+          "end": 4.86,
+          "probability": 0.246
+        },
+        {
+          "word": " 1916,",
+          "start": 4.86,
+          "end": 5.46,
+          "probability": 0.971
+        },
+        {
+          "word": " I",
+          "start": 5.5,
+          "end": 5.82,
+          "probability": 0.985
+        },
+        {
+          "word": " flew",
+          "start": 5.82,
+          "end": 6.02,
+          "probability": 0.992
+        },
+        {
+          "word": " for",
+          "start": 6.02,
+          "end": 6.24,
+          "probability": 0.965
+        },
+        {
+          "word": " the",
+          "start": 6.24,
+          "end": 6.42,
+          "probability": 0.989
+        },
+        {
+          "word": " Royal",
+          "start": 6.42,
+          "end": 6.68,
+          "probability": 0.826
+        },
+        {
+          "word": " Flying",
+          "start": 6.68,
+          "end": 6.96,
+          "probability": 0.943
+        },
+        {
+          "word": " Corps.",
+          "start": 6.96,
+          "end": 7.38,
+          "probability": 0.912
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.12,
+        "word_count": 9,
+        "words_per_sec": 2.88,
+        "words_per_min": 172.8,
+        "syllables_approx": 8,
+        "syllables_per_sec": 2.56,
+        "avg_rms_energy": 0.077,
+        "spectral_centroid_hz": 3257.7,
+        "vocal_band_ratio": 0.494
+      }
+    },
+    {
+      "id": 2,
+      "start": 8.04,
+      "end": 9.88,
+      "text": "The tuberculosis took my lungs.",
+      "words": [
+        {
+          "word": " The",
+          "start": 8.04,
+          "end": 8.22,
+          "probability": 0.591
+        },
+        {
+          "word": " tuberculosis",
+          "start": 8.22,
+          "end": 8.9,
+          "probability": 0.971
+        },
+        {
+          "word": " took",
+          "start": 8.9,
+          "end": 9.16,
+          "probability": 0.973
+        },
+        {
+          "word": " my",
+          "start": 9.16,
+          "end": 9.48,
+          "probability": 0.989
+        },
+        {
+          "word": " lungs.",
+          "start": 9.48,
+          "end": 9.88,
+          "probability": 0.879
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.84,
+        "word_count": 5,
+        "words_per_sec": 2.72,
+        "words_per_min": 163.2,
+        "syllables_approx": 9,
+        "syllables_per_sec": 4.89,
+        "avg_rms_energy": 0.0767,
+        "spectral_centroid_hz": 3104.3,
+        "vocal_band_ratio": 0.476
+      }
+    },
+    {
+      "id": 3,
+      "start": 10.62,
+      "end": 12.66,
+      "text": "The doctors told me I had months to live.",
+      "words": [
+        {
+          "word": " The",
+          "start": 10.62,
+          "end": 10.72,
+          "probability": 0.987
+        },
+        {
+          "word": " doctors",
+          "start": 10.72,
+          "end": 11.0,
+          "probability": 0.98
+        },
+        {
+          "word": " told",
+          "start": 11.0,
+          "end": 11.24,
+          "probability": 0.997
+        },
+        {
+          "word": " me",
+          "start": 11.24,
+          "end": 11.48,
+          "probability": 0.997
+        },
+        {
+          "word": " I",
+          "start": 11.48,
+          "end": 11.62,
+          "probability": 0.941
+        },
+        {
+          "word": " had",
+          "start": 11.62,
+          "end": 11.84,
+          "probability": 0.982
+        },
+        {
+          "word": " months",
+          "start": 11.84,
+          "end": 12.1,
+          "probability": 0.992
+        },
+        {
+          "word": " to",
+          "start": 12.1,
+          "end": 12.36,
+          "probability": 0.999
+        },
+        {
+          "word": " live.",
+          "start": 12.36,
+          "end": 12.66,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.04,
+        "word_count": 9,
+        "words_per_sec": 4.41,
+        "words_per_min": 264.6,
+        "syllables_approx": 10,
+        "syllables_per_sec": 4.9,
+        "avg_rms_energy": 0.0786,
+        "spectral_centroid_hz": 2913.7,
+        "vocal_band_ratio": 0.557
+      }
+    },
+    {
+      "id": 4,
+      "start": 13.1,
+      "end": 15.74,
+      "text": "I spent years in bed listening to the coffin and the war.",
+      "words": [
+        {
+          "word": " I",
+          "start": 13.1,
+          "end": 13.16,
+          "probability": 0.993
+        },
+        {
+          "word": " spent",
+          "start": 13.16,
+          "end": 13.32,
+          "probability": 0.987
+        },
+        {
+          "word": " years",
+          "start": 13.32,
+          "end": 13.66,
+          "probability": 0.995
+        },
+        {
+          "word": " in",
+          "start": 13.66,
+          "end": 13.96,
+          "probability": 0.997
+        },
+        {
+          "word": " bed",
+          "start": 13.96,
+          "end": 14.1,
+          "probability": 0.999
+        },
+        {
+          "word": " listening",
+          "start": 14.1,
+          "end": 14.46,
+          "probability": 0.904
+        },
+        {
+          "word": " to",
+          "start": 14.46,
+          "end": 14.68,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 14.68,
+          "end": 14.92,
+          "probability": 0.967
+        },
+        {
+          "word": " coffin",
+          "start": 14.92,
+          "end": 15.12,
+          "probability": 0.785
+        },
+        {
+          "word": " and",
+          "start": 15.12,
+          "end": 15.44,
+          "probability": 0.408
+        },
+        {
+          "word": " the",
+          "start": 15.44,
+          "end": 15.56,
+          "probability": 0.985
+        },
+        {
+          "word": " war.",
+          "start": 15.56,
+          "end": 15.74,
+          "probability": 0.794
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.64,
+        "word_count": 12,
+        "words_per_sec": 4.55,
+        "words_per_min": 273.0,
+        "syllables_approx": 15,
+        "syllables_per_sec": 5.68,
+        "avg_rms_energy": 0.0796,
+        "spectral_centroid_hz": 2861.7,
+        "vocal_band_ratio": 0.538
+      }
+    },
+    {
+      "id": 5,
+      "start": 16.26,
+      "end": 17.06,
+      "text": "I survived.",
+      "words": [
+        {
+          "word": " I",
+          "start": 16.26,
+          "end": 16.58,
+          "probability": 0.993
+        },
+        {
+          "word": " survived.",
+          "start": 16.58,
+          "end": 17.06,
+          "probability": 0.988
+        }
+      ],
+      "metrics": {
+        "duration_sec": 0.8,
+        "word_count": 2,
+        "words_per_sec": 2.5,
+        "words_per_min": 150.0,
+        "syllables_approx": 4,
+        "syllables_per_sec": 5.0,
+        "avg_rms_energy": 0.0674,
+        "spectral_centroid_hz": 4347.3,
+        "vocal_band_ratio": 0.436
+      }
+    },
+    {
+      "id": 6,
+      "start": 18.0,
+      "end": 20.16,
+      "text": "And I realized medicine was guessing.",
+      "words": [
+        {
+          "word": " And",
+          "start": 18.0,
+          "end": 18.18,
+          "probability": 0.963
+        },
+        {
+          "word": " I",
+          "start": 18.18,
+          "end": 18.4,
+          "probability": 0.993
+        },
+        {
+          "word": " realized",
+          "start": 18.4,
+          "end": 18.94,
+          "probability": 0.914
+        },
+        {
+          "word": " medicine",
+          "start": 18.94,
+          "end": 19.58,
+          "probability": 0.69
+        },
+        {
+          "word": " was",
+          "start": 19.58,
+          "end": 19.9,
+          "probability": 0.533
+        },
+        {
+          "word": " guessing.",
+          "start": 19.9,
+          "end": 20.16,
+          "probability": 0.831
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.16,
+        "word_count": 6,
+        "words_per_sec": 2.78,
+        "words_per_min": 166.8,
+        "syllables_approx": 11,
+        "syllables_per_sec": 5.09,
+        "avg_rms_energy": 0.0812,
+        "spectral_centroid_hz": 3202.9,
+        "vocal_band_ratio": 0.512
+      }
+    },
+    {
+      "id": 7,
+      "start": 20.74,
+      "end": 24.26,
+      "text": "We needed a design to find the truth.",
+      "words": [
+        {
+          "word": " We",
+          "start": 20.74,
+          "end": 20.96,
+          "probability": 0.232
+        },
+        {
+          "word": " needed",
+          "start": 20.96,
+          "end": 21.52,
+          "probability": 0.896
+        },
+        {
+          "word": " a",
+          "start": 21.52,
+          "end": 21.98,
+          "probability": 0.828
+        },
+        {
+          "word": " design",
+          "start": 21.98,
+          "end": 22.46,
+          "probability": 0.933
+        },
+        {
+          "word": " to",
+          "start": 22.46,
+          "end": 22.88,
+          "probability": 0.982
+        },
+        {
+          "word": " find",
+          "start": 22.88,
+          "end": 23.16,
+          "probability": 0.889
+        },
+        {
+          "word": " the",
+          "start": 23.16,
+          "end": 23.74,
+          "probability": 0.989
+        },
+        {
+          "word": " truth.",
+          "start": 23.74,
+          "end": 24.26,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.52,
+        "word_count": 8,
+        "words_per_sec": 2.27,
+        "words_per_min": 136.2,
+        "syllables_approx": 10,
+        "syllables_per_sec": 2.84,
+        "avg_rms_energy": 0.0923,
+        "spectral_centroid_hz": 1964.7,
+        "vocal_band_ratio": 0.693
+      }
+    },
+    {
+      "id": 8,
+      "start": 25.36,
+      "end": 28.04,
+      "text": "I left the flying corps with damaged chests",
+      "words": [
+        {
+          "word": " I",
+          "start": 25.36,
+          "end": 25.54,
+          "probability": 0.975
+        },
+        {
+          "word": " left",
+          "start": 25.54,
+          "end": 25.76,
+          "probability": 0.98
+        },
+        {
+          "word": " the",
+          "start": 25.76,
+          "end": 26.26,
+          "probability": 0.982
+        },
+        {
+          "word": " flying",
+          "start": 26.26,
+          "end": 26.56,
+          "probability": 0.622
+        },
+        {
+          "word": " corps",
+          "start": 26.56,
+          "end": 26.82,
+          "probability": 0.669
+        },
+        {
+          "word": " with",
+          "start": 26.82,
+          "end": 27.22,
+          "probability": 0.991
+        },
+        {
+          "word": " damaged",
+          "start": 27.22,
+          "end": 27.54,
+          "probability": 0.955
+        },
+        {
+          "word": " chests",
+          "start": 27.54,
+          "end": 28.04,
+          "probability": 0.798
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.68,
+        "word_count": 8,
+        "words_per_sec": 2.99,
+        "words_per_min": 179.4,
+        "syllables_approx": 10,
+        "syllables_per_sec": 3.73,
+        "avg_rms_energy": 0.1116,
+        "spectral_centroid_hz": 3956.9,
+        "vocal_band_ratio": 0.354
+      }
+    },
+    {
+      "id": 9,
+      "start": 28.04,
+      "end": 32.04,
+      "text": "to study Pearson's math and find a better test.",
+      "words": [
+        {
+          "word": " to",
+          "start": 28.04,
+          "end": 28.98,
+          "probability": 0.109
+        },
+        {
+          "word": " study",
+          "start": 28.98,
+          "end": 29.42,
+          "probability": 0.89
+        },
+        {
+          "word": " Pearson's",
+          "start": 29.42,
+          "end": 30.14,
+          "probability": 0.815
+        },
+        {
+          "word": " math",
+          "start": 30.14,
+          "end": 30.32,
+          "probability": 0.912
+        },
+        {
+          "word": " and",
+          "start": 30.32,
+          "end": 30.64,
+          "probability": 0.963
+        },
+        {
+          "word": " find",
+          "start": 30.64,
+          "end": 30.82,
+          "probability": 0.924
+        },
+        {
+          "word": " a",
+          "start": 30.82,
+          "end": 31.16,
+          "probability": 0.978
+        },
+        {
+          "word": " better",
+          "start": 31.16,
+          "end": 31.46,
+          "probability": 0.989
+        },
+        {
+          "word": " test.",
+          "start": 31.46,
+          "end": 32.04,
+          "probability": 0.978
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.0,
+        "word_count": 9,
+        "words_per_sec": 2.25,
+        "words_per_min": 135.0,
+        "syllables_approx": 13,
+        "syllables_per_sec": 3.25,
+        "avg_rms_energy": 0.1194,
+        "spectral_centroid_hz": 3220.2,
+        "vocal_band_ratio": 0.352
+      }
+    },
+    {
+      "id": 10,
+      "start": 32.28,
+      "end": 36.08,
+      "text": "In medicine, the doctors picked who got the pill",
+      "words": [
+        {
+          "word": " In",
+          "start": 32.28,
+          "end": 33.0,
+          "probability": 0.851
+        },
+        {
+          "word": " medicine,",
+          "start": 33.0,
+          "end": 33.72,
+          "probability": 0.975
+        },
+        {
+          "word": " the",
+          "start": 33.92,
+          "end": 34.14,
+          "probability": 0.987
+        },
+        {
+          "word": " doctors",
+          "start": 34.14,
+          "end": 34.44,
+          "probability": 0.937
+        },
+        {
+          "word": " picked",
+          "start": 34.44,
+          "end": 34.8,
+          "probability": 0.717
+        },
+        {
+          "word": " who",
+          "start": 34.8,
+          "end": 35.12,
+          "probability": 0.963
+        },
+        {
+          "word": " got",
+          "start": 35.12,
+          "end": 35.36,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 35.36,
+          "end": 35.74,
+          "probability": 0.997
+        },
+        {
+          "word": " pill",
+          "start": 35.74,
+          "end": 36.08,
+          "probability": 0.993
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.8,
+        "word_count": 9,
+        "words_per_sec": 2.37,
+        "words_per_min": 142.2,
+        "syllables_approx": 13,
+        "syllables_per_sec": 3.42,
+        "avg_rms_energy": 0.121,
+        "spectral_centroid_hz": 3135.5,
+        "vocal_band_ratio": 0.367
+      }
+    },
+    {
+      "id": 11,
+      "start": 36.08,
+      "end": 40.46,
+      "text": "on knowing that their bias helped to heal or kill.",
+      "words": [
+        {
+          "word": " on",
+          "start": 36.08,
+          "end": 37.1,
+          "probability": 0.064
+        },
+        {
+          "word": " knowing",
+          "start": 37.1,
+          "end": 37.5,
+          "probability": 0.989
+        },
+        {
+          "word": " that",
+          "start": 37.5,
+          "end": 37.8,
+          "probability": 0.985
+        },
+        {
+          "word": " their",
+          "start": 37.8,
+          "end": 38.12,
+          "probability": 0.965
+        },
+        {
+          "word": " bias",
+          "start": 38.12,
+          "end": 38.48,
+          "probability": 0.908
+        },
+        {
+          "word": " helped",
+          "start": 38.48,
+          "end": 38.78,
+          "probability": 0.709
+        },
+        {
+          "word": " to",
+          "start": 38.78,
+          "end": 39.2,
+          "probability": 0.844
+        },
+        {
+          "word": " heal",
+          "start": 39.2,
+          "end": 39.58,
+          "probability": 0.996
+        },
+        {
+          "word": " or",
+          "start": 39.58,
+          "end": 39.98,
+          "probability": 0.98
+        },
+        {
+          "word": " kill.",
+          "start": 39.98,
+          "end": 40.46,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.38,
+        "word_count": 10,
+        "words_per_sec": 2.28,
+        "words_per_min": 136.8,
+        "syllables_approx": 12,
+        "syllables_per_sec": 2.74,
+        "avg_rms_energy": 0.1233,
+        "spectral_centroid_hz": 3265.1,
+        "vocal_band_ratio": 0.379
+      }
+    },
+    {
+      "id": 12,
+      "start": 40.96,
+      "end": 44.42,
+      "text": "In 48, we drew the randomized designer.",
+      "words": [
+        {
+          "word": " In",
+          "start": 40.96,
+          "end": 41.12,
+          "probability": 0.961
+        },
+        {
+          "word": " 48,",
+          "start": 41.12,
+          "end": 41.68,
+          "probability": 0.54
+        },
+        {
+          "word": " we",
+          "start": 41.88,
+          "end": 42.16,
+          "probability": 0.991
+        },
+        {
+          "word": " drew",
+          "start": 42.16,
+          "end": 42.24,
+          "probability": 0.941
+        },
+        {
+          "word": " the",
+          "start": 42.24,
+          "end": 42.7,
+          "probability": 0.986
+        },
+        {
+          "word": " randomized",
+          "start": 42.7,
+          "end": 43.48,
+          "probability": 0.997
+        },
+        {
+          "word": " designer.",
+          "start": 43.48,
+          "end": 44.42,
+          "probability": 0.972
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.46,
+        "word_count": 7,
+        "words_per_sec": 2.02,
+        "words_per_min": 121.2,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.18,
+        "avg_rms_energy": 0.1232,
+        "spectral_centroid_hz": 3574.9,
+        "vocal_band_ratio": 0.415
+      }
+    },
+    {
+      "id": 13,
+      "start": 44.86,
+      "end": 48.5,
+      "text": "The strict Thomasson trial was our landmark line.",
+      "words": [
+        {
+          "word": " The",
+          "start": 44.86,
+          "end": 45.1,
+          "probability": 0.981
+        },
+        {
+          "word": " strict",
+          "start": 45.1,
+          "end": 45.26,
+          "probability": 0.17
+        },
+        {
+          "word": " Thomasson",
+          "start": 45.26,
+          "end": 46.08,
+          "probability": 0.447
+        },
+        {
+          "word": " trial",
+          "start": 46.08,
+          "end": 46.44,
+          "probability": 0.98
+        },
+        {
+          "word": " was",
+          "start": 46.44,
+          "end": 46.86,
+          "probability": 0.997
+        },
+        {
+          "word": " our",
+          "start": 46.86,
+          "end": 47.32,
+          "probability": 0.979
+        },
+        {
+          "word": " landmark",
+          "start": 47.32,
+          "end": 47.94,
+          "probability": 0.991
+        },
+        {
+          "word": " line.",
+          "start": 47.94,
+          "end": 48.5,
+          "probability": 0.99
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.64,
+        "word_count": 8,
+        "words_per_sec": 2.2,
+        "words_per_min": 132.0,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.02,
+        "avg_rms_energy": 0.1311,
+        "spectral_centroid_hz": 3192.0,
+        "vocal_band_ratio": 0.433
+      }
+    },
+    {
+      "id": 14,
+      "start": 48.84,
+      "end": 52.02,
+      "text": "We sealed the envelopes, we let the numbers choose.",
+      "words": [
+        {
+          "word": " We",
+          "start": 48.84,
+          "end": 49.16,
+          "probability": 0.981
+        },
+        {
+          "word": " sealed",
+          "start": 49.16,
+          "end": 49.28,
+          "probability": 0.969
+        },
+        {
+          "word": " the",
+          "start": 49.28,
+          "end": 49.78,
+          "probability": 0.996
+        },
+        {
+          "word": " envelopes,",
+          "start": 49.78,
+          "end": 50.34,
+          "probability": 0.98
+        },
+        {
+          "word": " we",
+          "start": 50.34,
+          "end": 50.58,
+          "probability": 0.989
+        },
+        {
+          "word": " let",
+          "start": 50.58,
+          "end": 50.74,
+          "probability": 0.929
+        },
+        {
+          "word": " the",
+          "start": 50.74,
+          "end": 51.1,
+          "probability": 0.997
+        },
+        {
+          "word": " numbers",
+          "start": 51.1,
+          "end": 51.44,
+          "probability": 0.982
+        },
+        {
+          "word": " choose.",
+          "start": 51.44,
+          "end": 52.02,
+          "probability": 0.921
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.18,
+        "word_count": 9,
+        "words_per_sec": 2.83,
+        "words_per_min": 169.8,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.4,
+        "avg_rms_energy": 0.1251,
+        "spectral_centroid_hz": 3574.2,
+        "vocal_band_ratio": 0.39
+      }
+    },
+    {
+      "id": 15,
+      "start": 52.3,
+      "end": 56.42,
+      "text": "So neither doctor nor patient had a clue to lose.",
+      "words": [
+        {
+          "word": " So",
+          "start": 52.3,
+          "end": 52.52,
+          "probability": 0.979
+        },
+        {
+          "word": " neither",
+          "start": 52.52,
+          "end": 52.96,
+          "probability": 0.98
+        },
+        {
+          "word": " doctor",
+          "start": 52.96,
+          "end": 53.58,
+          "probability": 0.96
+        },
+        {
+          "word": " nor",
+          "start": 53.58,
+          "end": 54.0,
+          "probability": 0.915
+        },
+        {
+          "word": " patient",
+          "start": 54.0,
+          "end": 54.48,
+          "probability": 0.996
+        },
+        {
+          "word": " had",
+          "start": 54.48,
+          "end": 54.86,
+          "probability": 0.992
+        },
+        {
+          "word": " a",
+          "start": 54.86,
+          "end": 55.12,
+          "probability": 0.999
+        },
+        {
+          "word": " clue",
+          "start": 55.12,
+          "end": 55.36,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 55.36,
+          "end": 55.68,
+          "probability": 0.995
+        },
+        {
+          "word": " lose.",
+          "start": 55.68,
+          "end": 56.42,
+          "probability": 0.953
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.12,
+        "word_count": 10,
+        "words_per_sec": 2.43,
+        "words_per_min": 145.8,
+        "syllables_approx": 13,
+        "syllables_per_sec": 3.16,
+        "avg_rms_energy": 0.1164,
+        "spectral_centroid_hz": 3970.6,
+        "vocal_band_ratio": 0.422
+      }
+    },
+    {
+      "id": 16,
+      "start": 56.42,
+      "end": 59.62,
+      "text": "We randomized the trial.",
+      "words": [
+        {
+          "word": " We",
+          "start": 56.42,
+          "end": 56.98,
+          "probability": 0.253
+        },
+        {
+          "word": " randomized",
+          "start": 56.98,
+          "end": 58.48,
+          "probability": 0.02
+        },
+        {
+          "word": " the",
+          "start": 58.48,
+          "end": 58.96,
+          "probability": 0.879
+        },
+        {
+          "word": " trial.",
+          "start": 58.96,
+          "end": 59.62,
+          "probability": 0.793
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.2,
+        "word_count": 4,
+        "words_per_sec": 1.25,
+        "words_per_min": 75.0,
+        "syllables_approx": 7,
+        "syllables_per_sec": 2.19,
+        "avg_rms_energy": 0.1571,
+        "spectral_centroid_hz": 3864.8,
+        "vocal_band_ratio": 0.435
+      }
+    },
+    {
+      "id": 17,
+      "start": 60.62,
+      "end": 63.92,
+      "text": "We cleared away the noise.",
+      "words": [
+        {
+          "word": " We",
+          "start": 60.62,
+          "end": 61.08,
+          "probability": 0.988
+        },
+        {
+          "word": " cleared",
+          "start": 61.08,
+          "end": 61.74,
+          "probability": 0.517
+        },
+        {
+          "word": " away",
+          "start": 61.74,
+          "end": 62.5,
+          "probability": 0.984
+        },
+        {
+          "word": " the",
+          "start": 62.5,
+          "end": 62.96,
+          "probability": 0.998
+        },
+        {
+          "word": " noise.",
+          "start": 62.96,
+          "end": 63.92,
+          "probability": 0.962
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.3,
+        "word_count": 5,
+        "words_per_sec": 1.52,
+        "words_per_min": 91.2,
+        "syllables_approx": 7,
+        "syllables_per_sec": 2.12,
+        "avg_rms_energy": 0.1543,
+        "spectral_centroid_hz": 3805.6,
+        "vocal_band_ratio": 0.465
+      }
+    },
+    {
+      "id": 18,
+      "start": 64.34,
+      "end": 68.14,
+      "text": "We saved a million lives",
+      "words": [
+        {
+          "word": " We",
+          "start": 64.34,
+          "end": 64.66,
+          "probability": 0.994
+        },
+        {
+          "word": " saved",
+          "start": 64.66,
+          "end": 64.88,
+          "probability": 0.914
+        },
+        {
+          "word": " a",
+          "start": 64.88,
+          "end": 65.36,
+          "probability": 0.992
+        },
+        {
+          "word": " million",
+          "start": 65.36,
+          "end": 66.52,
+          "probability": 0.997
+        },
+        {
+          "word": " lives",
+          "start": 66.52,
+          "end": 68.14,
+          "probability": 0.978
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.8,
+        "word_count": 5,
+        "words_per_sec": 1.32,
+        "words_per_min": 79.2,
+        "syllables_approx": 8,
+        "syllables_per_sec": 2.11,
+        "avg_rms_energy": 0.1493,
+        "spectral_centroid_hz": 3888.5,
+        "vocal_band_ratio": 0.46
+      }
+    },
+    {
+      "id": 19,
+      "start": 68.14,
+      "end": 71.62,
+      "text": "with statistical points.",
+      "words": [
+        {
+          "word": " with",
+          "start": 68.14,
+          "end": 68.84,
+          "probability": 0.425
+        },
+        {
+          "word": " statistical",
+          "start": 68.84,
+          "end": 70.32,
+          "probability": 0.989
+        },
+        {
+          "word": " points.",
+          "start": 70.32,
+          "end": 71.62,
+          "probability": 0.489
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.48,
+        "word_count": 3,
+        "words_per_sec": 0.86,
+        "words_per_min": 51.6,
+        "syllables_approx": 6,
+        "syllables_per_sec": 1.72,
+        "avg_rms_energy": 0.1449,
+        "spectral_centroid_hz": 3920.7,
+        "vocal_band_ratio": 0.425
+      }
+    },
+    {
+      "id": 20,
+      "start": 72.12,
+      "end": 74.68,
+      "text": "Out of the dark illness",
+      "words": [
+        {
+          "word": " Out",
+          "start": 72.12,
+          "end": 72.42,
+          "probability": 0.993
+        },
+        {
+          "word": " of",
+          "start": 72.42,
+          "end": 72.68,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 72.68,
+          "end": 73.02,
+          "probability": 0.988
+        },
+        {
+          "word": " dark",
+          "start": 73.02,
+          "end": 73.7,
+          "probability": 0.878
+        },
+        {
+          "word": " illness",
+          "start": 73.7,
+          "end": 74.68,
+          "probability": 0.93
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.56,
+        "word_count": 5,
+        "words_per_sec": 1.95,
+        "words_per_min": 117.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 2.34,
+        "avg_rms_energy": 0.1507,
+        "spectral_centroid_hz": 3982.1,
+        "vocal_band_ratio": 0.442
+      }
+    },
+    {
+      "id": 21,
+      "start": 75.42,
+      "end": 77.76,
+      "text": "looked your numbers rise",
+      "words": [
+        {
+          "word": " looked",
+          "start": 75.1,
+          "end": 75.76,
+          "probability": 0.026
+        },
+        {
+          "word": " your",
+          "start": 75.76,
+          "end": 76.24,
+          "probability": 0.934
+        },
+        {
+          "word": " numbers",
+          "start": 76.24,
+          "end": 76.76,
+          "probability": 0.942
+        },
+        {
+          "word": " rise",
+          "start": 76.76,
+          "end": 77.76,
+          "probability": 0.826
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.34,
+        "word_count": 4,
+        "words_per_sec": 1.71,
+        "words_per_min": 102.6,
+        "syllables_approx": 6,
+        "syllables_per_sec": 2.56,
+        "avg_rms_energy": 0.1459,
+        "spectral_centroid_hz": 3878.3,
+        "vocal_band_ratio": 0.46
+      }
+    },
+    {
+      "id": 22,
+      "start": 79.42,
+      "end": 82.98,
+      "text": "to bring the truth of healing",
+      "words": [
+        {
+          "word": " to",
+          "start": 79.42,
+          "end": 80.24,
+          "probability": 0.462
+        },
+        {
+          "word": " bring",
+          "start": 80.24,
+          "end": 80.54,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 80.54,
+          "end": 80.94,
+          "probability": 0.987
+        },
+        {
+          "word": " truth",
+          "start": 80.94,
+          "end": 81.62,
+          "probability": 0.976
+        },
+        {
+          "word": " of",
+          "start": 81.62,
+          "end": 82.22,
+          "probability": 0.957
+        },
+        {
+          "word": " healing",
+          "start": 82.22,
+          "end": 82.98,
+          "probability": 0.996
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.56,
+        "word_count": 6,
+        "words_per_sec": 1.69,
+        "words_per_min": 101.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 1.97,
+        "avg_rms_energy": 0.1474,
+        "spectral_centroid_hz": 3816.5,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 23,
+      "start": 82.98,
+      "end": 87.14,
+      "text": "under open skies.",
+      "words": [
+        {
+          "word": " under",
+          "start": 82.98,
+          "end": 84.02,
+          "probability": 0.031
+        },
+        {
+          "word": " open",
+          "start": 84.02,
+          "end": 84.68,
+          "probability": 0.984
+        },
+        {
+          "word": " skies.",
+          "start": 84.68,
+          "end": 87.14,
+          "probability": 0.971
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.16,
+        "word_count": 3,
+        "words_per_sec": 0.72,
+        "words_per_min": 43.2,
+        "syllables_approx": 5,
+        "syllables_per_sec": 1.2,
+        "avg_rms_energy": 0.1489,
+        "spectral_centroid_hz": 3829.1,
+        "vocal_band_ratio": 0.423
+      }
+    },
+    {
+      "id": 24,
+      "start": 88.74,
+      "end": 91.96,
+      "text": "With Richard Thor, we turned to face the rising smoke.",
+      "words": [
+        {
+          "word": " With",
+          "start": 88.74,
+          "end": 89.0,
+          "probability": 0.882
+        },
+        {
+          "word": " Richard",
+          "start": 89.0,
+          "end": 89.48,
+          "probability": 0.584
+        },
+        {
+          "word": " Thor,",
+          "start": 89.48,
+          "end": 89.78,
+          "probability": 0.889
+        },
+        {
+          "word": " we",
+          "start": 89.92,
+          "end": 90.08,
+          "probability": 0.984
+        },
+        {
+          "word": " turned",
+          "start": 90.08,
+          "end": 90.34,
+          "probability": 0.696
+        },
+        {
+          "word": " to",
+          "start": 90.34,
+          "end": 90.58,
+          "probability": 0.865
+        },
+        {
+          "word": " face",
+          "start": 90.58,
+          "end": 90.84,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 90.84,
+          "end": 91.06,
+          "probability": 0.97
+        },
+        {
+          "word": " rising",
+          "start": 91.06,
+          "end": 91.4,
+          "probability": 0.98
+        },
+        {
+          "word": " smoke.",
+          "start": 91.4,
+          "end": 91.96,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.22,
+        "word_count": 10,
+        "words_per_sec": 3.11,
+        "words_per_min": 186.6,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.04,
+        "avg_rms_energy": 0.1161,
+        "spectral_centroid_hz": 4146.3,
+        "vocal_band_ratio": 0.328
+      }
+    },
+    {
+      "id": 25,
+      "start": 93.02,
+      "end": 96.4,
+      "text": "The lung disease that made a generation choke.",
+      "words": [
+        {
+          "word": " The",
+          "start": 93.02,
+          "end": 93.12,
+          "probability": 0.917
+        },
+        {
+          "word": " lung",
+          "start": 93.12,
+          "end": 93.28,
+          "probability": 0.952
+        },
+        {
+          "word": " disease",
+          "start": 93.28,
+          "end": 94.0,
+          "probability": 0.983
+        },
+        {
+          "word": " that",
+          "start": 94.0,
+          "end": 94.34,
+          "probability": 0.833
+        },
+        {
+          "word": " made",
+          "start": 94.34,
+          "end": 94.6,
+          "probability": 0.997
+        },
+        {
+          "word": " a",
+          "start": 94.6,
+          "end": 94.98,
+          "probability": 0.989
+        },
+        {
+          "word": " generation",
+          "start": 94.98,
+          "end": 95.9,
+          "probability": 0.993
+        },
+        {
+          "word": " choke.",
+          "start": 95.9,
+          "end": 96.4,
+          "probability": 0.994
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.38,
+        "word_count": 8,
+        "words_per_sec": 2.37,
+        "words_per_min": 142.2,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.55,
+        "avg_rms_energy": 0.1275,
+        "spectral_centroid_hz": 3382.1,
+        "vocal_band_ratio": 0.358
+      }
+    },
+    {
+      "id": 26,
+      "start": 96.78,
+      "end": 100.18,
+      "text": "We tracked the doctor's habits, gathered up the files.",
+      "words": [
+        {
+          "word": " We",
+          "start": 96.78,
+          "end": 97.06,
+          "probability": 0.995
+        },
+        {
+          "word": " tracked",
+          "start": 97.06,
+          "end": 97.28,
+          "probability": 0.967
+        },
+        {
+          "word": " the",
+          "start": 97.28,
+          "end": 97.62,
+          "probability": 0.974
+        },
+        {
+          "word": " doctor's",
+          "start": 97.62,
+          "end": 98.18,
+          "probability": 0.907
+        },
+        {
+          "word": " habits,",
+          "start": 98.18,
+          "end": 98.44,
+          "probability": 0.975
+        },
+        {
+          "word": " gathered",
+          "start": 98.64,
+          "end": 98.96,
+          "probability": 0.982
+        },
+        {
+          "word": " up",
+          "start": 98.96,
+          "end": 99.34,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 99.34,
+          "end": 99.66,
+          "probability": 0.994
+        },
+        {
+          "word": " files.",
+          "start": 99.66,
+          "end": 100.18,
+          "probability": 0.985
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.4,
+        "word_count": 9,
+        "words_per_sec": 2.65,
+        "words_per_min": 159.0,
+        "syllables_approx": 16,
+        "syllables_per_sec": 4.71,
+        "avg_rms_energy": 0.1258,
+        "spectral_centroid_hz": 3594.6,
+        "vocal_band_ratio": 0.387
+      }
+    },
+    {
+      "id": 27,
+      "start": 100.86,
+      "end": 103.98,
+      "text": "And proved causation spanned across the British Isles.",
+      "words": [
+        {
+          "word": " And",
+          "start": 100.86,
+          "end": 101.14,
+          "probability": 0.94
+        },
+        {
+          "word": " proved",
+          "start": 101.14,
+          "end": 101.26,
+          "probability": 0.819
+        },
+        {
+          "word": " causation",
+          "start": 101.26,
+          "end": 101.96,
+          "probability": 0.922
+        },
+        {
+          "word": " spanned",
+          "start": 101.96,
+          "end": 102.4,
+          "probability": 0.836
+        },
+        {
+          "word": " across",
+          "start": 102.4,
+          "end": 102.8,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 102.8,
+          "end": 103.14,
+          "probability": 0.986
+        },
+        {
+          "word": " British",
+          "start": 103.14,
+          "end": 103.8,
+          "probability": 0.994
+        },
+        {
+          "word": " Isles.",
+          "start": 103.8,
+          "end": 104.14,
+          "probability": 0.792
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.12,
+        "word_count": 8,
+        "words_per_sec": 2.56,
+        "words_per_min": 153.6,
+        "syllables_approx": 15,
+        "syllables_per_sec": 4.81,
+        "avg_rms_energy": 0.1292,
+        "spectral_centroid_hz": 3834.5,
+        "vocal_band_ratio": 0.364
+      }
+    },
+    {
+      "id": 28,
+      "start": 105.2,
+      "end": 108.36,
+      "text": "Fish that rose in anger called our methods blind.",
+      "words": [
+        {
+          "word": " Fish",
+          "start": 105.2,
+          "end": 105.36,
+          "probability": 0.415
+        },
+        {
+          "word": " that",
+          "start": 105.36,
+          "end": 105.66,
+          "probability": 0.413
+        },
+        {
+          "word": " rose",
+          "start": 105.66,
+          "end": 105.84,
+          "probability": 0.93
+        },
+        {
+          "word": " in",
+          "start": 105.84,
+          "end": 106.18,
+          "probability": 0.997
+        },
+        {
+          "word": " anger",
+          "start": 106.18,
+          "end": 106.44,
+          "probability": 0.996
+        },
+        {
+          "word": " called",
+          "start": 106.44,
+          "end": 106.82,
+          "probability": 0.673
+        },
+        {
+          "word": " our",
+          "start": 106.82,
+          "end": 107.26,
+          "probability": 0.945
+        },
+        {
+          "word": " methods",
+          "start": 107.26,
+          "end": 107.68,
+          "probability": 0.91
+        },
+        {
+          "word": " blind.",
+          "start": 107.68,
+          "end": 108.36,
+          "probability": 0.495
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.16,
+        "word_count": 9,
+        "words_per_sec": 2.85,
+        "words_per_min": 171.0,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.8,
+        "avg_rms_energy": 0.1227,
+        "spectral_centroid_hz": 3532.0,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 29,
+      "start": 108.68,
+      "end": 112.44,
+      "text": "We swore a hidden gene was what we'd really find.",
+      "words": [
+        {
+          "word": " We",
+          "start": 108.68,
+          "end": 109.02,
+          "probability": 0.645
+        },
+        {
+          "word": " swore",
+          "start": 109.02,
+          "end": 109.36,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 109.36,
+          "end": 109.68,
+          "probability": 0.972
+        },
+        {
+          "word": " hidden",
+          "start": 109.68,
+          "end": 109.96,
+          "probability": 0.997
+        },
+        {
+          "word": " gene",
+          "start": 109.96,
+          "end": 110.26,
+          "probability": 0.992
+        },
+        {
+          "word": " was",
+          "start": 110.26,
+          "end": 110.5,
+          "probability": 0.996
+        },
+        {
+          "word": " what",
+          "start": 110.5,
+          "end": 110.74,
+          "probability": 0.999
+        },
+        {
+          "word": " we'd",
+          "start": 110.74,
+          "end": 111.14,
+          "probability": 0.989
+        },
+        {
+          "word": " really",
+          "start": 111.14,
+          "end": 111.94,
+          "probability": 0.995
+        },
+        {
+          "word": " find.",
+          "start": 111.94,
+          "end": 112.44,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.76,
+        "word_count": 10,
+        "words_per_sec": 2.66,
+        "words_per_min": 159.6,
+        "syllables_approx": 13,
+        "syllables_per_sec": 3.46,
+        "avg_rms_energy": 0.1299,
+        "spectral_centroid_hz": 3436.4,
+        "vocal_band_ratio": 0.414
+      }
+    },
+    {
+      "id": 30,
+      "start": 112.44,
+      "end": 116.1,
+      "text": "We held the line of evidence against his name",
+      "words": [
+        {
+          "word": " We",
+          "start": 112.44,
+          "end": 113.08,
+          "probability": 0.492
+        },
+        {
+          "word": " held",
+          "start": 113.08,
+          "end": 113.28,
+          "probability": 0.574
+        },
+        {
+          "word": " the",
+          "start": 113.28,
+          "end": 113.64,
+          "probability": 0.775
+        },
+        {
+          "word": " line",
+          "start": 113.64,
+          "end": 113.84,
+          "probability": 0.718
+        },
+        {
+          "word": " of",
+          "start": 113.84,
+          "end": 114.28,
+          "probability": 0.998
+        },
+        {
+          "word": " evidence",
+          "start": 114.28,
+          "end": 114.76,
+          "probability": 0.976
+        },
+        {
+          "word": " against",
+          "start": 114.76,
+          "end": 115.28,
+          "probability": 0.911
+        },
+        {
+          "word": " his",
+          "start": 115.28,
+          "end": 115.66,
+          "probability": 0.811
+        },
+        {
+          "word": " name",
+          "start": 115.66,
+          "end": 116.1,
+          "probability": 0.996
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.66,
+        "word_count": 9,
+        "words_per_sec": 2.46,
+        "words_per_min": 147.6,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.28,
+        "avg_rms_energy": 0.13,
+        "spectral_centroid_hz": 3523.7,
+        "vocal_band_ratio": 0.4
+      }
+    },
+    {
+      "id": 31,
+      "start": 116.1,
+      "end": 120.1,
+      "text": "and proved the cigarette was carrying the blood.",
+      "words": [
+        {
+          "word": " and",
+          "start": 116.1,
+          "end": 116.54,
+          "probability": 0.196
+        },
+        {
+          "word": " proved",
+          "start": 116.54,
+          "end": 116.76,
+          "probability": 0.948
+        },
+        {
+          "word": " the",
+          "start": 116.76,
+          "end": 117.22,
+          "probability": 0.902
+        },
+        {
+          "word": " cigarette",
+          "start": 117.22,
+          "end": 117.72,
+          "probability": 0.993
+        },
+        {
+          "word": " was",
+          "start": 117.72,
+          "end": 118.08,
+          "probability": 0.994
+        },
+        {
+          "word": " carrying",
+          "start": 118.08,
+          "end": 118.8,
+          "probability": 0.987
+        },
+        {
+          "word": " the",
+          "start": 118.8,
+          "end": 119.2,
+          "probability": 0.961
+        },
+        {
+          "word": " blood.",
+          "start": 119.2,
+          "end": 120.1,
+          "probability": 0.457
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.0,
+        "word_count": 8,
+        "words_per_sec": 2.0,
+        "words_per_min": 120.0,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.0,
+        "avg_rms_energy": 0.1255,
+        "spectral_centroid_hz": 3870.8,
+        "vocal_band_ratio": 0.431
+      }
+    },
+    {
+      "id": 32,
+      "start": 120.58,
+      "end": 123.7,
+      "text": "We randomized the trial.",
+      "words": [
+        {
+          "word": " We",
+          "start": 120.58,
+          "end": 121.06,
+          "probability": 0.973
+        },
+        {
+          "word": " randomized",
+          "start": 121.06,
+          "end": 122.48,
+          "probability": 0.568
+        },
+        {
+          "word": " the",
+          "start": 122.48,
+          "end": 122.94,
+          "probability": 0.895
+        },
+        {
+          "word": " trial.",
+          "start": 122.94,
+          "end": 123.7,
+          "probability": 0.041
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.12,
+        "word_count": 4,
+        "words_per_sec": 1.28,
+        "words_per_min": 76.8,
+        "syllables_approx": 7,
+        "syllables_per_sec": 2.24,
+        "avg_rms_energy": 0.1546,
+        "spectral_centroid_hz": 3781.3,
+        "vocal_band_ratio": 0.459
+      }
+    },
+    {
+      "id": 33,
+      "start": 124.3,
+      "end": 127.92,
+      "text": "We cleared away the noise.",
+      "words": [
+        {
+          "word": " We",
+          "start": 124.3,
+          "end": 125.02,
+          "probability": 0.995
+        },
+        {
+          "word": " cleared",
+          "start": 125.02,
+          "end": 125.78,
+          "probability": 0.421
+        },
+        {
+          "word": " away",
+          "start": 125.78,
+          "end": 126.56,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 126.56,
+          "end": 126.96,
+          "probability": 0.998
+        },
+        {
+          "word": " noise.",
+          "start": 126.96,
+          "end": 127.92,
+          "probability": 0.976
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.62,
+        "word_count": 5,
+        "words_per_sec": 1.38,
+        "words_per_min": 82.8,
+        "syllables_approx": 7,
+        "syllables_per_sec": 1.93,
+        "avg_rms_energy": 0.1511,
+        "spectral_centroid_hz": 3767.1,
+        "vocal_band_ratio": 0.47
+      }
+    },
+    {
+      "id": 34,
+      "start": 128.32,
+      "end": 132.14,
+      "text": "We saved a million lives",
+      "words": [
+        {
+          "word": " We",
+          "start": 128.32,
+          "end": 128.66,
+          "probability": 0.914
+        },
+        {
+          "word": " saved",
+          "start": 128.66,
+          "end": 128.86,
+          "probability": 0.86
+        },
+        {
+          "word": " a",
+          "start": 128.86,
+          "end": 129.44,
+          "probability": 0.993
+        },
+        {
+          "word": " million",
+          "start": 129.44,
+          "end": 130.58,
+          "probability": 0.997
+        },
+        {
+          "word": " lives",
+          "start": 130.58,
+          "end": 132.14,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.82,
+        "word_count": 5,
+        "words_per_sec": 1.31,
+        "words_per_min": 78.6,
+        "syllables_approx": 8,
+        "syllables_per_sec": 2.09,
+        "avg_rms_energy": 0.1479,
+        "spectral_centroid_hz": 3889.4,
+        "vocal_band_ratio": 0.466
+      }
+    },
+    {
+      "id": 35,
+      "start": 132.14,
+      "end": 135.52,
+      "text": "with statistical points.",
+      "words": [
+        {
+          "word": " with",
+          "start": 132.14,
+          "end": 132.84,
+          "probability": 0.754
+        },
+        {
+          "word": " statistical",
+          "start": 132.84,
+          "end": 134.32,
+          "probability": 0.785
+        },
+        {
+          "word": " points.",
+          "start": 134.32,
+          "end": 135.52,
+          "probability": 0.66
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.38,
+        "word_count": 3,
+        "words_per_sec": 0.89,
+        "words_per_min": 53.4,
+        "syllables_approx": 6,
+        "syllables_per_sec": 1.78,
+        "avg_rms_energy": 0.143,
+        "spectral_centroid_hz": 3843.2,
+        "vocal_band_ratio": 0.432
+      }
+    },
+    {
+      "id": 36,
+      "start": 136.06,
+      "end": 138.7,
+      "text": "Out of the dark illness",
+      "words": [
+        {
+          "word": " Out",
+          "start": 136.06,
+          "end": 136.38,
+          "probability": 0.996
+        },
+        {
+          "word": " of",
+          "start": 136.38,
+          "end": 136.68,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 136.68,
+          "end": 137.2,
+          "probability": 0.997
+        },
+        {
+          "word": " dark",
+          "start": 137.2,
+          "end": 137.8,
+          "probability": 0.073
+        },
+        {
+          "word": " illness",
+          "start": 137.8,
+          "end": 138.7,
+          "probability": 0.134
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.64,
+        "word_count": 5,
+        "words_per_sec": 1.89,
+        "words_per_min": 113.4,
+        "syllables_approx": 6,
+        "syllables_per_sec": 2.27,
+        "avg_rms_energy": 0.1534,
+        "spectral_centroid_hz": 3973.5,
+        "vocal_band_ratio": 0.445
+      }
+    },
+    {
+      "id": 37,
+      "start": 139.3,
+      "end": 141.66,
+      "text": "looked your numbers rise",
+      "words": [
+        {
+          "word": " looked",
+          "start": 139.3,
+          "end": 139.86,
+          "probability": 0.0
+        },
+        {
+          "word": " your",
+          "start": 139.86,
+          "end": 140.16,
+          "probability": 0.019
+        },
+        {
+          "word": " numbers",
+          "start": 140.16,
+          "end": 140.76,
+          "probability": 0.339
+        },
+        {
+          "word": " rise",
+          "start": 140.76,
+          "end": 141.66,
+          "probability": 0.012
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.36,
+        "word_count": 4,
+        "words_per_sec": 1.69,
+        "words_per_min": 101.4,
+        "syllables_approx": 6,
+        "syllables_per_sec": 2.54,
+        "avg_rms_energy": 0.1528,
+        "spectral_centroid_hz": 3708.5,
+        "vocal_band_ratio": 0.479
+      }
+    },
+    {
+      "id": 38,
+      "start": 143.72,
+      "end": 146.98,
+      "text": "to bring the truth of healing",
+      "words": [
+        {
+          "word": " to",
+          "start": 143.72,
+          "end": 144.28,
+          "probability": 0.513
+        },
+        {
+          "word": " bring",
+          "start": 144.28,
+          "end": 144.52,
+          "probability": 0.961
+        },
+        {
+          "word": " the",
+          "start": 144.52,
+          "end": 144.84,
+          "probability": 0.982
+        },
+        {
+          "word": " truth",
+          "start": 144.84,
+          "end": 145.62,
+          "probability": 0.934
+        },
+        {
+          "word": " of",
+          "start": 145.62,
+          "end": 146.26,
+          "probability": 0.982
+        },
+        {
+          "word": " healing",
+          "start": 146.26,
+          "end": 146.98,
+          "probability": 0.962
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.26,
+        "word_count": 6,
+        "words_per_sec": 1.84,
+        "words_per_min": 110.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 2.15,
+        "avg_rms_energy": 0.1529,
+        "spectral_centroid_hz": 3901.4,
+        "vocal_band_ratio": 0.442
+      }
+    },
+    {
+      "id": 39,
+      "start": 146.98,
+      "end": 149.36,
+      "text": "under open skies.",
+      "words": [
+        {
+          "word": " under",
+          "start": 146.98,
+          "end": 148.0,
+          "probability": 0.448
+        },
+        {
+          "word": " open",
+          "start": 148.0,
+          "end": 148.68,
+          "probability": 0.969
+        },
+        {
+          "word": " skies.",
+          "start": 148.68,
+          "end": 149.36,
+          "probability": 0.707
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.38,
+        "word_count": 3,
+        "words_per_sec": 1.26,
+        "words_per_min": 75.6,
+        "syllables_approx": 5,
+        "syllables_per_sec": 2.1,
+        "avg_rms_energy": 0.1404,
+        "spectral_centroid_hz": 3880.2,
+        "vocal_band_ratio": 0.434
+      }
+    },
+    {
+      "id": 40,
+      "start": 152.48,
+      "end": 155.18,
+      "text": "Specificity, temporality, biological gradient.",
+      "words": [
+        {
+          "word": " Specificity,",
+          "start": 152.48,
+          "end": 153.04,
+          "probability": 0.633
+        },
+        {
+          "word": " temporality,",
+          "start": 153.42,
+          "end": 153.96,
+          "probability": 0.869
+        },
+        {
+          "word": " biological",
+          "start": 154.18,
+          "end": 154.66,
+          "probability": 0.941
+        },
+        {
+          "word": " gradient.",
+          "start": 154.66,
+          "end": 155.18,
+          "probability": 0.663
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.7,
+        "word_count": 4,
+        "words_per_sec": 1.48,
+        "words_per_min": 88.8,
+        "syllables_approx": 16,
+        "syllables_per_sec": 5.93,
+        "avg_rms_energy": 0.1563,
+        "spectral_centroid_hz": 3859.3,
+        "vocal_band_ratio": 0.441
+      }
+    },
+    {
+      "id": 41,
+      "start": 155.44,
+      "end": 158.24,
+      "text": "Possibility, coherence, experiment, analogy. Nine principles to move.",
+      "words": [
+        {
+          "word": " Possibility,",
+          "start": 155.44,
+          "end": 155.86,
+          "probability": 0.627
+        },
+        {
+          "word": " coherence,",
+          "start": 156.0,
+          "end": 156.3,
+          "probability": 0.83
+        },
+        {
+          "word": " experiment,",
+          "start": 156.4,
+          "end": 156.66,
+          "probability": 0.24
+        },
+        {
+          "word": " analogy.",
+          "start": 156.72,
+          "end": 157.16,
+          "probability": 0.97
+        },
+        {
+          "word": " Nine",
+          "start": 157.38,
+          "end": 157.54,
+          "probability": 0.897
+        },
+        {
+          "word": " principles",
+          "start": 157.54,
+          "end": 157.86,
+          "probability": 0.99
+        },
+        {
+          "word": " to",
+          "start": 157.86,
+          "end": 158.1,
+          "probability": 0.784
+        },
+        {
+          "word": " move.",
+          "start": 158.1,
+          "end": 158.24,
+          "probability": 0.988
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.8,
+        "word_count": 8,
+        "words_per_sec": 2.86,
+        "words_per_min": 171.6,
+        "syllables_approx": 22,
+        "syllables_per_sec": 7.86,
+        "avg_rms_energy": 0.1377,
+        "spectral_centroid_hz": 3990.1,
+        "vocal_band_ratio": 0.445
+      }
+    },
+    {
+      "id": 42,
+      "start": 158.66,
+      "end": 162.82,
+      "text": "Correlation, the clinical proof. Because of them, you know the cigarette kills.",
+      "words": [
+        {
+          "word": " Correlation,",
+          "start": 158.66,
+          "end": 159.22,
+          "probability": 0.939
+        },
+        {
+          "word": " the",
+          "start": 159.44,
+          "end": 159.48,
+          "probability": 0.747
+        },
+        {
+          "word": " clinical",
+          "start": 159.48,
+          "end": 159.88,
+          "probability": 0.97
+        },
+        {
+          "word": " proof.",
+          "start": 159.88,
+          "end": 160.36,
+          "probability": 0.996
+        },
+        {
+          "word": " Because",
+          "start": 160.92,
+          "end": 161.16,
+          "probability": 0.974
+        },
+        {
+          "word": " of",
+          "start": 161.16,
+          "end": 161.34,
+          "probability": 0.998
+        },
+        {
+          "word": " them,",
+          "start": 161.34,
+          "end": 161.56,
+          "probability": 0.994
+        },
+        {
+          "word": " you",
+          "start": 161.68,
+          "end": 161.8,
+          "probability": 0.573
+        },
+        {
+          "word": " know",
+          "start": 161.8,
+          "end": 161.9,
+          "probability": 0.976
+        },
+        {
+          "word": " the",
+          "start": 161.9,
+          "end": 162.08,
+          "probability": 0.976
+        },
+        {
+          "word": " cigarette",
+          "start": 162.08,
+          "end": 162.44,
+          "probability": 0.915
+        },
+        {
+          "word": " kills.",
+          "start": 162.44,
+          "end": 162.82,
+          "probability": 0.811
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.16,
+        "word_count": 12,
+        "words_per_sec": 2.88,
+        "words_per_min": 172.8,
+        "syllables_approx": 20,
+        "syllables_per_sec": 4.81,
+        "avg_rms_energy": 0.147,
+        "spectral_centroid_hz": 3959.4,
+        "vocal_band_ratio": 0.428
+      }
+    },
+    {
+      "id": 43,
+      "start": 162.92,
+      "end": 166.3,
+      "text": "Because of them, you know which drugs save.",
+      "words": [
+        {
+          "word": " Because",
+          "start": 162.92,
+          "end": 163.18,
+          "probability": 0.989
+        },
+        {
+          "word": " of",
+          "start": 163.18,
+          "end": 163.36,
+          "probability": 0.998
+        },
+        {
+          "word": " them,",
+          "start": 163.36,
+          "end": 163.62,
+          "probability": 0.998
+        },
+        {
+          "word": " you",
+          "start": 163.74,
+          "end": 163.8,
+          "probability": 0.97
+        },
+        {
+          "word": " know",
+          "start": 163.8,
+          "end": 164.02,
+          "probability": 0.996
+        },
+        {
+          "word": " which",
+          "start": 164.02,
+          "end": 164.4,
+          "probability": 0.952
+        },
+        {
+          "word": " drugs",
+          "start": 164.4,
+          "end": 164.82,
+          "probability": 0.126
+        },
+        {
+          "word": " save.",
+          "start": 164.82,
+          "end": 166.3,
+          "probability": 0.352
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.38,
+        "word_count": 8,
+        "words_per_sec": 2.37,
+        "words_per_min": 142.2,
+        "syllables_approx": 9,
+        "syllables_per_sec": 2.66,
+        "avg_rms_energy": 0.1586,
+        "spectral_centroid_hz": 3861.5,
+        "vocal_band_ratio": 0.443
+      }
+    },
+    {
+      "id": 44,
+      "start": 168.76,
+      "end": 171.72,
+      "text": "I am 93 years old.",
+      "words": [
+        {
+          "word": " I",
+          "start": 168.76,
+          "end": 169.36,
+          "probability": 0.579
+        },
+        {
+          "word": " am",
+          "start": 169.36,
+          "end": 169.96,
+          "probability": 0.943
+        },
+        {
+          "word": " 93",
+          "start": 169.96,
+          "end": 170.52,
+          "probability": 0.907
+        },
+        {
+          "word": " years",
+          "start": 170.52,
+          "end": 170.94,
+          "probability": 0.992
+        },
+        {
+          "word": " old.",
+          "start": 170.94,
+          "end": 171.72,
+          "probability": 0.992
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.96,
+        "word_count": 5,
+        "words_per_sec": 1.69,
+        "words_per_min": 101.4,
+        "syllables_approx": 4,
+        "syllables_per_sec": 1.35,
+        "avg_rms_energy": 0.072,
+        "spectral_centroid_hz": 2384.1,
+        "vocal_band_ratio": 0.601
+      }
+    },
+    {
+      "id": 45,
+      "start": 172.28,
+      "end": 173.66,
+      "text": "My lungs are tired now.",
+      "words": [
+        {
+          "word": " My",
+          "start": 172.28,
+          "end": 172.38,
+          "probability": 0.98
+        },
+        {
+          "word": " lungs",
+          "start": 172.38,
+          "end": 172.6,
+          "probability": 0.999
+        },
+        {
+          "word": " are",
+          "start": 172.6,
+          "end": 172.9,
+          "probability": 0.997
+        },
+        {
+          "word": " tired",
+          "start": 172.9,
+          "end": 173.1,
+          "probability": 0.989
+        },
+        {
+          "word": " now.",
+          "start": 173.1,
+          "end": 173.66,
+          "probability": 0.981
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.38,
+        "word_count": 5,
+        "words_per_sec": 3.62,
+        "words_per_min": 217.2,
+        "syllables_approx": 6,
+        "syllables_per_sec": 4.35,
+        "avg_rms_energy": 0.0706,
+        "spectral_centroid_hz": 2469.9,
+        "vocal_band_ratio": 0.56
+      }
+    },
+    {
+      "id": 46,
+      "start": 174.4,
+      "end": 177.22,
+      "text": "But the trials we designed run in every hospital in the world.",
+      "words": [
+        {
+          "word": " But",
+          "start": 174.4,
+          "end": 174.5,
+          "probability": 0.935
+        },
+        {
+          "word": " the",
+          "start": 174.5,
+          "end": 174.7,
+          "probability": 0.982
+        },
+        {
+          "word": " trials",
+          "start": 174.7,
+          "end": 174.88,
+          "probability": 0.985
+        },
+        {
+          "word": " we",
+          "start": 174.88,
+          "end": 175.14,
+          "probability": 0.994
+        },
+        {
+          "word": " designed",
+          "start": 175.14,
+          "end": 175.38,
+          "probability": 0.692
+        },
+        {
+          "word": " run",
+          "start": 175.38,
+          "end": 175.68,
+          "probability": 0.975
+        },
+        {
+          "word": " in",
+          "start": 175.68,
+          "end": 176.0,
+          "probability": 0.981
+        },
+        {
+          "word": " every",
+          "start": 176.0,
+          "end": 176.2,
+          "probability": 0.998
+        },
+        {
+          "word": " hospital",
+          "start": 176.2,
+          "end": 176.58,
+          "probability": 0.992
+        },
+        {
+          "word": " in",
+          "start": 176.58,
+          "end": 176.8,
+          "probability": 0.996
+        },
+        {
+          "word": " the",
+          "start": 176.8,
+          "end": 176.92,
+          "probability": 0.999
+        },
+        {
+          "word": " world.",
+          "start": 176.92,
+          "end": 177.22,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.82,
+        "word_count": 12,
+        "words_per_sec": 4.26,
+        "words_per_min": 255.6,
+        "syllables_approx": 18,
+        "syllables_per_sec": 6.38,
+        "avg_rms_energy": 0.0617,
+        "spectral_centroid_hz": 2646.1,
+        "vocal_band_ratio": 0.508
+      }
+    },
+    {
+      "id": 47,
+      "start": 177.88,
+      "end": 179.06,
+      "text": "And the coughing is stopping.",
+      "words": [
+        {
+          "word": " And",
+          "start": 177.88,
+          "end": 178.0,
+          "probability": 0.973
+        },
+        {
+          "word": " the",
+          "start": 178.0,
+          "end": 178.2,
+          "probability": 0.997
+        },
+        {
+          "word": " coughing",
+          "start": 178.2,
+          "end": 178.42,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 178.42,
+          "end": 178.82,
+          "probability": 0.998
+        },
+        {
+          "word": " stopping.",
+          "start": 178.82,
+          "end": 179.06,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.18,
+        "word_count": 5,
+        "words_per_sec": 4.24,
+        "words_per_min": 254.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 5.93,
+        "avg_rms_energy": 0.0326,
+        "spectral_centroid_hz": 4736.8,
+        "vocal_band_ratio": 0.334
+      }
+    }
+  ]
+}

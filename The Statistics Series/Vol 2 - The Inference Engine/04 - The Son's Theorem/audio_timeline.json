@@ -1,0 +1,3972 @@
+{
+  "track_info": {
+    "audio_path": "e:\\Workspace\\AI Music Studio\\The Statistics Series\\Vol 2 - The Inference Engine\\04 - The Son's Theorem\\The Son's Theorem.mp3",
+    "duration_sec": 180.27,
+    "tempo_bpm": 80.36,
+    "total_beats": 234
+  },
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.43,
+      "end": 6.13,
+      "text": "My father Carl was a giant in the land He carved the correlation with an iron hand",
+      "words": [
+        {
+          "word": " My",
+          "start": 0.43,
+          "end": 0.77,
+          "probability": 0.21
+        },
+        {
+          "word": " father",
+          "start": 0.77,
+          "end": 1.11,
+          "probability": 0.938
+        },
+        {
+          "word": " Carl",
+          "start": 1.11,
+          "end": 1.55,
+          "probability": 0.356
+        },
+        {
+          "word": " was",
+          "start": 1.55,
+          "end": 1.85,
+          "probability": 0.964
+        },
+        {
+          "word": " a",
+          "start": 1.85,
+          "end": 2.05,
+          "probability": 0.992
+        },
+        {
+          "word": " giant",
+          "start": 2.05,
+          "end": 2.35,
+          "probability": 0.96
+        },
+        {
+          "word": " in",
+          "start": 2.35,
+          "end": 2.59,
+          "probability": 0.964
+        },
+        {
+          "word": " the",
+          "start": 2.59,
+          "end": 2.79,
+          "probability": 0.982
+        },
+        {
+          "word": " land",
+          "start": 2.79,
+          "end": 3.15,
+          "probability": 0.985
+        },
+        {
+          "word": " He",
+          "start": 3.15,
+          "end": 3.89,
+          "probability": 0.657
+        },
+        {
+          "word": " carved",
+          "start": 3.89,
+          "end": 3.99,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 3.99,
+          "end": 4.29,
+          "probability": 0.862
+        },
+        {
+          "word": " correlation",
+          "start": 4.29,
+          "end": 4.83,
+          "probability": 0.965
+        },
+        {
+          "word": " with",
+          "start": 4.83,
+          "end": 5.21,
+          "probability": 0.988
+        },
+        {
+          "word": " an",
+          "start": 5.21,
+          "end": 5.47,
+          "probability": 0.987
+        },
+        {
+          "word": " iron",
+          "start": 5.47,
+          "end": 5.73,
+          "probability": 0.992
+        },
+        {
+          "word": " hand",
+          "start": 5.73,
+          "end": 6.13,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 5.7,
+        "word_count": 17,
+        "words_per_sec": 2.98,
+        "words_per_min": 178.8,
+        "syllables_approx": 23,
+        "syllables_per_sec": 4.04,
+        "avg_rms_energy": 0.0525,
+        "spectral_centroid_hz": 1179.5,
+        "vocal_band_ratio": 0.735
+      }
+    },
+    {
+      "id": 2,
+      "start": 6.13,
+      "end": 12.15,
+      "text": "I was quiet, soft-spoken, hating every fight Walking in the shadow of his town in life",
+      "words": [
+        {
+          "word": " I",
+          "start": 6.13,
+          "end": 6.55,
+          "probability": 0.937
+        },
+        {
+          "word": " was",
+          "start": 6.55,
+          "end": 6.79,
+          "probability": 0.999
+        },
+        {
+          "word": " quiet,",
+          "start": 6.79,
+          "end": 7.19,
+          "probability": 0.966
+        },
+        {
+          "word": " soft",
+          "start": 7.31,
+          "end": 7.45,
+          "probability": 0.978
+        },
+        {
+          "word": "-spoken,",
+          "start": 7.45,
+          "end": 7.87,
+          "probability": 0.914
+        },
+        {
+          "word": " hating",
+          "start": 7.95,
+          "end": 8.31,
+          "probability": 0.993
+        },
+        {
+          "word": " every",
+          "start": 8.31,
+          "end": 8.79,
+          "probability": 0.99
+        },
+        {
+          "word": " fight",
+          "start": 8.79,
+          "end": 9.15,
+          "probability": 0.99
+        },
+        {
+          "word": " Walking",
+          "start": 9.15,
+          "end": 10.11,
+          "probability": 0.856
+        },
+        {
+          "word": " in",
+          "start": 10.11,
+          "end": 10.37,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 10.37,
+          "end": 10.55,
+          "probability": 0.995
+        },
+        {
+          "word": " shadow",
+          "start": 10.55,
+          "end": 10.89,
+          "probability": 0.985
+        },
+        {
+          "word": " of",
+          "start": 10.89,
+          "end": 11.13,
+          "probability": 0.996
+        },
+        {
+          "word": " his",
+          "start": 11.13,
+          "end": 11.37,
+          "probability": 0.971
+        },
+        {
+          "word": " town",
+          "start": 11.37,
+          "end": 11.59,
+          "probability": 0.529
+        },
+        {
+          "word": " in",
+          "start": 11.59,
+          "end": 11.85,
+          "probability": 0.977
+        },
+        {
+          "word": " life",
+          "start": 11.85,
+          "end": 12.15,
+          "probability": 0.436
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.02,
+        "word_count": 17,
+        "words_per_sec": 2.82,
+        "words_per_min": 169.2,
+        "syllables_approx": 23,
+        "syllables_per_sec": 3.82,
+        "avg_rms_energy": 0.0562,
+        "spectral_centroid_hz": 1338.1,
+        "vocal_band_ratio": 0.663
+      }
+    },
+    {
+      "id": 3,
+      "start": 12.15,
+      "end": 15.07,
+      "text": "Then Jersey came to London, and in the late night blow",
+      "words": [
+        {
+          "word": " Then",
+          "start": 12.15,
+          "end": 12.51,
+          "probability": 0.531
+        },
+        {
+          "word": " Jersey",
+          "start": 12.51,
+          "end": 12.73,
+          "probability": 0.983
+        },
+        {
+          "word": " came",
+          "start": 12.73,
+          "end": 13.01,
+          "probability": 0.997
+        },
+        {
+          "word": " to",
+          "start": 13.01,
+          "end": 13.19,
+          "probability": 0.998
+        },
+        {
+          "word": " London,",
+          "start": 13.19,
+          "end": 13.55,
+          "probability": 0.99
+        },
+        {
+          "word": " and",
+          "start": 13.83,
+          "end": 13.95,
+          "probability": 0.952
+        },
+        {
+          "word": " in",
+          "start": 13.95,
+          "end": 14.17,
+          "probability": 0.993
+        },
+        {
+          "word": " the",
+          "start": 14.17,
+          "end": 14.37,
+          "probability": 0.982
+        },
+        {
+          "word": " late",
+          "start": 14.37,
+          "end": 14.51,
+          "probability": 0.939
+        },
+        {
+          "word": " night",
+          "start": 14.51,
+          "end": 14.75,
+          "probability": 0.23
+        },
+        {
+          "word": " blow",
+          "start": 14.75,
+          "end": 15.07,
+          "probability": 0.88
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.92,
+        "word_count": 11,
+        "words_per_sec": 3.77,
+        "words_per_min": 226.2,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.45,
+        "avg_rms_energy": 0.0812,
+        "spectral_centroid_hz": 2441.0,
+        "vocal_band_ratio": 0.43
+      }
+    },
+    {
+      "id": 4,
+      "start": 15.07,
+      "end": 18.01,
+      "text": "We built a rule of courage for the choices we must know",
+      "words": [
+        {
+          "word": " We",
+          "start": 15.07,
+          "end": 15.49,
+          "probability": 0.905
+        },
+        {
+          "word": " built",
+          "start": 15.49,
+          "end": 15.63,
+          "probability": 0.981
+        },
+        {
+          "word": " a",
+          "start": 15.63,
+          "end": 15.87,
+          "probability": 0.985
+        },
+        {
+          "word": " rule",
+          "start": 15.87,
+          "end": 15.99,
+          "probability": 0.97
+        },
+        {
+          "word": " of",
+          "start": 15.99,
+          "end": 16.19,
+          "probability": 0.999
+        },
+        {
+          "word": " courage",
+          "start": 16.19,
+          "end": 16.49,
+          "probability": 0.996
+        },
+        {
+          "word": " for",
+          "start": 16.49,
+          "end": 16.73,
+          "probability": 0.885
+        },
+        {
+          "word": " the",
+          "start": 16.73,
+          "end": 16.97,
+          "probability": 0.992
+        },
+        {
+          "word": " choices",
+          "start": 16.97,
+          "end": 17.23,
+          "probability": 0.992
+        },
+        {
+          "word": " we",
+          "start": 17.23,
+          "end": 17.49,
+          "probability": 0.992
+        },
+        {
+          "word": " must",
+          "start": 17.49,
+          "end": 17.77,
+          "probability": 0.998
+        },
+        {
+          "word": " know",
+          "start": 17.77,
+          "end": 18.01,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.94,
+        "word_count": 12,
+        "words_per_sec": 4.08,
+        "words_per_min": 244.8,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.76,
+        "avg_rms_energy": 0.0794,
+        "spectral_centroid_hz": 2728.9,
+        "vocal_band_ratio": 0.393
+      }
+    },
+    {
+      "id": 5,
+      "start": 18.01,
+      "end": 24.11,
+      "text": "I worked within the halls of UCL each day My father and I are a fissure fought across the way",
+      "words": [
+        {
+          "word": " I",
+          "start": 18.01,
+          "end": 18.49,
+          "probability": 0.986
+        },
+        {
+          "word": " worked",
+          "start": 18.49,
+          "end": 18.65,
+          "probability": 0.996
+        },
+        {
+          "word": " within",
+          "start": 18.65,
+          "end": 19.01,
+          "probability": 0.973
+        },
+        {
+          "word": " the",
+          "start": 19.01,
+          "end": 19.31,
+          "probability": 0.996
+        },
+        {
+          "word": " halls",
+          "start": 19.31,
+          "end": 19.55,
+          "probability": 0.991
+        },
+        {
+          "word": " of",
+          "start": 19.55,
+          "end": 19.89,
+          "probability": 0.977
+        },
+        {
+          "word": " UCL",
+          "start": 19.89,
+          "end": 20.49,
+          "probability": 0.975
+        },
+        {
+          "word": " each",
+          "start": 20.49,
+          "end": 20.75,
+          "probability": 0.992
+        },
+        {
+          "word": " day",
+          "start": 20.75,
+          "end": 21.17,
+          "probability": 0.999
+        },
+        {
+          "word": " My",
+          "start": 21.17,
+          "end": 21.47,
+          "probability": 0.943
+        },
+        {
+          "word": " father",
+          "start": 21.47,
+          "end": 21.79,
+          "probability": 0.987
+        },
+        {
+          "word": " and",
+          "start": 21.79,
+          "end": 22.15,
+          "probability": 0.986
+        },
+        {
+          "word": " I",
+          "start": 22.15,
+          "end": 22.37,
+          "probability": 0.662
+        },
+        {
+          "word": " are",
+          "start": 22.37,
+          "end": 22.57,
+          "probability": 0.721
+        },
+        {
+          "word": " a",
+          "start": 22.57,
+          "end": 22.65,
+          "probability": 0.796
+        },
+        {
+          "word": " fissure",
+          "start": 22.65,
+          "end": 22.91,
+          "probability": 0.809
+        },
+        {
+          "word": " fought",
+          "start": 22.91,
+          "end": 23.13,
+          "probability": 0.945
+        },
+        {
+          "word": " across",
+          "start": 23.13,
+          "end": 23.55,
+          "probability": 0.991
+        },
+        {
+          "word": " the",
+          "start": 23.55,
+          "end": 23.79,
+          "probability": 0.999
+        },
+        {
+          "word": " way",
+          "start": 23.79,
+          "end": 24.11,
+          "probability": 0.986
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.1,
+        "word_count": 20,
+        "words_per_sec": 3.28,
+        "words_per_min": 196.8,
+        "syllables_approx": 25,
+        "syllables_per_sec": 4.1,
+        "avg_rms_energy": 0.0796,
+        "spectral_centroid_hz": 2675.5,
+        "vocal_band_ratio": 0.47
+      }
+    },
+    {
+      "id": 6,
+      "start": 24.11,
+      "end": 27.13,
+      "text": "Their arguments were thunder, their egos fierce and proud",
+      "words": [
+        {
+          "word": " Their",
+          "start": 24.11,
+          "end": 24.49,
+          "probability": 0.707
+        },
+        {
+          "word": " arguments",
+          "start": 24.49,
+          "end": 24.93,
+          "probability": 0.987
+        },
+        {
+          "word": " were",
+          "start": 24.93,
+          "end": 25.23,
+          "probability": 0.567
+        },
+        {
+          "word": " thunder,",
+          "start": 25.23,
+          "end": 25.53,
+          "probability": 0.972
+        },
+        {
+          "word": " their",
+          "start": 25.81,
+          "end": 25.99,
+          "probability": 0.987
+        },
+        {
+          "word": " egos",
+          "start": 25.99,
+          "end": 26.29,
+          "probability": 0.964
+        },
+        {
+          "word": " fierce",
+          "start": 26.29,
+          "end": 26.53,
+          "probability": 0.973
+        },
+        {
+          "word": " and",
+          "start": 26.53,
+          "end": 26.79,
+          "probability": 0.997
+        },
+        {
+          "word": " proud",
+          "start": 26.79,
+          "end": 27.13,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.02,
+        "word_count": 9,
+        "words_per_sec": 2.98,
+        "words_per_min": 178.8,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.3,
+        "avg_rms_energy": 0.126,
+        "spectral_centroid_hz": 2185.9,
+        "vocal_band_ratio": 0.427
+      }
+    },
+    {
+      "id": 7,
+      "start": 27.13,
+      "end": 30.05,
+      "text": "While I listened in the silence far beneath the crowd",
+      "words": [
+        {
+          "word": " While",
+          "start": 27.13,
+          "end": 27.63,
+          "probability": 0.981
+        },
+        {
+          "word": " I",
+          "start": 27.63,
+          "end": 27.91,
+          "probability": 0.992
+        },
+        {
+          "word": " listened",
+          "start": 27.91,
+          "end": 28.15,
+          "probability": 0.99
+        },
+        {
+          "word": " in",
+          "start": 28.15,
+          "end": 28.37,
+          "probability": 0.991
+        },
+        {
+          "word": " the",
+          "start": 28.37,
+          "end": 28.63,
+          "probability": 0.987
+        },
+        {
+          "word": " silence",
+          "start": 28.63,
+          "end": 28.89,
+          "probability": 0.996
+        },
+        {
+          "word": " far",
+          "start": 28.89,
+          "end": 29.19,
+          "probability": 0.953
+        },
+        {
+          "word": " beneath",
+          "start": 29.19,
+          "end": 29.49,
+          "probability": 0.996
+        },
+        {
+          "word": " the",
+          "start": 29.49,
+          "end": 29.77,
+          "probability": 0.979
+        },
+        {
+          "word": " crowd",
+          "start": 29.77,
+          "end": 30.05,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.92,
+        "word_count": 10,
+        "words_per_sec": 3.42,
+        "words_per_min": 205.2,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.79,
+        "avg_rms_energy": 0.1275,
+        "spectral_centroid_hz": 2171.1,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 8,
+      "start": 30.05,
+      "end": 36.27,
+      "text": "Significant or not was not enough to find Are we needed rules of action for an uncertain mind?",
+      "words": [
+        {
+          "word": " Significant",
+          "start": 30.05,
+          "end": 30.95,
+          "probability": 0.689
+        },
+        {
+          "word": " or",
+          "start": 30.95,
+          "end": 31.27,
+          "probability": 0.972
+        },
+        {
+          "word": " not",
+          "start": 31.27,
+          "end": 31.51,
+          "probability": 0.995
+        },
+        {
+          "word": " was",
+          "start": 31.51,
+          "end": 31.79,
+          "probability": 0.654
+        },
+        {
+          "word": " not",
+          "start": 31.79,
+          "end": 32.19,
+          "probability": 0.995
+        },
+        {
+          "word": " enough",
+          "start": 32.19,
+          "end": 32.43,
+          "probability": 0.991
+        },
+        {
+          "word": " to",
+          "start": 32.43,
+          "end": 32.77,
+          "probability": 0.973
+        },
+        {
+          "word": " find",
+          "start": 32.77,
+          "end": 32.99,
+          "probability": 0.995
+        },
+        {
+          "word": " Are",
+          "start": 32.99,
+          "end": 33.31,
+          "probability": 0.583
+        },
+        {
+          "word": " we",
+          "start": 33.31,
+          "end": 33.51,
+          "probability": 0.992
+        },
+        {
+          "word": " needed",
+          "start": 33.51,
+          "end": 33.73,
+          "probability": 0.985
+        },
+        {
+          "word": " rules",
+          "start": 33.73,
+          "end": 34.01,
+          "probability": 0.707
+        },
+        {
+          "word": " of",
+          "start": 34.01,
+          "end": 34.27,
+          "probability": 0.993
+        },
+        {
+          "word": " action",
+          "start": 34.27,
+          "end": 34.49,
+          "probability": 0.99
+        },
+        {
+          "word": " for",
+          "start": 34.49,
+          "end": 34.83,
+          "probability": 0.969
+        },
+        {
+          "word": " an",
+          "start": 34.83,
+          "end": 35.07,
+          "probability": 0.99
+        },
+        {
+          "word": " uncertain",
+          "start": 35.07,
+          "end": 35.65,
+          "probability": 0.984
+        },
+        {
+          "word": " mind?",
+          "start": 35.65,
+          "end": 36.27,
+          "probability": 0.991
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.22,
+        "word_count": 18,
+        "words_per_sec": 2.89,
+        "words_per_min": 173.4,
+        "syllables_approx": 27,
+        "syllables_per_sec": 4.34,
+        "avg_rms_energy": 0.1179,
+        "spectral_centroid_hz": 1989.5,
+        "vocal_band_ratio": 0.459
+      }
+    },
+    {
+      "id": 9,
+      "start": 36.49,
+      "end": 39.05,
+      "text": "Jersey, name and join me in the quiet room at night",
+      "words": [
+        {
+          "word": " Jersey,",
+          "start": 36.49,
+          "end": 36.77,
+          "probability": 0.161
+        },
+        {
+          "word": " name",
+          "start": 36.77,
+          "end": 37.01,
+          "probability": 0.683
+        },
+        {
+          "word": " and",
+          "start": 37.01,
+          "end": 37.19,
+          "probability": 0.649
+        },
+        {
+          "word": " join",
+          "start": 37.19,
+          "end": 37.37,
+          "probability": 0.995
+        },
+        {
+          "word": " me",
+          "start": 37.37,
+          "end": 37.61,
+          "probability": 0.997
+        },
+        {
+          "word": " in",
+          "start": 37.61,
+          "end": 37.73,
+          "probability": 0.95
+        },
+        {
+          "word": " the",
+          "start": 37.73,
+          "end": 38.03,
+          "probability": 0.99
+        },
+        {
+          "word": " quiet",
+          "start": 38.03,
+          "end": 38.27,
+          "probability": 0.858
+        },
+        {
+          "word": " room",
+          "start": 38.27,
+          "end": 38.49,
+          "probability": 0.985
+        },
+        {
+          "word": " at",
+          "start": 38.49,
+          "end": 38.77,
+          "probability": 0.988
+        },
+        {
+          "word": " night",
+          "start": 38.77,
+          "end": 39.05,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.56,
+        "word_count": 11,
+        "words_per_sec": 4.3,
+        "words_per_min": 258.0,
+        "syllables_approx": 12,
+        "syllables_per_sec": 4.69,
+        "avg_rms_energy": 0.0868,
+        "spectral_centroid_hz": 2430.6,
+        "vocal_band_ratio": 0.504
+      }
+    },
+    {
+      "id": 10,
+      "start": 39.05,
+      "end": 42.05,
+      "text": "To measure out the cost of being wrong or being right",
+      "words": [
+        {
+          "word": " To",
+          "start": 39.05,
+          "end": 39.45,
+          "probability": 0.837
+        },
+        {
+          "word": " measure",
+          "start": 39.45,
+          "end": 39.75,
+          "probability": 0.996
+        },
+        {
+          "word": " out",
+          "start": 39.75,
+          "end": 40.01,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 40.01,
+          "end": 40.25,
+          "probability": 0.998
+        },
+        {
+          "word": " cost",
+          "start": 40.25,
+          "end": 40.41,
+          "probability": 0.975
+        },
+        {
+          "word": " of",
+          "start": 40.41,
+          "end": 40.63,
+          "probability": 0.993
+        },
+        {
+          "word": " being",
+          "start": 40.63,
+          "end": 40.89,
+          "probability": 0.995
+        },
+        {
+          "word": " wrong",
+          "start": 40.89,
+          "end": 41.17,
+          "probability": 0.997
+        },
+        {
+          "word": " or",
+          "start": 41.17,
+          "end": 41.31,
+          "probability": 0.891
+        },
+        {
+          "word": " being",
+          "start": 41.31,
+          "end": 41.65,
+          "probability": 0.996
+        },
+        {
+          "word": " right",
+          "start": 41.65,
+          "end": 42.05,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.0,
+        "word_count": 11,
+        "words_per_sec": 3.67,
+        "words_per_min": 220.2,
+        "syllables_approx": 12,
+        "syllables_per_sec": 4.0,
+        "avg_rms_energy": 0.0812,
+        "spectral_centroid_hz": 2288.6,
+        "vocal_band_ratio": 0.559
+      }
+    },
+    {
+      "id": 11,
+      "start": 42.05,
+      "end": 45.09,
+      "text": "When you know that every answer comes with cost and pain",
+      "words": [
+        {
+          "word": " When",
+          "start": 42.05,
+          "end": 42.59,
+          "probability": 0.955
+        },
+        {
+          "word": " you",
+          "start": 42.59,
+          "end": 42.83,
+          "probability": 0.998
+        },
+        {
+          "word": " know",
+          "start": 42.83,
+          "end": 42.99,
+          "probability": 0.999
+        },
+        {
+          "word": " that",
+          "start": 42.99,
+          "end": 43.33,
+          "probability": 0.983
+        },
+        {
+          "word": " every",
+          "start": 43.33,
+          "end": 43.57,
+          "probability": 0.995
+        },
+        {
+          "word": " answer",
+          "start": 43.57,
+          "end": 43.83,
+          "probability": 0.999
+        },
+        {
+          "word": " comes",
+          "start": 43.83,
+          "end": 44.13,
+          "probability": 0.995
+        },
+        {
+          "word": " with",
+          "start": 44.13,
+          "end": 44.35,
+          "probability": 0.994
+        },
+        {
+          "word": " cost",
+          "start": 44.35,
+          "end": 44.55,
+          "probability": 0.571
+        },
+        {
+          "word": " and",
+          "start": 44.55,
+          "end": 44.79,
+          "probability": 0.987
+        },
+        {
+          "word": " pain",
+          "start": 44.79,
+          "end": 45.09,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.04,
+        "word_count": 11,
+        "words_per_sec": 3.62,
+        "words_per_min": 217.2,
+        "syllables_approx": 15,
+        "syllables_per_sec": 4.93,
+        "avg_rms_energy": 0.0744,
+        "spectral_centroid_hz": 2323.7,
+        "vocal_band_ratio": 0.516
+      }
+    },
+    {
+      "id": 12,
+      "start": 45.09,
+      "end": 48.35,
+      "text": "You don't pretend you're infallible to justify your race",
+      "words": [
+        {
+          "word": " You",
+          "start": 45.09,
+          "end": 45.41,
+          "probability": 0.94
+        },
+        {
+          "word": " don't",
+          "start": 45.41,
+          "end": 45.65,
+          "probability": 0.997
+        },
+        {
+          "word": " pretend",
+          "start": 45.65,
+          "end": 46.13,
+          "probability": 0.998
+        },
+        {
+          "word": " you're",
+          "start": 46.13,
+          "end": 46.51,
+          "probability": 0.949
+        },
+        {
+          "word": " infallible",
+          "start": 46.51,
+          "end": 47.07,
+          "probability": 0.99
+        },
+        {
+          "word": " to",
+          "start": 47.07,
+          "end": 47.35,
+          "probability": 0.937
+        },
+        {
+          "word": " justify",
+          "start": 47.35,
+          "end": 47.85,
+          "probability": 0.998
+        },
+        {
+          "word": " your",
+          "start": 47.85,
+          "end": 48.17,
+          "probability": 0.863
+        },
+        {
+          "word": " race",
+          "start": 48.17,
+          "end": 48.35,
+          "probability": 0.157
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.26,
+        "word_count": 9,
+        "words_per_sec": 2.76,
+        "words_per_min": 165.6,
+        "syllables_approx": 16,
+        "syllables_per_sec": 4.91,
+        "avg_rms_energy": 0.1216,
+        "spectral_centroid_hz": 2502.4,
+        "vocal_band_ratio": 0.47
+      }
+    },
+    {
+      "id": 13,
+      "start": 48.35,
+      "end": 51.01,
+      "text": "I picked a null assumption as the data rules unfold",
+      "words": [
+        {
+          "word": " I",
+          "start": 48.35,
+          "end": 48.69,
+          "probability": 0.047
+        },
+        {
+          "word": " picked",
+          "start": 48.69,
+          "end": 48.69,
+          "probability": 0.005
+        },
+        {
+          "word": " a",
+          "start": 48.69,
+          "end": 48.89,
+          "probability": 0.409
+        },
+        {
+          "word": " null",
+          "start": 48.89,
+          "end": 49.05,
+          "probability": 0.752
+        },
+        {
+          "word": " assumption",
+          "start": 49.05,
+          "end": 49.51,
+          "probability": 0.978
+        },
+        {
+          "word": " as",
+          "start": 49.51,
+          "end": 49.83,
+          "probability": 0.946
+        },
+        {
+          "word": " the",
+          "start": 49.83,
+          "end": 50.03,
+          "probability": 0.991
+        },
+        {
+          "word": " data",
+          "start": 50.03,
+          "end": 50.25,
+          "probability": 0.955
+        },
+        {
+          "word": " rules",
+          "start": 50.25,
+          "end": 50.51,
+          "probability": 0.99
+        },
+        {
+          "word": " unfold",
+          "start": 50.51,
+          "end": 51.01,
+          "probability": 0.992
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.66,
+        "word_count": 10,
+        "words_per_sec": 3.76,
+        "words_per_min": 225.6,
+        "syllables_approx": 16,
+        "syllables_per_sec": 6.02,
+        "avg_rms_energy": 0.153,
+        "spectral_centroid_hz": 2958.6,
+        "vocal_band_ratio": 0.478
+      }
+    },
+    {
+      "id": 14,
+      "start": 54.37,
+      "end": 57.39,
+      "text": "I walked between two giants, but I didn't want the crown",
+      "words": [
+        {
+          "word": " I",
+          "start": 54.37,
+          "end": 54.89,
+          "probability": 0.876
+        },
+        {
+          "word": " walked",
+          "start": 54.89,
+          "end": 55.03,
+          "probability": 0.907
+        },
+        {
+          "word": " between",
+          "start": 55.03,
+          "end": 55.33,
+          "probability": 0.996
+        },
+        {
+          "word": " two",
+          "start": 55.33,
+          "end": 55.61,
+          "probability": 0.988
+        },
+        {
+          "word": " giants,",
+          "start": 55.61,
+          "end": 55.89,
+          "probability": 0.993
+        },
+        {
+          "word": " but",
+          "start": 55.89,
+          "end": 56.15,
+          "probability": 0.996
+        },
+        {
+          "word": " I",
+          "start": 56.15,
+          "end": 56.33,
+          "probability": 0.985
+        },
+        {
+          "word": " didn't",
+          "start": 56.33,
+          "end": 56.65,
+          "probability": 0.999
+        },
+        {
+          "word": " want",
+          "start": 56.65,
+          "end": 56.87,
+          "probability": 0.838
+        },
+        {
+          "word": " the",
+          "start": 56.87,
+          "end": 57.13,
+          "probability": 0.963
+        },
+        {
+          "word": " crown",
+          "start": 57.13,
+          "end": 57.39,
+          "probability": 0.602
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.02,
+        "word_count": 11,
+        "words_per_sec": 3.64,
+        "words_per_min": 218.4,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.64,
+        "avg_rms_energy": 0.1455,
+        "spectral_centroid_hz": 2557.2,
+        "vocal_band_ratio": 0.5
+      }
+    },
+    {
+      "id": 15,
+      "start": 57.39,
+      "end": 69.04,
+      "text": "I didn't need the fury to tear a notice across the dark and light",
+      "words": [
+        {
+          "word": " I",
+          "start": 57.39,
+          "end": 57.79,
+          "probability": 0.979
+        },
+        {
+          "word": " didn't",
+          "start": 57.79,
+          "end": 58.19,
+          "probability": 0.997
+        },
+        {
+          "word": " need",
+          "start": 58.19,
+          "end": 58.35,
+          "probability": 0.839
+        },
+        {
+          "word": " the",
+          "start": 58.35,
+          "end": 58.59,
+          "probability": 0.979
+        },
+        {
+          "word": " fury",
+          "start": 58.59,
+          "end": 58.87,
+          "probability": 0.967
+        },
+        {
+          "word": " to",
+          "start": 58.87,
+          "end": 59.25,
+          "probability": 0.992
+        },
+        {
+          "word": " tear",
+          "start": 59.25,
+          "end": 59.49,
+          "probability": 0.978
+        },
+        {
+          "word": " a",
+          "start": 59.49,
+          "end": 59.79,
+          "probability": 0.446
+        },
+        {
+          "word": " notice",
+          "start": 67.54,
+          "end": 67.74,
+          "probability": 0.296
+        },
+        {
+          "word": " across",
+          "start": 67.74,
+          "end": 68.12,
+          "probability": 0.862
+        },
+        {
+          "word": " the",
+          "start": 68.12,
+          "end": 68.42,
+          "probability": 0.995
+        },
+        {
+          "word": " dark",
+          "start": 68.42,
+          "end": 68.56,
+          "probability": 0.983
+        },
+        {
+          "word": " and",
+          "start": 68.56,
+          "end": 68.8,
+          "probability": 0.698
+        },
+        {
+          "word": " light",
+          "start": 68.8,
+          "end": 69.04,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 11.65,
+        "word_count": 14,
+        "words_per_sec": 1.2,
+        "words_per_min": 72.0,
+        "syllables_approx": 18,
+        "syllables_per_sec": 1.55,
+        "avg_rms_energy": 0.1568,
+        "spectral_centroid_hz": 2584.7,
+        "vocal_band_ratio": 0.512
+      }
+    },
+    {
+      "id": 16,
+      "start": 69.04,
+      "end": 72.2,
+      "text": "The quiet, soft decision rule will guide the choice of right",
+      "words": [
+        {
+          "word": " The",
+          "start": 69.04,
+          "end": 69.5,
+          "probability": 0.582
+        },
+        {
+          "word": " quiet,",
+          "start": 69.5,
+          "end": 69.82,
+          "probability": 0.681
+        },
+        {
+          "word": " soft",
+          "start": 69.92,
+          "end": 70.06,
+          "probability": 0.048
+        },
+        {
+          "word": " decision",
+          "start": 70.06,
+          "end": 70.46,
+          "probability": 0.519
+        },
+        {
+          "word": " rule",
+          "start": 70.46,
+          "end": 70.78,
+          "probability": 0.003
+        },
+        {
+          "word": " will",
+          "start": 70.78,
+          "end": 71.0,
+          "probability": 0.85
+        },
+        {
+          "word": " guide",
+          "start": 71.0,
+          "end": 71.12,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 71.12,
+          "end": 71.36,
+          "probability": 0.984
+        },
+        {
+          "word": " choice",
+          "start": 71.36,
+          "end": 71.62,
+          "probability": 0.989
+        },
+        {
+          "word": " of",
+          "start": 71.62,
+          "end": 71.86,
+          "probability": 0.371
+        },
+        {
+          "word": " right",
+          "start": 71.86,
+          "end": 72.2,
+          "probability": 0.687
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.16,
+        "word_count": 11,
+        "words_per_sec": 3.48,
+        "words_per_min": 208.8,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.11,
+        "avg_rms_energy": 0.1488,
+        "spectral_centroid_hz": 2670.9,
+        "vocal_band_ratio": 0.466
+      }
+    },
+    {
+      "id": 17,
+      "start": 72.2,
+      "end": 75.04,
+      "text": "My father died in 36, I had to take the chair",
+      "words": [
+        {
+          "word": " My",
+          "start": 72.2,
+          "end": 72.44,
+          "probability": 0.015
+        },
+        {
+          "word": " father",
+          "start": 72.44,
+          "end": 72.72,
+          "probability": 0.99
+        },
+        {
+          "word": " died",
+          "start": 72.72,
+          "end": 73.02,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 73.02,
+          "end": 73.26,
+          "probability": 0.989
+        },
+        {
+          "word": " 36,",
+          "start": 73.26,
+          "end": 73.68,
+          "probability": 0.386
+        },
+        {
+          "word": " I",
+          "start": 73.7,
+          "end": 73.88,
+          "probability": 0.991
+        },
+        {
+          "word": " had",
+          "start": 73.88,
+          "end": 74.14,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 74.14,
+          "end": 74.32,
+          "probability": 0.998
+        },
+        {
+          "word": " take",
+          "start": 74.32,
+          "end": 74.5,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 74.5,
+          "end": 74.76,
+          "probability": 0.994
+        },
+        {
+          "word": " chair",
+          "start": 74.76,
+          "end": 75.04,
+          "probability": 0.994
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.84,
+        "word_count": 11,
+        "words_per_sec": 3.87,
+        "words_per_min": 232.2,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.87,
+        "avg_rms_energy": 0.1113,
+        "spectral_centroid_hz": 2665.9,
+        "vocal_band_ratio": 0.373
+      }
+    },
+    {
+      "id": 18,
+      "start": 75.04,
+      "end": 78.04,
+      "text": "And Fischer moved into the halls to bring us cold despair",
+      "words": [
+        {
+          "word": " And",
+          "start": 75.04,
+          "end": 75.44,
+          "probability": 0.831
+        },
+        {
+          "word": " Fischer",
+          "start": 75.44,
+          "end": 75.72,
+          "probability": 0.72
+        },
+        {
+          "word": " moved",
+          "start": 75.72,
+          "end": 75.98,
+          "probability": 0.997
+        },
+        {
+          "word": " into",
+          "start": 75.98,
+          "end": 76.36,
+          "probability": 0.971
+        },
+        {
+          "word": " the",
+          "start": 76.36,
+          "end": 76.62,
+          "probability": 0.99
+        },
+        {
+          "word": " halls",
+          "start": 76.62,
+          "end": 76.74,
+          "probability": 0.982
+        },
+        {
+          "word": " to",
+          "start": 76.74,
+          "end": 76.9,
+          "probability": 0.952
+        },
+        {
+          "word": " bring",
+          "start": 76.9,
+          "end": 77.14,
+          "probability": 0.998
+        },
+        {
+          "word": " us",
+          "start": 77.14,
+          "end": 77.36,
+          "probability": 0.632
+        },
+        {
+          "word": " cold",
+          "start": 77.36,
+          "end": 77.56,
+          "probability": 0.797
+        },
+        {
+          "word": " despair",
+          "start": 77.56,
+          "end": 78.04,
+          "probability": 0.996
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.0,
+        "word_count": 11,
+        "words_per_sec": 3.67,
+        "words_per_min": 220.2,
+        "syllables_approx": 15,
+        "syllables_per_sec": 5.0,
+        "avg_rms_energy": 0.0986,
+        "spectral_centroid_hz": 2304.7,
+        "vocal_band_ratio": 0.368
+      }
+    },
+    {
+      "id": 19,
+      "start": 78.04,
+      "end": 81.18,
+      "text": "He called our fundamental lemma mechanical and crude",
+      "words": [
+        {
+          "word": " He",
+          "start": 78.04,
+          "end": 78.44,
+          "probability": 0.986
+        },
+        {
+          "word": " called",
+          "start": 78.44,
+          "end": 78.64,
+          "probability": 0.998
+        },
+        {
+          "word": " our",
+          "start": 78.64,
+          "end": 78.9,
+          "probability": 0.992
+        },
+        {
+          "word": " fundamental",
+          "start": 78.9,
+          "end": 79.52,
+          "probability": 0.966
+        },
+        {
+          "word": " lemma",
+          "start": 79.52,
+          "end": 80.02,
+          "probability": 0.556
+        },
+        {
+          "word": " mechanical",
+          "start": 80.02,
+          "end": 80.62,
+          "probability": 0.506
+        },
+        {
+          "word": " and",
+          "start": 80.62,
+          "end": 80.98,
+          "probability": 0.952
+        },
+        {
+          "word": " crude",
+          "start": 80.98,
+          "end": 81.18,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.14,
+        "word_count": 8,
+        "words_per_sec": 2.55,
+        "words_per_min": 153.0,
+        "syllables_approx": 16,
+        "syllables_per_sec": 5.1,
+        "avg_rms_energy": 0.1067,
+        "spectral_centroid_hz": 1846.3,
+        "vocal_band_ratio": 0.425
+      }
+    },
+    {
+      "id": 20,
+      "start": 81.18,
+      "end": 83.98,
+      "text": "A factory of logic in a bitter mocking mood",
+      "words": [
+        {
+          "word": " A",
+          "start": 81.18,
+          "end": 81.48,
+          "probability": 0.951
+        },
+        {
+          "word": " factory",
+          "start": 81.48,
+          "end": 81.84,
+          "probability": 0.984
+        },
+        {
+          "word": " of",
+          "start": 81.84,
+          "end": 82.08,
+          "probability": 0.999
+        },
+        {
+          "word": " logic",
+          "start": 82.08,
+          "end": 82.38,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 82.38,
+          "end": 82.7,
+          "probability": 0.83
+        },
+        {
+          "word": " a",
+          "start": 82.7,
+          "end": 82.86,
+          "probability": 0.995
+        },
+        {
+          "word": " bitter",
+          "start": 82.86,
+          "end": 83.12,
+          "probability": 0.92
+        },
+        {
+          "word": " mocking",
+          "start": 83.12,
+          "end": 83.58,
+          "probability": 0.68
+        },
+        {
+          "word": " mood",
+          "start": 83.58,
+          "end": 83.98,
+          "probability": 0.996
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.8,
+        "word_count": 9,
+        "words_per_sec": 3.21,
+        "words_per_min": 192.6,
+        "syllables_approx": 14,
+        "syllables_per_sec": 5.0,
+        "avg_rms_energy": 0.1169,
+        "spectral_centroid_hz": 2121.9,
+        "vocal_band_ratio": 0.427
+      }
+    },
+    {
+      "id": 21,
+      "start": 83.98,
+      "end": 87.06,
+      "text": "He attacked me in the journals, attacked me in the class",
+      "words": [
+        {
+          "word": " He",
+          "start": 83.98,
+          "end": 84.36,
+          "probability": 0.98
+        },
+        {
+          "word": " attacked",
+          "start": 84.36,
+          "end": 84.62,
+          "probability": 0.993
+        },
+        {
+          "word": " me",
+          "start": 84.62,
+          "end": 84.9,
+          "probability": 0.998
+        },
+        {
+          "word": " in",
+          "start": 84.9,
+          "end": 85.04,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 85.04,
+          "end": 85.26,
+          "probability": 0.996
+        },
+        {
+          "word": " journals,",
+          "start": 85.26,
+          "end": 85.54,
+          "probability": 0.991
+        },
+        {
+          "word": " attacked",
+          "start": 85.8,
+          "end": 86.04,
+          "probability": 0.889
+        },
+        {
+          "word": " me",
+          "start": 86.04,
+          "end": 86.4,
+          "probability": 0.999
+        },
+        {
+          "word": " in",
+          "start": 86.4,
+          "end": 86.52,
+          "probability": 0.999
+        },
+        {
+          "word": " the",
+          "start": 86.52,
+          "end": 86.74,
+          "probability": 0.998
+        },
+        {
+          "word": " class",
+          "start": 86.74,
+          "end": 87.06,
+          "probability": 0.971
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.08,
+        "word_count": 11,
+        "words_per_sec": 3.57,
+        "words_per_min": 214.2,
+        "syllables_approx": 16,
+        "syllables_per_sec": 5.19,
+        "avg_rms_energy": 0.1193,
+        "spectral_centroid_hz": 2785.7,
+        "vocal_band_ratio": 0.409
+      }
+    },
+    {
+      "id": 22,
+      "start": 87.06,
+      "end": 90.1,
+      "text": "He thought my gentle nature would shatter just like glass",
+      "words": [
+        {
+          "word": " He",
+          "start": 87.06,
+          "end": 87.44,
+          "probability": 0.99
+        },
+        {
+          "word": " thought",
+          "start": 87.44,
+          "end": 87.56,
+          "probability": 0.992
+        },
+        {
+          "word": " my",
+          "start": 87.56,
+          "end": 87.82,
+          "probability": 0.994
+        },
+        {
+          "word": " gentle",
+          "start": 87.82,
+          "end": 88.12,
+          "probability": 0.998
+        },
+        {
+          "word": " nature",
+          "start": 88.12,
+          "end": 88.48,
+          "probability": 0.998
+        },
+        {
+          "word": " would",
+          "start": 88.48,
+          "end": 88.78,
+          "probability": 0.991
+        },
+        {
+          "word": " shatter",
+          "start": 88.78,
+          "end": 89.14,
+          "probability": 0.995
+        },
+        {
+          "word": " just",
+          "start": 89.14,
+          "end": 89.5,
+          "probability": 0.964
+        },
+        {
+          "word": " like",
+          "start": 89.5,
+          "end": 89.76,
+          "probability": 1.0
+        },
+        {
+          "word": " glass",
+          "start": 89.76,
+          "end": 90.1,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.04,
+        "word_count": 10,
+        "words_per_sec": 3.29,
+        "words_per_min": 197.4,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.95,
+        "avg_rms_energy": 0.1333,
+        "spectral_centroid_hz": 2569.7,
+        "vocal_band_ratio": 0.412
+      }
+    },
+    {
+      "id": 23,
+      "start": 90.1,
+      "end": 93.06,
+      "text": "I never traded insults, I never screamed or blamed",
+      "words": [
+        {
+          "word": " I",
+          "start": 90.1,
+          "end": 90.46,
+          "probability": 0.988
+        },
+        {
+          "word": " never",
+          "start": 90.46,
+          "end": 90.76,
+          "probability": 0.995
+        },
+        {
+          "word": " traded",
+          "start": 90.76,
+          "end": 91.18,
+          "probability": 0.991
+        },
+        {
+          "word": " insults,",
+          "start": 91.18,
+          "end": 91.8,
+          "probability": 0.999
+        },
+        {
+          "word": " I",
+          "start": 91.8,
+          "end": 91.96,
+          "probability": 0.98
+        },
+        {
+          "word": " never",
+          "start": 91.96,
+          "end": 92.28,
+          "probability": 0.998
+        },
+        {
+          "word": " screamed",
+          "start": 92.28,
+          "end": 92.5,
+          "probability": 0.994
+        },
+        {
+          "word": " or",
+          "start": 92.5,
+          "end": 92.8,
+          "probability": 0.991
+        },
+        {
+          "word": " blamed",
+          "start": 92.8,
+          "end": 93.06,
+          "probability": 0.972
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.96,
+        "word_count": 9,
+        "words_per_sec": 3.04,
+        "words_per_min": 182.4,
+        "syllables_approx": 15,
+        "syllables_per_sec": 5.07,
+        "avg_rms_energy": 0.1286,
+        "spectral_centroid_hz": 2490.3,
+        "vocal_band_ratio": 0.425
+      }
+    },
+    {
+      "id": 24,
+      "start": 93.06,
+      "end": 96.38,
+      "text": "I let the mathematics protect our quiet name",
+      "words": [
+        {
+          "word": " I",
+          "start": 93.06,
+          "end": 93.42,
+          "probability": 0.971
+        },
+        {
+          "word": " let",
+          "start": 93.42,
+          "end": 93.6,
+          "probability": 0.981
+        },
+        {
+          "word": " the",
+          "start": 93.6,
+          "end": 93.98,
+          "probability": 0.994
+        },
+        {
+          "word": " mathematics",
+          "start": 93.98,
+          "end": 94.46,
+          "probability": 0.98
+        },
+        {
+          "word": " protect",
+          "start": 94.46,
+          "end": 95.1,
+          "probability": 0.974
+        },
+        {
+          "word": " our",
+          "start": 95.1,
+          "end": 95.42,
+          "probability": 0.622
+        },
+        {
+          "word": " quiet",
+          "start": 95.42,
+          "end": 95.68,
+          "probability": 0.996
+        },
+        {
+          "word": " name",
+          "start": 95.68,
+          "end": 96.38,
+          "probability": 0.967
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.32,
+        "word_count": 8,
+        "words_per_sec": 2.41,
+        "words_per_min": 144.6,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.61,
+        "avg_rms_energy": 0.1374,
+        "spectral_centroid_hz": 2411.0,
+        "vocal_band_ratio": 0.471
+      }
+    },
+    {
+      "id": 25,
+      "start": 96.38,
+      "end": 99.02,
+      "text": "When you know that every answer comes with cost and pain",
+      "words": [
+        {
+          "word": " When",
+          "start": 96.38,
+          "end": 96.68,
+          "probability": 0.603
+        },
+        {
+          "word": " you",
+          "start": 96.68,
+          "end": 96.8,
+          "probability": 0.997
+        },
+        {
+          "word": " know",
+          "start": 96.8,
+          "end": 97.04,
+          "probability": 0.997
+        },
+        {
+          "word": " that",
+          "start": 97.04,
+          "end": 97.34,
+          "probability": 0.986
+        },
+        {
+          "word": " every",
+          "start": 97.34,
+          "end": 97.58,
+          "probability": 0.994
+        },
+        {
+          "word": " answer",
+          "start": 97.58,
+          "end": 97.84,
+          "probability": 0.998
+        },
+        {
+          "word": " comes",
+          "start": 97.84,
+          "end": 98.12,
+          "probability": 0.995
+        },
+        {
+          "word": " with",
+          "start": 98.12,
+          "end": 98.36,
+          "probability": 0.997
+        },
+        {
+          "word": " cost",
+          "start": 98.36,
+          "end": 98.52,
+          "probability": 0.932
+        },
+        {
+          "word": " and",
+          "start": 98.52,
+          "end": 98.8,
+          "probability": 0.996
+        },
+        {
+          "word": " pain",
+          "start": 98.8,
+          "end": 99.02,
+          "probability": 0.991
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.64,
+        "word_count": 11,
+        "words_per_sec": 4.17,
+        "words_per_min": 250.2,
+        "syllables_approx": 15,
+        "syllables_per_sec": 5.68,
+        "avg_rms_energy": 0.0822,
+        "spectral_centroid_hz": 2817.1,
+        "vocal_band_ratio": 0.464
+      }
+    },
+    {
+      "id": 26,
+      "start": 99.02,
+      "end": 102.6,
+      "text": "You don't pretend you're infallible to justify your race",
+      "words": [
+        {
+          "word": " You",
+          "start": 99.02,
+          "end": 99.36,
+          "probability": 0.294
+        },
+        {
+          "word": " don't",
+          "start": 99.36,
+          "end": 99.62,
+          "probability": 0.966
+        },
+        {
+          "word": " pretend",
+          "start": 99.62,
+          "end": 100.16,
+          "probability": 0.987
+        },
+        {
+          "word": " you're",
+          "start": 100.16,
+          "end": 100.54,
+          "probability": 0.92
+        },
+        {
+          "word": " infallible",
+          "start": 100.54,
+          "end": 101.1,
+          "probability": 0.989
+        },
+        {
+          "word": " to",
+          "start": 101.1,
+          "end": 101.32,
+          "probability": 0.88
+        },
+        {
+          "word": " justify",
+          "start": 101.32,
+          "end": 101.86,
+          "probability": 0.998
+        },
+        {
+          "word": " your",
+          "start": 101.86,
+          "end": 102.34,
+          "probability": 0.975
+        },
+        {
+          "word": " race",
+          "start": 102.34,
+          "end": 102.6,
+          "probability": 0.009
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.58,
+        "word_count": 9,
+        "words_per_sec": 2.51,
+        "words_per_min": 150.6,
+        "syllables_approx": 16,
+        "syllables_per_sec": 4.47,
+        "avg_rms_energy": 0.0813,
+        "spectral_centroid_hz": 2588.2,
+        "vocal_band_ratio": 0.572
+      }
+    },
+    {
+      "id": 27,
+      "start": 102.6,
+      "end": 105.42,
+      "text": "I walked between two giants, but I didn't want the crown",
+      "words": [
+        {
+          "word": " I",
+          "start": 102.6,
+          "end": 102.82,
+          "probability": 0.493
+        },
+        {
+          "word": " walked",
+          "start": 102.82,
+          "end": 103.02,
+          "probability": 0.444
+        },
+        {
+          "word": " between",
+          "start": 103.02,
+          "end": 103.36,
+          "probability": 0.992
+        },
+        {
+          "word": " two",
+          "start": 103.36,
+          "end": 103.62,
+          "probability": 0.982
+        },
+        {
+          "word": " giants,",
+          "start": 103.62,
+          "end": 103.9,
+          "probability": 0.886
+        },
+        {
+          "word": " but",
+          "start": 103.96,
+          "end": 104.16,
+          "probability": 0.992
+        },
+        {
+          "word": " I",
+          "start": 104.16,
+          "end": 104.38,
+          "probability": 0.975
+        },
+        {
+          "word": " didn't",
+          "start": 104.38,
+          "end": 104.66,
+          "probability": 0.998
+        },
+        {
+          "word": " want",
+          "start": 104.66,
+          "end": 104.84,
+          "probability": 0.977
+        },
+        {
+          "word": " the",
+          "start": 104.84,
+          "end": 105.12,
+          "probability": 0.986
+        },
+        {
+          "word": " crown",
+          "start": 105.12,
+          "end": 105.42,
+          "probability": 0.936
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.82,
+        "word_count": 11,
+        "words_per_sec": 3.9,
+        "words_per_min": 234.0,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.96,
+        "avg_rms_energy": 0.0927,
+        "spectral_centroid_hz": 2598.2,
+        "vocal_band_ratio": 0.567
+      }
+    },
+    {
+      "id": 28,
+      "start": 105.42,
+      "end": 108.6,
+      "text": "I didn't need the fury to tear another doubt",
+      "words": [
+        {
+          "word": " I",
+          "start": 105.42,
+          "end": 105.76,
+          "probability": 0.628
+        },
+        {
+          "word": " didn't",
+          "start": 105.76,
+          "end": 106.12,
+          "probability": 0.992
+        },
+        {
+          "word": " need",
+          "start": 106.12,
+          "end": 106.38,
+          "probability": 0.967
+        },
+        {
+          "word": " the",
+          "start": 106.38,
+          "end": 106.62,
+          "probability": 0.967
+        },
+        {
+          "word": " fury",
+          "start": 106.62,
+          "end": 106.92,
+          "probability": 0.983
+        },
+        {
+          "word": " to",
+          "start": 106.92,
+          "end": 107.26,
+          "probability": 0.954
+        },
+        {
+          "word": " tear",
+          "start": 107.26,
+          "end": 107.54,
+          "probability": 0.995
+        },
+        {
+          "word": " another",
+          "start": 107.54,
+          "end": 108.0,
+          "probability": 0.984
+        },
+        {
+          "word": " doubt",
+          "start": 108.0,
+          "end": 108.6,
+          "probability": 0.003
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.18,
+        "word_count": 9,
+        "words_per_sec": 2.83,
+        "words_per_min": 169.8,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.09,
+        "avg_rms_energy": 0.134,
+        "spectral_centroid_hz": 2429.5,
+        "vocal_band_ratio": 0.529
+      }
+    },
+    {
+      "id": 29,
+      "start": 108.6,
+      "end": 115.93,
+      "text": "Type one is a f-",
+      "words": [
+        {
+          "word": " Type",
+          "start": 108.6,
+          "end": 109.0,
+          "probability": 0.233
+        },
+        {
+          "word": " one",
+          "start": 109.0,
+          "end": 109.22,
+          "probability": 0.459
+        },
+        {
+          "word": " is",
+          "start": 109.22,
+          "end": 109.42,
+          "probability": 0.526
+        },
+        {
+          "word": " a",
+          "start": 109.42,
+          "end": 109.56,
+          "probability": 0.669
+        },
+        {
+          "word": " f",
+          "start": 109.56,
+          "end": 109.6,
+          "probability": 0.163
+        },
+        {
+          "word": "-",
+          "start": 115.93,
+          "end": 115.93,
+          "probability": 0.573
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.33,
+        "word_count": 6,
+        "words_per_sec": 0.82,
+        "words_per_min": 49.2,
+        "syllables_approx": 5,
+        "syllables_per_sec": 0.68,
+        "avg_rms_energy": 0.1561,
+        "spectral_centroid_hz": 2634.7,
+        "vocal_band_ratio": 0.504
+      }
+    },
+    {
+      "id": 30,
+      "start": 115.93,
+      "end": 117.15,
+      "text": "Across the dark and light",
+      "words": [
+        {
+          "word": " Across",
+          "start": 115.93,
+          "end": 116.17,
+          "probability": 0.145
+        },
+        {
+          "word": " the",
+          "start": 116.17,
+          "end": 116.37,
+          "probability": 0.979
+        },
+        {
+          "word": " dark",
+          "start": 116.37,
+          "end": 116.57,
+          "probability": 0.981
+        },
+        {
+          "word": " and",
+          "start": 116.57,
+          "end": 116.83,
+          "probability": 0.976
+        },
+        {
+          "word": " light",
+          "start": 116.83,
+          "end": 117.15,
+          "probability": 0.989
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.22,
+        "word_count": 5,
+        "words_per_sec": 4.1,
+        "words_per_min": 246.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 4.92,
+        "avg_rms_energy": 0.1467,
+        "spectral_centroid_hz": 2598.2,
+        "vocal_band_ratio": 0.511
+      }
+    },
+    {
+      "id": 31,
+      "start": 118.78,
+      "end": 119.88,
+      "text": "Goodbye the choice of right",
+      "words": [
+        {
+          "word": " Goodbye",
+          "start": 118.78,
+          "end": 119.08,
+          "probability": 0.416
+        },
+        {
+          "word": " the",
+          "start": 119.08,
+          "end": 119.36,
+          "probability": 0.539
+        },
+        {
+          "word": " choice",
+          "start": 119.36,
+          "end": 119.6,
+          "probability": 0.665
+        },
+        {
+          "word": " of",
+          "start": 119.6,
+          "end": 119.84,
+          "probability": 0.406
+        },
+        {
+          "word": " right",
+          "start": 119.84,
+          "end": 119.88,
+          "probability": 0.312
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.1,
+        "word_count": 5,
+        "words_per_sec": 4.55,
+        "words_per_min": 273.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 5.45,
+        "avg_rms_energy": 0.1531,
+        "spectral_centroid_hz": 2788.7,
+        "vocal_band_ratio": 0.427
+      }
+    },
+    {
+      "id": 32,
+      "start": 119.88,
+      "end": 123.0,
+      "text": "To do the most powerful statistical test around",
+      "words": [
+        {
+          "word": " To",
+          "start": 119.88,
+          "end": 120.12,
+          "probability": 0.052
+        },
+        {
+          "word": " do",
+          "start": 120.12,
+          "end": 120.24,
+          "probability": 0.145
+        },
+        {
+          "word": " the",
+          "start": 120.24,
+          "end": 120.54,
+          "probability": 0.99
+        },
+        {
+          "word": " most",
+          "start": 120.54,
+          "end": 120.76,
+          "probability": 0.995
+        },
+        {
+          "word": " powerful",
+          "start": 120.76,
+          "end": 121.32,
+          "probability": 0.993
+        },
+        {
+          "word": " statistical",
+          "start": 121.32,
+          "end": 122.04,
+          "probability": 0.979
+        },
+        {
+          "word": " test",
+          "start": 122.04,
+          "end": 122.58,
+          "probability": 0.831
+        },
+        {
+          "word": " around",
+          "start": 122.58,
+          "end": 123.0,
+          "probability": 0.827
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.12,
+        "word_count": 8,
+        "words_per_sec": 2.56,
+        "words_per_min": 153.6,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.49,
+        "avg_rms_energy": 0.1378,
+        "spectral_centroid_hz": 3039.0,
+        "vocal_band_ratio": 0.468
+      }
+    },
+    {
+      "id": 33,
+      "start": 123.0,
+      "end": 127.66,
+      "text": "Never compare the likelihood under nothing",
+      "words": [
+        {
+          "word": " Never",
+          "start": 123.0,
+          "end": 123.46,
+          "probability": 0.41
+        },
+        {
+          "word": " compare",
+          "start": 125.86,
+          "end": 126.24,
+          "probability": 0.989
+        },
+        {
+          "word": " the",
+          "start": 126.24,
+          "end": 126.5,
+          "probability": 0.99
+        },
+        {
+          "word": " likelihood",
+          "start": 126.5,
+          "end": 126.96,
+          "probability": 0.995
+        },
+        {
+          "word": " under",
+          "start": 126.96,
+          "end": 127.38,
+          "probability": 0.429
+        },
+        {
+          "word": " nothing",
+          "start": 127.38,
+          "end": 127.66,
+          "probability": 0.246
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.66,
+        "word_count": 6,
+        "words_per_sec": 1.29,
+        "words_per_min": 77.4,
+        "syllables_approx": 13,
+        "syllables_per_sec": 2.79,
+        "avg_rms_energy": 0.1442,
+        "spectral_centroid_hz": 2636.6,
+        "vocal_band_ratio": 0.509
+      }
+    },
+    {
+      "id": 34,
+      "start": 132.66,
+      "end": 135.1,
+      "text": "Null assumption as the data rules unfold",
+      "words": [
+        {
+          "word": " Null",
+          "start": 132.66,
+          "end": 133.08,
+          "probability": 0.557
+        },
+        {
+          "word": " assumption",
+          "start": 133.08,
+          "end": 133.52,
+          "probability": 0.791
+        },
+        {
+          "word": " as",
+          "start": 133.52,
+          "end": 133.78,
+          "probability": 0.949
+        },
+        {
+          "word": " the",
+          "start": 133.78,
+          "end": 134.04,
+          "probability": 0.986
+        },
+        {
+          "word": " data",
+          "start": 134.04,
+          "end": 134.28,
+          "probability": 0.969
+        },
+        {
+          "word": " rules",
+          "start": 134.28,
+          "end": 134.5,
+          "probability": 0.965
+        },
+        {
+          "word": " unfold",
+          "start": 134.5,
+          "end": 135.1,
+          "probability": 0.996
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.44,
+        "word_count": 7,
+        "words_per_sec": 2.87,
+        "words_per_min": 172.2,
+        "syllables_approx": 12,
+        "syllables_per_sec": 4.92,
+        "avg_rms_energy": 0.0747,
+        "spectral_centroid_hz": 3013.8,
+        "vocal_band_ratio": 0.522
+      }
+    },
+    {
+      "id": 35,
+      "start": 135.1,
+      "end": 138.44,
+      "text": "Fix the type one error alpha minus beta seizes the state",
+      "words": [
+        {
+          "word": " Fix",
+          "start": 135.1,
+          "end": 135.58,
+          "probability": 0.978
+        },
+        {
+          "word": " the",
+          "start": 135.58,
+          "end": 135.8,
+          "probability": 0.822
+        },
+        {
+          "word": " type",
+          "start": 135.8,
+          "end": 136.04,
+          "probability": 0.962
+        },
+        {
+          "word": " one",
+          "start": 136.04,
+          "end": 136.3,
+          "probability": 0.878
+        },
+        {
+          "word": " error",
+          "start": 136.3,
+          "end": 136.48,
+          "probability": 0.907
+        },
+        {
+          "word": " alpha",
+          "start": 136.48,
+          "end": 136.84,
+          "probability": 0.464
+        },
+        {
+          "word": " minus",
+          "start": 136.84,
+          "end": 137.26,
+          "probability": 0.917
+        },
+        {
+          "word": " beta",
+          "start": 137.26,
+          "end": 137.62,
+          "probability": 0.922
+        },
+        {
+          "word": " seizes",
+          "start": 137.62,
+          "end": 138.0,
+          "probability": 0.476
+        },
+        {
+          "word": " the",
+          "start": 138.0,
+          "end": 138.2,
+          "probability": 0.92
+        },
+        {
+          "word": " state",
+          "start": 138.2,
+          "end": 138.44,
+          "probability": 0.977
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.34,
+        "word_count": 11,
+        "words_per_sec": 3.29,
+        "words_per_min": 197.4,
+        "syllables_approx": 16,
+        "syllables_per_sec": 4.79,
+        "avg_rms_energy": 0.0646,
+        "spectral_centroid_hz": 2935.9,
+        "vocal_band_ratio": 0.563
+      }
+    },
+    {
+      "id": 36,
+      "start": 138.44,
+      "end": 141.44,
+      "text": "I walked between two giants, but I didn't want the crown",
+      "words": [
+        {
+          "word": " I",
+          "start": 138.44,
+          "end": 138.88,
+          "probability": 0.977
+        },
+        {
+          "word": " walked",
+          "start": 138.88,
+          "end": 139.02,
+          "probability": 0.967
+        },
+        {
+          "word": " between",
+          "start": 139.02,
+          "end": 139.36,
+          "probability": 0.999
+        },
+        {
+          "word": " two",
+          "start": 139.36,
+          "end": 139.62,
+          "probability": 0.998
+        },
+        {
+          "word": " giants,",
+          "start": 139.62,
+          "end": 139.9,
+          "probability": 0.998
+        },
+        {
+          "word": " but",
+          "start": 140.02,
+          "end": 140.18,
+          "probability": 0.994
+        },
+        {
+          "word": " I",
+          "start": 140.18,
+          "end": 140.42,
+          "probability": 0.994
+        },
+        {
+          "word": " didn't",
+          "start": 140.42,
+          "end": 140.66,
+          "probability": 0.999
+        },
+        {
+          "word": " want",
+          "start": 140.66,
+          "end": 140.86,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 140.86,
+          "end": 141.16,
+          "probability": 0.998
+        },
+        {
+          "word": " crown",
+          "start": 141.16,
+          "end": 141.44,
+          "probability": 0.988
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.0,
+        "word_count": 11,
+        "words_per_sec": 3.67,
+        "words_per_min": 220.2,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.67,
+        "avg_rms_energy": 0.0764,
+        "spectral_centroid_hz": 2530.8,
+        "vocal_band_ratio": 0.585
+      }
+    },
+    {
+      "id": 37,
+      "start": 141.44,
+      "end": 144.64,
+      "text": "I didn't need the fury to tear another doubt",
+      "words": [
+        {
+          "word": " I",
+          "start": 141.44,
+          "end": 141.78,
+          "probability": 0.699
+        },
+        {
+          "word": " didn't",
+          "start": 141.78,
+          "end": 142.14,
+          "probability": 0.99
+        },
+        {
+          "word": " need",
+          "start": 142.14,
+          "end": 142.4,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 142.4,
+          "end": 142.6,
+          "probability": 0.966
+        },
+        {
+          "word": " fury",
+          "start": 142.6,
+          "end": 142.9,
+          "probability": 0.964
+        },
+        {
+          "word": " to",
+          "start": 142.9,
+          "end": 143.3,
+          "probability": 0.98
+        },
+        {
+          "word": " tear",
+          "start": 143.3,
+          "end": 143.56,
+          "probability": 0.998
+        },
+        {
+          "word": " another",
+          "start": 143.56,
+          "end": 144.02,
+          "probability": 0.987
+        },
+        {
+          "word": " doubt",
+          "start": 144.02,
+          "end": 144.64,
+          "probability": 0.001
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.2,
+        "word_count": 9,
+        "words_per_sec": 2.81,
+        "words_per_min": 168.6,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.06,
+        "avg_rms_energy": 0.1296,
+        "spectral_centroid_hz": 2537.8,
+        "vocal_band_ratio": 0.538
+      }
+    },
+    {
+      "id": 38,
+      "start": 144.64,
+      "end": 145.68,
+      "text": "Type one is a f-",
+      "words": [
+        {
+          "word": " Type",
+          "start": 144.64,
+          "end": 145.12,
+          "probability": 0.002
+        },
+        {
+          "word": " one",
+          "start": 145.12,
+          "end": 145.28,
+          "probability": 0.288
+        },
+        {
+          "word": " is",
+          "start": 145.28,
+          "end": 145.46,
+          "probability": 0.818
+        },
+        {
+          "word": " a",
+          "start": 145.46,
+          "end": 145.62,
+          "probability": 0.33
+        },
+        {
+          "word": " f",
+          "start": 145.62,
+          "end": 145.68,
+          "probability": 0.004
+        },
+        {
+          "word": "-",
+          "start": 145.68,
+          "end": 145.68,
+          "probability": 0.713
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.04,
+        "word_count": 6,
+        "words_per_sec": 5.77,
+        "words_per_min": 346.2,
+        "syllables_approx": 5,
+        "syllables_per_sec": 4.81,
+        "avg_rms_energy": 0.147,
+        "spectral_centroid_hz": 3034.5,
+        "vocal_band_ratio": 0.517
+      }
+    },
+    {
+      "id": 39,
+      "start": 151.92,
+      "end": 153.1,
+      "text": "Across the dark and light",
+      "words": [
+        {
+          "word": " Across",
+          "start": 151.92,
+          "end": 152.16,
+          "probability": 0.314
+        },
+        {
+          "word": " the",
+          "start": 152.16,
+          "end": 152.4,
+          "probability": 0.995
+        },
+        {
+          "word": " dark",
+          "start": 152.4,
+          "end": 152.58,
+          "probability": 0.984
+        },
+        {
+          "word": " and",
+          "start": 152.58,
+          "end": 152.84,
+          "probability": 0.983
+        },
+        {
+          "word": " light",
+          "start": 152.84,
+          "end": 153.1,
+          "probability": 0.993
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.18,
+        "word_count": 5,
+        "words_per_sec": 4.24,
+        "words_per_min": 254.4,
+        "syllables_approx": 6,
+        "syllables_per_sec": 5.08,
+        "avg_rms_energy": 0.16,
+        "spectral_centroid_hz": 2522.8,
+        "vocal_band_ratio": 0.481
+      }
+    },
+    {
+      "id": 40,
+      "start": 153.1,
+      "end": 156.16,
+      "text": "The quiet sound decision rule will guide the choice of right",
+      "words": [
+        {
+          "word": " The",
+          "start": 153.1,
+          "end": 153.52,
+          "probability": 0.783
+        },
+        {
+          "word": " quiet",
+          "start": 153.52,
+          "end": 153.82,
+          "probability": 0.953
+        },
+        {
+          "word": " sound",
+          "start": 153.82,
+          "end": 154.04,
+          "probability": 0.077
+        },
+        {
+          "word": " decision",
+          "start": 154.04,
+          "end": 154.48,
+          "probability": 0.203
+        },
+        {
+          "word": " rule",
+          "start": 154.48,
+          "end": 154.8,
+          "probability": 0.119
+        },
+        {
+          "word": " will",
+          "start": 154.8,
+          "end": 154.98,
+          "probability": 0.779
+        },
+        {
+          "word": " guide",
+          "start": 154.98,
+          "end": 155.14,
+          "probability": 0.988
+        },
+        {
+          "word": " the",
+          "start": 155.14,
+          "end": 155.36,
+          "probability": 0.965
+        },
+        {
+          "word": " choice",
+          "start": 155.36,
+          "end": 155.6,
+          "probability": 0.987
+        },
+        {
+          "word": " of",
+          "start": 155.6,
+          "end": 155.8,
+          "probability": 0.137
+        },
+        {
+          "word": " right",
+          "start": 155.8,
+          "end": 156.16,
+          "probability": 0.934
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.06,
+        "word_count": 11,
+        "words_per_sec": 3.59,
+        "words_per_min": 215.4,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.25,
+        "avg_rms_energy": 0.1484,
+        "spectral_centroid_hz": 2773.1,
+        "vocal_band_ratio": 0.464
+      }
+    },
+    {
+      "id": 41,
+      "start": 156.16,
+      "end": 158.04,
+      "text": "My father fought for absolute proof",
+      "words": [
+        {
+          "word": " My",
+          "start": 156.16,
+          "end": 156.76,
+          "probability": 0.918
+        },
+        {
+          "word": " father",
+          "start": 156.76,
+          "end": 157.0,
+          "probability": 0.99
+        },
+        {
+          "word": " fought",
+          "start": 157.0,
+          "end": 157.24,
+          "probability": 0.997
+        },
+        {
+          "word": " for",
+          "start": 157.24,
+          "end": 157.48,
+          "probability": 0.995
+        },
+        {
+          "word": " absolute",
+          "start": 157.48,
+          "end": 157.76,
+          "probability": 0.991
+        },
+        {
+          "word": " proof",
+          "start": 157.76,
+          "end": 158.04,
+          "probability": 0.653
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.88,
+        "word_count": 6,
+        "words_per_sec": 3.19,
+        "words_per_min": 191.4,
+        "syllables_approx": 9,
+        "syllables_per_sec": 4.79,
+        "avg_rms_energy": 0.0779,
+        "spectral_centroid_hz": 3057.4,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 42,
+      "start": 158.04,
+      "end": 159.64,
+      "text": "Fischer fought to prove his personal truth",
+      "words": [
+        {
+          "word": " Fischer",
+          "start": 158.04,
+          "end": 158.34,
+          "probability": 0.551
+        },
+        {
+          "word": " fought",
+          "start": 158.34,
+          "end": 158.58,
+          "probability": 0.998
+        },
+        {
+          "word": " to",
+          "start": 158.58,
+          "end": 158.76,
+          "probability": 0.996
+        },
+        {
+          "word": " prove",
+          "start": 158.76,
+          "end": 158.88,
+          "probability": 0.998
+        },
+        {
+          "word": " his",
+          "start": 158.88,
+          "end": 159.02,
+          "probability": 0.996
+        },
+        {
+          "word": " personal",
+          "start": 159.02,
+          "end": 159.4,
+          "probability": 0.998
+        },
+        {
+          "word": " truth",
+          "start": 159.4,
+          "end": 159.64,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.6,
+        "word_count": 7,
+        "words_per_sec": 4.38,
+        "words_per_min": 262.8,
+        "syllables_approx": 10,
+        "syllables_per_sec": 6.25,
+        "avg_rms_energy": 0.0532,
+        "spectral_centroid_hz": 2538.6,
+        "vocal_band_ratio": 0.562
+      }
+    },
+    {
+      "id": 43,
+      "start": 159.64,
+      "end": 161.24,
+      "text": "Jersey and I, we fought for human decisions",
+      "words": [
+        {
+          "word": " Jersey",
+          "start": 159.64,
+          "end": 159.92,
+          "probability": 0.922
+        },
+        {
+          "word": " and",
+          "start": 159.92,
+          "end": 160.12,
+          "probability": 0.995
+        },
+        {
+          "word": " I,",
+          "start": 160.12,
+          "end": 160.22,
+          "probability": 0.996
+        },
+        {
+          "word": " we",
+          "start": 160.36,
+          "end": 160.36,
+          "probability": 0.991
+        },
+        {
+          "word": " fought",
+          "start": 160.36,
+          "end": 160.46,
+          "probability": 0.987
+        },
+        {
+          "word": " for",
+          "start": 160.46,
+          "end": 160.66,
+          "probability": 0.998
+        },
+        {
+          "word": " human",
+          "start": 160.66,
+          "end": 160.8,
+          "probability": 0.996
+        },
+        {
+          "word": " decisions",
+          "start": 160.8,
+          "end": 161.24,
+          "probability": 0.992
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.6,
+        "word_count": 8,
+        "words_per_sec": 5.0,
+        "words_per_min": 300.0,
+        "syllables_approx": 12,
+        "syllables_per_sec": 7.5,
+        "avg_rms_energy": 0.0605,
+        "spectral_centroid_hz": 2289.6,
+        "vocal_band_ratio": 0.587
+      }
+    },
+    {
+      "id": 44,
+      "start": 161.24,
+      "end": 162.84,
+      "text": "We accepted that people always make mistakes",
+      "words": [
+        {
+          "word": " We",
+          "start": 161.24,
+          "end": 161.6,
+          "probability": 0.947
+        },
+        {
+          "word": " accepted",
+          "start": 161.6,
+          "end": 161.84,
+          "probability": 0.99
+        },
+        {
+          "word": " that",
+          "start": 161.84,
+          "end": 162.02,
+          "probability": 0.988
+        },
+        {
+          "word": " people",
+          "start": 162.02,
+          "end": 162.18,
+          "probability": 0.994
+        },
+        {
+          "word": " always",
+          "start": 162.18,
+          "end": 162.42,
+          "probability": 0.986
+        },
+        {
+          "word": " make",
+          "start": 162.42,
+          "end": 162.56,
+          "probability": 0.981
+        },
+        {
+          "word": " mistakes",
+          "start": 162.56,
+          "end": 162.84,
+          "probability": 0.993
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.6,
+        "word_count": 7,
+        "words_per_sec": 4.38,
+        "words_per_min": 262.8,
+        "syllables_approx": 12,
+        "syllables_per_sec": 7.5,
+        "avg_rms_energy": 0.0538,
+        "spectral_centroid_hz": 2034.6,
+        "vocal_band_ratio": 0.589
+      }
+    },
+    {
+      "id": 45,
+      "start": 162.84,
+      "end": 164.7,
+      "text": "We just wanted to give them the courage to minimize regret",
+      "words": [
+        {
+          "word": " We",
+          "start": 162.84,
+          "end": 163.0,
+          "probability": 0.926
+        },
+        {
+          "word": " just",
+          "start": 163.0,
+          "end": 163.14,
+          "probability": 0.997
+        },
+        {
+          "word": " wanted",
+          "start": 163.14,
+          "end": 163.24,
+          "probability": 0.989
+        },
+        {
+          "word": " to",
+          "start": 163.24,
+          "end": 163.38,
+          "probability": 0.994
+        },
+        {
+          "word": " give",
+          "start": 163.38,
+          "end": 163.42,
+          "probability": 0.999
+        },
+        {
+          "word": " them",
+          "start": 163.42,
+          "end": 163.58,
+          "probability": 0.99
+        },
+        {
+          "word": " the",
+          "start": 163.58,
+          "end": 163.72,
+          "probability": 0.986
+        },
+        {
+          "word": " courage",
+          "start": 163.72,
+          "end": 163.9,
+          "probability": 1.0
+        },
+        {
+          "word": " to",
+          "start": 163.9,
+          "end": 164.1,
+          "probability": 0.875
+        },
+        {
+          "word": " minimize",
+          "start": 164.1,
+          "end": 164.38,
+          "probability": 0.972
+        },
+        {
+          "word": " regret",
+          "start": 164.38,
+          "end": 164.7,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.86,
+        "word_count": 11,
+        "words_per_sec": 5.91,
+        "words_per_min": 354.6,
+        "syllables_approx": 16,
+        "syllables_per_sec": 8.6,
+        "avg_rms_energy": 0.0602,
+        "spectral_centroid_hz": 1707.2,
+        "vocal_band_ratio": 0.592
+      }
+    },
+    {
+      "id": 46,
+      "start": 164.7,
+      "end": 166.5,
+      "text": "You don't have to be a giant to stand against the storm",
+      "words": [
+        {
+          "word": " You",
+          "start": 164.7,
+          "end": 164.84,
+          "probability": 0.982
+        },
+        {
+          "word": " don't",
+          "start": 164.84,
+          "end": 164.94,
+          "probability": 0.999
+        },
+        {
+          "word": " have",
+          "start": 164.94,
+          "end": 165.06,
+          "probability": 0.991
+        },
+        {
+          "word": " to",
+          "start": 165.06,
+          "end": 165.12,
+          "probability": 0.996
+        },
+        {
+          "word": " be",
+          "start": 165.12,
+          "end": 165.26,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 165.26,
+          "end": 165.4,
+          "probability": 0.986
+        },
+        {
+          "word": " giant",
+          "start": 165.4,
+          "end": 165.54,
+          "probability": 0.996
+        },
+        {
+          "word": " to",
+          "start": 165.54,
+          "end": 165.74,
+          "probability": 0.992
+        },
+        {
+          "word": " stand",
+          "start": 165.74,
+          "end": 165.94,
+          "probability": 0.998
+        },
+        {
+          "word": " against",
+          "start": 165.94,
+          "end": 166.16,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 166.16,
+          "end": 166.38,
+          "probability": 0.897
+        },
+        {
+          "word": " storm",
+          "start": 166.38,
+          "end": 166.5,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.8,
+        "word_count": 12,
+        "words_per_sec": 6.67,
+        "words_per_min": 400.2,
+        "syllables_approx": 14,
+        "syllables_per_sec": 7.78,
+        "avg_rms_energy": 0.06,
+        "spectral_centroid_hz": 2023.7,
+        "vocal_band_ratio": 0.54
+      }
+    },
+    {
+      "id": 47,
+      "start": 166.5,
+      "end": 168.4,
+      "text": "A quiet truth is enough to keep a cold world warm",
+      "words": [
+        {
+          "word": " A",
+          "start": 166.5,
+          "end": 166.7,
+          "probability": 0.992
+        },
+        {
+          "word": " quiet",
+          "start": 166.7,
+          "end": 166.94,
+          "probability": 0.989
+        },
+        {
+          "word": " truth",
+          "start": 166.94,
+          "end": 167.12,
+          "probability": 0.998
+        },
+        {
+          "word": " is",
+          "start": 167.12,
+          "end": 167.32,
+          "probability": 0.997
+        },
+        {
+          "word": " enough",
+          "start": 167.32,
+          "end": 167.42,
+          "probability": 0.999
+        },
+        {
+          "word": " to",
+          "start": 167.42,
+          "end": 167.56,
+          "probability": 0.994
+        },
+        {
+          "word": " keep",
+          "start": 167.56,
+          "end": 167.68,
+          "probability": 0.998
+        },
+        {
+          "word": " a",
+          "start": 167.68,
+          "end": 167.84,
+          "probability": 0.92
+        },
+        {
+          "word": " cold",
+          "start": 167.84,
+          "end": 167.98,
+          "probability": 0.984
+        },
+        {
+          "word": " world",
+          "start": 167.98,
+          "end": 168.18,
+          "probability": 0.904
+        },
+        {
+          "word": " warm",
+          "start": 168.18,
+          "end": 168.4,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.9,
+        "word_count": 11,
+        "words_per_sec": 5.79,
+        "words_per_min": 347.4,
+        "syllables_approx": 12,
+        "syllables_per_sec": 6.32,
+        "avg_rms_energy": 0.0587,
+        "spectral_centroid_hz": 1855.4,
+        "vocal_band_ratio": 0.57
+      }
+    },
+    {
+      "id": 48,
+      "start": 168.4,
+      "end": 170.76,
+      "text": "1980, wars of significance have all gone cold and still",
+      "words": [
+        {
+          "word": " 1980,",
+          "start": 168.4,
+          "end": 168.92,
+          "probability": 0.875
+        },
+        {
+          "word": " wars",
+          "start": 169.2,
+          "end": 169.3,
+          "probability": 0.821
+        },
+        {
+          "word": " of",
+          "start": 169.3,
+          "end": 169.46,
+          "probability": 0.992
+        },
+        {
+          "word": " significance",
+          "start": 169.46,
+          "end": 169.82,
+          "probability": 0.999
+        },
+        {
+          "word": " have",
+          "start": 169.82,
+          "end": 169.98,
+          "probability": 0.966
+        },
+        {
+          "word": " all",
+          "start": 169.98,
+          "end": 170.1,
+          "probability": 0.996
+        },
+        {
+          "word": " gone",
+          "start": 170.1,
+          "end": 170.24,
+          "probability": 0.997
+        },
+        {
+          "word": " cold",
+          "start": 170.24,
+          "end": 170.44,
+          "probability": 0.999
+        },
+        {
+          "word": " and",
+          "start": 170.44,
+          "end": 170.7,
+          "probability": 0.993
+        },
+        {
+          "word": " still",
+          "start": 170.7,
+          "end": 170.76,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.36,
+        "word_count": 10,
+        "words_per_sec": 4.24,
+        "words_per_min": 254.4,
+        "syllables_approx": 12,
+        "syllables_per_sec": 5.08,
+        "avg_rms_energy": 0.0485,
+        "spectral_centroid_hz": 2244.0,
+        "vocal_band_ratio": 0.514
+      }
+    },
+    {
+      "id": 49,
+      "start": 170.76,
+      "end": 172.28,
+      "text": "The halls are silent on the London Hill",
+      "words": [
+        {
+          "word": " The",
+          "start": 170.76,
+          "end": 170.96,
+          "probability": 0.958
+        },
+        {
+          "word": " halls",
+          "start": 170.96,
+          "end": 171.08,
+          "probability": 0.992
+        },
+        {
+          "word": " are",
+          "start": 171.08,
+          "end": 171.28,
+          "probability": 0.997
+        },
+        {
+          "word": " silent",
+          "start": 171.28,
+          "end": 171.56,
+          "probability": 0.996
+        },
+        {
+          "word": " on",
+          "start": 171.56,
+          "end": 171.72,
+          "probability": 0.994
+        },
+        {
+          "word": " the",
+          "start": 171.72,
+          "end": 171.84,
+          "probability": 0.988
+        },
+        {
+          "word": " London",
+          "start": 171.84,
+          "end": 172.06,
+          "probability": 0.991
+        },
+        {
+          "word": " Hill",
+          "start": 172.06,
+          "end": 172.28,
+          "probability": 0.617
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.52,
+        "word_count": 8,
+        "words_per_sec": 5.26,
+        "words_per_min": 315.6,
+        "syllables_approx": 10,
+        "syllables_per_sec": 6.58,
+        "avg_rms_energy": 0.0413,
+        "spectral_centroid_hz": 1962.3,
+        "vocal_band_ratio": 0.545
+      }
+    },
+    {
+      "id": 50,
+      "start": 172.28,
+      "end": 176.18,
+      "text": "And the quiet theorem of the sun is the bedrock of modern choice",
+      "words": [
+        {
+          "word": " And",
+          "start": 172.28,
+          "end": 172.62,
+          "probability": 0.84
+        },
+        {
+          "word": " the",
+          "start": 172.62,
+          "end": 172.74,
+          "probability": 0.992
+        },
+        {
+          "word": " quiet",
+          "start": 172.74,
+          "end": 173.04,
+          "probability": 0.937
+        },
+        {
+          "word": " theorem",
+          "start": 173.04,
+          "end": 173.3,
+          "probability": 0.945
+        },
+        {
+          "word": " of",
+          "start": 173.3,
+          "end": 173.48,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 173.48,
+          "end": 173.68,
+          "probability": 0.995
+        },
+        {
+          "word": " sun",
+          "start": 173.68,
+          "end": 173.88,
+          "probability": 0.888
+        },
+        {
+          "word": " is",
+          "start": 173.88,
+          "end": 174.36,
+          "probability": 0.643
+        },
+        {
+          "word": " the",
+          "start": 174.36,
+          "end": 174.6,
+          "probability": 0.972
+        },
+        {
+          "word": " bedrock",
+          "start": 174.6,
+          "end": 175.0,
+          "probability": 0.989
+        },
+        {
+          "word": " of",
+          "start": 175.0,
+          "end": 175.4,
+          "probability": 0.968
+        },
+        {
+          "word": " modern",
+          "start": 175.4,
+          "end": 175.68,
+          "probability": 0.994
+        },
+        {
+          "word": " choice",
+          "start": 175.68,
+          "end": 176.18,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.9,
+        "word_count": 13,
+        "words_per_sec": 3.33,
+        "words_per_min": 199.8,
+        "syllables_approx": 16,
+        "syllables_per_sec": 4.1,
+        "avg_rms_energy": 0.0313,
+        "spectral_centroid_hz": 2309.3,
+        "vocal_band_ratio": 0.481
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Virtual env
+.venv/
+
+# Your exported CSVs and all generated data
+exports/
+raw/
+reports/
+
+# Python
+__pycache__/
+*.pyc

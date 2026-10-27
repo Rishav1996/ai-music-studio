@@ -1,0 +1,47 @@
+# ==============================================================================
+# AI Music Studio — Git Ignore Rules
+# ==============================================================================
+
+# Secrets & Credentials — NEVER commit
+.env
+*.env
+GEMINI_API_KEY.txt
+HUGGING_FACE_TOKEN.txt
+*.key
+*.token
+
+# Python Virtual Environments & Bytecode Cache
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python Manim Intermediate Render & Build Caches
+**/media/
+media/
+**/_manim_build/
+
+# Node.js Dependencies
+**/node_modules/
+
+# IDE, OS & Session Scratch Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.remember/tmp/
+
+# Videogen Generated Intermediates (regenerable keyframes, clips, scenes)
+**/_video_gen/
+
+# Analytics Toolkit Generated Data & Exports
+_tools/analytics/exports/
+_tools/analytics/raw/
+_tools/analytics/reports/
+
+# Master Audio & Video Binary Files (Option A: Keep Git lightweight and performant)
+# All audio/video files remain permanently stored locally in track directories.
+*.mp4
+*.wav
+*.m4a
+*.mp3

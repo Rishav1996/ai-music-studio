@@ -1,0 +1,1773 @@
+{
+  "track_info": {
+    "audio_path": "E:\\Workspace\\AI Music Studio\\The Statistics Series\\Vol 2 - The Inference Engine\\05 - Point Zero Five\\Point Zero Five.mp3",
+    "duration_sec": 176.9,
+    "tempo_bpm": 160.71,
+    "total_beats": 456
+  },
+  "segments": [
+    {
+      "id": 1,
+      "start": 11.7,
+      "end": 16.18,
+      "text": "In this court, they turned the math into a lock",
+      "words": [
+        {
+          "word": " In",
+          "start": 11.7,
+          "end": 12.38,
+          "probability": 0.18
+        },
+        {
+          "word": " this",
+          "start": 12.38,
+          "end": 12.8,
+          "probability": 0.988
+        },
+        {
+          "word": " court,",
+          "start": 12.8,
+          "end": 12.98,
+          "probability": 0.975
+        },
+        {
+          "word": " they",
+          "start": 13.2,
+          "end": 13.28,
+          "probability": 0.984
+        },
+        {
+          "word": " turned",
+          "start": 13.28,
+          "end": 13.44,
+          "probability": 0.785
+        },
+        {
+          "word": " the",
+          "start": 13.44,
+          "end": 13.7,
+          "probability": 0.986
+        },
+        {
+          "word": " math",
+          "start": 13.7,
+          "end": 13.88,
+          "probability": 0.951
+        },
+        {
+          "word": " into",
+          "start": 13.88,
+          "end": 14.28,
+          "probability": 0.993
+        },
+        {
+          "word": " a",
+          "start": 14.28,
+          "end": 14.54,
+          "probability": 0.996
+        },
+        {
+          "word": " lock",
+          "start": 14.54,
+          "end": 16.18,
+          "probability": 0.763
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.48,
+        "word_count": 10,
+        "words_per_sec": 2.23,
+        "words_per_min": 133.8,
+        "syllables_approx": 12,
+        "syllables_per_sec": 2.68,
+        "avg_rms_energy": 0.0526,
+        "spectral_centroid_hz": 1398.7,
+        "vocal_band_ratio": 0.438
+      }
+    },
+    {
+      "id": 2,
+      "start": 16.18,
+      "end": 20.18,
+      "text": "Meadow stood before the jury box and spoke",
+      "words": [
+        {
+          "word": " Meadow",
+          "start": 16.18,
+          "end": 17.02,
+          "probability": 0.778
+        },
+        {
+          "word": " stood",
+          "start": 17.02,
+          "end": 17.5,
+          "probability": 0.991
+        },
+        {
+          "word": " before",
+          "start": 17.5,
+          "end": 17.84,
+          "probability": 0.987
+        },
+        {
+          "word": " the",
+          "start": 17.84,
+          "end": 18.18,
+          "probability": 0.996
+        },
+        {
+          "word": " jury",
+          "start": 18.18,
+          "end": 18.42,
+          "probability": 0.997
+        },
+        {
+          "word": " box",
+          "start": 18.42,
+          "end": 18.78,
+          "probability": 0.992
+        },
+        {
+          "word": " and",
+          "start": 18.78,
+          "end": 19.12,
+          "probability": 0.97
+        },
+        {
+          "word": " spoke",
+          "start": 19.12,
+          "end": 20.18,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.0,
+        "word_count": 8,
+        "words_per_sec": 2.0,
+        "words_per_min": 120.0,
+        "syllables_approx": 11,
+        "syllables_per_sec": 2.75,
+        "avg_rms_energy": 0.0354,
+        "spectral_centroid_hz": 2026.6,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 3,
+      "start": 20.8,
+      "end": 22.78,
+      "text": "One in 73 million",
+      "words": [
+        {
+          "word": " One",
+          "start": 20.64,
+          "end": 20.98,
+          "probability": 0.526
+        },
+        {
+          "word": " in",
+          "start": 20.98,
+          "end": 21.2,
+          "probability": 0.97
+        },
+        {
+          "word": " 73",
+          "start": 21.2,
+          "end": 21.9,
+          "probability": 0.675
+        },
+        {
+          "word": " million",
+          "start": 21.9,
+          "end": 22.78,
+          "probability": 0.964
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.98,
+        "word_count": 4,
+        "words_per_sec": 2.02,
+        "words_per_min": 121.2,
+        "syllables_approx": 4,
+        "syllables_per_sec": 2.02,
+        "avg_rms_energy": 0.0474,
+        "spectral_centroid_hz": 2055.8,
+        "vocal_band_ratio": 0.372
+      }
+    },
+    {
+      "id": 4,
+      "start": 23.8,
+      "end": 26.74,
+      "text": "And the jury thought a calculation was a crime",
+      "words": [
+        {
+          "word": " And",
+          "start": 23.62,
+          "end": 23.96,
+          "probability": 0.888
+        },
+        {
+          "word": " the",
+          "start": 23.96,
+          "end": 24.2,
+          "probability": 0.996
+        },
+        {
+          "word": " jury",
+          "start": 24.2,
+          "end": 24.5,
+          "probability": 0.994
+        },
+        {
+          "word": " thought",
+          "start": 24.5,
+          "end": 25.02,
+          "probability": 0.985
+        },
+        {
+          "word": " a",
+          "start": 25.02,
+          "end": 25.3,
+          "probability": 0.731
+        },
+        {
+          "word": " calculation",
+          "start": 25.3,
+          "end": 25.82,
+          "probability": 0.994
+        },
+        {
+          "word": " was",
+          "start": 25.82,
+          "end": 26.2,
+          "probability": 0.999
+        },
+        {
+          "word": " a",
+          "start": 26.2,
+          "end": 26.4,
+          "probability": 0.999
+        },
+        {
+          "word": " crime",
+          "start": 26.4,
+          "end": 26.74,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.94,
+        "word_count": 9,
+        "words_per_sec": 3.06,
+        "words_per_min": 183.6,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.42,
+        "avg_rms_energy": 0.1104,
+        "spectral_centroid_hz": 1999.4,
+        "vocal_band_ratio": 0.421
+      }
+    },
+    {
+      "id": 5,
+      "start": 26.74,
+      "end": 29.98,
+      "text": "He stood before the court, tailored gray",
+      "words": [
+        {
+          "word": " He",
+          "start": 26.74,
+          "end": 27.28,
+          "probability": 0.088
+        },
+        {
+          "word": " stood",
+          "start": 27.28,
+          "end": 27.28,
+          "probability": 0.985
+        },
+        {
+          "word": " before",
+          "start": 27.28,
+          "end": 27.6,
+          "probability": 0.99
+        },
+        {
+          "word": " the",
+          "start": 27.6,
+          "end": 28.0,
+          "probability": 0.99
+        },
+        {
+          "word": " court,",
+          "start": 28.0,
+          "end": 28.36,
+          "probability": 0.901
+        },
+        {
+          "word": " tailored",
+          "start": 28.4,
+          "end": 28.9,
+          "probability": 0.963
+        },
+        {
+          "word": " gray",
+          "start": 28.9,
+          "end": 29.98,
+          "probability": 0.6
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.24,
+        "word_count": 7,
+        "words_per_sec": 2.16,
+        "words_per_min": 129.6,
+        "syllables_approx": 10,
+        "syllables_per_sec": 3.09,
+        "avg_rms_energy": 0.0979,
+        "spectral_centroid_hz": 1458.2,
+        "vocal_band_ratio": 0.402
+      }
+    },
+    {
+      "id": 6,
+      "start": 30.54,
+      "end": 35.04,
+      "text": "And square the odds to take my life away",
+      "words": [
+        {
+          "word": " And",
+          "start": 30.48,
+          "end": 30.84,
+          "probability": 0.414
+        },
+        {
+          "word": " square",
+          "start": 30.84,
+          "end": 31.04,
+          "probability": 0.87
+        },
+        {
+          "word": " the",
+          "start": 31.04,
+          "end": 31.3,
+          "probability": 0.349
+        },
+        {
+          "word": " odds",
+          "start": 31.3,
+          "end": 31.46,
+          "probability": 0.971
+        },
+        {
+          "word": " to",
+          "start": 31.46,
+          "end": 31.74,
+          "probability": 0.508
+        },
+        {
+          "word": " take",
+          "start": 31.74,
+          "end": 31.98,
+          "probability": 0.785
+        },
+        {
+          "word": " my",
+          "start": 31.98,
+          "end": 32.4,
+          "probability": 0.996
+        },
+        {
+          "word": " life",
+          "start": 32.4,
+          "end": 33.22,
+          "probability": 0.99
+        },
+        {
+          "word": " away",
+          "start": 33.22,
+          "end": 35.04,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.5,
+        "word_count": 9,
+        "words_per_sec": 2.0,
+        "words_per_min": 120.0,
+        "syllables_approx": 10,
+        "syllables_per_sec": 2.22,
+        "avg_rms_energy": 0.1101,
+        "spectral_centroid_hz": 1637.8,
+        "vocal_band_ratio": 0.463
+      }
+    },
+    {
+      "id": 7,
+      "start": 35.82,
+      "end": 38.78,
+      "text": "Two sudden deaths, he told the listening floor",
+      "words": [
+        {
+          "word": " Two",
+          "start": 35.82,
+          "end": 36.54,
+          "probability": 0.691
+        },
+        {
+          "word": " sudden",
+          "start": 36.54,
+          "end": 36.84,
+          "probability": 0.959
+        },
+        {
+          "word": " deaths,",
+          "start": 36.84,
+          "end": 37.04,
+          "probability": 0.986
+        },
+        {
+          "word": " he",
+          "start": 37.04,
+          "end": 37.3,
+          "probability": 0.939
+        },
+        {
+          "word": " told",
+          "start": 37.3,
+          "end": 37.38,
+          "probability": 0.969
+        },
+        {
+          "word": " the",
+          "start": 37.38,
+          "end": 37.68,
+          "probability": 0.961
+        },
+        {
+          "word": " listening",
+          "start": 37.68,
+          "end": 38.06,
+          "probability": 0.966
+        },
+        {
+          "word": " floor",
+          "start": 38.06,
+          "end": 38.78,
+          "probability": 0.882
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.96,
+        "word_count": 8,
+        "words_per_sec": 2.7,
+        "words_per_min": 162.0,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.72,
+        "avg_rms_energy": 0.1029,
+        "spectral_centroid_hz": 2185.3,
+        "vocal_band_ratio": 0.458
+      }
+    },
+    {
+      "id": 8,
+      "start": 38.78,
+      "end": 41.88,
+      "text": "One in 73 million, nothing more",
+      "words": [
+        {
+          "word": " One",
+          "start": 38.78,
+          "end": 39.3,
+          "probability": 0.801
+        },
+        {
+          "word": " in",
+          "start": 39.3,
+          "end": 39.54,
+          "probability": 0.94
+        },
+        {
+          "word": " 73",
+          "start": 39.54,
+          "end": 40.06,
+          "probability": 0.468
+        },
+        {
+          "word": " million,",
+          "start": 40.06,
+          "end": 40.74,
+          "probability": 0.934
+        },
+        {
+          "word": " nothing",
+          "start": 40.92,
+          "end": 41.08,
+          "probability": 0.961
+        },
+        {
+          "word": " more",
+          "start": 41.08,
+          "end": 41.88,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.1,
+        "word_count": 6,
+        "words_per_sec": 1.94,
+        "words_per_min": 116.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 2.26,
+        "avg_rms_energy": 0.1002,
+        "spectral_centroid_hz": 1785.2,
+        "vocal_band_ratio": 0.48
+      }
+    },
+    {
+      "id": 9,
+      "start": 41.88,
+      "end": 45.04,
+      "text": "No doctor asked if blood lost share the strain",
+      "words": [
+        {
+          "word": " No",
+          "start": 41.88,
+          "end": 42.42,
+          "probability": 0.989
+        },
+        {
+          "word": " doctor",
+          "start": 42.42,
+          "end": 42.82,
+          "probability": 0.972
+        },
+        {
+          "word": " asked",
+          "start": 42.82,
+          "end": 43.1,
+          "probability": 0.994
+        },
+        {
+          "word": " if",
+          "start": 43.1,
+          "end": 43.42,
+          "probability": 0.982
+        },
+        {
+          "word": " blood",
+          "start": 43.42,
+          "end": 43.78,
+          "probability": 0.957
+        },
+        {
+          "word": " lost",
+          "start": 43.78,
+          "end": 44.12,
+          "probability": 0.095
+        },
+        {
+          "word": " share",
+          "start": 44.12,
+          "end": 44.48,
+          "probability": 0.521
+        },
+        {
+          "word": " the",
+          "start": 44.48,
+          "end": 44.78,
+          "probability": 0.958
+        },
+        {
+          "word": " strain",
+          "start": 44.78,
+          "end": 45.04,
+          "probability": 0.99
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.16,
+        "word_count": 9,
+        "words_per_sec": 2.85,
+        "words_per_min": 171.0,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.48,
+        "avg_rms_energy": 0.1079,
+        "spectral_centroid_hz": 2132.9,
+        "vocal_band_ratio": 0.482
+      }
+    },
+    {
+      "id": 10,
+      "start": 45.04,
+      "end": 48.5,
+      "text": "Or if the dice were independent in their pay",
+      "words": [
+        {
+          "word": " Or",
+          "start": 45.04,
+          "end": 45.48,
+          "probability": 0.945
+        },
+        {
+          "word": " if",
+          "start": 45.48,
+          "end": 45.68,
+          "probability": 0.996
+        },
+        {
+          "word": " the",
+          "start": 45.68,
+          "end": 45.86,
+          "probability": 0.736
+        },
+        {
+          "word": " dice",
+          "start": 45.86,
+          "end": 46.0,
+          "probability": 0.989
+        },
+        {
+          "word": " were",
+          "start": 46.0,
+          "end": 46.32,
+          "probability": 0.989
+        },
+        {
+          "word": " independent",
+          "start": 46.32,
+          "end": 46.86,
+          "probability": 0.882
+        },
+        {
+          "word": " in",
+          "start": 46.86,
+          "end": 47.16,
+          "probability": 0.944
+        },
+        {
+          "word": " their",
+          "start": 47.16,
+          "end": 47.5,
+          "probability": 0.992
+        },
+        {
+          "word": " pay",
+          "start": 47.5,
+          "end": 48.5,
+          "probability": 0.421
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.46,
+        "word_count": 9,
+        "words_per_sec": 2.6,
+        "words_per_min": 156.0,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.47,
+        "avg_rms_energy": 0.1185,
+        "spectral_centroid_hz": 2100.6,
+        "vocal_band_ratio": 0.534
+      }
+    },
+    {
+      "id": 11,
+      "start": 49.7,
+      "end": 51.86,
+      "text": "When zero buys",
+      "words": [
+        {
+          "word": " When",
+          "start": 49.7,
+          "end": 50.42,
+          "probability": 0.339
+        },
+        {
+          "word": " zero",
+          "start": 50.42,
+          "end": 51.14,
+          "probability": 0.459
+        },
+        {
+          "word": " buys",
+          "start": 51.14,
+          "end": 51.86,
+          "probability": 0.143
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.16,
+        "word_count": 3,
+        "words_per_sec": 1.39,
+        "words_per_min": 83.4,
+        "syllables_approx": 4,
+        "syllables_per_sec": 1.85,
+        "avg_rms_energy": 0.1418,
+        "spectral_centroid_hz": 2259.5,
+        "vocal_band_ratio": 0.541
+      }
+    },
+    {
+      "id": 12,
+      "start": 52.74,
+      "end": 55.52,
+      "text": "The line they draw",
+      "words": [
+        {
+          "word": " The",
+          "start": 52.74,
+          "end": 53.22,
+          "probability": 0.495
+        },
+        {
+          "word": " line",
+          "start": 53.22,
+          "end": 53.66,
+          "probability": 0.666
+        },
+        {
+          "word": " they",
+          "start": 53.66,
+          "end": 54.3,
+          "probability": 0.98
+        },
+        {
+          "word": " draw",
+          "start": 54.3,
+          "end": 55.52,
+          "probability": 0.971
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.78,
+        "word_count": 4,
+        "words_per_sec": 1.44,
+        "words_per_min": 86.4,
+        "syllables_approx": 4,
+        "syllables_per_sec": 1.44,
+        "avg_rms_energy": 0.1443,
+        "spectral_centroid_hz": 2284.0,
+        "vocal_band_ratio": 0.532
+      }
+    },
+    {
+      "id": 13,
+      "start": 55.52,
+      "end": 60.78,
+      "text": "They turned the threshold into absolute law",
+      "words": [
+        {
+          "word": " They",
+          "start": 55.52,
+          "end": 56.22,
+          "probability": 0.658
+        },
+        {
+          "word": " turned",
+          "start": 56.22,
+          "end": 56.9,
+          "probability": 0.617
+        },
+        {
+          "word": " the",
+          "start": 56.9,
+          "end": 57.2,
+          "probability": 0.519
+        },
+        {
+          "word": " threshold",
+          "start": 57.2,
+          "end": 57.96,
+          "probability": 0.988
+        },
+        {
+          "word": " into",
+          "start": 57.96,
+          "end": 59.1,
+          "probability": 0.682
+        },
+        {
+          "word": " absolute",
+          "start": 59.1,
+          "end": 60.18,
+          "probability": 0.931
+        },
+        {
+          "word": " law",
+          "start": 60.18,
+          "end": 60.78,
+          "probability": 0.595
+        }
+      ],
+      "metrics": {
+        "duration_sec": 5.26,
+        "word_count": 7,
+        "words_per_sec": 1.33,
+        "words_per_min": 79.8,
+        "syllables_approx": 12,
+        "syllables_per_sec": 2.28,
+        "avg_rms_energy": 0.1373,
+        "spectral_centroid_hz": 2220.8,
+        "vocal_band_ratio": 0.526
+      }
+    },
+    {
+      "id": 14,
+      "start": 61.52,
+      "end": 64.9,
+      "text": "A number on the page, bold and steep",
+      "words": [
+        {
+          "word": " A",
+          "start": 61.52,
+          "end": 62.26,
+          "probability": 0.59
+        },
+        {
+          "word": " number",
+          "start": 62.26,
+          "end": 62.64,
+          "probability": 0.978
+        },
+        {
+          "word": " on",
+          "start": 62.64,
+          "end": 62.92,
+          "probability": 0.997
+        },
+        {
+          "word": " the",
+          "start": 62.92,
+          "end": 63.28,
+          "probability": 0.98
+        },
+        {
+          "word": " page,",
+          "start": 63.28,
+          "end": 63.76,
+          "probability": 0.999
+        },
+        {
+          "word": " bold",
+          "start": 63.84,
+          "end": 64.24,
+          "probability": 0.107
+        },
+        {
+          "word": " and",
+          "start": 64.24,
+          "end": 64.54,
+          "probability": 0.249
+        },
+        {
+          "word": " steep",
+          "start": 64.54,
+          "end": 64.9,
+          "probability": 0.617
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.38,
+        "word_count": 8,
+        "words_per_sec": 2.37,
+        "words_per_min": 142.2,
+        "syllables_approx": 9,
+        "syllables_per_sec": 2.66,
+        "avg_rms_energy": 0.1501,
+        "spectral_centroid_hz": 2007.7,
+        "vocal_band_ratio": 0.517
+      }
+    },
+    {
+      "id": 15,
+      "start": 64.9,
+      "end": 71.86,
+      "text": "Decided which lie the cell will keep",
+      "words": [
+        {
+          "word": " Decided",
+          "start": 64.9,
+          "end": 65.68,
+          "probability": 0.644
+        },
+        {
+          "word": " which",
+          "start": 65.68,
+          "end": 66.04,
+          "probability": 0.934
+        },
+        {
+          "word": " lie",
+          "start": 66.04,
+          "end": 66.78,
+          "probability": 0.268
+        },
+        {
+          "word": " the",
+          "start": 66.78,
+          "end": 68.28,
+          "probability": 0.413
+        },
+        {
+          "word": " cell",
+          "start": 68.28,
+          "end": 68.7,
+          "probability": 0.165
+        },
+        {
+          "word": " will",
+          "start": 68.7,
+          "end": 69.42,
+          "probability": 0.966
+        },
+        {
+          "word": " keep",
+          "start": 69.42,
+          "end": 71.86,
+          "probability": 0.805
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.96,
+        "word_count": 7,
+        "words_per_sec": 1.01,
+        "words_per_min": 60.6,
+        "syllables_approx": 9,
+        "syllables_per_sec": 1.29,
+        "avg_rms_energy": 0.1308,
+        "spectral_centroid_hz": 2646.7,
+        "vocal_band_ratio": 0.531
+      }
+    },
+    {
+      "id": 16,
+      "start": 95.62,
+      "end": 101.62,
+      "text": "They confused the evidence with guilt inside",
+      "words": [
+        {
+          "word": " They",
+          "start": 95.62,
+          "end": 96.58,
+          "probability": 0.079
+        },
+        {
+          "word": " confused",
+          "start": 96.58,
+          "end": 97.02,
+          "probability": 0.085
+        },
+        {
+          "word": " the",
+          "start": 97.02,
+          "end": 97.38,
+          "probability": 0.963
+        },
+        {
+          "word": " evidence",
+          "start": 97.38,
+          "end": 98.04,
+          "probability": 0.994
+        },
+        {
+          "word": " with",
+          "start": 98.04,
+          "end": 98.62,
+          "probability": 0.831
+        },
+        {
+          "word": " guilt",
+          "start": 98.62,
+          "end": 99.1,
+          "probability": 0.688
+        },
+        {
+          "word": " inside",
+          "start": 99.1,
+          "end": 101.62,
+          "probability": 0.884
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.0,
+        "word_count": 7,
+        "words_per_sec": 1.17,
+        "words_per_min": 70.2,
+        "syllables_approx": 12,
+        "syllables_per_sec": 2.0,
+        "avg_rms_energy": 0.1282,
+        "spectral_centroid_hz": 1821.2,
+        "vocal_band_ratio": 0.515
+      }
+    },
+    {
+      "id": 17,
+      "start": 101.62,
+      "end": 107.46,
+      "text": "The chance of data when the innocent are tried",
+      "words": [
+        {
+          "word": " The",
+          "start": 101.62,
+          "end": 102.42,
+          "probability": 0.741
+        },
+        {
+          "word": " chance",
+          "start": 102.42,
+          "end": 102.7,
+          "probability": 0.981
+        },
+        {
+          "word": " of",
+          "start": 102.7,
+          "end": 102.96,
+          "probability": 0.981
+        },
+        {
+          "word": " data",
+          "start": 102.96,
+          "end": 103.18,
+          "probability": 0.758
+        },
+        {
+          "word": " when",
+          "start": 103.18,
+          "end": 103.42,
+          "probability": 0.912
+        },
+        {
+          "word": " the",
+          "start": 103.42,
+          "end": 103.8,
+          "probability": 0.955
+        },
+        {
+          "word": " innocent",
+          "start": 103.8,
+          "end": 104.5,
+          "probability": 0.874
+        },
+        {
+          "word": " are",
+          "start": 104.5,
+          "end": 105.2,
+          "probability": 0.186
+        },
+        {
+          "word": " tried",
+          "start": 105.2,
+          "end": 107.46,
+          "probability": 0.908
+        }
+      ],
+      "metrics": {
+        "duration_sec": 5.84,
+        "word_count": 9,
+        "words_per_sec": 1.54,
+        "words_per_min": 92.4,
+        "syllables_approx": 12,
+        "syllables_per_sec": 2.05,
+        "avg_rms_energy": 0.1265,
+        "spectral_centroid_hz": 1638.0,
+        "vocal_band_ratio": 0.517
+      }
+    },
+    {
+      "id": 18,
+      "start": 107.46,
+      "end": 112.5,
+      "text": "It's not the chance of murder on the stand",
+      "words": [
+        {
+          "word": " It's",
+          "start": 107.46,
+          "end": 108.44,
+          "probability": 0.658
+        },
+        {
+          "word": " not",
+          "start": 108.44,
+          "end": 108.66,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 108.66,
+          "end": 108.82,
+          "probability": 0.939
+        },
+        {
+          "word": " chance",
+          "start": 108.82,
+          "end": 109.3,
+          "probability": 0.998
+        },
+        {
+          "word": " of",
+          "start": 109.3,
+          "end": 109.5,
+          "probability": 0.974
+        },
+        {
+          "word": " murder",
+          "start": 109.5,
+          "end": 110.06,
+          "probability": 0.992
+        },
+        {
+          "word": " on",
+          "start": 110.06,
+          "end": 110.6,
+          "probability": 0.786
+        },
+        {
+          "word": " the",
+          "start": 110.6,
+          "end": 111.06,
+          "probability": 0.941
+        },
+        {
+          "word": " stand",
+          "start": 111.06,
+          "end": 112.5,
+          "probability": 0.37
+        }
+      ],
+      "metrics": {
+        "duration_sec": 5.04,
+        "word_count": 9,
+        "words_per_sec": 1.79,
+        "words_per_min": 107.4,
+        "syllables_approx": 11,
+        "syllables_per_sec": 2.18,
+        "avg_rms_energy": 0.1331,
+        "spectral_centroid_hz": 2092.9,
+        "vocal_band_ratio": 0.497
+      }
+    },
+    {
+      "id": 19,
+      "start": 113.58,
+      "end": 121.7,
+      "text": "An inverse policy that broke a mother's head",
+      "words": [
+        {
+          "word": " An",
+          "start": 113.58,
+          "end": 114.48,
+          "probability": 0.003
+        },
+        {
+          "word": " inverse",
+          "start": 114.48,
+          "end": 114.9,
+          "probability": 0.713
+        },
+        {
+          "word": " policy",
+          "start": 114.9,
+          "end": 115.34,
+          "probability": 0.021
+        },
+        {
+          "word": " that",
+          "start": 115.34,
+          "end": 115.7,
+          "probability": 0.343
+        },
+        {
+          "word": " broke",
+          "start": 115.7,
+          "end": 116.04,
+          "probability": 0.341
+        },
+        {
+          "word": " a",
+          "start": 116.04,
+          "end": 116.36,
+          "probability": 0.696
+        },
+        {
+          "word": " mother's",
+          "start": 116.36,
+          "end": 121.7,
+          "probability": 0.911
+        },
+        {
+          "word": " head",
+          "start": 121.7,
+          "end": 121.7,
+          "probability": 0.887
+        }
+      ],
+      "metrics": {
+        "duration_sec": 8.12,
+        "word_count": 8,
+        "words_per_sec": 0.99,
+        "words_per_min": 59.4,
+        "syllables_approx": 13,
+        "syllables_per_sec": 1.6,
+        "avg_rms_energy": 0.1412,
+        "spectral_centroid_hz": 2505.1,
+        "vocal_band_ratio": 0.501
+      }
+    },
+    {
+      "id": 20,
+      "start": 121.7,
+      "end": 124.12,
+      "text": "When zero buys",
+      "words": [
+        {
+          "word": " When",
+          "start": 121.7,
+          "end": 122.2,
+          "probability": 0.082
+        },
+        {
+          "word": " zero",
+          "start": 122.2,
+          "end": 122.98,
+          "probability": 0.62
+        },
+        {
+          "word": " buys",
+          "start": 122.98,
+          "end": 124.12,
+          "probability": 0.0
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.42,
+        "word_count": 3,
+        "words_per_sec": 1.24,
+        "words_per_min": 74.4,
+        "syllables_approx": 4,
+        "syllables_per_sec": 1.65,
+        "avg_rms_energy": 0.1851,
+        "spectral_centroid_hz": 2484.6,
+        "vocal_band_ratio": 0.494
+      }
+    },
+    {
+      "id": 21,
+      "start": 124.12,
+      "end": 127.52,
+      "text": "The line they draw",
+      "words": [
+        {
+          "word": " The",
+          "start": 124.12,
+          "end": 125.28,
+          "probability": 0.048
+        },
+        {
+          "word": " line",
+          "start": 125.28,
+          "end": 125.7,
+          "probability": 0.0
+        },
+        {
+          "word": " they",
+          "start": 125.7,
+          "end": 126.16,
+          "probability": 0.492
+        },
+        {
+          "word": " draw",
+          "start": 126.16,
+          "end": 127.52,
+          "probability": 0.24
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.4,
+        "word_count": 4,
+        "words_per_sec": 1.18,
+        "words_per_min": 70.8,
+        "syllables_approx": 4,
+        "syllables_per_sec": 1.18,
+        "avg_rms_energy": 0.1776,
+        "spectral_centroid_hz": 2581.8,
+        "vocal_band_ratio": 0.479
+      }
+    },
+    {
+      "id": 22,
+      "start": 127.52,
+      "end": 133.06,
+      "text": "They turned the threshold into absolute law",
+      "words": [
+        {
+          "word": " They",
+          "start": 127.52,
+          "end": 128.28,
+          "probability": 0.93
+        },
+        {
+          "word": " turned",
+          "start": 128.28,
+          "end": 128.94,
+          "probability": 0.037
+        },
+        {
+          "word": " the",
+          "start": 128.94,
+          "end": 129.2,
+          "probability": 0.662
+        },
+        {
+          "word": " threshold",
+          "start": 129.2,
+          "end": 130.06,
+          "probability": 0.048
+        },
+        {
+          "word": " into",
+          "start": 130.06,
+          "end": 131.24,
+          "probability": 0.158
+        },
+        {
+          "word": " absolute",
+          "start": 131.24,
+          "end": 131.96,
+          "probability": 0.09
+        },
+        {
+          "word": " law",
+          "start": 131.96,
+          "end": 133.06,
+          "probability": 0.639
+        }
+      ],
+      "metrics": {
+        "duration_sec": 5.54,
+        "word_count": 7,
+        "words_per_sec": 1.26,
+        "words_per_min": 75.6,
+        "syllables_approx": 12,
+        "syllables_per_sec": 2.17,
+        "avg_rms_energy": 0.1747,
+        "spectral_centroid_hz": 2607.6,
+        "vocal_band_ratio": 0.485
+      }
+    },
+    {
+      "id": 23,
+      "start": 133.06,
+      "end": 136.9,
+      "text": "A number on the page, bold and steep",
+      "words": [
+        {
+          "word": " A",
+          "start": 133.06,
+          "end": 134.3,
+          "probability": 0.101
+        },
+        {
+          "word": " number",
+          "start": 134.3,
+          "end": 134.64,
+          "probability": 0.427
+        },
+        {
+          "word": " on",
+          "start": 134.64,
+          "end": 134.94,
+          "probability": 0.901
+        },
+        {
+          "word": " the",
+          "start": 134.94,
+          "end": 135.36,
+          "probability": 0.991
+        },
+        {
+          "word": " page,",
+          "start": 135.36,
+          "end": 135.78,
+          "probability": 0.995
+        },
+        {
+          "word": " bold",
+          "start": 135.84,
+          "end": 136.28,
+          "probability": 0.006
+        },
+        {
+          "word": " and",
+          "start": 136.28,
+          "end": 136.58,
+          "probability": 0.232
+        },
+        {
+          "word": " steep",
+          "start": 136.58,
+          "end": 136.9,
+          "probability": 0.252
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.84,
+        "word_count": 8,
+        "words_per_sec": 2.08,
+        "words_per_min": 124.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 2.34,
+        "avg_rms_energy": 0.1833,
+        "spectral_centroid_hz": 2498.1,
+        "vocal_band_ratio": 0.491
+      }
+    },
+    {
+      "id": 24,
+      "start": 136.9,
+      "end": 144.02,
+      "text": "Decided which lie the cell will keep",
+      "words": [
+        {
+          "word": " Decided",
+          "start": 136.9,
+          "end": 137.62,
+          "probability": 0.387
+        },
+        {
+          "word": " which",
+          "start": 137.62,
+          "end": 138.16,
+          "probability": 0.887
+        },
+        {
+          "word": " lie",
+          "start": 138.16,
+          "end": 138.88,
+          "probability": 0.041
+        },
+        {
+          "word": " the",
+          "start": 138.88,
+          "end": 140.26,
+          "probability": 0.083
+        },
+        {
+          "word": " cell",
+          "start": 140.26,
+          "end": 140.78,
+          "probability": 0.008
+        },
+        {
+          "word": " will",
+          "start": 140.78,
+          "end": 141.4,
+          "probability": 0.812
+        },
+        {
+          "word": " keep",
+          "start": 141.4,
+          "end": 144.02,
+          "probability": 0.859
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.12,
+        "word_count": 7,
+        "words_per_sec": 0.98,
+        "words_per_min": 58.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 1.26,
+        "avg_rms_energy": 0.1433,
+        "spectral_centroid_hz": 2774.2,
+        "vocal_band_ratio": 0.539
+      }
+    },
+    {
+      "id": 25,
+      "start": 155.52,
+      "end": 159.02,
+      "text": "Four years behind the stream",
+      "words": [
+        {
+          "word": " Four",
+          "start": 155.52,
+          "end": 156.76,
+          "probability": 0.344
+        },
+        {
+          "word": " years",
+          "start": 156.76,
+          "end": 157.36,
+          "probability": 0.993
+        },
+        {
+          "word": " behind",
+          "start": 157.36,
+          "end": 157.86,
+          "probability": 0.955
+        },
+        {
+          "word": " the",
+          "start": 157.86,
+          "end": 158.3,
+          "probability": 0.901
+        },
+        {
+          "word": " stream",
+          "start": 158.3,
+          "end": 159.02,
+          "probability": 0.253
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.5,
+        "word_count": 5,
+        "words_per_sec": 1.43,
+        "words_per_min": 85.8,
+        "syllables_approx": 6,
+        "syllables_per_sec": 1.71,
+        "avg_rms_energy": 0.0862,
+        "spectral_centroid_hz": 2045.5,
+        "vocal_band_ratio": 0.598
+      }
+    },
+    {
+      "id": 26,
+      "start": 159.02,
+      "end": 162.26,
+      "text": "Adonim radio overturned",
+      "words": [
+        {
+          "word": " Adonim",
+          "start": 159.02,
+          "end": 160.06,
+          "probability": 0.235
+        },
+        {
+          "word": " radio",
+          "start": 160.06,
+          "end": 160.68,
+          "probability": 0.704
+        },
+        {
+          "word": " overturned",
+          "start": 160.68,
+          "end": 162.26,
+          "probability": 0.778
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.24,
+        "word_count": 3,
+        "words_per_sec": 0.93,
+        "words_per_min": 55.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 2.78,
+        "avg_rms_energy": 0.0951,
+        "spectral_centroid_hz": 1914.5,
+        "vocal_band_ratio": 0.631
+      }
+    },
+    {
+      "id": 27,
+      "start": 162.26,
+      "end": 164.68,
+      "text": "Metal was struck off the register",
+      "words": [
+        {
+          "word": " Metal",
+          "start": 162.26,
+          "end": 162.54,
+          "probability": 0.682
+        },
+        {
+          "word": " was",
+          "start": 162.54,
+          "end": 162.96,
+          "probability": 0.972
+        },
+        {
+          "word": " struck",
+          "start": 162.96,
+          "end": 163.14,
+          "probability": 0.989
+        },
+        {
+          "word": " off",
+          "start": 163.14,
+          "end": 163.42,
+          "probability": 0.882
+        },
+        {
+          "word": " the",
+          "start": 163.42,
+          "end": 163.74,
+          "probability": 0.97
+        },
+        {
+          "word": " register",
+          "start": 163.74,
+          "end": 164.68,
+          "probability": 0.925
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.42,
+        "word_count": 6,
+        "words_per_sec": 2.48,
+        "words_per_min": 148.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 3.72,
+        "avg_rms_energy": 0.0882,
+        "spectral_centroid_hz": 2299.6,
+        "vocal_band_ratio": 0.599
+      }
+    },
+    {
+      "id": 28,
+      "start": 164.68,
+      "end": 168.82,
+      "text": "It's not the chance of murder on the stand",
+      "words": [
+        {
+          "word": " It's",
+          "start": 164.68,
+          "end": 165.68,
+          "probability": 0.447
+        },
+        {
+          "word": " not",
+          "start": 165.68,
+          "end": 165.78,
+          "probability": 0.014
+        },
+        {
+          "word": " the",
+          "start": 165.78,
+          "end": 166.1,
+          "probability": 0.035
+        },
+        {
+          "word": " chance",
+          "start": 166.1,
+          "end": 166.3,
+          "probability": 0.0
+        },
+        {
+          "word": " of",
+          "start": 166.3,
+          "end": 166.5,
+          "probability": 0.119
+        },
+        {
+          "word": " murder",
+          "start": 166.5,
+          "end": 167.42,
+          "probability": 0.0
+        },
+        {
+          "word": " on",
+          "start": 167.42,
+          "end": 167.42,
+          "probability": 0.0
+        },
+        {
+          "word": " the",
+          "start": 167.42,
+          "end": 167.52,
+          "probability": 0.185
+        },
+        {
+          "word": " stand",
+          "start": 167.52,
+          "end": 168.82,
+          "probability": 0.004
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.14,
+        "word_count": 9,
+        "words_per_sec": 2.17,
+        "words_per_min": 130.2,
+        "syllables_approx": 11,
+        "syllables_per_sec": 2.66,
+        "avg_rms_energy": 0.0907,
+        "spectral_centroid_hz": 1971.2,
+        "vocal_band_ratio": 0.547
+      }
+    },
+    {
+      "id": 29,
+      "start": 168.82,
+      "end": 176.86,
+      "text": "It's not the chance of murder on the stand",
+      "words": [
+        {
+          "word": " It's",
+          "start": 168.82,
+          "end": 169.98,
+          "probability": 0.473
+        },
+        {
+          "word": " not",
+          "start": 169.98,
+          "end": 170.26,
+          "probability": 0.154
+        },
+        {
+          "word": " the",
+          "start": 170.26,
+          "end": 170.78,
+          "probability": 0.714
+        },
+        {
+          "word": " chance",
+          "start": 170.78,
+          "end": 172.64,
+          "probability": 0.36
+        },
+        {
+          "word": " of",
+          "start": 172.64,
+          "end": 172.64,
+          "probability": 0.828
+        },
+        {
+          "word": " murder",
+          "start": 172.64,
+          "end": 173.3,
+          "probability": 0.89
+        },
+        {
+          "word": " on",
+          "start": 173.3,
+          "end": 174.54,
+          "probability": 0.727
+        },
+        {
+          "word": " the",
+          "start": 174.54,
+          "end": 176.62,
+          "probability": 0.993
+        },
+        {
+          "word": " stand",
+          "start": 176.62,
+          "end": 176.86,
+          "probability": 0.993
+        }
+      ],
+      "metrics": {
+        "duration_sec": 8.04,
+        "word_count": 9,
+        "words_per_sec": 1.12,
+        "words_per_min": 67.2,
+        "syllables_approx": 11,
+        "syllables_per_sec": 1.37,
+        "avg_rms_energy": 0.0242,
+        "spectral_centroid_hz": 2258.8,
+        "vocal_band_ratio": 0.655
+      }
+    }
+  ]
+}
