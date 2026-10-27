@@ -50,15 +50,40 @@ The `research` branch is dedicated to **optimizing pipelines, discovering new te
 - **Musicality & Audio Exploration:** Experimenting with lyric meter variations, musical genre cross-fusions, stem separation, vocal isolation, and generative music prompt engineering.
 - **Benchmarking & Tooling:** Authoring research documentation (such as `_tools/MODEL_RESEARCH.md`), testing prototype scripts, and measuring performance.
 
-### Promotion & Merging:
-- Experimental techniques, models, or scripts must be tested, reviewed, and validated for stability and cost-effectiveness on `research` before being merged into `main` and cherry-picked/merged into `release`.
+---
+
+## 4. Sequential Merge Pipeline: `research` ➔ `release` ➔ `main`
+
+The repository enforces a strict, directional promotion hierarchy governed by two non-negotiable gates:
+
+```mermaid
+graph LR
+    Research["research branch<br>(R&D & Flow Optimization)"] -->|Condition 1: Finalise Research| Release["release branch<br>(Track & Video Production)"]
+    Release -->|Condition 2: Complete Whole Volume| Main["main branch<br>(Master Production Trunk)"]
+```
+
+### Gate 1: `research` ➔ `release`
+- **Promotion Condition:** **Merge ONLY when the research, optimization, or technique is finalized and validated.**
+- **Criteria Checklist:**
+  1. The new tool, model, script, or generation flow has been tested end-to-end with verified outputs.
+  2. Quota efficiency, cost, and stability are certified (no unstable dependencies or broken scripts).
+  3. Visual/acoustic quality meets the channel's high standard (1080p60, zero text overlap, faceless constraint, approved genre palette).
+- **Execution:** Once research is finalized, merge `research` into `release` so the production pipeline immediately adopts the upgrade.
+
+### Gate 2: `release` ➔ `main`
+- **Promotion Condition:** **Merge ONLY when an entire volume is completed.**
+- **Criteria Checklist:**
+  1. Every single track in the volume (e.g., all 6 tracks of Volume 2) has completed all 7 production phases.
+  2. All videos are rendered, visual QA is certified, and all videos are live on YouTube.
+  3. The master Volume-Level Launch Package is authored (`ARTICLE.md` and `LINKEDIN_POST.md` for the entire volume).
+  4. Launch dashboards (`STATUS.md` and `CHANGELOG.md`) are completely synchronized.
+- **Execution:** Merge `release` into `main` and tag the volume milestone.
 
 ---
 
-## 4. Operational Workflow for AI Agents
+## 5. Operational Workflow for AI Agents
 
-1. **When tasked with creating a new track, producing a video, or publishing a release:**
-   - Always ensure work is done on or targeted for the **`release`** branch.
-2. **When tasked with testing a new model, optimizing video workflows, benchmarking, or experimenting with new storytelling/visual styles:**
-   - Always work on the **`research`** branch.
-3. Keep commit histories focused and descriptive.
+1. **For new track production, video builds, or release packages:** Work on `release`.
+2. **For workflow optimization, model evaluation, and creative experiments:** Work on `research`.
+3. **When research finishes:** Open/merge PR from `research` to `release`.
+4. **When a volume finishes:** Open/merge PR from `release` to `main`.

@@ -471,15 +471,15 @@ When the user asks for the status of token/quota/budget exhaustion (Hugging Face
 - **Claude:** The agent cannot query its own token usage/cost. Tell the user to run the built-in `/cost` slash command in the Claude Code CLI, which reports the current session's token usage, cost, and duration directly from the harness.
 - Do not present either as a single combined "budget" figure — they are unrelated systems with unrelated reset schedules; report them as two separate answers.
 
-### 13. Git Branching Strategy & Roles (`release` vs `research`)
+### 13. Git Branching Strategy & Sequential Merge Pipeline (`research` ➔ `release` ➔ `main`)
 - **`release` Branch:**
-  - **Role:** Production and release engineering only.
-  - **Focus:** Authoring official lyrics, master audio transcription/profiling, generating 1080p60 Manim videos, YouTube upload packages, LinkedIn newsletter articles, volume launches, and updating `STATUS.md`.
+  - **Role:** Production and release engineering only — authoring lyrics, master audio transcription/profiling, 1080p60 Manim videos, YouTube packages, LinkedIn newsletter articles, volume launches, and updating `STATUS.md`.
   - **Constraint:** Strictly **no experimental research** or exploratory prototyping on this branch.
 - **`research` Branch:**
-  - **Role:** R&D, pipeline optimization, and creative experimentation.
-  - **Focus:** Optimizing video generation workflows, testing new image/video/audio AI models, benchmarking ZeroGPU efficiency, exploring novel storylines, prompts, faceless visual styles, and music generation techniques.
-  - **Merging:** Research optimizations are promoted to `main` and `release` only after thorough validation.
+  - **Role:** R&D, pipeline optimization, and creative experimentation — optimizing video generation workflows, testing new image/video/audio AI models, benchmarking ZeroGPU efficiency, exploring novel storylines, prompts, faceless visual styles, and music generation techniques.
+- **Sequential Promotion Pipeline & Non-Negotiable Gates:**
+  1. **`research` ➔ `release`:** Merged **only when research is finalized and validated** (the new model, workflow, script, or optimization has been tested end-to-end, verified stable, and confirmed to enhance production).
+  2. **`release` ➔ `main`:** Merged **only when one whole volume is complete** (all tracks in the volume have finished all 7 phases, all videos are live on YouTube, volume master LinkedIn article/post are authored, and dashboards are synchronized).
 - Details in [.agents/rules/branching-strategy.md](.agents/rules/branching-strategy.md).
 
 ## Windows Shell & Terminal Commands
