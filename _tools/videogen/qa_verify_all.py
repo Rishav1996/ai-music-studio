@@ -10,12 +10,12 @@ BASE_VOL3 = r"The Statistics Series/Vol 3 - The Pattern Seekers"
 QA_OUT_DIR = r"C:\Users\risha\.gemini\antigravity\brain\8e7e0b74-9850-4df8-8e12-b1a2f4b56760"
 
 VIDEOS = [
-    ("Track01", os.path.join(BASE_VOL3, "01 - Regression to Mediocrity", "Regression to Mediocrity (Official Video 1080p60).mp4"), [15.0, 50.0, 100.0, 155.0]),
-    ("Track02", os.path.join(BASE_VOL3, "02 - The Average Body", "The Average Body (Official Video 1080p60).mp4"), [15.0, 50.0, 100.0, 155.0]),
-    ("Track03", os.path.join(BASE_VOL3, "03 - The Lamp and the Graph", "The Lamp and the Graph (Official Video 1080p60).mp4"), [15.0, 55.0, 105.0, 155.0]),
-    ("Track04", os.path.join(BASE_VOL3, "04 - The Binary of Being", "The Binary of Being (Official Video 1080p60).mp4"), [15.0, 50.0, 100.0, 150.0]),
-    ("Track05", os.path.join(BASE_VOL3, "05 - Fisher's Son-in-Law", "Fisher's Son-in-Law (Official Video 1080p60).mp4"), [15.0, 50.0, 100.0, 150.0]),
-    ("Track06", os.path.join(BASE_VOL3, "06 - Your Score", "Your Score (Official Video 1080p60).mp4"), [15.0, 50.0, 100.0, 150.0]),
+    ("Track01", os.path.join(BASE_VOL3, "01 - Regression to Mediocrity", "Regression to Mediocrity (Official Video 1080p60) [Web 320kbps].mp4"), [15.0, 50.0, 100.0, 155.0]),
+    ("Track02", os.path.join(BASE_VOL3, "02 - The Average Body", "The Average Body (Official Video 1080p60) [Web 320kbps].mp4"), [15.0, 50.0, 100.0, 155.0]),
+    ("Track03", os.path.join(BASE_VOL3, "03 - The Lamp and the Graph", "The Lamp and the Graph (Official Video 1080p60) [Web 320kbps].mp4"), [32.0, 60.0, 100.0, 155.0]),
+    ("Track04", os.path.join(BASE_VOL3, "04 - The Binary of Being", "The Binary of Being (Official Video 1080p60) [Web 320kbps].mp4"), [15.0, 55.0, 100.0, 150.0]),
+    ("Track05", os.path.join(BASE_VOL3, "05 - Fisher's Son-in-Law", "Fisher's Son-in-Law (Official Video 1080p60) [Web 320kbps].mp4"), [15.0, 55.0, 100.0, 148.0]),
+    ("Track06", os.path.join(BASE_VOL3, "06 - Your Score", "Your Score (Official Video 1080p60) [Web 320kbps].mp4"), [25.0, 48.0, 104.0, 155.0]),
 ]
 
 

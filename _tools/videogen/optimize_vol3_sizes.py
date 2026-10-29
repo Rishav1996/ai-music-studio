@@ -4,6 +4,7 @@ Transcodes all 6 full 1080p60 master videos to lightweight 320kbps web masters (
 using hardware NVENC at 95+ fps.
 """
 
+import argparse
 import os
 import subprocess
 import time
@@ -20,13 +21,17 @@ VIDEOS = [
 ]
 
 
-def optimize_all():
+def optimize(track_filter=None):
     print("=" * 80)
     print("BATCH WEB-OPTIMIZING VOLUME 3 VIDEOS TO ~240 MB (1080p60 @ 8 Mbps)")
     print("=" * 80)
     t_start = time.time()
 
-    for label, folder, fname in VIDEOS:
+    to_process = VIDEOS
+    if track_filter:
+        to_process = [VIDEOS[track_filter - 1]]
+
+    for label, folder, fname in to_process:
         in_path = os.path.join(folder, fname)
         out_fname = fname.replace(".mp4", " [Web 320kbps].mp4")
         out_path = os.path.join(folder, out_fname)
@@ -44,9 +49,10 @@ def optimize_all():
             "-i", in_path,
             "-c:v", "h264_nvenc",
             "-preset", "p4",
+            "-rc:v", "cbr",
             "-b:v", "8M",
-            "-maxrate", "12M",
-            "-bufsize", "16M",
+            "-maxrate", "8M",
+            "-bufsize", "8M",
             "-pix_fmt", "yuv420p",
             "-c:a", "copy",
             out_path
@@ -62,10 +68,13 @@ def optimize_all():
 
     total_dur = time.time() - t_start
     print("=" * 80)
-    print(f"ALL VOLUME 3 VIDEOS WEB-OPTIMIZED IN {total_dur / 60:.2f} MIN ({total_dur:.1f}s)")
+    print(f"WEB-OPTIMIZATION COMPLETED IN {total_dur / 60:.2f} MIN ({total_dur:.1f}s)")
     print("=" * 80)
 
 
 if __name__ == "__main__":
-    optimize_all()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--track", type=int, choices=[1, 2, 3, 4, 5, 6], default=None)
+    args = parser.parse_args()
+    optimize(args.track)
 

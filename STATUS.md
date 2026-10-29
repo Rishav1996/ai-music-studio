@@ -1,4 +1,4 @@
-﻿# AI Music Studio — Launch Status Dashboard
+# AI Music Studio — Launch Status Dashboard
 
 This dashboard tracks all official releases, music video launches, and LinkedIn newsletter publications across **Algorhythm Chronicles** (YouTube & LinkedIn). 
 

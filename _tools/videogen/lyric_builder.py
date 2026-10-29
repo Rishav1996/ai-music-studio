@@ -58,6 +58,69 @@ def draw_tracked_text(
     return cur_x - x
 
 
+def balance_words_smart(words: list[dict], draw: ImageDraw.ImageDraw, font: ImageFont.FreeTypeFont, tracking: float, space_w: float, upper_mode: bool, max_w: float = 1760.0) -> list[list[dict]]:
+    measured = []
+    for w in words:
+        disp_w = w["word"].upper() if upper_mode else w["word"]
+        if upper_mode:
+            ww = measure_tracked_text(draw, disp_w, font, tracking)
+        else:
+            ww = draw.textlength(disp_w, font=font)
+        measured.append((w, ww))
+
+    n = len(words)
+    total_w = sum(m[1] for m in measured) + space_w * max(0, n - 1)
+    if total_w <= max_w and n <= 7:
+        return [words]
+
+    mid = n // 2
+    best_cand = None
+    min_dist = 999
+    # Punctuation breaks
+    for cand in range(2, n - 1):
+        prev_w = words[cand - 1]["word"]
+        if prev_w.endswith((",", "—", "-", ".", ";", "!", "?", ":")):
+            w1 = sum(m[1] for m in measured[:cand]) + space_w * (cand - 1)
+            w2 = sum(m[1] for m in measured[cand:]) + space_w * (n - cand - 1)
+            if w1 <= max_w and w2 <= max_w:
+                dist = abs(cand - mid)
+                if dist < min_dist:
+                    min_dist = dist
+                    best_cand = cand
+
+    if best_cand is not None:
+        return [words[:best_cand], words[best_cand:]]
+
+    # Try 3 lines if n > 11 or total_w > 1800
+    if n > 11:
+        cands = [i for i in range(1, n) if words[i-1]["word"].endswith((",", "—", "-", ".", ";", "!", "?", ":"))]
+        if len(cands) >= 2:
+            for i in range(len(cands)):
+                for j in range(i + 1, len(cands)):
+                    s1, s2 = cands[i], cands[j]
+                    w1 = sum(m[1] for m in measured[:s1]) + space_w * (s1 - 1)
+                    w2 = sum(m[1] for m in measured[s1:s2]) + space_w * (s2 - s1 - 1)
+                    w3 = sum(m[1] for m in measured[s2:]) + space_w * (n - s2 - 1)
+                    if w1 <= max_w and w2 <= max_w and w3 <= max_w:
+                        return [words[:s1], words[s1:s2], words[s2:]]
+
+    # Fallback: greedy wrap
+    lines = []
+    cur_line = []
+    cur_w = 0.0
+    for w, ww in measured:
+        if cur_line and (cur_w + space_w + ww > max_w):
+            lines.append(cur_line)
+            cur_line = [w]
+            cur_w = ww
+        else:
+            cur_line.append(w)
+            cur_w += (space_w if len(cur_line) > 1 else 0.0) + ww
+    if cur_line:
+        lines.append(cur_line)
+    return lines
+
+
 def build_segment_plate(seg: dict) -> tuple[np.ndarray, list[tuple[float, float]], tuple[float, float, float, float]]:
     """
     Returns:
@@ -107,16 +170,38 @@ def build_segment_plate(seg: dict) -> tuple[np.ndarray, list[tuple[float, float]
         line_step = 50
         tracking = 1.0
 
-    # Split long lines (>6 words) into 2 balanced lines
-    if n_words > 6 and not is_hero:
-        mid_idx = n_words // 2
-        for cand in range(max(2, mid_idx - 2), min(n_words - 1, mid_idx + 2)):
-            if words[cand - 1]["word"].endswith((",", "—", "-", ".", ";")):
-                mid_idx = cand
-                break
-        lines_words = [words[:mid_idx], words[mid_idx:]]
-    else:
+    # Intelligent multi-line balancing
+    if is_hero:
         lines_words = [words]
+    else:
+        lines_words = balance_words_smart(words, draw_r, font_use, tracking, space_w, upper_mode, max_w=1760.0)
+
+    # Dynamic tracking & font downgrade if any line exceeds 1650px
+    temp_max_w = 0.0
+    for l_words in lines_words:
+        w_sum = 0.0
+        for w_obj in l_words:
+            disp_w = w_obj["word"].upper() if upper_mode else w_obj["word"]
+            if upper_mode:
+                ww = measure_tracked_text(draw_r, disp_w, font_use, tracking)
+            else:
+                ww = draw_r.textlength(disp_w, font=font_use)
+            w_sum += ww
+        w_sum += space_w * max(0, len(l_words) - 1)
+        temp_max_w = max(temp_max_w, w_sum)
+
+    if temp_max_w > 1650.0 and upper_mode:
+        tracking = 1.5
+        space_w = 14.0
+        temp_max_w = 0.0
+        for l_words in lines_words:
+            w_sum = sum(measure_tracked_text(draw_r, w_obj["word"].upper(), font_use, tracking) for w_obj in l_words) + space_w * max(0, len(l_words) - 1)
+            temp_max_w = max(temp_max_w, w_sum)
+        if temp_max_w > 1680.0:
+            font_use = FONT_VERSE
+            upper_mode = False
+            tracking = 1.0
+            space_w = 14.0
 
     # Positioning
     if is_hero:

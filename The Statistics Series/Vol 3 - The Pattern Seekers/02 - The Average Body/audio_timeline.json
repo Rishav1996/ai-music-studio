@@ -8,3936 +8,4067 @@
   "segments": [
     {
       "id": 1,
+      "seek": 572,
       "start": 5.72,
-      "end": 23.68,
-      "text": "I spend my youth looking up at the sky, watching the stars as the seasons went by, whenever we measured a planet's true place, our telescope errors spread out into space, a bell curve of errors symmetric and neat, clustering right where the truth was complete, and then I looked down at the streets and the crowd and I wondered if flesh had a centering doubt.",
+      "end": 11.5,
+      "text": "I spent my youth looking up at the sky, watching the stars as the seasons went by.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
+          "word": "I",
           "start": 5.72,
-          "end": 6.16,
-          "probability": 0.058
+          "end": 5.81,
+          "probability": 1.0
         },
         {
-          "word": " spend",
-          "start": 6.16,
-          "end": 6.16,
-          "probability": 0.236
+          "word": "spent",
+          "start": 5.81,
+          "end": 6.262,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 6.16,
-          "end": 8.44,
-          "probability": 0.994
+          "word": "my",
+          "start": 6.262,
+          "end": 6.442,
+          "probability": 1.0
         },
         {
-          "word": " youth",
-          "start": 8.44,
-          "end": 8.64,
-          "probability": 0.992
+          "word": "youth",
+          "start": 6.442,
+          "end": 6.894,
+          "probability": 1.0
         },
         {
-          "word": " looking",
-          "start": 8.64,
-          "end": 8.86,
-          "probability": 0.984
+          "word": "looking",
+          "start": 6.894,
+          "end": 7.526,
+          "probability": 1.0
         },
         {
-          "word": " up",
-          "start": 8.86,
-          "end": 9.14,
-          "probability": 0.996
+          "word": "up",
+          "start": 7.526,
+          "end": 7.707,
+          "probability": 1.0
         },
         {
-          "word": " at",
-          "start": 9.14,
-          "end": 9.28,
-          "probability": 0.992
+          "word": "at",
+          "start": 7.707,
+          "end": 7.887,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 9.28,
-          "end": 9.36,
-          "probability": 0.993
+          "word": "the",
+          "start": 7.887,
+          "end": 8.158,
+          "probability": 1.0
         },
         {
-          "word": " sky,",
-          "start": 9.36,
-          "end": 9.62,
-          "probability": 0.993
+          "word": "sky,",
+          "start": 8.158,
+          "end": 8.429,
+          "probability": 1.0
         },
         {
-          "word": " watching",
-          "start": 9.62,
-          "end": 10.2,
-          "probability": 0.793
+          "word": "watching",
+          "start": 8.429,
+          "end": 9.152,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 10.2,
-          "end": 10.4,
-          "probability": 0.981
+          "word": "the",
+          "start": 9.152,
+          "end": 9.423,
+          "probability": 1.0
         },
         {
-          "word": " stars",
-          "start": 10.4,
-          "end": 10.62,
-          "probability": 0.979
+          "word": "stars",
+          "start": 9.423,
+          "end": 9.874,
+          "probability": 1.0
         },
         {
-          "word": " as",
-          "start": 10.62,
-          "end": 10.84,
-          "probability": 0.976
+          "word": "as",
+          "start": 9.874,
+          "end": 10.055,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 10.84,
-          "end": 10.94,
-          "probability": 0.993
+          "word": "the",
+          "start": 10.055,
+          "end": 10.326,
+          "probability": 1.0
         },
         {
-          "word": " seasons",
-          "start": 10.94,
-          "end": 11.18,
-          "probability": 0.984
+          "word": "seasons",
+          "start": 10.326,
+          "end": 10.958,
+          "probability": 1.0
         },
         {
-          "word": " went",
-          "start": 11.18,
-          "end": 11.42,
-          "probability": 0.993
+          "word": "went",
+          "start": 10.958,
+          "end": 11.319,
+          "probability": 1.0
         },
         {
-          "word": " by,",
-          "start": 11.42,
-          "end": 11.66,
-          "probability": 0.998
-        },
-        {
-          "word": " whenever",
-          "start": 11.96,
-          "end": 12.04,
-          "probability": 0.924
-        },
-        {
-          "word": " we",
-          "start": 12.04,
-          "end": 12.4,
-          "probability": 0.997
-        },
-        {
-          "word": " measured",
-          "start": 12.4,
-          "end": 12.68,
-          "probability": 0.921
-        },
-        {
-          "word": " a",
-          "start": 12.68,
-          "end": 12.88,
-          "probability": 0.902
-        },
-        {
-          "word": " planet's",
-          "start": 12.88,
-          "end": 13.34,
-          "probability": 0.971
-        },
-        {
-          "word": " true",
-          "start": 13.34,
-          "end": 13.44,
-          "probability": 0.984
-        },
-        {
-          "word": " place,",
-          "start": 13.44,
-          "end": 13.72,
-          "probability": 0.993
-        },
-        {
-          "word": " our",
-          "start": 13.9,
-          "end": 13.94,
-          "probability": 0.972
-        },
-        {
-          "word": " telescope",
-          "start": 13.94,
-          "end": 14.28,
-          "probability": 0.944
-        },
-        {
-          "word": " errors",
-          "start": 14.28,
-          "end": 14.68,
-          "probability": 0.257
-        },
-        {
-          "word": " spread",
-          "start": 14.68,
-          "end": 14.94,
-          "probability": 0.998
-        },
-        {
-          "word": " out",
-          "start": 14.94,
-          "end": 15.18,
-          "probability": 0.999
-        },
-        {
-          "word": " into",
-          "start": 15.18,
-          "end": 15.3,
-          "probability": 0.99
-        },
-        {
-          "word": " space,",
-          "start": 15.3,
-          "end": 15.68,
-          "probability": 0.997
-        },
-        {
-          "word": " a",
-          "start": 15.86,
-          "end": 15.98,
-          "probability": 0.984
-        },
-        {
-          "word": " bell",
-          "start": 15.98,
-          "end": 16.16,
-          "probability": 0.892
-        },
-        {
-          "word": " curve",
-          "start": 16.16,
-          "end": 16.34,
-          "probability": 0.83
-        },
-        {
-          "word": " of",
-          "start": 16.34,
-          "end": 16.52,
-          "probability": 0.991
-        },
-        {
-          "word": " errors",
-          "start": 16.52,
-          "end": 16.7,
-          "probability": 0.828
-        },
-        {
-          "word": " symmetric",
-          "start": 16.7,
-          "end": 17.26,
-          "probability": 0.808
-        },
-        {
-          "word": " and",
-          "start": 17.26,
-          "end": 17.44,
-          "probability": 0.603
-        },
-        {
-          "word": " neat,",
-          "start": 17.44,
-          "end": 17.64,
-          "probability": 0.956
-        },
-        {
-          "word": " clustering",
-          "start": 17.92,
-          "end": 18.38,
-          "probability": 0.977
-        },
-        {
-          "word": " right",
-          "start": 18.38,
-          "end": 18.64,
-          "probability": 0.993
-        },
-        {
-          "word": " where",
-          "start": 18.64,
-          "end": 18.82,
-          "probability": 0.951
-        },
-        {
-          "word": " the",
-          "start": 18.82,
-          "end": 18.92,
-          "probability": 0.994
-        },
-        {
-          "word": " truth",
-          "start": 18.92,
-          "end": 19.08,
-          "probability": 0.998
-        },
-        {
-          "word": " was",
-          "start": 19.08,
-          "end": 19.3,
-          "probability": 0.997
-        },
-        {
-          "word": " complete,",
-          "start": 19.3,
-          "end": 19.58,
-          "probability": 0.99
-        },
-        {
-          "word": " and",
-          "start": 19.9,
-          "end": 20.0,
-          "probability": 0.956
-        },
-        {
-          "word": " then",
-          "start": 20.0,
-          "end": 20.16,
-          "probability": 0.99
-        },
-        {
-          "word": " I",
-          "start": 20.16,
-          "end": 20.3,
-          "probability": 0.981
-        },
-        {
-          "word": " looked",
-          "start": 20.3,
-          "end": 20.42,
-          "probability": 0.967
-        },
-        {
-          "word": " down",
-          "start": 20.42,
-          "end": 20.66,
-          "probability": 0.996
-        },
-        {
-          "word": " at",
-          "start": 20.66,
-          "end": 20.82,
-          "probability": 0.995
-        },
-        {
-          "word": " the",
-          "start": 20.82,
-          "end": 20.92,
-          "probability": 0.997
-        },
-        {
-          "word": " streets",
-          "start": 20.92,
-          "end": 21.14,
-          "probability": 0.994
-        },
-        {
-          "word": " and",
-          "start": 21.14,
-          "end": 21.34,
-          "probability": 0.768
-        },
-        {
-          "word": " the",
-          "start": 21.34,
-          "end": 21.44,
-          "probability": 0.987
-        },
-        {
-          "word": " crowd",
-          "start": 21.44,
-          "end": 21.64,
-          "probability": 0.997
-        },
-        {
-          "word": " and",
-          "start": 21.64,
-          "end": 21.86,
-          "probability": 0.578
-        },
-        {
-          "word": " I",
-          "start": 21.86,
-          "end": 21.96,
-          "probability": 0.974
-        },
-        {
-          "word": " wondered",
-          "start": 21.96,
-          "end": 22.18,
-          "probability": 0.883
-        },
-        {
-          "word": " if",
-          "start": 22.18,
-          "end": 22.4,
-          "probability": 0.889
-        },
-        {
-          "word": " flesh",
-          "start": 22.4,
-          "end": 22.64,
-          "probability": 0.788
-        },
-        {
-          "word": " had",
-          "start": 22.64,
-          "end": 22.84,
-          "probability": 0.988
-        },
-        {
-          "word": " a",
-          "start": 22.84,
-          "end": 22.92,
-          "probability": 0.972
-        },
-        {
-          "word": " centering",
-          "start": 22.92,
-          "end": 23.4,
-          "probability": 0.739
-        },
-        {
-          "word": " doubt.",
-          "start": 23.4,
-          "end": 23.68,
-          "probability": 0.642
+          "word": "by.",
+          "start": 11.319,
+          "end": 11.5,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 17.96,
-        "word_count": 66,
-        "words_per_sec": 3.67,
-        "words_per_min": 220.2,
-        "syllables_approx": 90,
-        "syllables_per_sec": 5.01,
-        "avg_rms_energy": 0.0576,
-        "spectral_centroid_hz": 2390.9,
-        "vocal_band_ratio": 0.396
-      }
+      ]
     },
     {
       "id": 2,
-      "start": 23.68,
-      "end": 31.58,
-      "text": "I founded the royal observatory dome, tracking the comments that wandered from home in astronomers, I had a flicker of doubt, a fraction of error that scattered about.",
+      "seek": 1150,
+      "start": 11.5,
+      "end": 15.8,
+      "text": "Whenever we measured a planet's true place, our telescope errors spread out into space.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 23.68,
-          "end": 23.94,
-          "probability": 0.608
+          "word": "Whenever",
+          "start": 11.5,
+          "end": 11.985,
+          "probability": 1.0
         },
         {
-          "word": " founded",
-          "start": 23.94,
-          "end": 24.26,
-          "probability": 0.799
+          "word": "we",
+          "start": 11.985,
+          "end": 12.106,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 24.26,
-          "end": 24.42,
-          "probability": 0.982
+          "word": "measured",
+          "start": 12.106,
+          "end": 12.59,
+          "probability": 1.0
         },
         {
-          "word": " royal",
-          "start": 24.42,
-          "end": 24.64,
-          "probability": 0.378
+          "word": "a",
+          "start": 12.59,
+          "end": 12.651,
+          "probability": 1.0
         },
         {
-          "word": " observatory",
-          "start": 24.64,
-          "end": 25.44,
-          "probability": 0.978
+          "word": "planet's",
+          "start": 12.651,
+          "end": 13.075,
+          "probability": 1.0
         },
         {
-          "word": " dome,",
-          "start": 25.44,
-          "end": 25.68,
-          "probability": 0.96
+          "word": "true",
+          "start": 13.075,
+          "end": 13.317,
+          "probability": 1.0
         },
         {
-          "word": " tracking",
-          "start": 25.7,
-          "end": 26.16,
-          "probability": 0.462
+          "word": "place,",
+          "start": 13.317,
+          "end": 13.62,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 26.16,
-          "end": 26.42,
-          "probability": 0.995
+          "word": "our",
+          "start": 13.62,
+          "end": 13.801,
+          "probability": 1.0
         },
         {
-          "word": " comments",
-          "start": 26.42,
-          "end": 26.74,
-          "probability": 0.784
+          "word": "telescope",
+          "start": 13.801,
+          "end": 14.346,
+          "probability": 1.0
         },
         {
-          "word": " that",
-          "start": 26.74,
-          "end": 26.92,
-          "probability": 0.974
+          "word": "errors",
+          "start": 14.346,
+          "end": 14.71,
+          "probability": 1.0
         },
         {
-          "word": " wandered",
-          "start": 26.92,
-          "end": 27.14,
-          "probability": 0.581
+          "word": "spread",
+          "start": 14.71,
+          "end": 15.073,
+          "probability": 1.0
         },
         {
-          "word": " from",
-          "start": 27.14,
-          "end": 27.44,
-          "probability": 0.992
+          "word": "out",
+          "start": 15.073,
+          "end": 15.255,
+          "probability": 1.0
         },
         {
-          "word": " home",
-          "start": 27.44,
-          "end": 27.64,
-          "probability": 0.988
+          "word": "into",
+          "start": 15.255,
+          "end": 15.497,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 27.64,
-          "end": 27.8,
-          "probability": 0.292
-        },
-        {
-          "word": " astronomers,",
-          "start": 27.8,
-          "end": 27.9,
-          "probability": 0.098
-        },
-        {
-          "word": " I",
-          "start": 28.1,
-          "end": 28.68,
-          "probability": 0.98
-        },
-        {
-          "word": " had",
-          "start": 28.68,
-          "end": 28.82,
-          "probability": 0.995
-        },
-        {
-          "word": " a",
-          "start": 28.82,
-          "end": 28.9,
-          "probability": 0.975
-        },
-        {
-          "word": " flicker",
-          "start": 28.9,
-          "end": 29.26,
-          "probability": 0.973
-        },
-        {
-          "word": " of",
-          "start": 29.26,
-          "end": 29.42,
-          "probability": 0.986
-        },
-        {
-          "word": " doubt,",
-          "start": 29.42,
-          "end": 29.62,
-          "probability": 0.987
-        },
-        {
-          "word": " a",
-          "start": 29.88,
-          "end": 29.92,
-          "probability": 0.936
-        },
-        {
-          "word": " fraction",
-          "start": 29.92,
-          "end": 30.2,
-          "probability": 0.996
-        },
-        {
-          "word": " of",
-          "start": 30.2,
-          "end": 30.5,
-          "probability": 0.978
-        },
-        {
-          "word": " error",
-          "start": 30.5,
-          "end": 30.68,
-          "probability": 0.018
-        },
-        {
-          "word": " that",
-          "start": 30.68,
-          "end": 30.86,
-          "probability": 0.663
-        },
-        {
-          "word": " scattered",
-          "start": 30.86,
-          "end": 31.18,
-          "probability": 0.673
-        },
-        {
-          "word": " about.",
-          "start": 31.18,
-          "end": 31.58,
-          "probability": 0.939
+          "word": "space.",
+          "start": 15.497,
+          "end": 15.8,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.9,
-        "word_count": 28,
-        "words_per_sec": 3.54,
-        "words_per_min": 212.4,
-        "syllables_approx": 46,
-        "syllables_per_sec": 5.82,
-        "avg_rms_energy": 0.1161,
-        "spectral_centroid_hz": 2238.4,
-        "vocal_band_ratio": 0.381
-      }
+      ]
     },
     {
       "id": 3,
-      "start": 31.76,
-      "end": 39.5,
-      "text": "Yet Goss gave us math for the drift in the dark, the normal bell curve always circles the mark, so I gathered the records of soldiers in line, their heights and their chests on a paper design.",
+      "seek": 1580,
+      "start": 15.8,
+      "end": 19.8,
+      "text": "A bell curve of errors, symmetric and neat, clustering right where the truth was complete.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Yet",
-          "start": 31.76,
-          "end": 31.86,
-          "probability": 0.731
+          "word": "A",
+          "start": 15.8,
+          "end": 15.855,
+          "probability": 1.0
         },
         {
-          "word": " Goss",
-          "start": 31.86,
-          "end": 32.16,
-          "probability": 0.521
+          "word": "bell",
+          "start": 15.855,
+          "end": 16.074,
+          "probability": 1.0
         },
         {
-          "word": " gave",
-          "start": 32.16,
-          "end": 32.34,
-          "probability": 0.965
+          "word": "curve",
+          "start": 16.074,
+          "end": 16.348,
+          "probability": 1.0
         },
         {
-          "word": " us",
-          "start": 32.34,
-          "end": 32.48,
-          "probability": 0.644
+          "word": "of",
+          "start": 16.348,
+          "end": 16.458,
+          "probability": 1.0
         },
         {
-          "word": " math",
-          "start": 32.48,
-          "end": 32.66,
-          "probability": 0.823
+          "word": "errors,",
+          "start": 16.458,
+          "end": 16.786,
+          "probability": 1.0
         },
         {
-          "word": " for",
-          "start": 32.66,
-          "end": 32.86,
-          "probability": 0.804
+          "word": "symmetric",
+          "start": 16.786,
+          "end": 17.279,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 32.86,
-          "end": 32.94,
-          "probability": 0.994
+          "word": "and",
+          "start": 17.279,
+          "end": 17.444,
+          "probability": 1.0
         },
         {
-          "word": " drift",
-          "start": 32.94,
-          "end": 33.12,
-          "probability": 0.949
+          "word": "neat,",
+          "start": 17.444,
+          "end": 17.663,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 33.12,
-          "end": 33.34,
-          "probability": 0.894
+          "word": "clustering",
+          "start": 17.663,
+          "end": 18.211,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 33.34,
-          "end": 33.42,
-          "probability": 0.993
+          "word": "right",
+          "start": 18.211,
+          "end": 18.485,
+          "probability": 1.0
         },
         {
-          "word": " dark,",
-          "start": 33.42,
-          "end": 33.7,
-          "probability": 0.994
+          "word": "where",
+          "start": 18.485,
+          "end": 18.759,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 33.88,
-          "end": 33.94,
-          "probability": 0.846
+          "word": "the",
+          "start": 18.759,
+          "end": 18.923,
+          "probability": 1.0
         },
         {
-          "word": " normal",
-          "start": 33.94,
-          "end": 34.14,
-          "probability": 0.956
+          "word": "truth",
+          "start": 18.923,
+          "end": 19.197,
+          "probability": 1.0
         },
         {
-          "word": " bell",
-          "start": 34.14,
-          "end": 34.42,
-          "probability": 0.476
+          "word": "was",
+          "start": 19.197,
+          "end": 19.362,
+          "probability": 1.0
         },
         {
-          "word": " curve",
-          "start": 34.42,
-          "end": 34.64,
-          "probability": 0.941
-        },
-        {
-          "word": " always",
-          "start": 34.64,
-          "end": 34.9,
-          "probability": 0.981
-        },
-        {
-          "word": " circles",
-          "start": 34.9,
-          "end": 35.14,
-          "probability": 0.997
-        },
-        {
-          "word": " the",
-          "start": 35.14,
-          "end": 35.44,
-          "probability": 0.981
-        },
-        {
-          "word": " mark,",
-          "start": 35.44,
-          "end": 35.58,
-          "probability": 0.748
-        },
-        {
-          "word": " so",
-          "start": 35.58,
-          "end": 35.86,
-          "probability": 0.816
-        },
-        {
-          "word": " I",
-          "start": 35.86,
-          "end": 35.96,
-          "probability": 0.989
-        },
-        {
-          "word": " gathered",
-          "start": 35.96,
-          "end": 36.18,
-          "probability": 0.746
-        },
-        {
-          "word": " the",
-          "start": 36.18,
-          "end": 36.42,
-          "probability": 0.992
-        },
-        {
-          "word": " records",
-          "start": 36.42,
-          "end": 36.68,
-          "probability": 0.992
-        },
-        {
-          "word": " of",
-          "start": 36.68,
-          "end": 36.9,
-          "probability": 0.995
-        },
-        {
-          "word": " soldiers",
-          "start": 36.9,
-          "end": 37.26,
-          "probability": 0.988
-        },
-        {
-          "word": " in",
-          "start": 37.26,
-          "end": 37.46,
-          "probability": 0.809
-        },
-        {
-          "word": " line,",
-          "start": 37.46,
-          "end": 37.68,
-          "probability": 0.993
-        },
-        {
-          "word": " their",
-          "start": 37.94,
-          "end": 37.94,
-          "probability": 0.881
-        },
-        {
-          "word": " heights",
-          "start": 37.94,
-          "end": 38.12,
-          "probability": 0.928
-        },
-        {
-          "word": " and",
-          "start": 38.12,
-          "end": 38.3,
-          "probability": 0.673
-        },
-        {
-          "word": " their",
-          "start": 38.3,
-          "end": 38.4,
-          "probability": 0.979
-        },
-        {
-          "word": " chests",
-          "start": 38.4,
-          "end": 38.64,
-          "probability": 0.692
-        },
-        {
-          "word": " on",
-          "start": 38.64,
-          "end": 38.86,
-          "probability": 0.989
-        },
-        {
-          "word": " a",
-          "start": 38.86,
-          "end": 38.92,
-          "probability": 0.961
-        },
-        {
-          "word": " paper",
-          "start": 38.92,
-          "end": 39.24,
-          "probability": 0.985
-        },
-        {
-          "word": " design.",
-          "start": 39.24,
-          "end": 39.5,
-          "probability": 0.818
+          "word": "complete.",
+          "start": 19.362,
+          "end": 19.8,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.74,
-        "word_count": 37,
-        "words_per_sec": 4.78,
-        "words_per_min": 286.8,
-        "syllables_approx": 46,
-        "syllables_per_sec": 5.94,
-        "avg_rms_energy": 0.1228,
-        "spectral_centroid_hz": 3043.3,
-        "vocal_band_ratio": 0.348
-      }
+      ]
     },
     {
       "id": 4,
-      "start": 39.92,
-      "end": 43.62,
-      "text": "And there in the barracks the curvy appeared, the very same belt with the astronomers cleared.",
+      "seek": 1980,
+      "start": 19.8,
+      "end": 23.68,
+      "text": "And then I looked down at the streets and the crowd, and I wondered if flesh had a center endowed.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " And",
-          "start": 39.92,
-          "end": 39.92,
-          "probability": 0.374
+          "word": "And",
+          "start": 19.8,
+          "end": 19.951,
+          "probability": 1.0
         },
         {
-          "word": " there",
-          "start": 39.92,
-          "end": 40.14,
-          "probability": 0.934
+          "word": "then",
+          "start": 19.951,
+          "end": 20.153,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 40.14,
-          "end": 40.3,
-          "probability": 0.884
+          "word": "I",
+          "start": 20.153,
+          "end": 20.203,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 40.3,
-          "end": 40.4,
-          "probability": 0.987
+          "word": "looked",
+          "start": 20.203,
+          "end": 20.505,
+          "probability": 1.0
         },
         {
-          "word": " barracks",
-          "start": 40.4,
-          "end": 40.68,
-          "probability": 0.21
+          "word": "down",
+          "start": 20.505,
+          "end": 20.707,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 40.68,
-          "end": 40.96,
-          "probability": 0.504
+          "word": "at",
+          "start": 20.707,
+          "end": 20.808,
+          "probability": 1.0
         },
         {
-          "word": " curvy",
-          "start": 40.96,
-          "end": 41.32,
-          "probability": 0.496
+          "word": "the",
+          "start": 20.808,
+          "end": 20.959,
+          "probability": 1.0
         },
         {
-          "word": " appeared,",
-          "start": 41.32,
-          "end": 41.48,
-          "probability": 0.989
+          "word": "streets",
+          "start": 20.959,
+          "end": 21.312,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 41.88,
-          "end": 41.94,
-          "probability": 0.94
+          "word": "and",
+          "start": 21.312,
+          "end": 21.463,
+          "probability": 1.0
         },
         {
-          "word": " very",
-          "start": 41.94,
-          "end": 42.16,
-          "probability": 0.982
+          "word": "the",
+          "start": 21.463,
+          "end": 21.614,
+          "probability": 1.0
         },
         {
-          "word": " same",
-          "start": 42.16,
-          "end": 42.38,
-          "probability": 0.907
+          "word": "crowd,",
+          "start": 21.614,
+          "end": 21.866,
+          "probability": 1.0
         },
         {
-          "word": " belt",
-          "start": 42.38,
-          "end": 42.6,
-          "probability": 0.459
+          "word": "and",
+          "start": 21.866,
+          "end": 22.017,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 42.6,
-          "end": 42.78,
-          "probability": 0.851
+          "word": "I",
+          "start": 22.017,
+          "end": 22.068,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 42.78,
-          "end": 42.88,
-          "probability": 0.968
+          "word": "wondered",
+          "start": 22.068,
+          "end": 22.471,
+          "probability": 1.0
         },
         {
-          "word": " astronomers",
-          "start": 42.88,
-          "end": 43.2,
-          "probability": 0.984
+          "word": "if",
+          "start": 22.471,
+          "end": 22.571,
+          "probability": 1.0
         },
         {
-          "word": " cleared.",
-          "start": 43.2,
-          "end": 43.62,
-          "probability": 0.622
+          "word": "flesh",
+          "start": 22.571,
+          "end": 22.823,
+          "probability": 1.0
+        },
+        {
+          "word": "had",
+          "start": 22.823,
+          "end": 22.975,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 22.975,
+          "end": 23.025,
+          "probability": 1.0
+        },
+        {
+          "word": "center",
+          "start": 23.025,
+          "end": 23.327,
+          "probability": 1.0
+        },
+        {
+          "word": "endowed.",
+          "start": 23.327,
+          "end": 23.68,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.7,
-        "word_count": 16,
-        "words_per_sec": 4.32,
-        "words_per_min": 259.2,
-        "syllables_approx": 25,
-        "syllables_per_sec": 6.76,
-        "avg_rms_energy": 0.1286,
-        "spectral_centroid_hz": 2859.8,
-        "vocal_band_ratio": 0.358
-      }
+      ]
     },
     {
       "id": 5,
-      "start": 43.92,
-      "end": 47.88,
-      "text": "I thought I had found what the creator designed, the golden proportion of all kind call him.",
+      "seek": 2368,
+      "start": 23.68,
+      "end": 31.58,
+      "text": "I founded the Royal Observatory dome, tracking the comets that wandered from home. Each astronomer's eye had a flicker of doubt, a fraction of error that scattered about.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 43.92,
-          "end": 43.96,
-          "probability": 0.994
+          "word": "I",
+          "start": 23.68,
+          "end": 23.737,
+          "probability": 1.0
         },
         {
-          "word": " thought",
-          "start": 43.96,
-          "end": 44.12,
-          "probability": 0.977
+          "word": "founded",
+          "start": 23.737,
+          "end": 24.138,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 44.12,
-          "end": 44.3,
-          "probability": 0.99
+          "word": "the",
+          "start": 24.138,
+          "end": 24.31,
+          "probability": 1.0
         },
         {
-          "word": " had",
-          "start": 44.3,
-          "end": 44.38,
-          "probability": 0.956
+          "word": "Royal",
+          "start": 24.31,
+          "end": 24.596,
+          "probability": 1.0
         },
         {
-          "word": " found",
-          "start": 44.38,
-          "end": 44.62,
-          "probability": 0.839
+          "word": "Observatory",
+          "start": 24.596,
+          "end": 25.226,
+          "probability": 1.0
         },
         {
-          "word": " what",
-          "start": 44.62,
-          "end": 44.76,
-          "probability": 0.368
+          "word": "dome,",
+          "start": 25.226,
+          "end": 25.455,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 44.76,
-          "end": 44.88,
-          "probability": 0.99
+          "word": "tracking",
+          "start": 25.455,
+          "end": 25.913,
+          "probability": 1.0
         },
         {
-          "word": " creator",
-          "start": 44.88,
-          "end": 45.08,
-          "probability": 0.914
+          "word": "the",
+          "start": 25.913,
+          "end": 26.084,
+          "probability": 1.0
         },
         {
-          "word": " designed,",
-          "start": 45.08,
-          "end": 45.54,
-          "probability": 0.983
+          "word": "comets",
+          "start": 26.084,
+          "end": 26.428,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 45.92,
-          "end": 45.94,
-          "probability": 0.978
+          "word": "that",
+          "start": 26.428,
+          "end": 26.657,
+          "probability": 1.0
         },
         {
-          "word": " golden",
-          "start": 45.94,
-          "end": 46.16,
-          "probability": 0.92
+          "word": "wandered",
+          "start": 26.657,
+          "end": 27.115,
+          "probability": 1.0
         },
         {
-          "word": " proportion",
-          "start": 46.16,
-          "end": 46.58,
-          "probability": 0.994
+          "word": "from",
+          "start": 27.115,
+          "end": 27.344,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 46.58,
-          "end": 46.94,
-          "probability": 0.989
+          "word": "home.",
+          "start": 27.344,
+          "end": 27.573,
+          "probability": 1.0
         },
         {
-          "word": " all",
-          "start": 46.94,
-          "end": 47.14,
-          "probability": 0.829
+          "word": "Each",
+          "start": 27.573,
+          "end": 27.802,
+          "probability": 1.0
         },
         {
-          "word": " kind",
-          "start": 47.14,
-          "end": 47.34,
-          "probability": 0.861
+          "word": "astronomer's",
+          "start": 27.802,
+          "end": 28.431,
+          "probability": 1.0
         },
         {
-          "word": " call",
-          "start": 47.34,
-          "end": 47.68,
-          "probability": 0.079
+          "word": "eye",
+          "start": 28.431,
+          "end": 28.603,
+          "probability": 1.0
         },
         {
-          "word": " him.",
-          "start": 47.68,
-          "end": 47.88,
-          "probability": 0.754
+          "word": "had",
+          "start": 28.603,
+          "end": 28.775,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 28.775,
+          "end": 28.832,
+          "probability": 1.0
+        },
+        {
+          "word": "flicker",
+          "start": 28.832,
+          "end": 29.233,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 29.233,
+          "end": 29.347,
+          "probability": 1.0
+        },
+        {
+          "word": "doubt,",
+          "start": 29.347,
+          "end": 29.634,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 29.634,
+          "end": 29.691,
+          "probability": 1.0
+        },
+        {
+          "word": "fraction",
+          "start": 29.691,
+          "end": 30.149,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 30.149,
+          "end": 30.263,
+          "probability": 1.0
+        },
+        {
+          "word": "error",
+          "start": 30.263,
+          "end": 30.55,
+          "probability": 1.0
+        },
+        {
+          "word": "that",
+          "start": 30.55,
+          "end": 30.779,
+          "probability": 1.0
+        },
+        {
+          "word": "scattered",
+          "start": 30.779,
+          "end": 31.294,
+          "probability": 1.0
+        },
+        {
+          "word": "about.",
+          "start": 31.294,
+          "end": 31.58,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.96,
-        "word_count": 17,
-        "words_per_sec": 4.29,
-        "words_per_min": 257.4,
-        "syllables_approx": 23,
-        "syllables_per_sec": 5.81,
-        "avg_rms_energy": 0.1122,
-        "spectral_centroid_hz": 2735.1,
-        "vocal_band_ratio": 0.463
-      }
+      ]
     },
     {
       "id": 6,
-      "start": 47.88,
-      "end": 53.82,
-      "text": "I'm half-pointed average man, the sacred meridian where beauty began.",
+      "seek": 3176,
+      "start": 31.76,
+      "end": 39.5,
+      "text": "Yet Gauss gave us math for the drift in the dark: the normal bell curve always circles the mark. So I gathered the records of soldiers in line, their heights and their chests on a paper design.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I'm",
-          "start": 47.88,
-          "end": 47.96,
-          "probability": 0.312
+          "word": "Yet",
+          "start": 31.76,
+          "end": 31.912,
+          "probability": 1.0
         },
         {
-          "word": " half",
-          "start": 47.96,
-          "end": 48.24,
-          "probability": 0.06
+          "word": "Gauss",
+          "start": 31.912,
+          "end": 32.165,
+          "probability": 1.0
         },
         {
-          "word": "-pointed",
-          "start": 48.24,
-          "end": 49.08,
-          "probability": 0.45
+          "word": "gave",
+          "start": 32.165,
+          "end": 32.367,
+          "probability": 1.0
         },
         {
-          "word": " average",
-          "start": 49.08,
-          "end": 49.54,
-          "probability": 0.61
+          "word": "us",
+          "start": 32.367,
+          "end": 32.468,
+          "probability": 1.0
         },
         {
-          "word": " man,",
-          "start": 49.54,
-          "end": 49.88,
-          "probability": 0.973
+          "word": "math",
+          "start": 32.468,
+          "end": 32.671,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 50.78,
-          "end": 50.84,
-          "probability": 0.548
+          "word": "for",
+          "start": 32.671,
+          "end": 32.822,
+          "probability": 1.0
         },
         {
-          "word": " sacred",
-          "start": 50.84,
-          "end": 51.36,
-          "probability": 0.859
+          "word": "the",
+          "start": 32.822,
+          "end": 32.974,
+          "probability": 1.0
         },
         {
-          "word": " meridian",
-          "start": 51.36,
-          "end": 52.42,
-          "probability": 0.799
+          "word": "drift",
+          "start": 32.974,
+          "end": 33.227,
+          "probability": 1.0
         },
         {
-          "word": " where",
-          "start": 52.42,
-          "end": 52.88,
-          "probability": 0.589
+          "word": "in",
+          "start": 33.227,
+          "end": 33.328,
+          "probability": 1.0
         },
         {
-          "word": " beauty",
-          "start": 52.88,
-          "end": 53.16,
-          "probability": 0.372
+          "word": "the",
+          "start": 33.328,
+          "end": 33.48,
+          "probability": 1.0
         },
         {
-          "word": " began.",
-          "start": 53.16,
-          "end": 53.82,
-          "probability": 0.983
+          "word": "dark:",
+          "start": 33.48,
+          "end": 33.682,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 33.682,
+          "end": 33.834,
+          "probability": 1.0
+        },
+        {
+          "word": "normal",
+          "start": 33.834,
+          "end": 34.138,
+          "probability": 1.0
+        },
+        {
+          "word": "bell",
+          "start": 34.138,
+          "end": 34.34,
+          "probability": 1.0
+        },
+        {
+          "word": "curve",
+          "start": 34.34,
+          "end": 34.593,
+          "probability": 1.0
+        },
+        {
+          "word": "always",
+          "start": 34.593,
+          "end": 34.896,
+          "probability": 1.0
+        },
+        {
+          "word": "circles",
+          "start": 34.896,
+          "end": 35.251,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 35.251,
+          "end": 35.402,
+          "probability": 1.0
+        },
+        {
+          "word": "mark.",
+          "start": 35.402,
+          "end": 35.605,
+          "probability": 1.0
+        },
+        {
+          "word": "So",
+          "start": 35.605,
+          "end": 35.706,
+          "probability": 1.0
+        },
+        {
+          "word": "I",
+          "start": 35.706,
+          "end": 35.756,
+          "probability": 1.0
+        },
+        {
+          "word": "gathered",
+          "start": 35.756,
+          "end": 36.161,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 36.161,
+          "end": 36.313,
+          "probability": 1.0
+        },
+        {
+          "word": "records",
+          "start": 36.313,
+          "end": 36.667,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 36.667,
+          "end": 36.768,
+          "probability": 1.0
+        },
+        {
+          "word": "soldiers",
+          "start": 36.768,
+          "end": 37.173,
+          "probability": 1.0
+        },
+        {
+          "word": "in",
+          "start": 37.173,
+          "end": 37.274,
+          "probability": 1.0
+        },
+        {
+          "word": "line,",
+          "start": 37.274,
+          "end": 37.476,
+          "probability": 1.0
+        },
+        {
+          "word": "their",
+          "start": 37.476,
+          "end": 37.729,
+          "probability": 1.0
+        },
+        {
+          "word": "heights",
+          "start": 37.729,
+          "end": 38.084,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 38.084,
+          "end": 38.235,
+          "probability": 1.0
+        },
+        {
+          "word": "their",
+          "start": 38.235,
+          "end": 38.488,
+          "probability": 1.0
+        },
+        {
+          "word": "chests",
+          "start": 38.488,
+          "end": 38.792,
+          "probability": 1.0
+        },
+        {
+          "word": "on",
+          "start": 38.792,
+          "end": 38.893,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 38.893,
+          "end": 38.944,
+          "probability": 1.0
+        },
+        {
+          "word": "paper",
+          "start": 38.944,
+          "end": 39.196,
+          "probability": 1.0
+        },
+        {
+          "word": "design.",
+          "start": 39.196,
+          "end": 39.5,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.94,
-        "word_count": 11,
-        "words_per_sec": 1.85,
-        "words_per_min": 111.0,
-        "syllables_approx": 20,
-        "syllables_per_sec": 3.37,
-        "avg_rms_energy": 0.1647,
-        "spectral_centroid_hz": 2983.3,
-        "vocal_band_ratio": 0.472
-      }
+      ]
     },
     {
       "id": 7,
-      "start": 55.58,
-      "end": 63.04,
-      "text": "I looked at the stars to discover the true, I mapped out the center to give it to you.",
+      "seek": 3992,
+      "start": 39.92,
+      "end": 43.62,
+      "text": "And there in the barracks, the curve re-appeared— the very same bell that the astronomers cleared!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 55.58,
-          "end": 56.14,
-          "probability": 0.97
+          "word": "And",
+          "start": 39.92,
+          "end": 40.061,
+          "probability": 1.0
         },
         {
-          "word": " looked",
-          "start": 56.14,
-          "end": 56.4,
-          "probability": 0.974
+          "word": "there",
+          "start": 40.061,
+          "end": 40.295,
+          "probability": 1.0
         },
         {
-          "word": " at",
-          "start": 56.4,
-          "end": 56.64,
-          "probability": 0.992
+          "word": "in",
+          "start": 40.295,
+          "end": 40.388,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 56.64,
-          "end": 56.82,
-          "probability": 0.985
+          "word": "the",
+          "start": 40.388,
+          "end": 40.529,
+          "probability": 1.0
         },
         {
-          "word": " stars",
-          "start": 56.82,
-          "end": 57.12,
-          "probability": 0.735
+          "word": "barracks,",
+          "start": 40.529,
+          "end": 40.904,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 57.12,
-          "end": 57.64,
-          "probability": 0.829
+          "word": "the",
+          "start": 40.904,
+          "end": 41.044,
+          "probability": 1.0
         },
         {
-          "word": " discover",
-          "start": 57.64,
-          "end": 58.18,
-          "probability": 0.994
+          "word": "curve",
+          "start": 41.044,
+          "end": 41.278,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 58.18,
-          "end": 58.58,
-          "probability": 0.99
+          "word": "re-appeared—",
+          "start": 41.278,
+          "end": 41.747,
+          "probability": 1.0
         },
         {
-          "word": " true,",
-          "start": 58.58,
-          "end": 58.86,
-          "probability": 0.732
+          "word": "the",
+          "start": 41.747,
+          "end": 41.887,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 59.52,
-          "end": 59.6,
-          "probability": 0.971
+          "word": "very",
+          "start": 41.887,
+          "end": 42.074,
+          "probability": 1.0
         },
         {
-          "word": " mapped",
-          "start": 59.6,
-          "end": 59.84,
-          "probability": 0.593
+          "word": "same",
+          "start": 42.074,
+          "end": 42.262,
+          "probability": 1.0
         },
         {
-          "word": " out",
-          "start": 59.84,
-          "end": 60.46,
-          "probability": 0.975
+          "word": "bell",
+          "start": 42.262,
+          "end": 42.449,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 60.46,
-          "end": 60.82,
-          "probability": 0.912
+          "word": "that",
+          "start": 42.449,
+          "end": 42.636,
+          "probability": 1.0
         },
         {
-          "word": " center",
-          "start": 60.82,
-          "end": 61.18,
-          "probability": 0.602
+          "word": "the",
+          "start": 42.636,
+          "end": 42.777,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 61.18,
-          "end": 61.82,
-          "probability": 0.708
+          "word": "astronomers",
+          "start": 42.777,
+          "end": 43.292,
+          "probability": 1.0
         },
         {
-          "word": " give",
-          "start": 61.82,
-          "end": 62.14,
-          "probability": 0.987
-        },
-        {
-          "word": " it",
-          "start": 62.14,
-          "end": 62.38,
-          "probability": 0.994
-        },
-        {
-          "word": " to",
-          "start": 62.38,
-          "end": 62.64,
-          "probability": 0.997
-        },
-        {
-          "word": " you.",
-          "start": 62.64,
-          "end": 63.04,
-          "probability": 0.993
+          "word": "cleared!",
+          "start": 43.292,
+          "end": 43.62,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.46,
-        "word_count": 19,
-        "words_per_sec": 2.55,
-        "words_per_min": 153.0,
-        "syllables_approx": 24,
-        "syllables_per_sec": 3.22,
-        "avg_rms_energy": 0.155,
-        "spectral_centroid_hz": 3092.1,
-        "vocal_band_ratio": 0.464
-      }
+      ]
     },
     {
       "id": 8,
-      "start": 63.58,
-      "end": 71.02,
-      "text": "Love a moi in the man in the middle, we draw, we crown an abstraction to serve as the law, the average is beauty, if the center is whole.",
+      "seek": 4392,
+      "start": 43.92,
+      "end": 47.88,
+      "text": "I thought I had found what the Creator designed: the golden proportion of all humankind.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Love",
-          "start": 63.58,
-          "end": 63.84,
-          "probability": 0.419
+          "word": "I",
+          "start": 43.92,
+          "end": 43.975,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 63.84,
-          "end": 63.92,
-          "probability": 0.589
+          "word": "thought",
+          "start": 43.975,
+          "end": 44.36,
+          "probability": 1.0
         },
         {
-          "word": " moi",
-          "start": 63.92,
-          "end": 64.24,
-          "probability": 0.527
+          "word": "I",
+          "start": 44.36,
+          "end": 44.415,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 64.24,
-          "end": 64.34,
-          "probability": 0.485
+          "word": "had",
+          "start": 44.415,
+          "end": 44.58,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 64.34,
-          "end": 64.42,
-          "probability": 0.977
+          "word": "found",
+          "start": 44.58,
+          "end": 44.855,
+          "probability": 1.0
         },
         {
-          "word": " man",
-          "start": 64.42,
-          "end": 64.68,
-          "probability": 0.535
+          "word": "what",
+          "start": 44.855,
+          "end": 45.075,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 64.68,
-          "end": 64.84,
-          "probability": 0.646
+          "word": "the",
+          "start": 45.075,
+          "end": 45.24,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 64.84,
-          "end": 64.94,
-          "probability": 0.972
+          "word": "Creator",
+          "start": 45.24,
+          "end": 45.625,
+          "probability": 1.0
         },
         {
-          "word": " middle,",
-          "start": 64.94,
-          "end": 65.2,
-          "probability": 0.998
+          "word": "designed:",
+          "start": 45.625,
+          "end": 46.065,
+          "probability": 1.0
         },
         {
-          "word": " we",
-          "start": 65.34,
-          "end": 65.38,
-          "probability": 0.909
+          "word": "the",
+          "start": 46.065,
+          "end": 46.23,
+          "probability": 1.0
         },
         {
-          "word": " draw,",
-          "start": 65.38,
-          "end": 65.6,
-          "probability": 0.502
+          "word": "golden",
+          "start": 46.23,
+          "end": 46.56,
+          "probability": 1.0
         },
         {
-          "word": " we",
-          "start": 65.88,
-          "end": 65.92,
-          "probability": 0.732
+          "word": "proportion",
+          "start": 46.56,
+          "end": 47.11,
+          "probability": 1.0
         },
         {
-          "word": " crown",
-          "start": 65.92,
-          "end": 66.12,
-          "probability": 0.735
+          "word": "of",
+          "start": 47.11,
+          "end": 47.22,
+          "probability": 1.0
         },
         {
-          "word": " an",
-          "start": 66.12,
-          "end": 66.32,
-          "probability": 0.808
+          "word": "all",
+          "start": 47.22,
+          "end": 47.385,
+          "probability": 1.0
         },
         {
-          "word": " abstraction",
-          "start": 66.32,
-          "end": 66.64,
-          "probability": 0.952
-        },
-        {
-          "word": " to",
-          "start": 66.64,
-          "end": 66.94,
-          "probability": 0.38
-        },
-        {
-          "word": " serve",
-          "start": 66.94,
-          "end": 67.14,
-          "probability": 0.313
-        },
-        {
-          "word": " as",
-          "start": 67.14,
-          "end": 67.36,
-          "probability": 0.493
-        },
-        {
-          "word": " the",
-          "start": 67.36,
-          "end": 67.44,
-          "probability": 0.668
-        },
-        {
-          "word": " law,",
-          "start": 67.44,
-          "end": 67.62,
-          "probability": 0.909
-        },
-        {
-          "word": " the",
-          "start": 67.94,
-          "end": 67.94,
-          "probability": 0.648
-        },
-        {
-          "word": " average",
-          "start": 67.94,
-          "end": 68.32,
-          "probability": 0.945
-        },
-        {
-          "word": " is",
-          "start": 68.32,
-          "end": 68.62,
-          "probability": 0.922
-        },
-        {
-          "word": " beauty,",
-          "start": 68.62,
-          "end": 68.92,
-          "probability": 0.922
-        },
-        {
-          "word": " if",
-          "start": 69.66,
-          "end": 69.68,
-          "probability": 0.944
-        },
-        {
-          "word": " the",
-          "start": 69.68,
-          "end": 69.82,
-          "probability": 0.977
-        },
-        {
-          "word": " center",
-          "start": 69.82,
-          "end": 70.3,
-          "probability": 0.982
-        },
-        {
-          "word": " is",
-          "start": 70.3,
-          "end": 70.66,
-          "probability": 0.998
-        },
-        {
-          "word": " whole.",
-          "start": 70.66,
-          "end": 71.02,
-          "probability": 0.944
+          "word": "humankind.",
+          "start": 47.385,
+          "end": 47.88,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.44,
-        "word_count": 29,
-        "words_per_sec": 3.9,
-        "words_per_min": 234.0,
-        "syllables_approx": 35,
-        "syllables_per_sec": 4.7,
-        "avg_rms_energy": 0.1695,
-        "spectral_centroid_hz": 3144.2,
-        "vocal_band_ratio": 0.435
-      }
+      ]
     },
     {
       "id": 9,
-      "start": 71.02,
-      "end": 78.24,
-      "text": "Then every deviation must carry a toll, what if my center became your design?",
+      "seek": 4788,
+      "start": 47.88,
+      "end": 53.82,
+      "text": "I called him l'homme moyen—the Average Man— the sacred meridian where beauty began.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Then",
-          "start": 71.02,
-          "end": 71.88,
-          "probability": 0.018
+          "word": "I",
+          "start": 47.88,
+          "end": 47.969,
+          "probability": 1.0
         },
         {
-          "word": " every",
-          "start": 71.88,
-          "end": 72.32,
-          "probability": 0.916
+          "word": "called",
+          "start": 47.969,
+          "end": 48.501,
+          "probability": 1.0
         },
         {
-          "word": " deviation",
-          "start": 72.32,
-          "end": 72.84,
-          "probability": 0.634
+          "word": "him",
+          "start": 48.501,
+          "end": 48.767,
+          "probability": 1.0
         },
         {
-          "word": " must",
-          "start": 72.84,
-          "end": 73.82,
-          "probability": 0.913
+          "word": "l'homme",
+          "start": 48.767,
+          "end": 49.299,
+          "probability": 1.0
         },
         {
-          "word": " carry",
-          "start": 73.82,
-          "end": 74.3,
-          "probability": 0.988
+          "word": "moyen—the",
+          "start": 49.299,
+          "end": 50.008,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 74.3,
-          "end": 74.64,
-          "probability": 0.725
+          "word": "Average",
+          "start": 50.008,
+          "end": 50.628,
+          "probability": 1.0
         },
         {
-          "word": " toll,",
-          "start": 74.64,
-          "end": 74.9,
-          "probability": 0.855
+          "word": "Man—",
+          "start": 50.628,
+          "end": 50.894,
+          "probability": 1.0
         },
         {
-          "word": " what",
-          "start": 74.9,
-          "end": 75.46,
-          "probability": 0.32
+          "word": "the",
+          "start": 50.894,
+          "end": 51.16,
+          "probability": 1.0
         },
         {
-          "word": " if",
-          "start": 75.46,
-          "end": 75.66,
-          "probability": 0.99
+          "word": "sacred",
+          "start": 51.16,
+          "end": 51.692,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 75.66,
-          "end": 75.86,
-          "probability": 0.973
+          "word": "meridian",
+          "start": 51.692,
+          "end": 52.401,
+          "probability": 1.0
         },
         {
-          "word": " center",
-          "start": 75.86,
-          "end": 76.4,
-          "probability": 0.334
+          "word": "where",
+          "start": 52.401,
+          "end": 52.845,
+          "probability": 1.0
         },
         {
-          "word": " became",
-          "start": 76.4,
-          "end": 77.0,
-          "probability": 0.964
+          "word": "beauty",
+          "start": 52.845,
+          "end": 53.377,
+          "probability": 1.0
         },
         {
-          "word": " your",
-          "start": 77.0,
-          "end": 77.6,
-          "probability": 0.98
-        },
-        {
-          "word": " design?",
-          "start": 77.6,
-          "end": 78.24,
-          "probability": 0.967
+          "word": "began.",
+          "start": 53.377,
+          "end": 53.82,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.22,
-        "word_count": 14,
-        "words_per_sec": 1.94,
-        "words_per_min": 116.4,
-        "syllables_approx": 22,
-        "syllables_per_sec": 3.05,
-        "avg_rms_energy": 0.1712,
-        "spectral_centroid_hz": 3244.8,
-        "vocal_band_ratio": 0.434
-      }
+      ]
     },
     {
       "id": 10,
-      "start": 79.24,
-      "end": 83.04,
-      "text": "The mirror all broken outside of the line.",
+      "seek": 5558,
+      "start": 55.58,
+      "end": 63.04,
+      "text": "I looked at the stars to discover the true! I mapped out the center to give it to you!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " The",
-          "start": 79.24,
-          "end": 79.36,
-          "probability": 0.212
+          "word": "I",
+          "start": 55.58,
+          "end": 55.693,
+          "probability": 1.0
         },
         {
-          "word": " mirror",
-          "start": 79.36,
-          "end": 79.78,
-          "probability": 0.957
+          "word": "looked",
+          "start": 55.693,
+          "end": 56.371,
+          "probability": 1.0
         },
         {
-          "word": " all",
-          "start": 79.78,
-          "end": 80.16,
-          "probability": 0.522
+          "word": "at",
+          "start": 56.371,
+          "end": 56.597,
+          "probability": 1.0
         },
         {
-          "word": " broken",
-          "start": 80.16,
-          "end": 80.76,
-          "probability": 0.992
+          "word": "the",
+          "start": 56.597,
+          "end": 56.936,
+          "probability": 1.0
         },
         {
-          "word": " outside",
-          "start": 80.76,
-          "end": 81.4,
-          "probability": 0.975
+          "word": "stars",
+          "start": 56.936,
+          "end": 57.502,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 81.4,
-          "end": 81.9,
-          "probability": 0.943
+          "word": "to",
+          "start": 57.502,
+          "end": 57.728,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 81.9,
-          "end": 82.12,
-          "probability": 0.539
+          "word": "discover",
+          "start": 57.728,
+          "end": 58.632,
+          "probability": 1.0
         },
         {
-          "word": " line.",
-          "start": 82.12,
-          "end": 83.04,
-          "probability": 0.737
+          "word": "the",
+          "start": 58.632,
+          "end": 58.971,
+          "probability": 1.0
+        },
+        {
+          "word": "true!",
+          "start": 58.971,
+          "end": 59.423,
+          "probability": 1.0
+        },
+        {
+          "word": "I",
+          "start": 59.423,
+          "end": 59.536,
+          "probability": 1.0
+        },
+        {
+          "word": "mapped",
+          "start": 59.536,
+          "end": 60.214,
+          "probability": 1.0
+        },
+        {
+          "word": "out",
+          "start": 60.214,
+          "end": 60.553,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 60.553,
+          "end": 60.892,
+          "probability": 1.0
+        },
+        {
+          "word": "center",
+          "start": 60.892,
+          "end": 61.571,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 61.571,
+          "end": 61.797,
+          "probability": 1.0
+        },
+        {
+          "word": "give",
+          "start": 61.797,
+          "end": 62.249,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 62.249,
+          "end": 62.475,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 62.475,
+          "end": 62.701,
+          "probability": 1.0
+        },
+        {
+          "word": "you!",
+          "start": 62.701,
+          "end": 63.04,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.8,
-        "word_count": 8,
-        "words_per_sec": 2.11,
-        "words_per_min": 126.6,
-        "syllables_approx": 11,
-        "syllables_per_sec": 2.89,
-        "avg_rms_energy": 0.0966,
-        "spectral_centroid_hz": 2773.1,
-        "vocal_band_ratio": 0.454
-      }
+      ]
     },
     {
       "id": 11,
-      "start": 83.56,
-      "end": 87.66,
-      "text": "5,000 soldiers, one single mold, measuring bodies like silver and gold.",
+      "seek": 6358,
+      "start": 63.58,
+      "end": 71.02,
+      "text": "L'homme moyen, the man in the middle we draw, we crowned an abstraction to serve as the law! If the average is beauty, if the center is whole,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " 5",
-          "start": 83.56,
-          "end": 84.14,
-          "probability": 0.352
+          "word": "L'homme",
+          "start": 63.58,
+          "end": 63.99,
+          "probability": 1.0
         },
         {
-          "word": ",000",
-          "start": 84.14,
-          "end": 84.42,
-          "probability": 0.962
+          "word": "moyen,",
+          "start": 63.99,
+          "end": 64.331,
+          "probability": 1.0
         },
         {
-          "word": " soldiers,",
-          "start": 84.42,
-          "end": 84.74,
-          "probability": 0.581
+          "word": "the",
+          "start": 64.331,
+          "end": 64.536,
+          "probability": 1.0
         },
         {
-          "word": " one",
-          "start": 85.02,
-          "end": 85.12,
-          "probability": 0.648
+          "word": "man",
+          "start": 64.536,
+          "end": 64.74,
+          "probability": 1.0
         },
         {
-          "word": " single",
-          "start": 85.12,
-          "end": 85.4,
-          "probability": 0.951
+          "word": "in",
+          "start": 64.74,
+          "end": 64.877,
+          "probability": 1.0
         },
         {
-          "word": " mold,",
-          "start": 85.4,
-          "end": 85.68,
-          "probability": 0.854
+          "word": "the",
+          "start": 64.877,
+          "end": 65.082,
+          "probability": 1.0
         },
         {
-          "word": " measuring",
-          "start": 85.96,
-          "end": 86.18,
-          "probability": 0.879
+          "word": "middle",
+          "start": 65.082,
+          "end": 65.491,
+          "probability": 1.0
         },
         {
-          "word": " bodies",
-          "start": 86.18,
-          "end": 86.6,
-          "probability": 0.998
+          "word": "we",
+          "start": 65.491,
+          "end": 65.628,
+          "probability": 1.0
         },
         {
-          "word": " like",
-          "start": 86.6,
-          "end": 86.94,
-          "probability": 0.96
+          "word": "draw,",
+          "start": 65.628,
+          "end": 65.901,
+          "probability": 1.0
         },
         {
-          "word": " silver",
-          "start": 86.94,
-          "end": 87.22,
-          "probability": 0.989
+          "word": "we",
+          "start": 65.901,
+          "end": 66.037,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 87.22,
-          "end": 87.48,
-          "probability": 0.975
+          "word": "crowned",
+          "start": 66.037,
+          "end": 66.515,
+          "probability": 1.0
         },
         {
-          "word": " gold.",
-          "start": 87.48,
-          "end": 87.66,
+          "word": "an",
+          "start": 66.515,
+          "end": 66.652,
+          "probability": 1.0
+        },
+        {
+          "word": "abstraction",
+          "start": 66.652,
+          "end": 67.402,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 67.402,
+          "end": 67.539,
+          "probability": 1.0
+        },
+        {
+          "word": "serve",
+          "start": 67.539,
+          "end": 67.88,
+          "probability": 1.0
+        },
+        {
+          "word": "as",
+          "start": 67.88,
+          "end": 68.017,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 68.017,
+          "end": 68.221,
+          "probability": 1.0
+        },
+        {
+          "word": "law!",
+          "start": 68.221,
+          "end": 68.426,
+          "probability": 1.0
+        },
+        {
+          "word": "If",
+          "start": 68.426,
+          "end": 68.563,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 68.563,
+          "end": 68.768,
+          "probability": 1.0
+        },
+        {
+          "word": "average",
+          "start": 68.768,
+          "end": 69.245,
+          "probability": 1.0
+        },
+        {
+          "word": "is",
+          "start": 69.245,
+          "end": 69.382,
+          "probability": 1.0
+        },
+        {
+          "word": "beauty,",
+          "start": 69.382,
+          "end": 69.791,
+          "probability": 1.0
+        },
+        {
+          "word": "if",
+          "start": 69.791,
+          "end": 69.928,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 69.928,
+          "end": 70.133,
+          "probability": 1.0
+        },
+        {
+          "word": "center",
+          "start": 70.133,
+          "end": 70.542,
+          "probability": 1.0
+        },
+        {
+          "word": "is",
+          "start": 70.542,
+          "end": 70.679,
+          "probability": 1.0
+        },
+        {
+          "word": "whole,",
+          "start": 70.679,
+          "end": 71.02,
           "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.1,
-        "word_count": 12,
-        "words_per_sec": 2.93,
-        "words_per_min": 175.8,
-        "syllables_approx": 15,
-        "syllables_per_sec": 3.66,
-        "avg_rms_energy": 0.1112,
-        "spectral_centroid_hz": 2085.2,
-        "vocal_band_ratio": 0.344
-      }
+      ]
     },
     {
       "id": 12,
-      "start": 88.02,
-      "end": 93.42,
-      "text": "5,000 soldiers, one single mold, a cage of statistics too rigid and cold and 1832, the data compiled.",
+      "seek": 7102,
+      "start": 71.02,
+      "end": 78.24,
+      "text": "then every deviation must carry a toll! What if my center became your design,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " 5",
-          "start": 88.02,
-          "end": 88.14,
-          "probability": 0.939
+          "word": "then",
+          "start": 71.02,
+          "end": 71.486,
+          "probability": 1.0
         },
         {
-          "word": ",000",
-          "start": 88.14,
-          "end": 88.44,
-          "probability": 0.997
+          "word": "every",
+          "start": 71.486,
+          "end": 72.068,
+          "probability": 1.0
         },
         {
-          "word": " soldiers,",
-          "start": 88.44,
-          "end": 88.74,
-          "probability": 0.995
+          "word": "deviation",
+          "start": 72.068,
+          "end": 73.116,
+          "probability": 1.0
         },
         {
-          "word": " one",
-          "start": 89.04,
-          "end": 89.12,
-          "probability": 0.981
+          "word": "must",
+          "start": 73.116,
+          "end": 73.582,
+          "probability": 1.0
         },
         {
-          "word": " single",
-          "start": 89.12,
-          "end": 89.36,
-          "probability": 0.998
+          "word": "carry",
+          "start": 73.582,
+          "end": 74.164,
+          "probability": 1.0
         },
         {
-          "word": " mold,",
-          "start": 89.36,
-          "end": 89.64,
-          "probability": 0.983
+          "word": "a",
+          "start": 74.164,
+          "end": 74.281,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.852
+          "word": "toll!",
+          "start": 74.281,
+          "end": 74.746,
+          "probability": 1.0
         },
         {
-          "word": " cage",
-          "start": 89.96,
-          "end": 90.14,
-          "probability": 0.935
+          "word": "What",
+          "start": 74.746,
+          "end": 75.212,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 90.14,
-          "end": 90.28,
-          "probability": 0.995
+          "word": "if",
+          "start": 75.212,
+          "end": 75.445,
+          "probability": 1.0
         },
         {
-          "word": " statistics",
-          "start": 90.28,
-          "end": 90.6,
-          "probability": 0.995
+          "word": "my",
+          "start": 75.445,
+          "end": 75.678,
+          "probability": 1.0
         },
         {
-          "word": " too",
-          "start": 90.6,
-          "end": 90.96,
-          "probability": 0.287
+          "word": "center",
+          "start": 75.678,
+          "end": 76.377,
+          "probability": 1.0
         },
         {
-          "word": " rigid",
-          "start": 90.96,
-          "end": 91.16,
-          "probability": 0.994
+          "word": "became",
+          "start": 76.377,
+          "end": 77.075,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 91.16,
-          "end": 91.4,
-          "probability": 0.952
+          "word": "your",
+          "start": 77.075,
+          "end": 77.541,
+          "probability": 1.0
         },
         {
-          "word": " cold",
-          "start": 91.4,
-          "end": 91.64,
-          "probability": 0.918
-        },
-        {
-          "word": " and",
-          "start": 91.64,
-          "end": 91.84,
-          "probability": 0.513
-        },
-        {
-          "word": " 1832,",
-          "start": 91.84,
-          "end": 92.52,
-          "probability": 0.912
-        },
-        {
-          "word": " the",
-          "start": 92.86,
-          "end": 92.92,
-          "probability": 0.978
-        },
-        {
-          "word": " data",
-          "start": 92.92,
-          "end": 93.14,
-          "probability": 0.991
-        },
-        {
-          "word": " compiled.",
-          "start": 93.14,
-          "end": 93.42,
-          "probability": 0.987
+          "word": "design,",
+          "start": 77.541,
+          "end": 78.24,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.4,
-        "word_count": 19,
-        "words_per_sec": 3.52,
-        "words_per_min": 211.2,
-        "syllables_approx": 23,
-        "syllables_per_sec": 4.26,
-        "avg_rms_energy": 0.1183,
-        "spectral_centroid_hz": 2386.0,
-        "vocal_band_ratio": 0.284
-      }
+      ]
     },
     {
       "id": 13,
-      "start": 93.98,
-      "end": 97.62,
-      "text": "I published my index on soldier and child, 5,000 Scotsman with measuring tape.",
+      "seek": 7923,
+      "start": 79.24,
+      "end": 83.04,
+      "text": "and we are all broken outside of the line?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 93.98,
-          "end": 93.98,
-          "probability": 0.967
+          "word": "and",
+          "start": 79.24,
+          "end": 79.585,
+          "probability": 1.0
         },
         {
-          "word": " published",
-          "start": 93.98,
-          "end": 94.2,
-          "probability": 0.916
+          "word": "we",
+          "start": 79.585,
+          "end": 79.816,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 94.2,
-          "end": 94.44,
-          "probability": 0.994
+          "word": "are",
+          "start": 79.816,
+          "end": 80.161,
+          "probability": 1.0
         },
         {
-          "word": " index",
-          "start": 94.44,
-          "end": 94.72,
-          "probability": 0.98
+          "word": "all",
+          "start": 80.161,
+          "end": 80.507,
+          "probability": 1.0
         },
         {
-          "word": " on",
-          "start": 94.72,
-          "end": 94.96,
-          "probability": 0.234
+          "word": "broken",
+          "start": 80.507,
+          "end": 81.198,
+          "probability": 1.0
         },
         {
-          "word": " soldier",
-          "start": 94.96,
-          "end": 95.3,
-          "probability": 0.552
+          "word": "outside",
+          "start": 81.198,
+          "end": 82.004,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 95.3,
-          "end": 95.48,
-          "probability": 0.918
+          "word": "of",
+          "start": 82.004,
+          "end": 82.234,
+          "probability": 1.0
         },
         {
-          "word": " child,",
-          "start": 95.48,
-          "end": 95.7,
-          "probability": 0.669
+          "word": "the",
+          "start": 82.234,
+          "end": 82.579,
+          "probability": 1.0
         },
         {
-          "word": " 5",
-          "start": 96.02,
-          "end": 96.16,
-          "probability": 0.75
-        },
-        {
-          "word": ",000",
-          "start": 96.16,
-          "end": 96.42,
-          "probability": 0.997
-        },
-        {
-          "word": " Scotsman",
-          "start": 96.42,
-          "end": 96.84,
-          "probability": 0.7
-        },
-        {
-          "word": " with",
-          "start": 96.84,
-          "end": 96.96,
-          "probability": 0.958
-        },
-        {
-          "word": " measuring",
-          "start": 96.96,
-          "end": 97.26,
-          "probability": 0.987
-        },
-        {
-          "word": " tape.",
-          "start": 97.26,
-          "end": 97.62,
-          "probability": 0.999
+          "word": "line?",
+          "start": 82.579,
+          "end": 83.04,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.64,
-        "word_count": 14,
-        "words_per_sec": 3.85,
-        "words_per_min": 231.0,
-        "syllables_approx": 19,
-        "syllables_per_sec": 5.22,
-        "avg_rms_energy": 0.1188,
-        "spectral_centroid_hz": 3043.3,
-        "vocal_band_ratio": 0.389
-      }
+      ]
     },
     {
       "id": 14,
-      "start": 97.62,
-      "end": 99.66,
-      "text": "I sought a cling formula, tracking their shape.",
+      "seek": 8356,
+      "start": 83.56,
+      "end": 87.66,
+      "text": "Five thousand soldiers, one single mold, measuring bodies like silver and gold.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 97.62,
-          "end": 97.94,
-          "probability": 0.871
+          "word": "Five",
+          "start": 83.56,
+          "end": 83.812,
+          "probability": 1.0
         },
         {
-          "word": " sought",
-          "start": 97.94,
-          "end": 98.14,
-          "probability": 0.169
+          "word": "thousand",
+          "start": 83.812,
+          "end": 84.317,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 98.14,
-          "end": 98.24,
-          "probability": 0.977
+          "word": "soldiers,",
+          "start": 84.317,
+          "end": 84.822,
+          "probability": 1.0
         },
         {
-          "word": " cling",
-          "start": 98.24,
-          "end": 98.4,
-          "probability": 0.524
+          "word": "one",
+          "start": 84.822,
+          "end": 85.011,
+          "probability": 1.0
         },
         {
-          "word": " formula,",
-          "start": 98.4,
-          "end": 98.76,
-          "probability": 0.658
+          "word": "single",
+          "start": 85.011,
+          "end": 85.389,
+          "probability": 1.0
         },
         {
-          "word": " tracking",
-          "start": 98.76,
-          "end": 99.18,
-          "probability": 0.975
+          "word": "mold,",
+          "start": 85.389,
+          "end": 85.642,
+          "probability": 1.0
         },
         {
-          "word": " their",
-          "start": 99.18,
-          "end": 99.42,
-          "probability": 0.992
+          "word": "measuring",
+          "start": 85.642,
+          "end": 86.209,
+          "probability": 1.0
         },
         {
-          "word": " shape.",
-          "start": 99.42,
-          "end": 99.66,
-          "probability": 0.993
+          "word": "bodies",
+          "start": 86.209,
+          "end": 86.588,
+          "probability": 1.0
+        },
+        {
+          "word": "like",
+          "start": 86.588,
+          "end": 86.84,
+          "probability": 1.0
+        },
+        {
+          "word": "silver",
+          "start": 86.84,
+          "end": 87.218,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 87.218,
+          "end": 87.408,
+          "probability": 1.0
+        },
+        {
+          "word": "gold.",
+          "start": 87.408,
+          "end": 87.66,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.04,
-        "word_count": 8,
-        "words_per_sec": 3.92,
-        "words_per_min": 235.2,
-        "syllables_approx": 11,
-        "syllables_per_sec": 5.39,
-        "avg_rms_energy": 0.1188,
-        "spectral_centroid_hz": 3240.9,
-        "vocal_band_ratio": 0.359
-      }
+      ]
     },
     {
       "id": 15,
-      "start": 99.9,
-      "end": 103.7,
-      "text": "I noticed that weight doesn't double its size, his bodies grow taller, the volumeless rise.",
+      "seek": 8802,
+      "start": 88.02,
+      "end": 93.42,
+      "text": "Five thousand soldiers, one single mold, a cage of statistics too rigid and cold. In eighteen thirty-two, with the data compiled,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 99.9,
-          "end": 99.94,
-          "probability": 0.992
+          "word": "Five",
+          "start": 88.02,
+          "end": 88.23,
+          "probability": 1.0
         },
         {
-          "word": " noticed",
-          "start": 99.94,
-          "end": 100.16,
-          "probability": 0.925
+          "word": "thousand",
+          "start": 88.23,
+          "end": 88.649,
+          "probability": 1.0
         },
         {
-          "word": " that",
-          "start": 100.16,
-          "end": 100.4,
-          "probability": 0.979
+          "word": "soldiers,",
+          "start": 88.649,
+          "end": 89.069,
+          "probability": 1.0
         },
         {
-          "word": " weight",
-          "start": 100.4,
-          "end": 100.58,
-          "probability": 0.872
+          "word": "one",
+          "start": 89.069,
+          "end": 89.226,
+          "probability": 1.0
         },
         {
-          "word": " doesn't",
-          "start": 100.58,
-          "end": 100.94,
-          "probability": 0.985
+          "word": "single",
+          "start": 89.226,
+          "end": 89.54,
+          "probability": 1.0
         },
         {
-          "word": " double",
-          "start": 100.94,
-          "end": 101.14,
-          "probability": 0.996
+          "word": "mold,",
+          "start": 89.54,
+          "end": 89.75,
+          "probability": 1.0
         },
         {
-          "word": " its",
-          "start": 101.14,
-          "end": 101.38,
-          "probability": 0.953
+          "word": "a",
+          "start": 89.75,
+          "end": 89.803,
+          "probability": 1.0
         },
         {
-          "word": " size,",
-          "start": 101.38,
-          "end": 101.74,
-          "probability": 0.896
+          "word": "cage",
+          "start": 89.803,
+          "end": 90.012,
+          "probability": 1.0
         },
         {
-          "word": " his",
-          "start": 101.86,
-          "end": 101.92,
-          "probability": 0.347
+          "word": "of",
+          "start": 90.012,
+          "end": 90.117,
+          "probability": 1.0
         },
         {
-          "word": " bodies",
-          "start": 101.92,
-          "end": 102.16,
-          "probability": 0.781
+          "word": "statistics",
+          "start": 90.117,
+          "end": 90.641,
+          "probability": 1.0
         },
         {
-          "word": " grow",
-          "start": 102.16,
-          "end": 102.42,
-          "probability": 0.977
+          "word": "too",
+          "start": 90.641,
+          "end": 90.799,
+          "probability": 1.0
         },
         {
-          "word": " taller,",
-          "start": 102.42,
-          "end": 102.64,
-          "probability": 0.973
+          "word": "rigid",
+          "start": 90.799,
+          "end": 91.061,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 102.84,
-          "end": 102.94,
-          "probability": 0.971
+          "word": "and",
+          "start": 91.061,
+          "end": 91.218,
+          "probability": 1.0
         },
         {
-          "word": " volumeless",
-          "start": 102.94,
-          "end": 103.46,
-          "probability": 0.621
+          "word": "cold.",
+          "start": 91.218,
+          "end": 91.428,
+          "probability": 1.0
         },
         {
-          "word": " rise.",
-          "start": 103.46,
-          "end": 103.7,
-          "probability": 0.962
+          "word": "In",
+          "start": 91.428,
+          "end": 91.533,
+          "probability": 1.0
+        },
+        {
+          "word": "eighteen",
+          "start": 91.533,
+          "end": 91.952,
+          "probability": 1.0
+        },
+        {
+          "word": "thirty-two,",
+          "start": 91.952,
+          "end": 92.424,
+          "probability": 1.0
+        },
+        {
+          "word": "with",
+          "start": 92.424,
+          "end": 92.634,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 92.634,
+          "end": 92.791,
+          "probability": 1.0
+        },
+        {
+          "word": "data",
+          "start": 92.791,
+          "end": 93.001,
+          "probability": 1.0
+        },
+        {
+          "word": "compiled,",
+          "start": 93.001,
+          "end": 93.42,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.8,
-        "word_count": 15,
-        "words_per_sec": 3.95,
-        "words_per_min": 237.0,
-        "syllables_approx": 23,
-        "syllables_per_sec": 6.05,
-        "avg_rms_energy": 0.1219,
-        "spectral_centroid_hz": 3216.1,
-        "vocal_band_ratio": 0.37
-      }
+      ]
     },
     {
       "id": 16,
-      "start": 103.86,
-      "end": 107.62,
-      "text": "So I drafted an index to study the state, to measure the welfare of nations and weight.",
+      "seek": 9398,
+      "start": 93.98,
+      "end": 97.62,
+      "text": "I published my index on soldier and child. Five thousand Scotsmen with measuring tape,",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " So",
-          "start": 103.86,
-          "end": 103.86,
-          "probability": 0.759
+          "word": "I",
+          "start": 93.98,
+          "end": 94.031,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 103.86,
-          "end": 103.98,
-          "probability": 0.947
+          "word": "published",
+          "start": 94.031,
+          "end": 94.493,
+          "probability": 1.0
         },
         {
-          "word": " drafted",
-          "start": 103.98,
-          "end": 104.3,
-          "probability": 0.758
+          "word": "my",
+          "start": 94.493,
+          "end": 94.595,
+          "probability": 1.0
         },
         {
-          "word": " an",
-          "start": 104.3,
-          "end": 104.48,
-          "probability": 0.631
+          "word": "index",
+          "start": 94.595,
+          "end": 94.852,
+          "probability": 1.0
         },
         {
-          "word": " index",
-          "start": 104.48,
-          "end": 104.76,
-          "probability": 0.991
+          "word": "on",
+          "start": 94.852,
+          "end": 94.954,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 104.76,
-          "end": 104.94,
-          "probability": 0.948
+          "word": "soldier",
+          "start": 94.954,
+          "end": 95.313,
+          "probability": 1.0
         },
         {
-          "word": " study",
-          "start": 104.94,
-          "end": 105.2,
-          "probability": 0.998
+          "word": "and",
+          "start": 95.313,
+          "end": 95.467,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 105.2,
-          "end": 105.38,
-          "probability": 0.97
+          "word": "child.",
+          "start": 95.467,
+          "end": 95.723,
+          "probability": 1.0
         },
         {
-          "word": " state,",
-          "start": 105.38,
-          "end": 105.62,
-          "probability": 0.955
+          "word": "Five",
+          "start": 95.723,
+          "end": 95.928,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 105.88,
-          "end": 105.98,
-          "probability": 0.79
+          "word": "thousand",
+          "start": 95.928,
+          "end": 96.338,
+          "probability": 1.0
         },
         {
-          "word": " measure",
-          "start": 105.98,
-          "end": 106.18,
-          "probability": 0.997
+          "word": "Scotsmen",
+          "start": 96.338,
+          "end": 96.748,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 106.18,
-          "end": 106.4,
-          "probability": 0.994
+          "word": "with",
+          "start": 96.748,
+          "end": 96.954,
+          "probability": 1.0
         },
         {
-          "word": " welfare",
-          "start": 106.4,
-          "end": 106.66,
-          "probability": 0.984
+          "word": "measuring",
+          "start": 96.954,
+          "end": 97.415,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 106.66,
-          "end": 106.96,
-          "probability": 0.996
-        },
-        {
-          "word": " nations",
-          "start": 106.96,
-          "end": 107.14,
-          "probability": 0.982
-        },
-        {
-          "word": " and",
-          "start": 107.14,
-          "end": 107.44,
-          "probability": 0.897
-        },
-        {
-          "word": " weight.",
-          "start": 107.44,
-          "end": 107.62,
-          "probability": 0.939
+          "word": "tape,",
+          "start": 97.415,
+          "end": 97.62,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.76,
-        "word_count": 17,
-        "words_per_sec": 4.52,
-        "words_per_min": 271.2,
-        "syllables_approx": 23,
-        "syllables_per_sec": 6.12,
-        "avg_rms_energy": 0.1353,
-        "spectral_centroid_hz": 3173.3,
-        "vocal_band_ratio": 0.345
-      }
+      ]
     },
     {
       "id": 17,
-      "start": 107.92,
-      "end": 109.64,
-      "text": "I built it for crowds for the senses and hands.",
+      "seek": 9762,
+      "start": 97.62,
+      "end": 99.66,
+      "text": "I sought a clean formula tracking their shape.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 107.92,
-          "end": 107.94,
-          "probability": 0.98
+          "word": "I",
+          "start": 97.62,
+          "end": 97.674,
+          "probability": 1.0
         },
         {
-          "word": " built",
-          "start": 107.94,
-          "end": 108.12,
-          "probability": 0.926
+          "word": "sought",
+          "start": 97.674,
+          "end": 97.996,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 108.12,
-          "end": 108.28,
-          "probability": 0.984
+          "word": "a",
+          "start": 97.996,
+          "end": 98.049,
+          "probability": 1.0
         },
         {
-          "word": " for",
-          "start": 108.28,
-          "end": 108.42,
-          "probability": 0.996
+          "word": "clean",
+          "start": 98.049,
+          "end": 98.318,
+          "probability": 1.0
         },
         {
-          "word": " crowds",
-          "start": 108.42,
-          "end": 108.66,
-          "probability": 0.986
+          "word": "formula",
+          "start": 98.318,
+          "end": 98.694,
+          "probability": 1.0
         },
         {
-          "word": " for",
-          "start": 108.66,
-          "end": 108.86,
-          "probability": 0.844
+          "word": "tracking",
+          "start": 98.694,
+          "end": 99.123,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 108.86,
-          "end": 108.94,
-          "probability": 0.987
+          "word": "their",
+          "start": 99.123,
+          "end": 99.392,
+          "probability": 1.0
         },
         {
-          "word": " senses",
-          "start": 108.94,
-          "end": 109.18,
-          "probability": 0.412
-        },
-        {
-          "word": " and",
-          "start": 109.18,
-          "end": 109.46,
-          "probability": 0.606
-        },
-        {
-          "word": " hands.",
-          "start": 109.46,
-          "end": 109.64,
-          "probability": 0.761
+          "word": "shape.",
+          "start": 99.392,
+          "end": 99.66,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 1.72,
-        "word_count": 10,
-        "words_per_sec": 5.81,
-        "words_per_min": 348.6,
-        "syllables_approx": 11,
-        "syllables_per_sec": 6.4,
-        "avg_rms_energy": 0.1344,
-        "spectral_centroid_hz": 3386.4,
-        "vocal_band_ratio": 0.335
-      }
+      ]
     },
     {
       "id": 18,
-      "start": 109.86,
-      "end": 111.74,
-      "text": "I never intended a clinical brand.",
+      "seek": 9990,
+      "start": 99.9,
+      "end": 103.7,
+      "text": "I noticed that weight doesn't double with size, as bodies grow taller, the volume must rise.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 109.86,
-          "end": 109.94,
-          "probability": 0.987
+          "word": "I",
+          "start": 99.9,
+          "end": 99.952,
+          "probability": 1.0
         },
         {
-          "word": " never",
-          "start": 109.94,
-          "end": 110.16,
-          "probability": 0.993
+          "word": "noticed",
+          "start": 99.952,
+          "end": 100.316,
+          "probability": 1.0
         },
         {
-          "word": " intended",
-          "start": 110.16,
-          "end": 110.52,
-          "probability": 0.996
+          "word": "that",
+          "start": 100.316,
+          "end": 100.525,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 110.52,
-          "end": 110.88,
-          "probability": 0.995
+          "word": "weight",
+          "start": 100.525,
+          "end": 100.837,
+          "probability": 1.0
         },
         {
-          "word": " clinical",
-          "start": 110.88,
-          "end": 111.16,
-          "probability": 0.606
+          "word": "doesn't",
+          "start": 100.837,
+          "end": 101.149,
+          "probability": 1.0
         },
         {
-          "word": " brand.",
-          "start": 111.16,
-          "end": 111.74,
-          "probability": 0.744
+          "word": "double",
+          "start": 101.149,
+          "end": 101.462,
+          "probability": 1.0
+        },
+        {
+          "word": "with",
+          "start": 101.462,
+          "end": 101.67,
+          "probability": 1.0
+        },
+        {
+          "word": "size,",
+          "start": 101.67,
+          "end": 101.878,
+          "probability": 1.0
+        },
+        {
+          "word": "as",
+          "start": 101.878,
+          "end": 101.982,
+          "probability": 1.0
+        },
+        {
+          "word": "bodies",
+          "start": 101.982,
+          "end": 102.295,
+          "probability": 1.0
+        },
+        {
+          "word": "grow",
+          "start": 102.295,
+          "end": 102.503,
+          "probability": 1.0
+        },
+        {
+          "word": "taller,",
+          "start": 102.503,
+          "end": 102.815,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 102.815,
+          "end": 102.971,
+          "probability": 1.0
+        },
+        {
+          "word": "volume",
+          "start": 102.971,
+          "end": 103.284,
+          "probability": 1.0
+        },
+        {
+          "word": "must",
+          "start": 103.284,
+          "end": 103.492,
+          "probability": 1.0
+        },
+        {
+          "word": "rise.",
+          "start": 103.492,
+          "end": 103.7,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 1.88,
-        "word_count": 6,
-        "words_per_sec": 3.19,
-        "words_per_min": 191.4,
-        "syllables_approx": 11,
-        "syllables_per_sec": 5.85,
-        "avg_rms_energy": 0.0892,
-        "spectral_centroid_hz": 2914.6,
-        "vocal_band_ratio": 0.634
-      }
+      ]
     },
     {
       "id": 19,
-      "start": 111.98,
-      "end": 115.6,
-      "text": "I came with a tool to observe aggression, not a scale in a clinic where spirits would bend.",
+      "seek": 10386,
+      "start": 103.86,
+      "end": 107.62,
+      "text": "So I drafted an index to study the state, to measure the welfare of nations and weight.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 111.98,
-          "end": 111.98,
-          "probability": 0.664
+          "word": "So",
+          "start": 103.86,
+          "end": 103.969,
+          "probability": 1.0
         },
         {
-          "word": " came",
-          "start": 111.98,
-          "end": 112.2,
-          "probability": 0.541
+          "word": "I",
+          "start": 103.969,
+          "end": 104.023,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 112.2,
-          "end": 112.34,
-          "probability": 0.188
+          "word": "drafted",
+          "start": 104.023,
+          "end": 104.405,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 112.34,
-          "end": 112.44,
-          "probability": 0.861
+          "word": "an",
+          "start": 104.405,
+          "end": 104.514,
+          "probability": 1.0
         },
         {
-          "word": " tool",
-          "start": 112.44,
-          "end": 112.6,
-          "probability": 0.528
+          "word": "index",
+          "start": 104.514,
+          "end": 104.786,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 112.6,
-          "end": 112.82,
-          "probability": 0.789
+          "word": "to",
+          "start": 104.786,
+          "end": 104.895,
+          "probability": 1.0
         },
         {
-          "word": " observe",
-          "start": 112.82,
-          "end": 112.98,
-          "probability": 0.75
+          "word": "study",
+          "start": 104.895,
+          "end": 105.168,
+          "probability": 1.0
         },
         {
-          "word": " aggression,",
-          "start": 112.98,
-          "end": 113.48,
-          "probability": 0.316
+          "word": "the",
+          "start": 105.168,
+          "end": 105.331,
+          "probability": 1.0
         },
         {
-          "word": " not",
-          "start": 113.48,
-          "end": 113.88,
-          "probability": 0.89
+          "word": "state,",
+          "start": 105.331,
+          "end": 105.604,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 113.88,
-          "end": 113.94,
-          "probability": 0.926
+          "word": "to",
+          "start": 105.604,
+          "end": 105.713,
+          "probability": 1.0
         },
         {
-          "word": " scale",
-          "start": 113.94,
-          "end": 114.2,
-          "probability": 0.854
+          "word": "measure",
+          "start": 105.713,
+          "end": 106.094,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 114.2,
-          "end": 114.36,
-          "probability": 0.39
+          "word": "the",
+          "start": 106.094,
+          "end": 106.258,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 114.36,
-          "end": 114.44,
-          "probability": 0.966
+          "word": "welfare",
+          "start": 106.258,
+          "end": 106.639,
+          "probability": 1.0
         },
         {
-          "word": " clinic",
-          "start": 114.44,
-          "end": 114.58,
-          "probability": 0.955
+          "word": "of",
+          "start": 106.639,
+          "end": 106.748,
+          "probability": 1.0
         },
         {
-          "word": " where",
-          "start": 114.58,
-          "end": 114.92,
-          "probability": 0.864
+          "word": "nations",
+          "start": 106.748,
+          "end": 107.13,
+          "probability": 1.0
         },
         {
-          "word": " spirits",
-          "start": 114.92,
-          "end": 115.1,
-          "probability": 0.959
+          "word": "and",
+          "start": 107.13,
+          "end": 107.293,
+          "probability": 1.0
         },
         {
-          "word": " would",
-          "start": 115.1,
-          "end": 115.44,
-          "probability": 0.995
-        },
-        {
-          "word": " bend.",
-          "start": 115.44,
-          "end": 115.6,
-          "probability": 0.985
+          "word": "weight.",
+          "start": 107.293,
+          "end": 107.62,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.62,
-        "word_count": 18,
-        "words_per_sec": 4.97,
-        "words_per_min": 298.2,
-        "syllables_approx": 23,
-        "syllables_per_sec": 6.35,
-        "avg_rms_energy": 0.1672,
-        "spectral_centroid_hz": 3230.2,
-        "vocal_band_ratio": 0.443
-      }
+      ]
     },
     {
       "id": 20,
-      "start": 115.9,
-      "end": 119.72,
-      "text": "I never imagined a number I left, but leave every mirror and comfort for rest.",
+      "seek": 10792,
+      "start": 107.92,
+      "end": 109.64,
+      "text": "I built it for crowds, for the census in hand—",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 115.9,
-          "end": 115.94,
-          "probability": 0.995
+          "word": "I",
+          "start": 107.92,
+          "end": 107.969,
+          "probability": 1.0
         },
         {
-          "word": " never",
-          "start": 115.94,
-          "end": 116.22,
-          "probability": 0.988
+          "word": "built",
+          "start": 107.969,
+          "end": 108.215,
+          "probability": 1.0
         },
         {
-          "word": " imagined",
-          "start": 116.22,
-          "end": 116.46,
-          "probability": 0.959
+          "word": "it",
+          "start": 108.215,
+          "end": 108.313,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 116.46,
-          "end": 116.92,
-          "probability": 0.567
+          "word": "for",
+          "start": 108.313,
+          "end": 108.461,
+          "probability": 1.0
         },
         {
-          "word": " number",
-          "start": 116.92,
-          "end": 117.22,
-          "probability": 0.981
+          "word": "crowds,",
+          "start": 108.461,
+          "end": 108.755,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 117.22,
-          "end": 117.42,
-          "probability": 0.238
+          "word": "for",
+          "start": 108.755,
+          "end": 108.903,
+          "probability": 1.0
         },
         {
-          "word": " left,",
-          "start": 117.42,
-          "end": 117.66,
-          "probability": 0.974
+          "word": "the",
+          "start": 108.903,
+          "end": 109.05,
+          "probability": 1.0
         },
         {
-          "word": " but",
-          "start": 117.88,
-          "end": 117.9,
-          "probability": 0.635
+          "word": "census",
+          "start": 109.05,
+          "end": 109.345,
+          "probability": 1.0
         },
         {
-          "word": " leave",
-          "start": 117.9,
-          "end": 118.12,
-          "probability": 0.801
+          "word": "in",
+          "start": 109.345,
+          "end": 109.443,
+          "probability": 1.0
         },
         {
-          "word": " every",
-          "start": 118.12,
-          "end": 118.32,
-          "probability": 0.34
-        },
-        {
-          "word": " mirror",
-          "start": 118.32,
-          "end": 118.66,
-          "probability": 0.991
-        },
-        {
-          "word": " and",
-          "start": 118.66,
-          "end": 118.9,
-          "probability": 0.891
-        },
-        {
-          "word": " comfort",
-          "start": 118.9,
-          "end": 119.14,
-          "probability": 0.913
-        },
-        {
-          "word": " for",
-          "start": 119.14,
-          "end": 119.46,
-          "probability": 0.729
-        },
-        {
-          "word": " rest.",
-          "start": 119.46,
-          "end": 119.72,
-          "probability": 0.942
+          "word": "hand—",
+          "start": 109.443,
+          "end": 109.64,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.82,
-        "word_count": 15,
-        "words_per_sec": 3.93,
-        "words_per_min": 235.8,
-        "syllables_approx": 24,
-        "syllables_per_sec": 6.28,
-        "avg_rms_energy": 0.1588,
-        "spectral_centroid_hz": 2791.7,
-        "vocal_band_ratio": 0.487
-      }
+      ]
     },
     {
       "id": 21,
-      "start": 120.08,
-      "end": 127.0,
-      "text": "I looked at the stars to discover the true, I mapped out the center to give it to you.",
+      "seek": 10986,
+      "start": 109.86,
+      "end": 111.74,
+      "text": "I never intended a clinical brand!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 120.08,
-          "end": 120.16,
-          "probability": 0.994
+          "word": "I",
+          "start": 109.86,
+          "end": 109.927,
+          "probability": 1.0
         },
         {
-          "word": " looked",
-          "start": 120.16,
-          "end": 120.38,
-          "probability": 0.992
+          "word": "never",
+          "start": 109.927,
+          "end": 110.263,
+          "probability": 1.0
         },
         {
-          "word": " at",
-          "start": 120.38,
-          "end": 120.62,
-          "probability": 0.995
+          "word": "intended",
+          "start": 110.263,
+          "end": 110.8,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 120.62,
-          "end": 120.82,
-          "probability": 0.984
+          "word": "a",
+          "start": 110.8,
+          "end": 110.867,
+          "probability": 1.0
         },
         {
-          "word": " stars",
-          "start": 120.82,
-          "end": 121.06,
-          "probability": 0.811
+          "word": "clinical",
+          "start": 110.867,
+          "end": 111.404,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 121.06,
-          "end": 121.64,
-          "probability": 0.784
-        },
-        {
-          "word": " discover",
-          "start": 121.64,
-          "end": 122.18,
-          "probability": 0.998
-        },
-        {
-          "word": " the",
-          "start": 122.18,
-          "end": 122.6,
-          "probability": 0.934
-        },
-        {
-          "word": " true,",
-          "start": 122.6,
-          "end": 122.86,
-          "probability": 0.154
-        },
-        {
-          "word": " I",
-          "start": 123.5,
-          "end": 123.58,
-          "probability": 0.895
-        },
-        {
-          "word": " mapped",
-          "start": 123.58,
-          "end": 123.86,
-          "probability": 0.802
-        },
-        {
-          "word": " out",
-          "start": 123.86,
-          "end": 124.42,
-          "probability": 0.991
-        },
-        {
-          "word": " the",
-          "start": 124.42,
-          "end": 124.84,
-          "probability": 0.898
-        },
-        {
-          "word": " center",
-          "start": 124.84,
-          "end": 125.16,
-          "probability": 0.708
-        },
-        {
-          "word": " to",
-          "start": 125.16,
-          "end": 125.84,
-          "probability": 0.69
-        },
-        {
-          "word": " give",
-          "start": 125.84,
-          "end": 126.16,
-          "probability": 0.997
-        },
-        {
-          "word": " it",
-          "start": 126.16,
-          "end": 126.38,
-          "probability": 0.993
-        },
-        {
-          "word": " to",
-          "start": 126.38,
-          "end": 126.62,
-          "probability": 0.998
-        },
-        {
-          "word": " you.",
-          "start": 126.62,
-          "end": 127.0,
-          "probability": 0.997
+          "word": "brand!",
+          "start": 111.404,
+          "end": 111.74,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 6.92,
-        "word_count": 19,
-        "words_per_sec": 2.75,
-        "words_per_min": 165.0,
-        "syllables_approx": 24,
-        "syllables_per_sec": 3.47,
-        "avg_rms_energy": 0.1612,
-        "spectral_centroid_hz": 3073.4,
-        "vocal_band_ratio": 0.477
-      }
+      ]
     },
     {
       "id": 22,
-      "start": 127.0,
-      "end": 131.7,
-      "text": "Love a boy in the man in the middle, we draw, we crown an abstraction to service the law.",
+      "seek": 11198,
+      "start": 111.98,
+      "end": 115.6,
+      "text": "I gave them a tool to observe the grand trend, not a scale in a clinic where spirits would bend.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Love",
-          "start": 127.0,
-          "end": 127.84,
-          "probability": 0.0
+          "word": "I",
+          "start": 111.98,
+          "end": 112.028,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 127.84,
-          "end": 127.94,
-          "probability": 0.59
+          "word": "gave",
+          "start": 112.028,
+          "end": 112.221,
+          "probability": 1.0
         },
         {
-          "word": " boy",
-          "start": 127.94,
-          "end": 128.18,
-          "probability": 0.156
+          "word": "them",
+          "start": 112.221,
+          "end": 112.414,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 128.18,
-          "end": 128.34,
-          "probability": 0.694
+          "word": "a",
+          "start": 112.414,
+          "end": 112.463,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 128.34,
-          "end": 128.42,
-          "probability": 0.971
+          "word": "tool",
+          "start": 112.463,
+          "end": 112.656,
+          "probability": 1.0
         },
         {
-          "word": " man",
-          "start": 128.42,
-          "end": 128.66,
-          "probability": 0.753
+          "word": "to",
+          "start": 112.656,
+          "end": 112.752,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 128.66,
-          "end": 128.86,
-          "probability": 0.748
+          "word": "observe",
+          "start": 112.752,
+          "end": 113.09,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 128.86,
-          "end": 128.94,
-          "probability": 0.992
+          "word": "the",
+          "start": 113.09,
+          "end": 113.235,
+          "probability": 1.0
         },
         {
-          "word": " middle,",
-          "start": 128.94,
-          "end": 129.24,
-          "probability": 0.999
+          "word": "grand",
+          "start": 113.235,
+          "end": 113.476,
+          "probability": 1.0
         },
         {
-          "word": " we",
-          "start": 129.28,
-          "end": 129.38,
-          "probability": 0.933
+          "word": "trend,",
+          "start": 113.476,
+          "end": 113.718,
+          "probability": 1.0
         },
         {
-          "word": " draw,",
-          "start": 129.38,
-          "end": 129.66,
-          "probability": 0.148
+          "word": "not",
+          "start": 113.718,
+          "end": 113.862,
+          "probability": 1.0
         },
         {
-          "word": " we",
-          "start": 129.88,
-          "end": 129.94,
-          "probability": 0.741
+          "word": "a",
+          "start": 113.862,
+          "end": 113.911,
+          "probability": 1.0
         },
         {
-          "word": " crown",
-          "start": 129.94,
-          "end": 130.1,
-          "probability": 0.968
+          "word": "scale",
+          "start": 113.911,
+          "end": 114.152,
+          "probability": 1.0
         },
         {
-          "word": " an",
-          "start": 130.1,
-          "end": 130.32,
-          "probability": 0.078
+          "word": "in",
+          "start": 114.152,
+          "end": 114.249,
+          "probability": 1.0
         },
         {
-          "word": " abstraction",
-          "start": 130.32,
-          "end": 130.54,
-          "probability": 0.987
+          "word": "a",
+          "start": 114.249,
+          "end": 114.297,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 130.54,
-          "end": 130.94,
-          "probability": 0.194
+          "word": "clinic",
+          "start": 114.297,
+          "end": 114.586,
+          "probability": 1.0
         },
         {
-          "word": " service",
-          "start": 130.94,
-          "end": 131.24,
-          "probability": 0.65
+          "word": "where",
+          "start": 114.586,
+          "end": 114.828,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 131.24,
-          "end": 131.46,
-          "probability": 0.947
+          "word": "spirits",
+          "start": 114.828,
+          "end": 115.166,
+          "probability": 1.0
         },
         {
-          "word": " law.",
-          "start": 131.46,
-          "end": 131.7,
-          "probability": 0.983
+          "word": "would",
+          "start": 115.166,
+          "end": 115.407,
+          "probability": 1.0
+        },
+        {
+          "word": "bend.",
+          "start": 115.407,
+          "end": 115.6,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.7,
-        "word_count": 19,
-        "words_per_sec": 4.04,
-        "words_per_min": 242.4,
-        "syllables_approx": 22,
-        "syllables_per_sec": 4.68,
-        "avg_rms_energy": 0.1597,
-        "spectral_centroid_hz": 3124.6,
-        "vocal_band_ratio": 0.439
-      }
+      ]
     },
     {
       "id": 23,
-      "start": 131.9,
-      "end": 138.9,
-      "text": "The average is beauty if the center is whole, then every deviation must carry a toll.",
+      "seek": 11590,
+      "start": 115.9,
+      "end": 119.72,
+      "text": "I never imagined the number I left would leave every mirror of comfort bereft!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " The",
-          "start": 131.9,
-          "end": 131.96,
-          "probability": 0.928
+          "word": "I",
+          "start": 115.9,
+          "end": 115.96,
+          "probability": 1.0
         },
         {
-          "word": " average",
-          "start": 131.96,
-          "end": 132.32,
-          "probability": 0.924
+          "word": "never",
+          "start": 115.96,
+          "end": 116.258,
+          "probability": 1.0
         },
         {
-          "word": " is",
-          "start": 132.32,
-          "end": 132.62,
-          "probability": 0.865
+          "word": "imagined",
+          "start": 116.258,
+          "end": 116.736,
+          "probability": 1.0
         },
         {
-          "word": " beauty",
-          "start": 132.62,
-          "end": 132.9,
-          "probability": 0.121
+          "word": "the",
+          "start": 116.736,
+          "end": 116.915,
+          "probability": 1.0
         },
         {
-          "word": " if",
-          "start": 132.9,
-          "end": 133.7,
-          "probability": 0.276
+          "word": "number",
+          "start": 116.915,
+          "end": 117.273,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 133.7,
-          "end": 133.84,
-          "probability": 0.99
+          "word": "I",
+          "start": 117.273,
+          "end": 117.332,
+          "probability": 1.0
         },
         {
-          "word": " center",
-          "start": 133.84,
-          "end": 134.22,
-          "probability": 0.813
+          "word": "left",
+          "start": 117.332,
+          "end": 117.571,
+          "probability": 1.0
         },
         {
-          "word": " is",
-          "start": 134.22,
-          "end": 134.68,
-          "probability": 0.997
+          "word": "would",
+          "start": 117.571,
+          "end": 117.87,
+          "probability": 1.0
         },
         {
-          "word": " whole,",
-          "start": 134.68,
-          "end": 135.0,
-          "probability": 0.956
+          "word": "leave",
+          "start": 117.87,
+          "end": 118.168,
+          "probability": 1.0
         },
         {
-          "word": " then",
-          "start": 135.78,
-          "end": 135.86,
-          "probability": 0.733
+          "word": "every",
+          "start": 118.168,
+          "end": 118.467,
+          "probability": 1.0
         },
         {
-          "word": " every",
-          "start": 135.86,
-          "end": 136.14,
-          "probability": 0.977
+          "word": "mirror",
+          "start": 118.467,
+          "end": 118.825,
+          "probability": 1.0
         },
         {
-          "word": " deviation",
-          "start": 136.14,
-          "end": 136.9,
-          "probability": 0.724
+          "word": "of",
+          "start": 118.825,
+          "end": 118.944,
+          "probability": 1.0
         },
         {
-          "word": " must",
-          "start": 136.9,
-          "end": 137.82,
-          "probability": 0.985
+          "word": "comfort",
+          "start": 118.944,
+          "end": 119.362,
+          "probability": 1.0
         },
         {
-          "word": " carry",
-          "start": 137.82,
-          "end": 138.28,
-          "probability": 0.997
-        },
-        {
-          "word": " a",
-          "start": 138.28,
-          "end": 138.62,
-          "probability": 0.599
-        },
-        {
-          "word": " toll.",
-          "start": 138.62,
-          "end": 138.9,
-          "probability": 0.945
+          "word": "bereft!",
+          "start": 119.362,
+          "end": 119.72,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.0,
-        "word_count": 16,
-        "words_per_sec": 2.29,
-        "words_per_min": 137.4,
-        "syllables_approx": 25,
-        "syllables_per_sec": 3.57,
-        "avg_rms_energy": 0.1713,
-        "spectral_centroid_hz": 3293.7,
-        "vocal_band_ratio": 0.43
-      }
+      ]
     },
     {
       "id": 24,
-      "start": 139.4,
-      "end": 142.1,
-      "text": "What if my center became your design?",
+      "seek": 12008,
+      "start": 120.08,
+      "end": 127.0,
+      "text": "I looked at the stars to discover the true! I mapped out the center to give it to you!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " What",
-          "start": 139.4,
-          "end": 139.44,
-          "probability": 0.513
+          "word": "I",
+          "start": 120.08,
+          "end": 120.185,
+          "probability": 1.0
         },
         {
-          "word": " if",
-          "start": 139.44,
-          "end": 139.64,
-          "probability": 0.968
+          "word": "looked",
+          "start": 120.185,
+          "end": 120.814,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 139.64,
-          "end": 139.86,
-          "probability": 0.991
+          "word": "at",
+          "start": 120.814,
+          "end": 121.024,
+          "probability": 1.0
         },
         {
-          "word": " center",
-          "start": 139.86,
-          "end": 140.36,
-          "probability": 0.974
+          "word": "the",
+          "start": 121.024,
+          "end": 121.338,
+          "probability": 1.0
         },
         {
-          "word": " became",
-          "start": 140.36,
-          "end": 141.06,
-          "probability": 0.984
+          "word": "stars",
+          "start": 121.338,
+          "end": 121.862,
+          "probability": 1.0
         },
         {
-          "word": " your",
-          "start": 141.06,
-          "end": 141.6,
-          "probability": 0.994
+          "word": "to",
+          "start": 121.862,
+          "end": 122.072,
+          "probability": 1.0
         },
         {
-          "word": " design?",
-          "start": 141.6,
-          "end": 142.1,
-          "probability": 0.613
+          "word": "discover",
+          "start": 122.072,
+          "end": 122.911,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 122.911,
+          "end": 123.225,
+          "probability": 1.0
+        },
+        {
+          "word": "true!",
+          "start": 123.225,
+          "end": 123.645,
+          "probability": 1.0
+        },
+        {
+          "word": "I",
+          "start": 123.645,
+          "end": 123.75,
+          "probability": 1.0
+        },
+        {
+          "word": "mapped",
+          "start": 123.75,
+          "end": 124.379,
+          "probability": 1.0
+        },
+        {
+          "word": "out",
+          "start": 124.379,
+          "end": 124.693,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 124.693,
+          "end": 125.008,
+          "probability": 1.0
+        },
+        {
+          "word": "center",
+          "start": 125.008,
+          "end": 125.637,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 125.637,
+          "end": 125.847,
+          "probability": 1.0
+        },
+        {
+          "word": "give",
+          "start": 125.847,
+          "end": 126.266,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 126.266,
+          "end": 126.476,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 126.476,
+          "end": 126.685,
+          "probability": 1.0
+        },
+        {
+          "word": "you!",
+          "start": 126.685,
+          "end": 127.0,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.7,
-        "word_count": 7,
-        "words_per_sec": 2.59,
-        "words_per_min": 155.4,
-        "syllables_approx": 10,
-        "syllables_per_sec": 3.7,
-        "avg_rms_energy": 0.1735,
-        "spectral_centroid_hz": 3318.4,
-        "vocal_band_ratio": 0.429
-      }
+      ]
     },
     {
       "id": 25,
-      "start": 143.52,
-      "end": 145.86,
-      "text": "We are broken outside of the line.",
+      "seek": 12700,
+      "start": 127.0,
+      "end": 131.7,
+      "text": "L'homme moyen, the man in the middle we draw, we crowned an abstraction to serve as the law!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " We",
-          "start": 143.52,
-          "end": 143.52,
-          "probability": 0.22
+          "word": "L'homme",
+          "start": 127.0,
+          "end": 127.397,
+          "probability": 1.0
         },
         {
-          "word": " are",
-          "start": 143.52,
-          "end": 143.82,
-          "probability": 0.46
+          "word": "moyen,",
+          "start": 127.397,
+          "end": 127.728,
+          "probability": 1.0
         },
         {
-          "word": " broken",
-          "start": 143.82,
-          "end": 144.34,
-          "probability": 0.013
+          "word": "the",
+          "start": 127.728,
+          "end": 127.927,
+          "probability": 1.0
         },
         {
-          "word": " outside",
-          "start": 144.34,
-          "end": 145.44,
-          "probability": 0.942
+          "word": "man",
+          "start": 127.927,
+          "end": 128.125,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 145.44,
-          "end": 145.86,
-          "probability": 0.774
+          "word": "in",
+          "start": 128.125,
+          "end": 128.258,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 145.86,
-          "end": 145.86,
-          "probability": 0.245
+          "word": "the",
+          "start": 128.258,
+          "end": 128.456,
+          "probability": 1.0
         },
         {
-          "word": " line.",
-          "start": 145.86,
-          "end": 145.86,
-          "probability": 0.005
+          "word": "middle",
+          "start": 128.456,
+          "end": 128.854,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 128.854,
+          "end": 128.986,
+          "probability": 1.0
+        },
+        {
+          "word": "draw,",
+          "start": 128.986,
+          "end": 129.251,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 129.251,
+          "end": 129.383,
+          "probability": 1.0
+        },
+        {
+          "word": "crowned",
+          "start": 129.383,
+          "end": 129.846,
+          "probability": 1.0
+        },
+        {
+          "word": "an",
+          "start": 129.846,
+          "end": 129.979,
+          "probability": 1.0
+        },
+        {
+          "word": "abstraction",
+          "start": 129.979,
+          "end": 130.707,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 130.707,
+          "end": 130.839,
+          "probability": 1.0
+        },
+        {
+          "word": "serve",
+          "start": 130.839,
+          "end": 131.17,
+          "probability": 1.0
+        },
+        {
+          "word": "as",
+          "start": 131.17,
+          "end": 131.303,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 131.303,
+          "end": 131.501,
+          "probability": 1.0
+        },
+        {
+          "word": "law!",
+          "start": 131.501,
+          "end": 131.7,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.34,
-        "word_count": 7,
-        "words_per_sec": 2.99,
-        "words_per_min": 179.4,
-        "syllables_approx": 9,
-        "syllables_per_sec": 3.85,
-        "avg_rms_energy": 0.0899,
-        "spectral_centroid_hz": 2498.4,
-        "vocal_band_ratio": 0.45
-      }
+      ]
     },
     {
       "id": 26,
-      "start": 146.24,
-      "end": 150.48,
-      "text": "1972, a century after my death, they take my fraction, they rename it the body mass index.",
+      "seek": 13190,
+      "start": 131.9,
+      "end": 138.9,
+      "text": "The average is beauty, if the center is whole, then every deviation must carry a toll!",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " 1972,",
-          "start": 146.24,
-          "end": 146.24,
-          "probability": 0.704
+          "word": "The",
+          "start": 131.9,
+          "end": 132.209,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 147.22,
-          "end": 147.52,
-          "probability": 0.976
+          "word": "average",
+          "start": 132.209,
+          "end": 132.929,
+          "probability": 1.0
         },
         {
-          "word": " century",
-          "start": 147.52,
-          "end": 147.68,
-          "probability": 0.18
+          "word": "is",
+          "start": 132.929,
+          "end": 133.135,
+          "probability": 1.0
         },
         {
-          "word": " after",
-          "start": 147.68,
-          "end": 148.08,
-          "probability": 0.998
+          "word": "beauty,",
+          "start": 133.135,
+          "end": 133.753,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 148.08,
-          "end": 148.26,
-          "probability": 0.993
+          "word": "if",
+          "start": 133.753,
+          "end": 133.959,
+          "probability": 1.0
         },
         {
-          "word": " death,",
-          "start": 148.26,
-          "end": 148.44,
-          "probability": 0.998
+          "word": "the",
+          "start": 133.959,
+          "end": 134.268,
+          "probability": 1.0
         },
         {
-          "word": " they",
-          "start": 148.6,
-          "end": 148.62,
-          "probability": 0.993
+          "word": "center",
+          "start": 134.268,
+          "end": 134.885,
+          "probability": 1.0
         },
         {
-          "word": " take",
-          "start": 148.62,
-          "end": 148.76,
-          "probability": 0.966
+          "word": "is",
+          "start": 134.885,
+          "end": 135.091,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 148.76,
-          "end": 148.88,
-          "probability": 0.997
+          "word": "whole,",
+          "start": 135.091,
+          "end": 135.606,
+          "probability": 1.0
         },
         {
-          "word": " fraction,",
-          "start": 148.88,
-          "end": 149.14,
-          "probability": 0.97
+          "word": "then",
+          "start": 135.606,
+          "end": 136.018,
+          "probability": 1.0
         },
         {
-          "word": " they",
-          "start": 149.44,
-          "end": 149.48,
-          "probability": 0.985
+          "word": "every",
+          "start": 136.018,
+          "end": 136.532,
+          "probability": 1.0
         },
         {
-          "word": " rename",
-          "start": 149.48,
-          "end": 149.7,
-          "probability": 0.953
+          "word": "deviation",
+          "start": 136.532,
+          "end": 137.459,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 149.7,
-          "end": 149.82,
-          "probability": 0.977
+          "word": "must",
+          "start": 137.459,
+          "end": 137.871,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 149.82,
-          "end": 149.92,
-          "probability": 0.899
+          "word": "carry",
+          "start": 137.871,
+          "end": 138.385,
+          "probability": 1.0
         },
         {
-          "word": " body",
-          "start": 149.92,
-          "end": 150.1,
-          "probability": 0.544
+          "word": "a",
+          "start": 138.385,
+          "end": 138.488,
+          "probability": 1.0
         },
         {
-          "word": " mass",
-          "start": 150.1,
-          "end": 150.26,
-          "probability": 0.909
-        },
-        {
-          "word": " index.",
-          "start": 150.26,
-          "end": 150.48,
-          "probability": 0.987
+          "word": "toll!",
+          "start": 138.488,
+          "end": 138.9,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.24,
-        "word_count": 17,
-        "words_per_sec": 4.01,
-        "words_per_min": 240.6,
-        "syllables_approx": 23,
-        "syllables_per_sec": 5.42,
-        "avg_rms_energy": 0.0338,
-        "spectral_centroid_hz": 2421.4,
-        "vocal_band_ratio": 0.495
-      }
+      ]
     },
     {
       "id": 27,
-      "start": 151.22,
-      "end": 156.48,
-      "text": "They put it in every doctor's office on earth, they use it on teenagers, they use it on athletes, they use it on mothers.",
+      "seek": 13940,
+      "start": 139.4,
+      "end": 142.1,
+      "text": "What if my center became your design?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " They",
-          "start": 151.22,
-          "end": 151.32,
-          "probability": 0.992
+          "word": "What",
+          "start": 139.4,
+          "end": 139.76,
+          "probability": 1.0
         },
         {
-          "word": " put",
-          "start": 151.32,
-          "end": 151.48,
-          "probability": 0.998
+          "word": "if",
+          "start": 139.76,
+          "end": 139.94,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 151.48,
-          "end": 151.58,
-          "probability": 0.985
+          "word": "my",
+          "start": 139.94,
+          "end": 140.12,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 151.58,
-          "end": 151.7,
-          "probability": 0.988
+          "word": "center",
+          "start": 140.12,
+          "end": 140.66,
+          "probability": 1.0
         },
         {
-          "word": " every",
-          "start": 151.7,
-          "end": 151.98,
-          "probability": 0.993
+          "word": "became",
+          "start": 140.66,
+          "end": 141.2,
+          "probability": 1.0
         },
         {
-          "word": " doctor's",
-          "start": 151.98,
-          "end": 152.38,
-          "probability": 0.976
+          "word": "your",
+          "start": 141.2,
+          "end": 141.56,
+          "probability": 1.0
         },
         {
-          "word": " office",
-          "start": 152.38,
-          "end": 152.62,
-          "probability": 0.997
-        },
-        {
-          "word": " on",
-          "start": 152.62,
-          "end": 152.8,
-          "probability": 0.98
-        },
-        {
-          "word": " earth,",
-          "start": 152.8,
-          "end": 153.0,
-          "probability": 0.548
-        },
-        {
-          "word": " they",
-          "start": 153.28,
-          "end": 153.34,
-          "probability": 0.991
-        },
-        {
-          "word": " use",
-          "start": 153.34,
-          "end": 153.48,
-          "probability": 0.992
-        },
-        {
-          "word": " it",
-          "start": 153.48,
-          "end": 153.6,
-          "probability": 0.996
-        },
-        {
-          "word": " on",
-          "start": 153.6,
-          "end": 153.68,
-          "probability": 0.997
-        },
-        {
-          "word": " teenagers,",
-          "start": 153.68,
-          "end": 153.92,
-          "probability": 0.994
-        },
-        {
-          "word": " they",
-          "start": 154.62,
-          "end": 154.7,
-          "probability": 0.996
-        },
-        {
-          "word": " use",
-          "start": 154.7,
-          "end": 154.84,
-          "probability": 0.999
-        },
-        {
-          "word": " it",
-          "start": 154.84,
-          "end": 154.96,
-          "probability": 0.998
-        },
-        {
-          "word": " on",
-          "start": 154.96,
-          "end": 155.04,
-          "probability": 0.998
-        },
-        {
-          "word": " athletes,",
-          "start": 155.04,
-          "end": 155.36,
-          "probability": 0.998
-        },
-        {
-          "word": " they",
-          "start": 155.78,
-          "end": 155.82,
-          "probability": 0.996
-        },
-        {
-          "word": " use",
-          "start": 155.82,
-          "end": 155.96,
-          "probability": 0.999
-        },
-        {
-          "word": " it",
-          "start": 155.96,
-          "end": 156.08,
-          "probability": 0.998
-        },
-        {
-          "word": " on",
-          "start": 156.08,
-          "end": 156.16,
-          "probability": 0.999
-        },
-        {
-          "word": " mothers.",
-          "start": 156.16,
-          "end": 156.48,
-          "probability": 0.992
+          "word": "design?",
+          "start": 141.56,
+          "end": 142.1,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.26,
-        "word_count": 24,
-        "words_per_sec": 4.56,
-        "words_per_min": 273.6,
-        "syllables_approx": 34,
-        "syllables_per_sec": 6.46,
-        "avg_rms_energy": 0.043,
-        "spectral_centroid_hz": 2218.8,
-        "vocal_band_ratio": 0.467
-      }
+      ]
     },
     {
       "id": 28,
-      "start": 156.48,
-      "end": 159.84,
-      "text": "They tell people their bones are an error and their curves are a sickness.",
+      "seek": 14352,
+      "start": 143.52,
+      "end": 145.86,
+      "text": "And we are all broken outside of the line?",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " They",
-          "start": 156.48,
-          "end": 157.24,
-          "probability": 0.101
+          "word": "And",
+          "start": 143.52,
+          "end": 143.733,
+          "probability": 1.0
         },
         {
-          "word": " tell",
-          "start": 157.24,
-          "end": 157.4,
-          "probability": 0.969
+          "word": "we",
+          "start": 143.733,
+          "end": 143.875,
+          "probability": 1.0
         },
         {
-          "word": " people",
-          "start": 157.4,
-          "end": 157.56,
-          "probability": 0.988
+          "word": "are",
+          "start": 143.875,
+          "end": 144.087,
+          "probability": 1.0
         },
         {
-          "word": " their",
-          "start": 157.56,
-          "end": 157.78,
-          "probability": 0.908
+          "word": "all",
+          "start": 144.087,
+          "end": 144.3,
+          "probability": 1.0
         },
         {
-          "word": " bones",
-          "start": 157.78,
-          "end": 158.06,
-          "probability": 0.99
+          "word": "broken",
+          "start": 144.3,
+          "end": 144.725,
+          "probability": 1.0
         },
         {
-          "word": " are",
-          "start": 158.06,
-          "end": 158.26,
-          "probability": 0.944
+          "word": "outside",
+          "start": 144.725,
+          "end": 145.222,
+          "probability": 1.0
         },
         {
-          "word": " an",
-          "start": 158.26,
-          "end": 158.36,
-          "probability": 0.661
+          "word": "of",
+          "start": 145.222,
+          "end": 145.364,
+          "probability": 1.0
         },
         {
-          "word": " error",
-          "start": 158.36,
-          "end": 158.6,
-          "probability": 0.918
+          "word": "the",
+          "start": 145.364,
+          "end": 145.576,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 158.6,
-          "end": 158.9,
-          "probability": 0.316
-        },
-        {
-          "word": " their",
-          "start": 158.9,
-          "end": 159.02,
-          "probability": 0.94
-        },
-        {
-          "word": " curves",
-          "start": 159.02,
-          "end": 159.28,
-          "probability": 0.98
-        },
-        {
-          "word": " are",
-          "start": 159.28,
-          "end": 159.44,
-          "probability": 0.987
-        },
-        {
-          "word": " a",
-          "start": 159.44,
-          "end": 159.52,
-          "probability": 0.93
-        },
-        {
-          "word": " sickness.",
-          "start": 159.52,
-          "end": 159.84,
-          "probability": 0.997
+          "word": "line?",
+          "start": 145.576,
+          "end": 145.86,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.36,
-        "word_count": 14,
-        "words_per_sec": 4.17,
-        "words_per_min": 250.2,
-        "syllables_approx": 18,
-        "syllables_per_sec": 5.36,
-        "avg_rms_energy": 0.0326,
-        "spectral_centroid_hz": 2154.4,
-        "vocal_band_ratio": 0.493
-      }
+      ]
     },
     {
       "id": 29,
-      "start": 160.4,
-      "end": 163.74,
-      "text": "Listen to me, in astronomy the error belongs to the observer.",
+      "seek": 14624,
+      "start": 146.24,
+      "end": 150.48,
+      "text": "Nineteen seventy-two, a century after my death, they take my fraction, they rename it the Body Mass Index.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Listen",
-          "start": 160.4,
-          "end": 160.58,
-          "probability": 0.95
+          "word": "Nineteen",
+          "start": 146.24,
+          "end": 146.644,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 160.58,
-          "end": 160.84,
-          "probability": 0.993
+          "word": "seventy-two,",
+          "start": 146.644,
+          "end": 147.149,
+          "probability": 1.0
         },
         {
-          "word": " me,",
-          "start": 160.84,
-          "end": 160.98,
-          "probability": 0.998
+          "word": "a",
+          "start": 147.149,
+          "end": 147.199,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 161.56,
-          "end": 161.78,
-          "probability": 0.872
+          "word": "century",
+          "start": 147.199,
+          "end": 147.552,
+          "probability": 1.0
         },
         {
-          "word": " astronomy",
-          "start": 161.78,
-          "end": 162.04,
-          "probability": 0.978
+          "word": "after",
+          "start": 147.552,
+          "end": 147.805,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 162.04,
-          "end": 162.5,
-          "probability": 0.77
+          "word": "my",
+          "start": 147.805,
+          "end": 147.906,
+          "probability": 1.0
         },
         {
-          "word": " error",
-          "start": 162.5,
-          "end": 162.7,
-          "probability": 0.948
+          "word": "death,",
+          "start": 147.906,
+          "end": 148.158,
+          "probability": 1.0
         },
         {
-          "word": " belongs",
-          "start": 162.7,
-          "end": 163.02,
-          "probability": 0.997
+          "word": "they",
+          "start": 148.158,
+          "end": 148.36,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 163.02,
-          "end": 163.34,
-          "probability": 0.997
+          "word": "take",
+          "start": 148.36,
+          "end": 148.562,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 163.34,
-          "end": 163.42,
-          "probability": 0.993
+          "word": "my",
+          "start": 148.562,
+          "end": 148.663,
+          "probability": 1.0
         },
         {
-          "word": " observer.",
-          "start": 163.42,
-          "end": 163.74,
-          "probability": 0.827
+          "word": "fraction,",
+          "start": 148.663,
+          "end": 149.067,
+          "probability": 1.0
+        },
+        {
+          "word": "they",
+          "start": 149.067,
+          "end": 149.269,
+          "probability": 1.0
+        },
+        {
+          "word": "rename",
+          "start": 149.269,
+          "end": 149.571,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 149.571,
+          "end": 149.672,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 149.672,
+          "end": 149.824,
+          "probability": 1.0
+        },
+        {
+          "word": "Body",
+          "start": 149.824,
+          "end": 150.026,
+          "probability": 1.0
+        },
+        {
+          "word": "Mass",
+          "start": 150.026,
+          "end": 150.228,
+          "probability": 1.0
+        },
+        {
+          "word": "Index.",
+          "start": 150.228,
+          "end": 150.48,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.34,
-        "word_count": 11,
-        "words_per_sec": 3.29,
-        "words_per_min": 197.4,
-        "syllables_approx": 19,
-        "syllables_per_sec": 5.69,
-        "avg_rms_energy": 0.0321,
-        "spectral_centroid_hz": 1982.8,
-        "vocal_band_ratio": 0.511
-      }
+      ]
     },
     {
       "id": 30,
-      "start": 164.46,
-      "end": 166.96,
-      "text": "The star was never wrong, your body was never wrong.",
+      "seek": 15122,
+      "start": 151.22,
+      "end": 156.48,
+      "text": "They put it in every doctor's office on earth. They use it on teenagers. They use it on athletes. They use it on mothers.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " The",
-          "start": 164.46,
-          "end": 164.48,
-          "probability": 0.943
+          "word": "They",
+          "start": 151.22,
+          "end": 151.446,
+          "probability": 1.0
         },
         {
-          "word": " star",
-          "start": 164.48,
-          "end": 164.7,
-          "probability": 0.953
+          "word": "put",
+          "start": 151.446,
+          "end": 151.616,
+          "probability": 1.0
         },
         {
-          "word": " was",
-          "start": 164.7,
-          "end": 164.88,
-          "probability": 0.992
+          "word": "it",
+          "start": 151.616,
+          "end": 151.729,
+          "probability": 1.0
         },
         {
-          "word": " never",
-          "start": 164.88,
-          "end": 165.12,
-          "probability": 0.997
+          "word": "in",
+          "start": 151.729,
+          "end": 151.842,
+          "probability": 1.0
         },
         {
-          "word": " wrong,",
-          "start": 165.12,
-          "end": 165.42,
-          "probability": 0.997
+          "word": "every",
+          "start": 151.842,
+          "end": 152.125,
+          "probability": 1.0
         },
         {
-          "word": " your",
-          "start": 165.86,
-          "end": 165.98,
-          "probability": 0.971
+          "word": "doctor's",
+          "start": 152.125,
+          "end": 152.521,
+          "probability": 1.0
         },
         {
-          "word": " body",
-          "start": 165.98,
-          "end": 166.22,
-          "probability": 0.999
+          "word": "office",
+          "start": 152.521,
+          "end": 152.86,
+          "probability": 1.0
         },
         {
-          "word": " was",
-          "start": 166.22,
-          "end": 166.4,
-          "probability": 0.997
+          "word": "on",
+          "start": 152.86,
+          "end": 152.973,
+          "probability": 1.0
         },
         {
-          "word": " never",
-          "start": 166.4,
-          "end": 166.66,
-          "probability": 0.998
+          "word": "earth.",
+          "start": 152.973,
+          "end": 153.256,
+          "probability": 1.0
         },
         {
-          "word": " wrong.",
-          "start": 166.66,
-          "end": 166.96,
-          "probability": 0.999
+          "word": "They",
+          "start": 153.256,
+          "end": 153.482,
+          "probability": 1.0
+        },
+        {
+          "word": "use",
+          "start": 153.482,
+          "end": 153.652,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 153.652,
+          "end": 153.765,
+          "probability": 1.0
+        },
+        {
+          "word": "on",
+          "start": 153.765,
+          "end": 153.878,
+          "probability": 1.0
+        },
+        {
+          "word": "teenagers.",
+          "start": 153.878,
+          "end": 154.387,
+          "probability": 1.0
+        },
+        {
+          "word": "They",
+          "start": 154.387,
+          "end": 154.614,
+          "probability": 1.0
+        },
+        {
+          "word": "use",
+          "start": 154.614,
+          "end": 154.783,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 154.783,
+          "end": 154.896,
+          "probability": 1.0
+        },
+        {
+          "word": "on",
+          "start": 154.896,
+          "end": 155.009,
+          "probability": 1.0
+        },
+        {
+          "word": "athletes.",
+          "start": 155.009,
+          "end": 155.462,
+          "probability": 1.0
+        },
+        {
+          "word": "They",
+          "start": 155.462,
+          "end": 155.688,
+          "probability": 1.0
+        },
+        {
+          "word": "use",
+          "start": 155.688,
+          "end": 155.858,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 155.858,
+          "end": 155.971,
+          "probability": 1.0
+        },
+        {
+          "word": "on",
+          "start": 155.971,
+          "end": 156.084,
+          "probability": 1.0
+        },
+        {
+          "word": "mothers.",
+          "start": 156.084,
+          "end": 156.48,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.5,
-        "word_count": 10,
-        "words_per_sec": 4.0,
-        "words_per_min": 240.0,
-        "syllables_approx": 13,
-        "syllables_per_sec": 5.2,
-        "avg_rms_energy": 0.0281,
-        "spectral_centroid_hz": 2031.3,
-        "vocal_band_ratio": 0.523
-      }
+      ]
     },
     {
       "id": 31,
-      "start": 168.44,
-      "end": 170.76,
-      "text": "1874, the Brussels sky clears.",
+      "seek": 15647,
+      "start": 156.48,
+      "end": 159.84,
+      "text": "They tell people their bones are an error and their curves are a sickness.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " 1874,",
-          "start": 168.44,
-          "end": 168.94,
-          "probability": 0.96
+          "word": "They",
+          "start": 156.48,
+          "end": 156.704,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 169.76,
-          "end": 169.92,
-          "probability": 0.939
+          "word": "tell",
+          "start": 156.704,
+          "end": 156.928,
+          "probability": 1.0
         },
         {
-          "word": " Brussels",
-          "start": 169.92,
-          "end": 170.08,
-          "probability": 0.755
+          "word": "people",
+          "start": 156.928,
+          "end": 157.264,
+          "probability": 1.0
         },
         {
-          "word": " sky",
-          "start": 170.08,
-          "end": 170.46,
-          "probability": 0.851
+          "word": "their",
+          "start": 157.264,
+          "end": 157.544,
+          "probability": 1.0
         },
         {
-          "word": " clears.",
-          "start": 170.46,
-          "end": 170.76,
-          "probability": 0.991
+          "word": "bones",
+          "start": 157.544,
+          "end": 157.824,
+          "probability": 1.0
+        },
+        {
+          "word": "are",
+          "start": 157.824,
+          "end": 157.992,
+          "probability": 1.0
+        },
+        {
+          "word": "an",
+          "start": 157.992,
+          "end": 158.104,
+          "probability": 1.0
+        },
+        {
+          "word": "error",
+          "start": 158.104,
+          "end": 158.384,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 158.384,
+          "end": 158.552,
+          "probability": 1.0
+        },
+        {
+          "word": "their",
+          "start": 158.552,
+          "end": 158.832,
+          "probability": 1.0
+        },
+        {
+          "word": "curves",
+          "start": 158.832,
+          "end": 159.168,
+          "probability": 1.0
+        },
+        {
+          "word": "are",
+          "start": 159.168,
+          "end": 159.336,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 159.336,
+          "end": 159.392,
+          "probability": 1.0
+        },
+        {
+          "word": "sickness.",
+          "start": 159.392,
+          "end": 159.84,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.32,
-        "word_count": 5,
-        "words_per_sec": 2.16,
-        "words_per_min": 129.6,
-        "syllables_approx": 5,
-        "syllables_per_sec": 2.16,
-        "avg_rms_energy": 0.0303,
-        "spectral_centroid_hz": 1876.4,
-        "vocal_band_ratio": 0.358
-      }
+      ]
     },
     {
       "id": 32,
-      "start": 171.66,
-      "end": 174.76,
-      "text": "No two stars burn with the same bright flame and no living person.",
+      "seek": 16040,
+      "start": 160.4,
+      "end": 163.74,
+      "text": "Listen to me: In astronomy, the error belongs to the observer.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " No",
-          "start": 171.66,
-          "end": 171.86,
-          "probability": 0.969
+          "word": "Listen",
+          "start": 160.4,
+          "end": 160.809,
+          "probability": 1.0
         },
         {
-          "word": " two",
-          "start": 171.86,
-          "end": 172.04,
-          "probability": 0.962
+          "word": "to",
+          "start": 160.809,
+          "end": 160.945,
+          "probability": 1.0
         },
         {
-          "word": " stars",
-          "start": 172.04,
-          "end": 172.3,
-          "probability": 0.923
+          "word": "me:",
+          "start": 160.945,
+          "end": 161.082,
+          "probability": 1.0
         },
         {
-          "word": " burn",
-          "start": 172.3,
-          "end": 172.56,
-          "probability": 0.75
+          "word": "In",
+          "start": 161.082,
+          "end": 161.218,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 172.56,
-          "end": 172.8,
-          "probability": 0.911
+          "word": "astronomy,",
+          "start": 161.218,
+          "end": 161.831,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 172.8,
-          "end": 172.88,
-          "probability": 0.937
+          "word": "the",
+          "start": 161.831,
+          "end": 162.036,
+          "probability": 1.0
         },
         {
-          "word": " same",
-          "start": 172.88,
-          "end": 173.06,
-          "probability": 0.974
+          "word": "error",
+          "start": 162.036,
+          "end": 162.377,
+          "probability": 1.0
         },
         {
-          "word": " bright",
-          "start": 173.06,
-          "end": 173.28,
-          "probability": 0.942
+          "word": "belongs",
+          "start": 162.377,
+          "end": 162.854,
+          "probability": 1.0
         },
         {
-          "word": " flame",
-          "start": 173.28,
-          "end": 173.56,
-          "probability": 0.999
+          "word": "to",
+          "start": 162.854,
+          "end": 162.99,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 173.56,
-          "end": 173.98,
-          "probability": 0.824
+          "word": "the",
+          "start": 162.99,
+          "end": 163.195,
+          "probability": 1.0
         },
         {
-          "word": " no",
-          "start": 173.98,
-          "end": 174.14,
-          "probability": 0.996
-        },
-        {
-          "word": " living",
-          "start": 174.14,
-          "end": 174.32,
-          "probability": 0.994
-        },
-        {
-          "word": " person.",
-          "start": 174.32,
-          "end": 174.76,
-          "probability": 0.996
+          "word": "observer.",
+          "start": 163.195,
+          "end": 163.74,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.1,
-        "word_count": 13,
-        "words_per_sec": 4.19,
-        "words_per_min": 251.4,
-        "syllables_approx": 15,
-        "syllables_per_sec": 4.84,
-        "avg_rms_energy": 0.0482,
-        "spectral_centroid_hz": 1701.1,
-        "vocal_band_ratio": 0.379
-      }
+      ]
     },
     {
       "id": 33,
-      "start": 175.2,
-      "end": 178.26,
-      "text": "It should ever be measured by an average man's name.",
+      "seek": 16446,
+      "start": 164.46,
+      "end": 166.96,
+      "text": "The star was never wrong. Your body was never wrong.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " It",
-          "start": 175.2,
-          "end": 175.62,
-          "probability": 0.335
+          "word": "The",
+          "start": 164.46,
+          "end": 164.643,
+          "probability": 1.0
         },
         {
-          "word": " should",
-          "start": 175.62,
-          "end": 175.88,
-          "probability": 0.995
+          "word": "star",
+          "start": 164.643,
+          "end": 164.887,
+          "probability": 1.0
         },
         {
-          "word": " ever",
-          "start": 175.88,
-          "end": 176.1,
-          "probability": 0.959
+          "word": "was",
+          "start": 164.887,
+          "end": 165.07,
+          "probability": 1.0
         },
         {
-          "word": " be",
-          "start": 176.1,
-          "end": 176.34,
-          "probability": 0.999
+          "word": "never",
+          "start": 165.07,
+          "end": 165.375,
+          "probability": 1.0
         },
         {
-          "word": " measured",
-          "start": 176.34,
-          "end": 176.62,
-          "probability": 0.993
+          "word": "wrong.",
+          "start": 165.375,
+          "end": 165.68,
+          "probability": 1.0
         },
         {
-          "word": " by",
-          "start": 176.62,
-          "end": 177.3,
-          "probability": 0.873
+          "word": "Your",
+          "start": 165.68,
+          "end": 165.923,
+          "probability": 1.0
         },
         {
-          "word": " an",
-          "start": 177.3,
-          "end": 177.42,
-          "probability": 0.996
+          "word": "body",
+          "start": 165.923,
+          "end": 166.167,
+          "probability": 1.0
         },
         {
-          "word": " average",
-          "start": 177.42,
-          "end": 177.66,
-          "probability": 0.979
+          "word": "was",
+          "start": 166.167,
+          "end": 166.35,
+          "probability": 1.0
         },
         {
-          "word": " man's",
-          "start": 177.66,
-          "end": 178.06,
-          "probability": 0.986
+          "word": "never",
+          "start": 166.35,
+          "end": 166.655,
+          "probability": 1.0
         },
         {
-          "word": " name.",
-          "start": 178.06,
-          "end": 178.26,
-          "probability": 0.999
+          "word": "wrong.",
+          "start": 166.655,
+          "end": 166.96,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.06,
-        "word_count": 10,
-        "words_per_sec": 3.27,
-        "words_per_min": 196.2,
-        "syllables_approx": 16,
-        "syllables_per_sec": 5.23,
-        "avg_rms_energy": 0.0124,
-        "spectral_centroid_hz": 2963.5,
-        "vocal_band_ratio": 0.495
-      }
+      ]
+    },
+    {
+      "id": 34,
+      "seek": 16844,
+      "start": 168.44,
+      "end": 170.76,
+      "text": "Eighteen seventy-four. The Brussels sky clears.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Eighteen",
+          "start": 168.44,
+          "end": 168.916,
+          "probability": 1.0
+        },
+        {
+          "word": "seventy-four.",
+          "start": 168.916,
+          "end": 169.57,
+          "probability": 1.0
+        },
+        {
+          "word": "The",
+          "start": 169.57,
+          "end": 169.749,
+          "probability": 1.0
+        },
+        {
+          "word": "Brussels",
+          "start": 169.749,
+          "end": 170.225,
+          "probability": 1.0
+        },
+        {
+          "word": "sky",
+          "start": 170.225,
+          "end": 170.403,
+          "probability": 1.0
+        },
+        {
+          "word": "clears.",
+          "start": 170.403,
+          "end": 170.76,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "seek": 17166,
+      "start": 171.66,
+      "end": 174.76,
+      "text": "No two stars burn with the same bright flame. And no living person",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "No",
+          "start": 171.66,
+          "end": 171.777,
+          "probability": 1.0
+        },
+        {
+          "word": "two",
+          "start": 171.777,
+          "end": 171.952,
+          "probability": 1.0
+        },
+        {
+          "word": "stars",
+          "start": 171.952,
+          "end": 172.245,
+          "probability": 1.0
+        },
+        {
+          "word": "burn",
+          "start": 172.245,
+          "end": 172.479,
+          "probability": 1.0
+        },
+        {
+          "word": "with",
+          "start": 172.479,
+          "end": 172.713,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 172.713,
+          "end": 172.888,
+          "probability": 1.0
+        },
+        {
+          "word": "same",
+          "start": 172.888,
+          "end": 173.122,
+          "probability": 1.0
+        },
+        {
+          "word": "bright",
+          "start": 173.122,
+          "end": 173.473,
+          "probability": 1.0
+        },
+        {
+          "word": "flame.",
+          "start": 173.473,
+          "end": 173.766,
+          "probability": 1.0
+        },
+        {
+          "word": "And",
+          "start": 173.766,
+          "end": 173.941,
+          "probability": 1.0
+        },
+        {
+          "word": "no",
+          "start": 173.941,
+          "end": 174.058,
+          "probability": 1.0
+        },
+        {
+          "word": "living",
+          "start": 174.058,
+          "end": 174.409,
+          "probability": 1.0
+        },
+        {
+          "word": "person",
+          "start": 174.409,
+          "end": 174.76,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "seek": 17520,
+      "start": 175.2,
+      "end": 178.26,
+      "text": "should ever be measured by an average man's name.",
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "should",
+          "start": 175.2,
+          "end": 175.671,
+          "probability": 1.0
+        },
+        {
+          "word": "ever",
+          "start": 175.671,
+          "end": 175.985,
+          "probability": 1.0
+        },
+        {
+          "word": "be",
+          "start": 175.985,
+          "end": 176.142,
+          "probability": 1.0
+        },
+        {
+          "word": "measured",
+          "start": 176.142,
+          "end": 176.769,
+          "probability": 1.0
+        },
+        {
+          "word": "by",
+          "start": 176.769,
+          "end": 176.926,
+          "probability": 1.0
+        },
+        {
+          "word": "an",
+          "start": 176.926,
+          "end": 177.083,
+          "probability": 1.0
+        },
+        {
+          "word": "average",
+          "start": 177.083,
+          "end": 177.632,
+          "probability": 1.0
+        },
+        {
+          "word": "man's",
+          "start": 177.632,
+          "end": 177.946,
+          "probability": 1.0
+        },
+        {
+          "word": "name.",
+          "start": 177.946,
+          "end": 178.26,
+          "probability": 1.0
+        }
+      ]
+    }
+  ],
+  "whisper_segments": [
+    {
+      "id": 1,
+      "start": 5.72,
+      "end": 11.5,
+      "text": "I spent my youth looking up at the sky, watching the stars as the seasons went by."
+    },
+    {
+      "id": 2,
+      "start": 11.5,
+      "end": 15.8,
+      "text": "Whenever we measured a planet's true place, our telescope errors spread out into space."
+    },
+    {
+      "id": 3,
+      "start": 15.8,
+      "end": 19.8,
+      "text": "A bell curve of errors, symmetric and neat, clustering right where the truth was complete."
+    },
+    {
+      "id": 4,
+      "start": 19.8,
+      "end": 23.68,
+      "text": "And then I looked down at the streets and the crowd, and I wondered if flesh had a center endowed."
+    },
+    {
+      "id": 5,
+      "start": 23.68,
+      "end": 31.58,
+      "text": "I founded the Royal Observatory dome, tracking the comets that wandered from home. Each astronomer's eye had a flicker of doubt, a fraction of error that scattered about."
+    },
+    {
+      "id": 6,
+      "start": 31.76,
+      "end": 39.5,
+      "text": "Yet Gauss gave us math for the drift in the dark: the normal bell curve always circles the mark. So I gathered the records of soldiers in line, their heights and their chests on a paper design."
+    },
+    {
+      "id": 7,
+      "start": 39.92,
+      "end": 43.62,
+      "text": "And there in the barracks, the curve re-appeared— the very same bell that the astronomers cleared!"
+    },
+    {
+      "id": 8,
+      "start": 43.92,
+      "end": 47.88,
+      "text": "I thought I had found what the Creator designed: the golden proportion of all humankind."
+    },
+    {
+      "id": 9,
+      "start": 47.88,
+      "end": 53.82,
+      "text": "I called him l'homme moyen—the Average Man— the sacred meridian where beauty began."
+    },
+    {
+      "id": 10,
+      "start": 55.58,
+      "end": 63.04,
+      "text": "I looked at the stars to discover the true! I mapped out the center to give it to you!"
+    },
+    {
+      "id": 11,
+      "start": 63.58,
+      "end": 71.02,
+      "text": "L'homme moyen, the man in the middle we draw, we crowned an abstraction to serve as the law! If the average is beauty, if the center is whole,"
+    },
+    {
+      "id": 12,
+      "start": 71.02,
+      "end": 78.24,
+      "text": "then every deviation must carry a toll! What if my center became your design,"
+    },
+    {
+      "id": 13,
+      "start": 79.24,
+      "end": 83.04,
+      "text": "and we are all broken outside of the line?"
+    },
+    {
+      "id": 14,
+      "start": 83.56,
+      "end": 87.66,
+      "text": "Five thousand soldiers, one single mold, measuring bodies like silver and gold."
+    },
+    {
+      "id": 15,
+      "start": 88.02,
+      "end": 93.42,
+      "text": "Five thousand soldiers, one single mold, a cage of statistics too rigid and cold. In eighteen thirty-two, with the data compiled,"
+    },
+    {
+      "id": 16,
+      "start": 93.98,
+      "end": 97.62,
+      "text": "I published my index on soldier and child. Five thousand Scotsmen with measuring tape,"
+    },
+    {
+      "id": 17,
+      "start": 97.62,
+      "end": 99.66,
+      "text": "I sought a clean formula tracking their shape."
+    },
+    {
+      "id": 18,
+      "start": 99.9,
+      "end": 103.7,
+      "text": "I noticed that weight doesn't double with size, as bodies grow taller, the volume must rise."
+    },
+    {
+      "id": 19,
+      "start": 103.86,
+      "end": 107.62,
+      "text": "So I drafted an index to study the state, to measure the welfare of nations and weight."
+    },
+    {
+      "id": 20,
+      "start": 107.92,
+      "end": 109.64,
+      "text": "I built it for crowds, for the census in hand—"
+    },
+    {
+      "id": 21,
+      "start": 109.86,
+      "end": 111.74,
+      "text": "I never intended a clinical brand!"
+    },
+    {
+      "id": 22,
+      "start": 111.98,
+      "end": 115.6,
+      "text": "I gave them a tool to observe the grand trend, not a scale in a clinic where spirits would bend."
+    },
+    {
+      "id": 23,
+      "start": 115.9,
+      "end": 119.72,
+      "text": "I never imagined the number I left would leave every mirror of comfort bereft!"
+    },
+    {
+      "id": 24,
+      "start": 120.08,
+      "end": 127.0,
+      "text": "I looked at the stars to discover the true! I mapped out the center to give it to you!"
+    },
+    {
+      "id": 25,
+      "start": 127.0,
+      "end": 131.7,
+      "text": "L'homme moyen, the man in the middle we draw, we crowned an abstraction to serve as the law!"
+    },
+    {
+      "id": 26,
+      "start": 131.9,
+      "end": 138.9,
+      "text": "The average is beauty, if the center is whole, then every deviation must carry a toll!"
+    },
+    {
+      "id": 27,
+      "start": 139.4,
+      "end": 142.1,
+      "text": "What if my center became your design?"
+    },
+    {
+      "id": 28,
+      "start": 143.52,
+      "end": 145.86,
+      "text": "And we are all broken outside of the line?"
+    },
+    {
+      "id": 29,
+      "start": 146.24,
+      "end": 150.48,
+      "text": "Nineteen seventy-two, a century after my death, they take my fraction, they rename it the Body Mass Index."
+    },
+    {
+      "id": 30,
+      "start": 151.22,
+      "end": 156.48,
+      "text": "They put it in every doctor's office on earth. They use it on teenagers. They use it on athletes. They use it on mothers."
+    },
+    {
+      "id": 31,
+      "start": 156.48,
+      "end": 159.84,
+      "text": "They tell people their bones are an error and their curves are a sickness."
+    },
+    {
+      "id": 32,
+      "start": 160.4,
+      "end": 163.74,
+      "text": "Listen to me: In astronomy, the error belongs to the observer."
+    },
+    {
+      "id": 33,
+      "start": 164.46,
+      "end": 166.96,
+      "text": "The star was never wrong. Your body was never wrong."
+    },
+    {
+      "id": 34,
+      "start": 168.44,
+      "end": 170.76,
+      "text": "Eighteen seventy-four. The Brussels sky clears."
+    },
+    {
+      "id": 35,
+      "start": 171.66,
+      "end": 174.76,
+      "text": "No two stars burn with the same bright flame. And no living person"
+    },
+    {
+      "id": 36,
+      "start": 175.2,
+      "end": 178.26,
+      "text": "should ever be measured by an average man's name."
     }
   ]
 }

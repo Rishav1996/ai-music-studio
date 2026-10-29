@@ -16,6 +16,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > same type, so within each section the order still reflects when things happened.
 
 ### Fixed
+- **Volume 3: "The Pattern Seekers" — Ground Truth Lyric Verification & Zero-Overflow Typography Engine Across All 6 Music Videos**:
+  - **Ground Truth Lyric Synchronization (`align_ground_truth_lyrics.py` & `verify_lyrics_integrity.py`):**
+    - Audited on-screen lyrics against authoritative `LYRICS.md` files, eliminating raw Faster-Whisper phonetic corruptions (e.g., "Gauss" -> "Goss", "l'homme moyen" -> "half-pointed" / "love a moi", "Crimean" -> "crimey in", "ANOVA" -> "isn't no of his", "logistic regression" -> "I'll have to stick repression") and 110 looped acoustic hallucination fragments during instrumental breaks.
+    - Re-aligned word-level and sentence-level timestamps in `audio_timeline.json` across all 6 tracks to guarantee 100% verbatim fidelity to the lyric scripts.
+    - Verified all 6 tracks pass automated integrity checks with zero known corruptions and 100% vocabulary match against `LYRICS.md`.
+  - **Typography Engine Upgrade (`_tools/videogen/lyric_builder.py`):**
+    - Built `balance_words_smart` with punctuation-aware splitting (evaluating breaks on `!`, `?`, `:`, `,`, `—`, `;`) to eliminate edge-overflow on long chorus lines (such as `"ALL MODELS ARE WRONG, BUT SOME ARE USEFUL!"`).
+    - Added multi-clause 3-line balancing and dynamic tracking attenuation (scaling down to 1.5 tracking and 14px space width) with automatic fallback to 38pt `FONT_VERSE` if any line exceeds 1650px.
+    - Confirmed via `check_all_bounds.py` that all lyric segments across all 6 tracks maintain >= 80px safety margins from screen boundaries.
+  - **Video Re-Rendering & Web-Optimization:**
+    - Re-rendered Full HD 1080p60 NVENC master video for Track 05 ("Fisher's Son-in-Law") with the balanced typography engine.
+    - Web-optimized all 6 Volume 3 videos (`optimize_vol3_sizes.py`) to lightweight distribution masters (~225–240 MB for Tracks 01–05, ~397 MB for Track 06, 54%–74% reduction).
+    - Executed Rule 15 visual QA certification via `qa_verify_all.py` and visually verified `qa_Track05_t055.png`, confirming `"USEFUL!"` is 100% intact, perfectly centered, and free of character collisions or clipping.
+
 - **Vol 2 Track 6: "The Drug That Saved Me" — Resolved Low-DPI Integer Advance Glyph Collisions & Re-rendered Master Video**:
   - Diagnosed mathematical root cause of overlapping/colliding characters across scenes: Manim CE divides `font_size` by `TEXT2SVG_ADJUSTMENT_FACTOR = 4.8` before invoking `manimpango.text2svg`. For small font sizes (9.5pt–15pt), the resulting Pango font sizes (1.8pt–3.1pt) caused Cairo/Pango's rasterizer on Windows to quantize fractional character advances to integer pixels (e.g. advance 1.23 rounded down to 1), causing adjacent letters (`se`, `ct`, `is`, `ff`, `ca`, `co`) to collide and overlap.
   - Upgraded `CleanText` in `_manim/theme.py` to always render internally at high precision (`BASE_RENDER_FONT_SIZE = 48.0`) and scale down to target font sizes via vector scaling, preserving exact sub-pixel kerning and wide open counters.
