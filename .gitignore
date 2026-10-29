@@ -33,6 +33,8 @@ Thumbs.db
 
 # Videogen Generated Intermediates (regenerable keyframes, clips, scenes)
 **/_video_gen/
+**/qa_frames_*/
+**/outputs_1m_dot_monochrome/
 
 # Analytics Toolkit Generated Data & Exports
 _tools/analytics/exports/
