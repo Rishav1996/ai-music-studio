@@ -38,7 +38,7 @@ The culmination of Volume 3 ('The Pattern Seekers'): The tools invented by the m
 
 ---
 🎵 Listen / Stream the Original Track:
-[USER TO PROVIDE FLOW MUSIC URL]
+https://www.flowmusic.app/song/aeb33f8c-e4ec-48a4-8fc0-0fec1c434e9c
 
 ---
 🛠️ CREDITS & PRODUCTION:

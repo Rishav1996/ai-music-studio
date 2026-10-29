@@ -383,6 +383,7 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 1 — "Regression to Mediocrity"
 **Inventor:** Francis Galton (1822–1911) — second biographical angle
 **Concept:** Regression to the Mean, Scatter Plots
+**Flow Music Track:** https://www.flowmusic.app/song/815f0248-be55-48e8-916d-6a8fa6719966
 
 **Verified Biography (new angle):**
 - Studying heights of fathers and sons, Galton found: extremely tall fathers had
@@ -402,6 +403,7 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 2 — "The Average Body"
 **Inventor:** Adolphe Quetelet (1796–1874)
 **Concept:** Normal Distribution applied to humans, "Average Man," Body Mass Index
+**Flow Music Track:** https://www.flowmusic.app/song/a7da17cf-a333-4088-8521-c7d2ea2aa5ac
 
 **Verified Biography:**
 - Belgian astronomer; founded the Brussels Royal Observatory.
@@ -424,6 +426,7 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 3 — "The Lamp and the Graph"
 **Inventor:** Florence Nightingale (1820–1910)
 **Concept:** Data Visualisation, Polar Area Diagram, Descriptive Epidemiology
+**Flow Music Track:** https://www.flowmusic.app/song/2b1f7a56-a317-4283-9572-cf4f531a2751
 
 **Verified Biography:**
 - Born into a wealthy British family; educated well above the norm for Victorian women.
@@ -450,6 +453,7 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 4 — "The Binary of Being"
 **Inventor:** Anchored in Joseph Berkson (1899–1982) and the history of Logistic Regression
 **Concept:** Logistic Regression, Binary Outcomes in Medicine
+**Flow Music Track:** https://www.flowmusic.app/song/3ac28117-6460-4c80-9721-848c39e58824
 
 **Verified Facts:**
 - Pierre-François Verhulst (1838–1845): first studied the logistic function for
@@ -469,6 +473,7 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 5 — "Fisher's Son-in-Law"
 **Inventor:** George Edward Pelham Box (1919–2013)
 **Concept:** Box-Jenkins Method, Model Fitting, "All models are wrong"
+**Flow Music Track:** https://www.flowmusic.app/song/ebfea5f4-5d81-4fdb-9e13-a9d9853eab73
 
 **Verified Biography:**
 - Born Gravesend, Kent; studied chemistry initially.
@@ -494,6 +499,7 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 6 — "Your Score"
 *(Conceptual — the algorithmic subject, told in second person)*
 **Concept:** Predictive Modelling, Algorithmic Bias, Credit Scoring
+**Flow Music Track:** https://www.flowmusic.app/song/aeb33f8c-e4ec-48a4-8fc0-0fec1c434e9c
 
 **Concept:** Told as "you" — a person whose loan, job, and housing are silently
 decided by models built from Galton's correlation, Quetelet's averages,

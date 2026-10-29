@@ -12,6 +12,7 @@ TRACKS = [
     {
         "id": "01",
         "folder": BASE_DIR / "01 - Regression to Mediocrity",
+        "flow_url": "https://www.flowmusic.app/song/815f0248-be55-48e8-916d-6a8fa6719966",
         "title": "Regression to Mediocrity",
         "subtitle": "Francis Galton & The Line of Best Fit",
         "genre": "Official Country-Rock / Folk-Pop",
@@ -39,6 +40,7 @@ TRACKS = [
     {
         "id": "02",
         "folder": BASE_DIR / "02 - The Average Body",
+        "flow_url": "https://www.flowmusic.app/song/a7da17cf-a333-4088-8521-c7d2ea2aa5ac",
         "title": "The Average Body",
         "subtitle": "Adolphe Quetelet & L'Homme Moyen",
         "genre": "Official Dark Pop / Alternative Rock",
@@ -66,6 +68,7 @@ TRACKS = [
     {
         "id": "03",
         "folder": BASE_DIR / "03 - The Lamp and the Graph",
+        "flow_url": "https://www.flowmusic.app/song/2b1f7a56-a317-4283-9572-cf4f531a2751",
         "title": "The Lamp and the Graph",
         "subtitle": "Florence Nightingale & The Polar Area Diagram",
         "genre": "Official Anthemic Pop-Rock / Electronic Rock",
@@ -93,6 +96,7 @@ TRACKS = [
     {
         "id": "04",
         "folder": BASE_DIR / "04 - The Binary of Being",
+        "flow_url": "https://www.flowmusic.app/song/3ac28117-6460-4c80-9721-848c39e58824",
         "title": "The Binary of Being",
         "subtitle": "David Cox, Joseph Berkson & Logistic Regression",
         "genre": "Official Dark Electronic Pop / R&B-Soul",
@@ -120,6 +124,7 @@ TRACKS = [
     {
         "id": "05",
         "folder": BASE_DIR / "05 - Fisher's Son-in-Law",
+        "flow_url": "https://www.flowmusic.app/song/ebfea5f4-5d81-4fdb-9e13-a9d9853eab73",
         "title": "Fisher's Son-in-Law",
         "subtitle": "George Box & Response Surface Methodology",
         "genre": "Official Heartland Rock / Folk-Rock",
@@ -147,6 +152,7 @@ TRACKS = [
     {
         "id": "06",
         "folder": BASE_DIR / "06 - Your Score",
+        "flow_url": "https://www.flowmusic.app/song/aeb33f8c-e4ec-48a4-8fc0-0fec1c434e9c",
         "title": "Your Score",
         "subtitle": "Predictive Classifiers & Algorithmic Reality",
         "genre": "Official Electronic Dance Music (EDM) / Synth-Pop",
@@ -217,7 +223,7 @@ def main():
 
 ---
 🎵 Listen / Stream the Original Track:
-[USER TO PROVIDE FLOW MUSIC URL]
+{t["flow_url"]}
 
 ---
 🛠️ CREDITS & PRODUCTION:
@@ -249,3 +255,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
