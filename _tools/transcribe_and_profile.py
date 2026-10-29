@@ -51,10 +51,10 @@ def analyze_audio_track(audio_path: Path, output_path: Path, model_size: str = "
     print(f"Tempo: {tempo_bpm:.2f} BPM, Total Beats: {total_beats}")
     
     # Transcribe with Faster-Whisper
-    print(f"Loading Faster-Whisper model ({model_size})...")
+    print(f"Loading Faster-Whisper model ({model_size}) on CPU (int8)...", flush=True)
     model = WhisperModel(model_size, device="cpu", compute_type="int8")
     
-    print(f"Transcribing audio with word timestamps (vad_filter={vad_filter})...")
+    print(f"Transcribing audio with word timestamps (vad_filter={vad_filter})...", flush=True)
     segments_raw, info = model.transcribe(
         str(audio_path),
         beam_size=5,

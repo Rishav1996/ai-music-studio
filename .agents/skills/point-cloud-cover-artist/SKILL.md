@@ -137,3 +137,4 @@ Before finalizing any cover art or poster, execute the automated binary check:
   - 16:9 Landscape: exactly 1920×1080 or 3840×2160.
   - 1:1 Square: exactly 3000×3000.
   - Vertical Poster: exactly 2400×3400.
+

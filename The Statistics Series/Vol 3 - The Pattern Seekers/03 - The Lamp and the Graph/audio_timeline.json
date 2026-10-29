@@ -1,0 +1,3872 @@
+{
+  "track_info": {
+    "audio_path": "The Statistics Series\\Vol 3 - The Pattern Seekers\\03 - The Lamp and the Graph\\The Lamp and the Graph.mp3",
+    "duration_sec": 182.21,
+    "tempo_bpm": 122.28,
+    "total_beats": 351
+  },
+  "segments": [
+    {
+      "id": 1,
+      "start": 30.0,
+      "end": 31.76,
+      "text": "The moment I studied the dawn geometry",
+      "words": [
+        {
+          "word": " The",
+          "start": 30.0,
+          "end": 30.0,
+          "probability": 0.064
+        },
+        {
+          "word": " moment",
+          "start": 30.0,
+          "end": 30.24,
+          "probability": 0.293
+        },
+        {
+          "word": " I",
+          "start": 30.24,
+          "end": 30.44,
+          "probability": 0.9
+        },
+        {
+          "word": " studied",
+          "start": 30.44,
+          "end": 30.7,
+          "probability": 0.933
+        },
+        {
+          "word": " the",
+          "start": 30.7,
+          "end": 30.94,
+          "probability": 0.867
+        },
+        {
+          "word": " dawn",
+          "start": 30.94,
+          "end": 31.2,
+          "probability": 0.461
+        },
+        {
+          "word": " geometry",
+          "start": 31.2,
+          "end": 31.76,
+          "probability": 0.837
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.76,
+        "word_count": 7,
+        "words_per_sec": 3.98,
+        "words_per_min": 238.8,
+        "syllables_approx": 11,
+        "syllables_per_sec": 6.25,
+        "avg_rms_energy": 0.1466,
+        "spectral_centroid_hz": 2922.8,
+        "vocal_band_ratio": 0.4
+      }
+    },
+    {
+      "id": 2,
+      "start": 31.76,
+      "end": 33.12,
+      "text": "Curves in a calculus drawer",
+      "words": [
+        {
+          "word": " Curves",
+          "start": 31.76,
+          "end": 32.26,
+          "probability": 0.673
+        },
+        {
+          "word": " in",
+          "start": 32.26,
+          "end": 32.34,
+          "probability": 0.841
+        },
+        {
+          "word": " a",
+          "start": 32.34,
+          "end": 32.4,
+          "probability": 0.618
+        },
+        {
+          "word": " calculus",
+          "start": 32.4,
+          "end": 32.64,
+          "probability": 0.914
+        },
+        {
+          "word": " drawer",
+          "start": 32.64,
+          "end": 33.12,
+          "probability": 0.298
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.36,
+        "word_count": 5,
+        "words_per_sec": 3.68,
+        "words_per_min": 220.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 6.62,
+        "avg_rms_energy": 0.1513,
+        "spectral_centroid_hz": 3285.2,
+        "vocal_band_ratio": 0.398
+      }
+    },
+    {
+      "id": 3,
+      "start": 33.12,
+      "end": 35.08,
+      "text": "Fifty-four-winter I stand for the heat",
+      "words": [
+        {
+          "word": " Fifty",
+          "start": 33.12,
+          "end": 33.56,
+          "probability": 0.181
+        },
+        {
+          "word": "-four",
+          "start": 33.56,
+          "end": 33.88,
+          "probability": 0.836
+        },
+        {
+          "word": "-winter",
+          "start": 33.88,
+          "end": 34.14,
+          "probability": 0.25
+        },
+        {
+          "word": " I",
+          "start": 34.14,
+          "end": 34.36,
+          "probability": 0.802
+        },
+        {
+          "word": " stand",
+          "start": 34.36,
+          "end": 34.52,
+          "probability": 0.205
+        },
+        {
+          "word": " for",
+          "start": 34.52,
+          "end": 34.72,
+          "probability": 0.989
+        },
+        {
+          "word": " the",
+          "start": 34.72,
+          "end": 34.86,
+          "probability": 0.985
+        },
+        {
+          "word": " heat",
+          "start": 34.86,
+          "end": 35.08,
+          "probability": 0.642
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.96,
+        "word_count": 8,
+        "words_per_sec": 4.08,
+        "words_per_min": 244.8,
+        "syllables_approx": 10,
+        "syllables_per_sec": 5.1,
+        "avg_rms_energy": 0.1416,
+        "spectral_centroid_hz": 3209.8,
+        "vocal_band_ratio": 0.406
+      }
+    },
+    {
+      "id": 4,
+      "start": 35.08,
+      "end": 37.04,
+      "text": "Where the crimey in war was an uncaring beast",
+      "words": [
+        {
+          "word": " Where",
+          "start": 35.08,
+          "end": 35.24,
+          "probability": 0.182
+        },
+        {
+          "word": " the",
+          "start": 35.24,
+          "end": 35.34,
+          "probability": 0.976
+        },
+        {
+          "word": " crimey",
+          "start": 35.34,
+          "end": 35.72,
+          "probability": 0.516
+        },
+        {
+          "word": " in",
+          "start": 35.72,
+          "end": 35.86,
+          "probability": 0.452
+        },
+        {
+          "word": " war",
+          "start": 35.86,
+          "end": 36.04,
+          "probability": 0.946
+        },
+        {
+          "word": " was",
+          "start": 36.04,
+          "end": 36.3,
+          "probability": 0.865
+        },
+        {
+          "word": " an",
+          "start": 36.3,
+          "end": 36.36,
+          "probability": 0.743
+        },
+        {
+          "word": " uncaring",
+          "start": 36.36,
+          "end": 36.72,
+          "probability": 0.962
+        },
+        {
+          "word": " beast",
+          "start": 36.72,
+          "end": 37.04,
+          "probability": 0.992
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.96,
+        "word_count": 9,
+        "words_per_sec": 4.59,
+        "words_per_min": 275.4,
+        "syllables_approx": 12,
+        "syllables_per_sec": 6.12,
+        "avg_rms_energy": 0.1563,
+        "spectral_centroid_hz": 3216.9,
+        "vocal_band_ratio": 0.389
+      }
+    },
+    {
+      "id": 5,
+      "start": 37.04,
+      "end": 40.14,
+      "text": "Let's keep firing hospitals hellers like that",
+      "words": [
+        {
+          "word": " Let's",
+          "start": 37.04,
+          "end": 37.84,
+          "probability": 0.53
+        },
+        {
+          "word": " keep",
+          "start": 37.84,
+          "end": 37.96,
+          "probability": 0.855
+        },
+        {
+          "word": " firing",
+          "start": 37.96,
+          "end": 38.24,
+          "probability": 0.551
+        },
+        {
+          "word": " hospitals",
+          "start": 38.24,
+          "end": 38.52,
+          "probability": 0.564
+        },
+        {
+          "word": " hellers",
+          "start": 38.52,
+          "end": 39.3,
+          "probability": 0.329
+        },
+        {
+          "word": " like",
+          "start": 39.3,
+          "end": 39.6,
+          "probability": 0.729
+        },
+        {
+          "word": " that",
+          "start": 39.6,
+          "end": 40.14,
+          "probability": 0.396
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.1,
+        "word_count": 7,
+        "words_per_sec": 2.26,
+        "words_per_min": 135.6,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.87,
+        "avg_rms_energy": 0.1265,
+        "spectral_centroid_hz": 3830.9,
+        "vocal_band_ratio": 0.397
+      }
+    },
+    {
+      "id": 6,
+      "start": 40.14,
+      "end": 41.84,
+      "text": "They're dead in the corner",
+      "words": [
+        {
+          "word": " They're",
+          "start": 40.14,
+          "end": 40.72,
+          "probability": 0.559
+        },
+        {
+          "word": " dead",
+          "start": 40.72,
+          "end": 40.98,
+          "probability": 0.376
+        },
+        {
+          "word": " in",
+          "start": 40.98,
+          "end": 41.3,
+          "probability": 0.941
+        },
+        {
+          "word": " the",
+          "start": 41.3,
+          "end": 41.42,
+          "probability": 0.49
+        },
+        {
+          "word": " corner",
+          "start": 41.42,
+          "end": 41.84,
+          "probability": 0.231
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.7,
+        "word_count": 5,
+        "words_per_sec": 2.94,
+        "words_per_min": 176.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 4.12,
+        "avg_rms_energy": 0.1675,
+        "spectral_centroid_hz": 3568.0,
+        "vocal_band_ratio": 0.386
+      }
+    },
+    {
+      "id": 7,
+      "start": 41.84,
+      "end": 43.8,
+      "text": "They're joking for it",
+      "words": [
+        {
+          "word": " They're",
+          "start": 41.84,
+          "end": 42.56,
+          "probability": 0.508
+        },
+        {
+          "word": " joking",
+          "start": 42.56,
+          "end": 43.04,
+          "probability": 0.55
+        },
+        {
+          "word": " for",
+          "start": 43.04,
+          "end": 43.44,
+          "probability": 0.522
+        },
+        {
+          "word": " it",
+          "start": 43.44,
+          "end": 43.8,
+          "probability": 0.727
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.96,
+        "word_count": 4,
+        "words_per_sec": 2.04,
+        "words_per_min": 122.4,
+        "syllables_approx": 6,
+        "syllables_per_sec": 3.06,
+        "avg_rms_energy": 0.165,
+        "spectral_centroid_hz": 3333.7,
+        "vocal_band_ratio": 0.401
+      }
+    },
+    {
+      "id": 8,
+      "start": 43.8,
+      "end": 45.76,
+      "text": "Not falling to politics",
+      "words": [
+        {
+          "word": " Not",
+          "start": 43.8,
+          "end": 44.58,
+          "probability": 0.748
+        },
+        {
+          "word": " falling",
+          "start": 44.58,
+          "end": 44.96,
+          "probability": 0.992
+        },
+        {
+          "word": " to",
+          "start": 44.96,
+          "end": 45.34,
+          "probability": 0.641
+        },
+        {
+          "word": " politics",
+          "start": 45.34,
+          "end": 45.76,
+          "probability": 0.167
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.96,
+        "word_count": 4,
+        "words_per_sec": 2.04,
+        "words_per_min": 122.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 3.57,
+        "avg_rms_energy": 0.1687,
+        "spectral_centroid_hz": 3162.8,
+        "vocal_band_ratio": 0.395
+      }
+    },
+    {
+      "id": 9,
+      "start": 45.76,
+      "end": 47.8,
+      "text": "I'll rarely steal",
+      "words": [
+        {
+          "word": " I'll",
+          "start": 45.76,
+          "end": 46.62,
+          "probability": 0.174
+        },
+        {
+          "word": " rarely",
+          "start": 46.62,
+          "end": 46.9,
+          "probability": 0.154
+        },
+        {
+          "word": " steal",
+          "start": 46.9,
+          "end": 47.8,
+          "probability": 0.949
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.04,
+        "word_count": 3,
+        "words_per_sec": 1.47,
+        "words_per_min": 88.2,
+        "syllables_approx": 6,
+        "syllables_per_sec": 2.94,
+        "avg_rms_energy": 0.169,
+        "spectral_centroid_hz": 3360.2,
+        "vocal_band_ratio": 0.382
+      }
+    },
+    {
+      "id": 10,
+      "start": 47.8,
+      "end": 49.86,
+      "text": "Ten times I'm grinding",
+      "words": [
+        {
+          "word": " Ten",
+          "start": 47.8,
+          "end": 48.56,
+          "probability": 0.259
+        },
+        {
+          "word": " times",
+          "start": 48.56,
+          "end": 48.94,
+          "probability": 0.744
+        },
+        {
+          "word": " I'm",
+          "start": 48.94,
+          "end": 49.48,
+          "probability": 0.489
+        },
+        {
+          "word": " grinding",
+          "start": 49.48,
+          "end": 49.86,
+          "probability": 0.203
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.06,
+        "word_count": 4,
+        "words_per_sec": 1.94,
+        "words_per_min": 116.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 3.4,
+        "avg_rms_energy": 0.1604,
+        "spectral_centroid_hz": 3431.5,
+        "vocal_band_ratio": 0.385
+      }
+    },
+    {
+      "id": 11,
+      "start": 49.86,
+      "end": 51.88,
+      "text": "I'm dying on heels",
+      "words": [
+        {
+          "word": " I'm",
+          "start": 49.86,
+          "end": 50.52,
+          "probability": 0.353
+        },
+        {
+          "word": " dying",
+          "start": 50.52,
+          "end": 50.96,
+          "probability": 0.82
+        },
+        {
+          "word": " on",
+          "start": 50.96,
+          "end": 51.32,
+          "probability": 0.482
+        },
+        {
+          "word": " heels",
+          "start": 51.32,
+          "end": 51.88,
+          "probability": 0.436
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.02,
+        "word_count": 4,
+        "words_per_sec": 1.98,
+        "words_per_min": 118.8,
+        "syllables_approx": 5,
+        "syllables_per_sec": 2.48,
+        "avg_rms_energy": 0.1633,
+        "spectral_centroid_hz": 3364.7,
+        "vocal_band_ratio": 0.423
+      }
+    },
+    {
+      "id": 12,
+      "start": 56.0,
+      "end": 56.7,
+      "text": "Don't take us in color",
+      "words": [
+        {
+          "word": " Don't",
+          "start": 55.75,
+          "end": 56.06,
+          "probability": 0.677
+        },
+        {
+          "word": " take",
+          "start": 56.06,
+          "end": 56.2,
+          "probability": 0.942
+        },
+        {
+          "word": " us",
+          "start": 56.2,
+          "end": 56.4,
+          "probability": 0.737
+        },
+        {
+          "word": " in",
+          "start": 56.4,
+          "end": 56.52,
+          "probability": 0.971
+        },
+        {
+          "word": " color",
+          "start": 56.52,
+          "end": 56.7,
+          "probability": 0.623
+        }
+      ],
+      "metrics": {
+        "duration_sec": 0.7,
+        "word_count": 5,
+        "words_per_sec": 7.14,
+        "words_per_min": 428.4,
+        "syllables_approx": 7,
+        "syllables_per_sec": 10.0,
+        "avg_rms_energy": 0.1098,
+        "spectral_centroid_hz": 3683.2,
+        "vocal_band_ratio": 0.312
+      }
+    },
+    {
+      "id": 13,
+      "start": 56.7,
+      "end": 57.7,
+      "text": "We're riding the floor",
+      "words": [
+        {
+          "word": " We're",
+          "start": 56.7,
+          "end": 57.04,
+          "probability": 0.501
+        },
+        {
+          "word": " riding",
+          "start": 57.04,
+          "end": 57.22,
+          "probability": 0.586
+        },
+        {
+          "word": " the",
+          "start": 57.22,
+          "end": 57.44,
+          "probability": 0.965
+        },
+        {
+          "word": " floor",
+          "start": 57.44,
+          "end": 57.7,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.0,
+        "word_count": 4,
+        "words_per_sec": 4.0,
+        "words_per_min": 240.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 6.0,
+        "avg_rms_energy": 0.1047,
+        "spectral_centroid_hz": 2704.6,
+        "vocal_band_ratio": 0.444
+      }
+    },
+    {
+      "id": 14,
+      "start": 57.7,
+      "end": 59.1,
+      "text": "Drowned in the sewers with me",
+      "words": [
+        {
+          "word": " Drowned",
+          "start": 57.7,
+          "end": 58.3,
+          "probability": 0.648
+        },
+        {
+          "word": " in",
+          "start": 58.3,
+          "end": 58.36,
+          "probability": 0.946
+        },
+        {
+          "word": " the",
+          "start": 58.36,
+          "end": 58.42,
+          "probability": 0.985
+        },
+        {
+          "word": " sewers",
+          "start": 58.42,
+          "end": 58.86,
+          "probability": 0.814
+        },
+        {
+          "word": " with",
+          "start": 58.86,
+          "end": 58.96,
+          "probability": 0.197
+        },
+        {
+          "word": " me",
+          "start": 58.96,
+          "end": 59.1,
+          "probability": 0.491
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.4,
+        "word_count": 6,
+        "words_per_sec": 4.29,
+        "words_per_min": 257.4,
+        "syllables_approx": 8,
+        "syllables_per_sec": 5.71,
+        "avg_rms_energy": 0.0867,
+        "spectral_centroid_hz": 2906.8,
+        "vocal_band_ratio": 0.412
+      }
+    },
+    {
+      "id": 15,
+      "start": 59.1,
+      "end": 61.72,
+      "text": "I counted every soldier who drew his last breath",
+      "words": [
+        {
+          "word": " I",
+          "start": 59.1,
+          "end": 59.38,
+          "probability": 0.014
+        },
+        {
+          "word": " counted",
+          "start": 59.38,
+          "end": 60.12,
+          "probability": 0.877
+        },
+        {
+          "word": " every",
+          "start": 60.12,
+          "end": 60.42,
+          "probability": 0.98
+        },
+        {
+          "word": " soldier",
+          "start": 60.42,
+          "end": 60.64,
+          "probability": 0.984
+        },
+        {
+          "word": " who",
+          "start": 60.64,
+          "end": 60.92,
+          "probability": 0.929
+        },
+        {
+          "word": " drew",
+          "start": 60.92,
+          "end": 61.1,
+          "probability": 0.998
+        },
+        {
+          "word": " his",
+          "start": 61.1,
+          "end": 61.3,
+          "probability": 0.992
+        },
+        {
+          "word": " last",
+          "start": 61.3,
+          "end": 61.4,
+          "probability": 0.991
+        },
+        {
+          "word": " breath",
+          "start": 61.4,
+          "end": 61.72,
+          "probability": 0.996
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.62,
+        "word_count": 9,
+        "words_per_sec": 3.44,
+        "words_per_min": 206.4,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.96,
+        "avg_rms_energy": 0.0983,
+        "spectral_centroid_hz": 2323.4,
+        "vocal_band_ratio": 0.46
+      }
+    },
+    {
+      "id": 16,
+      "start": 61.72,
+      "end": 63.62,
+      "text": "Tabulating causes of illness and death",
+      "words": [
+        {
+          "word": " Tabulating",
+          "start": 61.72,
+          "end": 62.28,
+          "probability": 0.668
+        },
+        {
+          "word": " causes",
+          "start": 62.28,
+          "end": 62.62,
+          "probability": 0.957
+        },
+        {
+          "word": " of",
+          "start": 62.62,
+          "end": 62.92,
+          "probability": 0.962
+        },
+        {
+          "word": " illness",
+          "start": 62.92,
+          "end": 63.12,
+          "probability": 0.996
+        },
+        {
+          "word": " and",
+          "start": 63.12,
+          "end": 63.4,
+          "probability": 0.95
+        },
+        {
+          "word": " death",
+          "start": 63.4,
+          "end": 63.62,
+          "probability": 0.972
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.9,
+        "word_count": 6,
+        "words_per_sec": 3.16,
+        "words_per_min": 189.6,
+        "syllables_approx": 11,
+        "syllables_per_sec": 5.79,
+        "avg_rms_energy": 0.1057,
+        "spectral_centroid_hz": 3022.2,
+        "vocal_band_ratio": 0.386
+      }
+    },
+    {
+      "id": 17,
+      "start": 63.62,
+      "end": 64.64,
+      "text": "I sent them the tables",
+      "words": [
+        {
+          "word": " I",
+          "start": 63.62,
+          "end": 63.88,
+          "probability": 0.91
+        },
+        {
+          "word": " sent",
+          "start": 63.88,
+          "end": 64.06,
+          "probability": 0.967
+        },
+        {
+          "word": " them",
+          "start": 64.06,
+          "end": 64.22,
+          "probability": 0.988
+        },
+        {
+          "word": " the",
+          "start": 64.22,
+          "end": 64.36,
+          "probability": 0.952
+        },
+        {
+          "word": " tables",
+          "start": 64.36,
+          "end": 64.64,
+          "probability": 0.982
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.02,
+        "word_count": 5,
+        "words_per_sec": 4.9,
+        "words_per_min": 294.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 5.88,
+        "avg_rms_energy": 0.1217,
+        "spectral_centroid_hz": 3518.0,
+        "vocal_band_ratio": 0.345
+      }
+    },
+    {
+      "id": 18,
+      "start": 64.64,
+      "end": 65.6,
+      "text": "I sent them the rows",
+      "words": [
+        {
+          "word": " I",
+          "start": 64.64,
+          "end": 64.86,
+          "probability": 0.74
+        },
+        {
+          "word": " sent",
+          "start": 64.86,
+          "end": 65.02,
+          "probability": 0.99
+        },
+        {
+          "word": " them",
+          "start": 65.02,
+          "end": 65.22,
+          "probability": 0.993
+        },
+        {
+          "word": " the",
+          "start": 65.22,
+          "end": 65.36,
+          "probability": 0.976
+        },
+        {
+          "word": " rows",
+          "start": 65.36,
+          "end": 65.6,
+          "probability": 0.436
+        }
+      ],
+      "metrics": {
+        "duration_sec": 0.96,
+        "word_count": 5,
+        "words_per_sec": 5.21,
+        "words_per_min": 312.6,
+        "syllables_approx": 5,
+        "syllables_per_sec": 5.21,
+        "avg_rms_energy": 0.1128,
+        "spectral_centroid_hz": 3009.2,
+        "vocal_band_ratio": 0.414
+      }
+    },
+    {
+      "id": 19,
+      "start": 65.6,
+      "end": 67.6,
+      "text": "And the generals sneered as the pile of rows",
+      "words": [
+        {
+          "word": " And",
+          "start": 65.6,
+          "end": 65.76,
+          "probability": 0.228
+        },
+        {
+          "word": " the",
+          "start": 65.76,
+          "end": 65.86,
+          "probability": 0.994
+        },
+        {
+          "word": " generals",
+          "start": 65.86,
+          "end": 66.18,
+          "probability": 0.796
+        },
+        {
+          "word": " sneered",
+          "start": 66.18,
+          "end": 66.62,
+          "probability": 0.978
+        },
+        {
+          "word": " as",
+          "start": 66.62,
+          "end": 66.74,
+          "probability": 0.977
+        },
+        {
+          "word": " the",
+          "start": 66.74,
+          "end": 66.82,
+          "probability": 0.986
+        },
+        {
+          "word": " pile",
+          "start": 66.82,
+          "end": 67.08,
+          "probability": 0.855
+        },
+        {
+          "word": " of",
+          "start": 67.08,
+          "end": 67.3,
+          "probability": 0.731
+        },
+        {
+          "word": " rows",
+          "start": 67.3,
+          "end": 67.6,
+          "probability": 0.755
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.0,
+        "word_count": 9,
+        "words_per_sec": 4.5,
+        "words_per_min": 270.0,
+        "syllables_approx": 12,
+        "syllables_per_sec": 6.0,
+        "avg_rms_energy": 0.1016,
+        "spectral_centroid_hz": 3240.8,
+        "vocal_band_ratio": 0.42
+      }
+    },
+    {
+      "id": 20,
+      "start": 67.6,
+      "end": 69.46,
+      "text": "They wouldn't read tables of numbers and signs",
+      "words": [
+        {
+          "word": " They",
+          "start": 67.6,
+          "end": 67.82,
+          "probability": 0.951
+        },
+        {
+          "word": " wouldn't",
+          "start": 67.82,
+          "end": 68.12,
+          "probability": 0.912
+        },
+        {
+          "word": " read",
+          "start": 68.12,
+          "end": 68.28,
+          "probability": 0.849
+        },
+        {
+          "word": " tables",
+          "start": 68.28,
+          "end": 68.6,
+          "probability": 0.989
+        },
+        {
+          "word": " of",
+          "start": 68.6,
+          "end": 68.8,
+          "probability": 0.975
+        },
+        {
+          "word": " numbers",
+          "start": 68.8,
+          "end": 69.08,
+          "probability": 0.997
+        },
+        {
+          "word": " and",
+          "start": 69.08,
+          "end": 69.26,
+          "probability": 0.797
+        },
+        {
+          "word": " signs",
+          "start": 69.26,
+          "end": 69.46,
+          "probability": 0.975
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.86,
+        "word_count": 8,
+        "words_per_sec": 4.3,
+        "words_per_min": 258.0,
+        "syllables_approx": 11,
+        "syllables_per_sec": 5.91,
+        "avg_rms_energy": 0.1133,
+        "spectral_centroid_hz": 3261.4,
+        "vocal_band_ratio": 0.386
+      }
+    },
+    {
+      "id": 21,
+      "start": 69.46,
+      "end": 71.6,
+      "text": "So I turned my statistics to color and line",
+      "words": [
+        {
+          "word": " So",
+          "start": 69.46,
+          "end": 69.68,
+          "probability": 0.72
+        },
+        {
+          "word": " I",
+          "start": 69.68,
+          "end": 69.78,
+          "probability": 0.974
+        },
+        {
+          "word": " turned",
+          "start": 69.78,
+          "end": 69.94,
+          "probability": 0.82
+        },
+        {
+          "word": " my",
+          "start": 69.94,
+          "end": 70.1,
+          "probability": 0.993
+        },
+        {
+          "word": " statistics",
+          "start": 70.1,
+          "end": 70.44,
+          "probability": 0.983
+        },
+        {
+          "word": " to",
+          "start": 70.44,
+          "end": 70.76,
+          "probability": 0.8
+        },
+        {
+          "word": " color",
+          "start": 70.76,
+          "end": 71.04,
+          "probability": 0.845
+        },
+        {
+          "word": " and",
+          "start": 71.04,
+          "end": 71.26,
+          "probability": 0.732
+        },
+        {
+          "word": " line",
+          "start": 71.26,
+          "end": 71.6,
+          "probability": 0.96
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.14,
+        "word_count": 9,
+        "words_per_sec": 4.21,
+        "words_per_min": 252.6,
+        "syllables_approx": 13,
+        "syllables_per_sec": 6.07,
+        "avg_rms_energy": 0.1125,
+        "spectral_centroid_hz": 3739.9,
+        "vocal_band_ratio": 0.396
+      }
+    },
+    {
+      "id": 22,
+      "start": 71.6,
+      "end": 73.3,
+      "text": "I know you",
+      "words": [
+        {
+          "word": " I",
+          "start": 71.6,
+          "end": 71.96,
+          "probability": 0.763
+        },
+        {
+          "word": " know",
+          "start": 71.96,
+          "end": 72.94,
+          "probability": 0.054
+        },
+        {
+          "word": " you",
+          "start": 72.94,
+          "end": 73.3,
+          "probability": 0.842
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.7,
+        "word_count": 3,
+        "words_per_sec": 1.76,
+        "words_per_min": 105.6,
+        "syllables_approx": 3,
+        "syllables_per_sec": 1.76,
+        "avg_rms_energy": 0.1172,
+        "spectral_centroid_hz": 3103.2,
+        "vocal_band_ratio": 0.413
+      }
+    },
+    {
+      "id": 23,
+      "start": 73.3,
+      "end": 76.88,
+      "text": "I cut the circle into twelve cold months",
+      "words": [
+        {
+          "word": " I",
+          "start": 73.3,
+          "end": 73.64,
+          "probability": 0.766
+        },
+        {
+          "word": " cut",
+          "start": 73.64,
+          "end": 73.9,
+          "probability": 0.969
+        },
+        {
+          "word": " the",
+          "start": 73.9,
+          "end": 74.1,
+          "probability": 0.926
+        },
+        {
+          "word": " circle",
+          "start": 74.1,
+          "end": 74.42,
+          "probability": 0.997
+        },
+        {
+          "word": " into",
+          "start": 74.42,
+          "end": 75.06,
+          "probability": 0.981
+        },
+        {
+          "word": " twelve",
+          "start": 75.06,
+          "end": 75.54,
+          "probability": 0.498
+        },
+        {
+          "word": " cold",
+          "start": 75.54,
+          "end": 75.94,
+          "probability": 0.092
+        },
+        {
+          "word": " months",
+          "start": 75.94,
+          "end": 76.88,
+          "probability": 0.989
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.58,
+        "word_count": 8,
+        "words_per_sec": 2.23,
+        "words_per_min": 133.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 2.51,
+        "avg_rms_energy": 0.1005,
+        "spectral_centroid_hz": 2851.6,
+        "vocal_band_ratio": 0.425
+      }
+    },
+    {
+      "id": 24,
+      "start": 76.88,
+      "end": 79.04,
+      "text": "I drew the pebbles with them",
+      "words": [
+        {
+          "word": " I",
+          "start": 76.88,
+          "end": 77.54,
+          "probability": 0.978
+        },
+        {
+          "word": " drew",
+          "start": 77.54,
+          "end": 77.78,
+          "probability": 0.995
+        },
+        {
+          "word": " the",
+          "start": 77.78,
+          "end": 78.04,
+          "probability": 0.992
+        },
+        {
+          "word": " pebbles",
+          "start": 78.04,
+          "end": 78.6,
+          "probability": 0.732
+        },
+        {
+          "word": " with",
+          "start": 78.6,
+          "end": 78.84,
+          "probability": 0.776
+        },
+        {
+          "word": " them",
+          "start": 78.84,
+          "end": 79.04,
+          "probability": 0.261
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.16,
+        "word_count": 6,
+        "words_per_sec": 2.78,
+        "words_per_min": 166.8,
+        "syllables_approx": 7,
+        "syllables_per_sec": 3.24,
+        "avg_rms_energy": 0.1055,
+        "spectral_centroid_hz": 3002.5,
+        "vocal_band_ratio": 0.421
+      }
+    },
+    {
+      "id": 25,
+      "start": 79.04,
+      "end": 79.98,
+      "text": "The crevices see it",
+      "words": [
+        {
+          "word": " The",
+          "start": 79.04,
+          "end": 79.14,
+          "probability": 0.483
+        },
+        {
+          "word": " crevices",
+          "start": 79.14,
+          "end": 79.66,
+          "probability": 0.204
+        },
+        {
+          "word": " see",
+          "start": 79.66,
+          "end": 79.86,
+          "probability": 0.523
+        },
+        {
+          "word": " it",
+          "start": 79.86,
+          "end": 79.98,
+          "probability": 0.268
+        }
+      ],
+      "metrics": {
+        "duration_sec": 0.94,
+        "word_count": 4,
+        "words_per_sec": 4.26,
+        "words_per_min": 255.6,
+        "syllables_approx": 6,
+        "syllables_per_sec": 6.38,
+        "avg_rms_energy": 0.1418,
+        "spectral_centroid_hz": 3444.2,
+        "vocal_band_ratio": 0.446
+      }
+    },
+    {
+      "id": 26,
+      "start": 79.98,
+      "end": 81.24,
+      "text": "Swore the red of a blade",
+      "words": [
+        {
+          "word": " Swore",
+          "start": 79.98,
+          "end": 80.36,
+          "probability": 0.163
+        },
+        {
+          "word": " the",
+          "start": 80.36,
+          "end": 80.62,
+          "probability": 0.949
+        },
+        {
+          "word": " red",
+          "start": 80.62,
+          "end": 80.82,
+          "probability": 0.953
+        },
+        {
+          "word": " of",
+          "start": 80.82,
+          "end": 80.96,
+          "probability": 0.944
+        },
+        {
+          "word": " a",
+          "start": 80.96,
+          "end": 81.1,
+          "probability": 0.596
+        },
+        {
+          "word": " blade",
+          "start": 81.1,
+          "end": 81.24,
+          "probability": 0.671
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.26,
+        "word_count": 6,
+        "words_per_sec": 4.76,
+        "words_per_min": 285.6,
+        "syllables_approx": 6,
+        "syllables_per_sec": 4.76,
+        "avg_rms_energy": 0.1188,
+        "spectral_centroid_hz": 2898.8,
+        "vocal_band_ratio": 0.467
+      }
+    },
+    {
+      "id": 27,
+      "start": 81.24,
+      "end": 82.24,
+      "text": "Exposing the slaughter",
+      "words": [
+        {
+          "word": " Exposing",
+          "start": 81.24,
+          "end": 81.78,
+          "probability": 0.776
+        },
+        {
+          "word": " the",
+          "start": 81.78,
+          "end": 82.06,
+          "probability": 0.751
+        },
+        {
+          "word": " slaughter",
+          "start": 82.06,
+          "end": 82.24,
+          "probability": 0.893
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.0,
+        "word_count": 3,
+        "words_per_sec": 3.0,
+        "words_per_min": 180.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 6.0,
+        "avg_rms_energy": 0.1151,
+        "spectral_centroid_hz": 3389.2,
+        "vocal_band_ratio": 0.405
+      }
+    },
+    {
+      "id": 28,
+      "start": 82.24,
+      "end": 83.26,
+      "text": "Name legends make",
+      "words": [
+        {
+          "word": " Name",
+          "start": 82.24,
+          "end": 82.72,
+          "probability": 0.006
+        },
+        {
+          "word": " legends",
+          "start": 82.72,
+          "end": 82.96,
+          "probability": 0.261
+        },
+        {
+          "word": " make",
+          "start": 82.96,
+          "end": 83.26,
+          "probability": 0.168
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.02,
+        "word_count": 3,
+        "words_per_sec": 2.94,
+        "words_per_min": 176.4,
+        "syllables_approx": 4,
+        "syllables_per_sec": 3.92,
+        "avg_rms_energy": 0.1109,
+        "spectral_centroid_hz": 2743.8,
+        "vocal_band_ratio": 0.496
+      }
+    },
+    {
+      "id": 29,
+      "start": 83.26,
+      "end": 85.2,
+      "text": "Do you remember my love in the dark of the hall",
+      "words": [
+        {
+          "word": " Do",
+          "start": 83.26,
+          "end": 83.52,
+          "probability": 0.134
+        },
+        {
+          "word": " you",
+          "start": 83.52,
+          "end": 83.52,
+          "probability": 0.782
+        },
+        {
+          "word": " remember",
+          "start": 83.52,
+          "end": 83.7,
+          "probability": 0.995
+        },
+        {
+          "word": " my",
+          "start": 83.7,
+          "end": 84.06,
+          "probability": 0.967
+        },
+        {
+          "word": " love",
+          "start": 84.06,
+          "end": 84.22,
+          "probability": 0.934
+        },
+        {
+          "word": " in",
+          "start": 84.22,
+          "end": 84.4,
+          "probability": 0.903
+        },
+        {
+          "word": " the",
+          "start": 84.4,
+          "end": 84.52,
+          "probability": 0.98
+        },
+        {
+          "word": " dark",
+          "start": 84.52,
+          "end": 84.72,
+          "probability": 0.978
+        },
+        {
+          "word": " of",
+          "start": 84.72,
+          "end": 84.9,
+          "probability": 0.963
+        },
+        {
+          "word": " the",
+          "start": 84.9,
+          "end": 85.04,
+          "probability": 0.308
+        },
+        {
+          "word": " hall",
+          "start": 85.04,
+          "end": 85.2,
+          "probability": 0.519
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.94,
+        "word_count": 11,
+        "words_per_sec": 5.67,
+        "words_per_min": 340.2,
+        "syllables_approx": 13,
+        "syllables_per_sec": 6.7,
+        "avg_rms_energy": 0.1221,
+        "spectral_centroid_hz": 2470.9,
+        "vocal_band_ratio": 0.508
+      }
+    },
+    {
+      "id": 30,
+      "start": 85.2,
+      "end": 87.26,
+      "text": "Oh, well, it was my life that tore down the hall",
+      "words": [
+        {
+          "word": " Oh,",
+          "start": 85.2,
+          "end": 85.28,
+          "probability": 0.044
+        },
+        {
+          "word": " well,",
+          "start": 85.4,
+          "end": 85.58,
+          "probability": 0.266
+        },
+        {
+          "word": " it",
+          "start": 85.66,
+          "end": 85.72,
+          "probability": 0.729
+        },
+        {
+          "word": " was",
+          "start": 85.72,
+          "end": 85.86,
+          "probability": 0.983
+        },
+        {
+          "word": " my",
+          "start": 85.86,
+          "end": 86.04,
+          "probability": 0.975
+        },
+        {
+          "word": " life",
+          "start": 86.04,
+          "end": 86.22,
+          "probability": 0.255
+        },
+        {
+          "word": " that",
+          "start": 86.22,
+          "end": 86.52,
+          "probability": 0.61
+        },
+        {
+          "word": " tore",
+          "start": 86.52,
+          "end": 86.7,
+          "probability": 0.94
+        },
+        {
+          "word": " down",
+          "start": 86.7,
+          "end": 86.92,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 86.92,
+          "end": 87.02,
+          "probability": 0.954
+        },
+        {
+          "word": " hall",
+          "start": 87.02,
+          "end": 87.26,
+          "probability": 0.038
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.06,
+        "word_count": 11,
+        "words_per_sec": 5.34,
+        "words_per_min": 320.4,
+        "syllables_approx": 11,
+        "syllables_per_sec": 5.34,
+        "avg_rms_energy": 0.127,
+        "spectral_centroid_hz": 2706.6,
+        "vocal_band_ratio": 0.477
+      }
+    },
+    {
+      "id": 31,
+      "start": 89.44,
+      "end": 93.98,
+      "text": "Oh, I l aled with myola",
+      "words": [
+        {
+          "word": " Oh,",
+          "start": 89.44,
+          "end": 90.0,
+          "probability": 0.053
+        },
+        {
+          "word": " I",
+          "start": 92.94,
+          "end": 92.94,
+          "probability": 0.065
+        },
+        {
+          "word": " l",
+          "start": 92.94,
+          "end": 92.94,
+          "probability": 0.0
+        },
+        {
+          "word": " aled",
+          "start": 92.94,
+          "end": 93.28,
+          "probability": 0.136
+        },
+        {
+          "word": " with",
+          "start": 93.28,
+          "end": 93.74,
+          "probability": 0.027
+        },
+        {
+          "word": " myola",
+          "start": 93.74,
+          "end": 93.98,
+          "probability": 0.453
+        }
+      ],
+      "metrics": {
+        "duration_sec": 4.54,
+        "word_count": 6,
+        "words_per_sec": 1.32,
+        "words_per_min": 79.2,
+        "syllables_approx": 8,
+        "syllables_per_sec": 1.76,
+        "avg_rms_energy": 0.1334,
+        "spectral_centroid_hz": 2937.3,
+        "vocal_band_ratio": 0.502
+      }
+    },
+    {
+      "id": 32,
+      "start": 93.98,
+      "end": 94.04,
+      "text": "whiskey",
+      "words": [
+        {
+          "word": " whiskey",
+          "start": 93.98,
+          "end": 94.04,
+          "probability": 0.0
+        }
+      ],
+      "metrics": {
+        "duration_sec": 0.06,
+        "word_count": 1,
+        "words_per_sec": 16.67,
+        "words_per_min": 1000.2,
+        "syllables_approx": 2,
+        "syllables_per_sec": 33.33,
+        "avg_rms_energy": 0.0929,
+        "spectral_centroid_hz": 2716.5,
+        "vocal_band_ratio": 0.729
+      }
+    },
+    {
+      "id": 33,
+      "start": 94.04,
+      "end": 96.14,
+      "text": "Weas now that tore down the hall",
+      "words": [
+        {
+          "word": " Weas",
+          "start": 94.04,
+          "end": 94.04,
+          "probability": 0.002
+        },
+        {
+          "word": " now",
+          "start": 94.04,
+          "end": 94.04,
+          "probability": 0.003
+        },
+        {
+          "word": " that",
+          "start": 94.04,
+          "end": 94.26,
+          "probability": 0.168
+        },
+        {
+          "word": " tore",
+          "start": 94.26,
+          "end": 94.6,
+          "probability": 0.824
+        },
+        {
+          "word": " down",
+          "start": 94.6,
+          "end": 95.22,
+          "probability": 0.921
+        },
+        {
+          "word": " the",
+          "start": 95.22,
+          "end": 95.56,
+          "probability": 0.801
+        },
+        {
+          "word": " hall",
+          "start": 95.56,
+          "end": 96.14,
+          "probability": 0.923
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.1,
+        "word_count": 7,
+        "words_per_sec": 3.33,
+        "words_per_min": 199.8,
+        "syllables_approx": 7,
+        "syllables_per_sec": 3.33,
+        "avg_rms_energy": 0.1263,
+        "spectral_centroid_hz": 3497.8,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 34,
+      "start": 96.14,
+      "end": 98.78,
+      "text": "Whbell wide, strap up for me",
+      "words": [
+        {
+          "word": " Whbell",
+          "start": 96.14,
+          "end": 97.12,
+          "probability": 0.003
+        },
+        {
+          "word": " wide,",
+          "start": 97.12,
+          "end": 97.52,
+          "probability": 0.262
+        },
+        {
+          "word": " strap",
+          "start": 97.88,
+          "end": 97.96,
+          "probability": 0.0
+        },
+        {
+          "word": " up",
+          "start": 97.96,
+          "end": 98.26,
+          "probability": 0.234
+        },
+        {
+          "word": " for",
+          "start": 98.26,
+          "end": 98.5,
+          "probability": 0.231
+        },
+        {
+          "word": " me",
+          "start": 98.5,
+          "end": 98.78,
+          "probability": 0.854
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.64,
+        "word_count": 6,
+        "words_per_sec": 2.27,
+        "words_per_min": 136.2,
+        "syllables_approx": 6,
+        "syllables_per_sec": 2.27,
+        "avg_rms_energy": 0.1667,
+        "spectral_centroid_hz": 3329.8,
+        "vocal_band_ratio": 0.399
+      }
+    },
+    {
+      "id": 35,
+      "start": 98.78,
+      "end": 100.62,
+      "text": "Oh thereoir Pates",
+      "words": [
+        {
+          "word": " Oh",
+          "start": 98.78,
+          "end": 99.1,
+          "probability": 0.243
+        },
+        {
+          "word": " thereoir",
+          "start": 99.1,
+          "end": 99.86,
+          "probability": 0.008
+        },
+        {
+          "word": " Pates",
+          "start": 99.86,
+          "end": 100.62,
+          "probability": 0.073
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.84,
+        "word_count": 3,
+        "words_per_sec": 1.63,
+        "words_per_min": 97.8,
+        "syllables_approx": 5,
+        "syllables_per_sec": 2.72,
+        "avg_rms_energy": 0.1724,
+        "spectral_centroid_hz": 3145.3,
+        "vocal_band_ratio": 0.428
+      }
+    },
+    {
+      "id": 36,
+      "start": 101.2,
+      "end": 104.08,
+      "text": "Turning the data to the righteous, the race",
+      "words": [
+        {
+          "word": " Turning",
+          "start": 101.02,
+          "end": 101.3,
+          "probability": 0.202
+        },
+        {
+          "word": " the",
+          "start": 101.3,
+          "end": 101.64,
+          "probability": 0.663
+        },
+        {
+          "word": " data",
+          "start": 101.64,
+          "end": 102.04,
+          "probability": 0.708
+        },
+        {
+          "word": " to",
+          "start": 102.04,
+          "end": 102.44,
+          "probability": 0.964
+        },
+        {
+          "word": " the",
+          "start": 102.44,
+          "end": 102.72,
+          "probability": 0.235
+        },
+        {
+          "word": " righteous,",
+          "start": 102.72,
+          "end": 103.28,
+          "probability": 0.343
+        },
+        {
+          "word": " the",
+          "start": 103.28,
+          "end": 103.82,
+          "probability": 0.012
+        },
+        {
+          "word": " race",
+          "start": 103.82,
+          "end": 104.08,
+          "probability": 0.005
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.88,
+        "word_count": 8,
+        "words_per_sec": 2.78,
+        "words_per_min": 166.8,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.82,
+        "avg_rms_energy": 0.1658,
+        "spectral_centroid_hz": 3393.8,
+        "vocal_band_ratio": 0.407
+      }
+    },
+    {
+      "id": 37,
+      "start": 104.08,
+      "end": 105.84,
+      "text": "Whbell wide, five",
+      "words": [
+        {
+          "word": " Whbell",
+          "start": 104.08,
+          "end": 105.04,
+          "probability": 0.612
+        },
+        {
+          "word": " wide,",
+          "start": 105.04,
+          "end": 105.56,
+          "probability": 0.998
+        },
+        {
+          "word": " five",
+          "start": 105.82,
+          "end": 105.84,
+          "probability": 0.002
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.76,
+        "word_count": 3,
+        "words_per_sec": 1.7,
+        "words_per_min": 102.0,
+        "syllables_approx": 3,
+        "syllables_per_sec": 1.7,
+        "avg_rms_energy": 0.1583,
+        "spectral_centroid_hz": 3301.3,
+        "vocal_band_ratio": 0.411
+      }
+    },
+    {
+      "id": 38,
+      "start": 105.84,
+      "end": 106.9,
+      "text": "Baddles in the blue",
+      "words": [
+        {
+          "word": " Baddles",
+          "start": 105.84,
+          "end": 106.1,
+          "probability": 0.436
+        },
+        {
+          "word": " in",
+          "start": 106.1,
+          "end": 106.38,
+          "probability": 0.624
+        },
+        {
+          "word": " the",
+          "start": 106.38,
+          "end": 106.6,
+          "probability": 0.979
+        },
+        {
+          "word": " blue",
+          "start": 106.6,
+          "end": 106.9,
+          "probability": 0.97
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.06,
+        "word_count": 4,
+        "words_per_sec": 3.77,
+        "words_per_min": 226.2,
+        "syllables_approx": 5,
+        "syllables_per_sec": 4.72,
+        "avg_rms_energy": 0.1596,
+        "spectral_centroid_hz": 3390.5,
+        "vocal_band_ratio": 0.411
+      }
+    },
+    {
+      "id": 39,
+      "start": 106.9,
+      "end": 107.9,
+      "text": "Weas now",
+      "words": [
+        {
+          "word": " Weas",
+          "start": 106.9,
+          "end": 107.54,
+          "probability": 0.099
+        },
+        {
+          "word": " now",
+          "start": 107.54,
+          "end": 107.9,
+          "probability": 0.888
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.0,
+        "word_count": 2,
+        "words_per_sec": 2.0,
+        "words_per_min": 120.0,
+        "syllables_approx": 2,
+        "syllables_per_sec": 2.0,
+        "avg_rms_energy": 0.1666,
+        "spectral_centroid_hz": 3210.5,
+        "vocal_band_ratio": 0.43
+      }
+    },
+    {
+      "id": 40,
+      "start": 107.9,
+      "end": 109.86,
+      "text": "Speaking on some ph HIT",
+      "words": [
+        {
+          "word": " Speaking",
+          "start": 107.9,
+          "end": 108.88,
+          "probability": 0.2
+        },
+        {
+          "word": " on",
+          "start": 108.88,
+          "end": 109.3,
+          "probability": 0.018
+        },
+        {
+          "word": " some",
+          "start": 109.3,
+          "end": 109.52,
+          "probability": 0.5
+        },
+        {
+          "word": " ph",
+          "start": 109.52,
+          "end": 109.76,
+          "probability": 0.019
+        },
+        {
+          "word": " HIT",
+          "start": 109.76,
+          "end": 109.86,
+          "probability": 0.0
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.96,
+        "word_count": 5,
+        "words_per_sec": 2.55,
+        "words_per_min": 153.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 3.06,
+        "avg_rms_energy": 0.1584,
+        "spectral_centroid_hz": 3560.4,
+        "vocal_band_ratio": 0.397
+      }
+    },
+    {
+      "id": 41,
+      "start": 111.14,
+      "end": 113.44,
+      "text": "Just so how they dyin' were strike Candy",
+      "words": [
+        {
+          "word": " Just",
+          "start": 111.14,
+          "end": 111.7,
+          "probability": 0.003
+        },
+        {
+          "word": " so",
+          "start": 111.7,
+          "end": 112.26,
+          "probability": 0.186
+        },
+        {
+          "word": " how",
+          "start": 112.26,
+          "end": 112.42,
+          "probability": 0.64
+        },
+        {
+          "word": " they",
+          "start": 112.42,
+          "end": 112.56,
+          "probability": 0.246
+        },
+        {
+          "word": " dyin'",
+          "start": 112.56,
+          "end": 112.94,
+          "probability": 0.516
+        },
+        {
+          "word": " were",
+          "start": 113.0,
+          "end": 113.04,
+          "probability": 0.131
+        },
+        {
+          "word": " strike",
+          "start": 113.04,
+          "end": 113.24,
+          "probability": 0.879
+        },
+        {
+          "word": " Candy",
+          "start": 113.24,
+          "end": 113.44,
+          "probability": 0.0
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.3,
+        "word_count": 8,
+        "words_per_sec": 3.48,
+        "words_per_min": 208.8,
+        "syllables_approx": 9,
+        "syllables_per_sec": 3.91,
+        "avg_rms_energy": 0.1223,
+        "spectral_centroid_hz": 3716.0,
+        "vocal_band_ratio": 0.409
+      }
+    },
+    {
+      "id": 42,
+      "start": 113.44,
+      "end": 115.8,
+      "text": "The eye you must shape the geometry so it won't lie",
+      "words": [
+        {
+          "word": " The",
+          "start": 113.44,
+          "end": 113.58,
+          "probability": 0.399
+        },
+        {
+          "word": " eye",
+          "start": 113.58,
+          "end": 113.78,
+          "probability": 0.47
+        },
+        {
+          "word": " you",
+          "start": 113.78,
+          "end": 113.92,
+          "probability": 0.514
+        },
+        {
+          "word": " must",
+          "start": 113.92,
+          "end": 114.04,
+          "probability": 0.968
+        },
+        {
+          "word": " shape",
+          "start": 114.04,
+          "end": 114.24,
+          "probability": 0.525
+        },
+        {
+          "word": " the",
+          "start": 114.24,
+          "end": 114.42,
+          "probability": 0.958
+        },
+        {
+          "word": " geometry",
+          "start": 114.42,
+          "end": 114.88,
+          "probability": 0.98
+        },
+        {
+          "word": " so",
+          "start": 114.88,
+          "end": 115.2,
+          "probability": 0.491
+        },
+        {
+          "word": " it",
+          "start": 115.2,
+          "end": 115.34,
+          "probability": 0.907
+        },
+        {
+          "word": " won't",
+          "start": 115.34,
+          "end": 115.56,
+          "probability": 0.971
+        },
+        {
+          "word": " lie",
+          "start": 115.56,
+          "end": 115.8,
+          "probability": 0.95
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.36,
+        "word_count": 11,
+        "words_per_sec": 4.66,
+        "words_per_min": 279.6,
+        "syllables_approx": 14,
+        "syllables_per_sec": 5.93,
+        "avg_rms_energy": 0.1535,
+        "spectral_centroid_hz": 3136.2,
+        "vocal_band_ratio": 0.377
+      }
+    },
+    {
+      "id": 43,
+      "start": 115.8,
+      "end": 117.7,
+      "text": "To fight up the circle in 12 equal parts",
+      "words": [
+        {
+          "word": " To",
+          "start": 115.8,
+          "end": 116.0,
+          "probability": 0.332
+        },
+        {
+          "word": " fight",
+          "start": 116.0,
+          "end": 116.2,
+          "probability": 0.928
+        },
+        {
+          "word": " up",
+          "start": 116.2,
+          "end": 116.34,
+          "probability": 0.838
+        },
+        {
+          "word": " the",
+          "start": 116.34,
+          "end": 116.48,
+          "probability": 0.894
+        },
+        {
+          "word": " circle",
+          "start": 116.48,
+          "end": 116.68,
+          "probability": 0.979
+        },
+        {
+          "word": " in",
+          "start": 116.68,
+          "end": 116.98,
+          "probability": 0.499
+        },
+        {
+          "word": " 12",
+          "start": 116.98,
+          "end": 117.18,
+          "probability": 0.458
+        },
+        {
+          "word": " equal",
+          "start": 117.18,
+          "end": 117.34,
+          "probability": 0.891
+        },
+        {
+          "word": " parts",
+          "start": 117.34,
+          "end": 117.7,
+          "probability": 0.949
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.9,
+        "word_count": 9,
+        "words_per_sec": 4.74,
+        "words_per_min": 284.4,
+        "syllables_approx": 9,
+        "syllables_per_sec": 4.74,
+        "avg_rms_energy": 0.1465,
+        "spectral_centroid_hz": 3232.5,
+        "vocal_band_ratio": 0.385
+      }
+    },
+    {
+      "id": 44,
+      "start": 117.7,
+      "end": 119.66,
+      "text": "One sector per month from the calendar start",
+      "words": [
+        {
+          "word": " One",
+          "start": 117.7,
+          "end": 117.9,
+          "probability": 0.47
+        },
+        {
+          "word": " sector",
+          "start": 117.9,
+          "end": 118.2,
+          "probability": 0.868
+        },
+        {
+          "word": " per",
+          "start": 118.2,
+          "end": 118.46,
+          "probability": 0.981
+        },
+        {
+          "word": " month",
+          "start": 118.46,
+          "end": 118.64,
+          "probability": 0.994
+        },
+        {
+          "word": " from",
+          "start": 118.64,
+          "end": 118.86,
+          "probability": 0.906
+        },
+        {
+          "word": " the",
+          "start": 118.86,
+          "end": 118.94,
+          "probability": 0.981
+        },
+        {
+          "word": " calendar",
+          "start": 118.94,
+          "end": 119.26,
+          "probability": 0.968
+        },
+        {
+          "word": " start",
+          "start": 119.26,
+          "end": 119.66,
+          "probability": 0.484
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.96,
+        "word_count": 8,
+        "words_per_sec": 4.08,
+        "words_per_min": 244.8,
+        "syllables_approx": 11,
+        "syllables_per_sec": 5.61,
+        "avg_rms_energy": 0.1461,
+        "spectral_centroid_hz": 3189.0,
+        "vocal_band_ratio": 0.377
+      }
+    },
+    {
+      "id": 45,
+      "start": 119.66,
+      "end": 121.66,
+      "text": "Don't scale up the radius straight from the count",
+      "words": [
+        {
+          "word": " Don't",
+          "start": 119.66,
+          "end": 119.9,
+          "probability": 0.727
+        },
+        {
+          "word": " scale",
+          "start": 119.9,
+          "end": 120.16,
+          "probability": 0.966
+        },
+        {
+          "word": " up",
+          "start": 120.16,
+          "end": 120.34,
+          "probability": 0.99
+        },
+        {
+          "word": " the",
+          "start": 120.34,
+          "end": 120.46,
+          "probability": 0.979
+        },
+        {
+          "word": " radius",
+          "start": 120.46,
+          "end": 120.8,
+          "probability": 0.992
+        },
+        {
+          "word": " straight",
+          "start": 120.8,
+          "end": 121.08,
+          "probability": 0.939
+        },
+        {
+          "word": " from",
+          "start": 121.08,
+          "end": 121.32,
+          "probability": 0.984
+        },
+        {
+          "word": " the",
+          "start": 121.32,
+          "end": 121.42,
+          "probability": 0.99
+        },
+        {
+          "word": " count",
+          "start": 121.42,
+          "end": 121.66,
+          "probability": 0.69
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.0,
+        "word_count": 9,
+        "words_per_sec": 4.5,
+        "words_per_min": 270.0,
+        "syllables_approx": 11,
+        "syllables_per_sec": 5.5,
+        "avg_rms_energy": 0.1526,
+        "spectral_centroid_hz": 3513.6,
+        "vocal_band_ratio": 0.389
+      }
+    },
+    {
+      "id": 46,
+      "start": 121.66,
+      "end": 123.6,
+      "text": "But human eyes measure the area now",
+      "words": [
+        {
+          "word": " But",
+          "start": 121.66,
+          "end": 121.92,
+          "probability": 0.621
+        },
+        {
+          "word": " human",
+          "start": 121.92,
+          "end": 122.14,
+          "probability": 0.933
+        },
+        {
+          "word": " eyes",
+          "start": 122.14,
+          "end": 122.42,
+          "probability": 0.345
+        },
+        {
+          "word": " measure",
+          "start": 122.42,
+          "end": 122.62,
+          "probability": 0.993
+        },
+        {
+          "word": " the",
+          "start": 122.62,
+          "end": 122.92,
+          "probability": 0.975
+        },
+        {
+          "word": " area",
+          "start": 122.92,
+          "end": 123.2,
+          "probability": 0.947
+        },
+        {
+          "word": " now",
+          "start": 123.2,
+          "end": 123.6,
+          "probability": 0.707
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.94,
+        "word_count": 7,
+        "words_per_sec": 3.61,
+        "words_per_min": 216.6,
+        "syllables_approx": 10,
+        "syllables_per_sec": 5.15,
+        "avg_rms_energy": 0.1358,
+        "spectral_centroid_hz": 3515.6,
+        "vocal_band_ratio": 0.404
+      }
+    },
+    {
+      "id": 47,
+      "start": 123.6,
+      "end": 125.58,
+      "text": "If you double the radius, stop from the base",
+      "words": [
+        {
+          "word": " If",
+          "start": 123.6,
+          "end": 123.76,
+          "probability": 0.568
+        },
+        {
+          "word": " you",
+          "start": 123.76,
+          "end": 123.88,
+          "probability": 0.997
+        },
+        {
+          "word": " double",
+          "start": 123.88,
+          "end": 124.16,
+          "probability": 0.978
+        },
+        {
+          "word": " the",
+          "start": 124.16,
+          "end": 124.4,
+          "probability": 0.993
+        },
+        {
+          "word": " radius,",
+          "start": 124.4,
+          "end": 124.66,
+          "probability": 0.999
+        },
+        {
+          "word": " stop",
+          "start": 124.98,
+          "end": 125.04,
+          "probability": 0.583
+        },
+        {
+          "word": " from",
+          "start": 125.04,
+          "end": 125.24,
+          "probability": 0.887
+        },
+        {
+          "word": " the",
+          "start": 125.24,
+          "end": 125.36,
+          "probability": 0.991
+        },
+        {
+          "word": " base",
+          "start": 125.36,
+          "end": 125.58,
+          "probability": 0.413
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.98,
+        "word_count": 9,
+        "words_per_sec": 4.55,
+        "words_per_min": 273.0,
+        "syllables_approx": 10,
+        "syllables_per_sec": 5.05,
+        "avg_rms_energy": 0.1532,
+        "spectral_centroid_hz": 3309.2,
+        "vocal_band_ratio": 0.395
+      }
+    },
+    {
+      "id": 48,
+      "start": 125.58,
+      "end": 128.54,
+      "text": "The area quad room falls inside of the space",
+      "words": [
+        {
+          "word": " The",
+          "start": 125.58,
+          "end": 125.78,
+          "probability": 0.924
+        },
+        {
+          "word": " area",
+          "start": 125.78,
+          "end": 126.06,
+          "probability": 0.993
+        },
+        {
+          "word": " quad",
+          "start": 126.06,
+          "end": 126.56,
+          "probability": 0.194
+        },
+        {
+          "word": " room",
+          "start": 126.56,
+          "end": 127.16,
+          "probability": 0.36
+        },
+        {
+          "word": " falls",
+          "start": 127.16,
+          "end": 127.54,
+          "probability": 0.977
+        },
+        {
+          "word": " inside",
+          "start": 127.54,
+          "end": 127.88,
+          "probability": 0.99
+        },
+        {
+          "word": " of",
+          "start": 127.88,
+          "end": 128.18,
+          "probability": 0.95
+        },
+        {
+          "word": " the",
+          "start": 128.18,
+          "end": 128.3,
+          "probability": 0.992
+        },
+        {
+          "word": " space",
+          "start": 128.3,
+          "end": 128.54,
+          "probability": 0.509
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.96,
+        "word_count": 9,
+        "words_per_sec": 3.04,
+        "words_per_min": 182.4,
+        "syllables_approx": 11,
+        "syllables_per_sec": 3.72,
+        "avg_rms_energy": 0.1136,
+        "spectral_centroid_hz": 3835.5,
+        "vocal_band_ratio": 0.423
+      }
+    },
+    {
+      "id": 49,
+      "start": 128.54,
+      "end": 132.22,
+      "text": "Don't you take this wherever I'm the death rate to stay",
+      "words": [
+        {
+          "word": " Don't",
+          "start": 128.54,
+          "end": 129.34,
+          "probability": 0.905
+        },
+        {
+          "word": " you",
+          "start": 129.34,
+          "end": 129.44,
+          "probability": 0.943
+        },
+        {
+          "word": " take",
+          "start": 129.44,
+          "end": 129.76,
+          "probability": 0.987
+        },
+        {
+          "word": " this",
+          "start": 129.76,
+          "end": 129.96,
+          "probability": 0.661
+        },
+        {
+          "word": " wherever",
+          "start": 129.96,
+          "end": 130.26,
+          "probability": 0.714
+        },
+        {
+          "word": " I'm",
+          "start": 130.26,
+          "end": 131.08,
+          "probability": 0.534
+        },
+        {
+          "word": " the",
+          "start": 131.08,
+          "end": 131.18,
+          "probability": 0.566
+        },
+        {
+          "word": " death",
+          "start": 131.18,
+          "end": 131.42,
+          "probability": 0.292
+        },
+        {
+          "word": " rate",
+          "start": 131.42,
+          "end": 131.7,
+          "probability": 0.073
+        },
+        {
+          "word": " to",
+          "start": 131.7,
+          "end": 131.92,
+          "probability": 0.594
+        },
+        {
+          "word": " stay",
+          "start": 131.92,
+          "end": 132.22,
+          "probability": 0.578
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.68,
+        "word_count": 11,
+        "words_per_sec": 2.99,
+        "words_per_min": 179.4,
+        "syllables_approx": 15,
+        "syllables_per_sec": 4.08,
+        "avg_rms_energy": 0.162,
+        "spectral_centroid_hz": 3817.2,
+        "vocal_band_ratio": 0.379
+      }
+    },
+    {
+      "id": 50,
+      "start": 132.74,
+      "end": 136.36,
+      "text": "To set how the radius reaches the pale",
+      "words": [
+        {
+          "word": " To",
+          "start": 132.54,
+          "end": 132.8,
+          "probability": 0.684
+        },
+        {
+          "word": " set",
+          "start": 132.8,
+          "end": 133.36,
+          "probability": 0.988
+        },
+        {
+          "word": " how",
+          "start": 133.36,
+          "end": 133.68,
+          "probability": 0.692
+        },
+        {
+          "word": " the",
+          "start": 133.68,
+          "end": 133.9,
+          "probability": 0.951
+        },
+        {
+          "word": " radius",
+          "start": 133.9,
+          "end": 134.68,
+          "probability": 0.985
+        },
+        {
+          "word": " reaches",
+          "start": 134.68,
+          "end": 135.46,
+          "probability": 0.987
+        },
+        {
+          "word": " the",
+          "start": 135.46,
+          "end": 135.84,
+          "probability": 0.951
+        },
+        {
+          "word": " pale",
+          "start": 135.84,
+          "end": 136.36,
+          "probability": 0.13
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.62,
+        "word_count": 8,
+        "words_per_sec": 2.21,
+        "words_per_min": 132.6,
+        "syllables_approx": 10,
+        "syllables_per_sec": 2.76,
+        "avg_rms_energy": 0.1737,
+        "spectral_centroid_hz": 3536.9,
+        "vocal_band_ratio": 0.389
+      }
+    },
+    {
+      "id": 51,
+      "start": 136.36,
+      "end": 139.9,
+      "text": "The area not dead, my body denies",
+      "words": [
+        {
+          "word": " The",
+          "start": 136.36,
+          "end": 137.06,
+          "probability": 0.967
+        },
+        {
+          "word": " area",
+          "start": 137.06,
+          "end": 137.5,
+          "probability": 0.975
+        },
+        {
+          "word": " not",
+          "start": 137.5,
+          "end": 138.14,
+          "probability": 0.202
+        },
+        {
+          "word": " dead,",
+          "start": 138.14,
+          "end": 138.56,
+          "probability": 0.459
+        },
+        {
+          "word": " my",
+          "start": 138.56,
+          "end": 139.04,
+          "probability": 0.532
+        },
+        {
+          "word": " body",
+          "start": 139.04,
+          "end": 139.48,
+          "probability": 0.957
+        },
+        {
+          "word": " denies",
+          "start": 139.48,
+          "end": 139.9,
+          "probability": 0.058
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.54,
+        "word_count": 7,
+        "words_per_sec": 1.98,
+        "words_per_min": 118.8,
+        "syllables_approx": 10,
+        "syllables_per_sec": 2.82,
+        "avg_rms_energy": 0.1572,
+        "spectral_centroid_hz": 3529.0,
+        "vocal_band_ratio": 0.411
+      }
+    },
+    {
+      "id": 52,
+      "start": 140.56,
+      "end": 142.06,
+      "text": "But the eye keeps my truth",
+      "words": [
+        {
+          "word": " But",
+          "start": 140.56,
+          "end": 141.0,
+          "probability": 0.01
+        },
+        {
+          "word": " the",
+          "start": 141.0,
+          "end": 141.14,
+          "probability": 0.553
+        },
+        {
+          "word": " eye",
+          "start": 141.14,
+          "end": 141.3,
+          "probability": 0.035
+        },
+        {
+          "word": " keeps",
+          "start": 141.3,
+          "end": 141.5,
+          "probability": 0.32
+        },
+        {
+          "word": " my",
+          "start": 141.5,
+          "end": 141.76,
+          "probability": 0.593
+        },
+        {
+          "word": " truth",
+          "start": 141.76,
+          "end": 142.06,
+          "probability": 0.506
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.5,
+        "word_count": 6,
+        "words_per_sec": 4.0,
+        "words_per_min": 240.0,
+        "syllables_approx": 6,
+        "syllables_per_sec": 4.0,
+        "avg_rms_energy": 0.1682,
+        "spectral_centroid_hz": 3723.0,
+        "vocal_band_ratio": 0.378
+      }
+    },
+    {
+      "id": 53,
+      "start": 142.06,
+      "end": 144.34,
+      "text": "All at the end of the German course",
+      "words": [
+        {
+          "word": " All",
+          "start": 142.06,
+          "end": 142.56,
+          "probability": 0.077
+        },
+        {
+          "word": " at",
+          "start": 142.56,
+          "end": 142.84,
+          "probability": 0.259
+        },
+        {
+          "word": " the",
+          "start": 142.84,
+          "end": 143.0,
+          "probability": 0.924
+        },
+        {
+          "word": " end",
+          "start": 143.0,
+          "end": 143.3,
+          "probability": 0.824
+        },
+        {
+          "word": " of",
+          "start": 143.3,
+          "end": 143.5,
+          "probability": 0.218
+        },
+        {
+          "word": " the",
+          "start": 143.5,
+          "end": 143.52,
+          "probability": 0.548
+        },
+        {
+          "word": " German",
+          "start": 143.52,
+          "end": 143.92,
+          "probability": 0.12
+        },
+        {
+          "word": " course",
+          "start": 143.92,
+          "end": 144.34,
+          "probability": 0.273
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.28,
+        "word_count": 8,
+        "words_per_sec": 3.51,
+        "words_per_min": 210.6,
+        "syllables_approx": 9,
+        "syllables_per_sec": 3.95,
+        "avg_rms_energy": 0.1419,
+        "spectral_centroid_hz": 3618.9,
+        "vocal_band_ratio": 0.416
+      }
+    },
+    {
+      "id": 54,
+      "start": 144.9,
+      "end": 148.12,
+      "text": "I caught climbing fever, brusillosis, I came home broken",
+      "words": [
+        {
+          "word": " I",
+          "start": 144.9,
+          "end": 145.12,
+          "probability": 0.338
+        },
+        {
+          "word": " caught",
+          "start": 145.12,
+          "end": 145.32,
+          "probability": 0.806
+        },
+        {
+          "word": " climbing",
+          "start": 145.32,
+          "end": 145.54,
+          "probability": 0.832
+        },
+        {
+          "word": " fever,",
+          "start": 145.54,
+          "end": 145.98,
+          "probability": 0.795
+        },
+        {
+          "word": " brusillosis,",
+          "start": 146.3,
+          "end": 147.06,
+          "probability": 0.438
+        },
+        {
+          "word": " I",
+          "start": 147.32,
+          "end": 147.46,
+          "probability": 0.967
+        },
+        {
+          "word": " came",
+          "start": 147.46,
+          "end": 147.58,
+          "probability": 0.989
+        },
+        {
+          "word": " home",
+          "start": 147.58,
+          "end": 147.72,
+          "probability": 0.997
+        },
+        {
+          "word": " broken",
+          "start": 147.72,
+          "end": 148.12,
+          "probability": 0.967
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.22,
+        "word_count": 9,
+        "words_per_sec": 2.8,
+        "words_per_min": 168.0,
+        "syllables_approx": 15,
+        "syllables_per_sec": 4.66,
+        "avg_rms_energy": 0.0352,
+        "spectral_centroid_hz": 2566.4,
+        "vocal_band_ratio": 0.476
+      }
+    },
+    {
+      "id": 55,
+      "start": 148.12,
+      "end": 151.22,
+      "text": "I spent 50 years in this bed in London, 50 years I couldn't walk",
+      "words": [
+        {
+          "word": " I",
+          "start": 148.12,
+          "end": 148.5,
+          "probability": 0.724
+        },
+        {
+          "word": " spent",
+          "start": 148.5,
+          "end": 148.6,
+          "probability": 0.974
+        },
+        {
+          "word": " 50",
+          "start": 148.6,
+          "end": 148.94,
+          "probability": 0.692
+        },
+        {
+          "word": " years",
+          "start": 148.94,
+          "end": 149.14,
+          "probability": 0.996
+        },
+        {
+          "word": " in",
+          "start": 149.14,
+          "end": 149.3,
+          "probability": 0.988
+        },
+        {
+          "word": " this",
+          "start": 149.3,
+          "end": 149.38,
+          "probability": 0.901
+        },
+        {
+          "word": " bed",
+          "start": 149.38,
+          "end": 149.56,
+          "probability": 0.989
+        },
+        {
+          "word": " in",
+          "start": 149.56,
+          "end": 149.7,
+          "probability": 0.962
+        },
+        {
+          "word": " London,",
+          "start": 149.7,
+          "end": 149.92,
+          "probability": 0.993
+        },
+        {
+          "word": " 50",
+          "start": 149.92,
+          "end": 150.38,
+          "probability": 0.959
+        },
+        {
+          "word": " years",
+          "start": 150.38,
+          "end": 150.58,
+          "probability": 0.997
+        },
+        {
+          "word": " I",
+          "start": 150.58,
+          "end": 150.7,
+          "probability": 0.766
+        },
+        {
+          "word": " couldn't",
+          "start": 150.7,
+          "end": 150.96,
+          "probability": 0.995
+        },
+        {
+          "word": " walk",
+          "start": 150.96,
+          "end": 151.22,
+          "probability": 0.999
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.1,
+        "word_count": 14,
+        "words_per_sec": 4.52,
+        "words_per_min": 271.2,
+        "syllables_approx": 14,
+        "syllables_per_sec": 4.52,
+        "avg_rms_energy": 0.0314,
+        "spectral_centroid_hz": 2493.4,
+        "vocal_band_ratio": 0.524
+      }
+    },
+    {
+      "id": 56,
+      "start": 151.22,
+      "end": 152.18,
+      "text": "So I worked!",
+      "words": [
+        {
+          "word": " So",
+          "start": 151.22,
+          "end": 151.78,
+          "probability": 0.228
+        },
+        {
+          "word": " I",
+          "start": 151.78,
+          "end": 151.94,
+          "probability": 0.96
+        },
+        {
+          "word": " worked!",
+          "start": 151.94,
+          "end": 152.18,
+          "probability": 0.956
+        }
+      ],
+      "metrics": {
+        "duration_sec": 0.96,
+        "word_count": 3,
+        "words_per_sec": 3.12,
+        "words_per_min": 187.2,
+        "syllables_approx": 4,
+        "syllables_per_sec": 4.17,
+        "avg_rms_energy": 0.0307,
+        "spectral_centroid_hz": 2516.5,
+        "vocal_band_ratio": 0.574
+      }
+    },
+    {
+      "id": 57,
+      "start": 153.14,
+      "end": 155.64,
+      "text": "First woman elected to the Royal Statistical Society",
+      "words": [
+        {
+          "word": " First",
+          "start": 153.14,
+          "end": 153.4,
+          "probability": 0.937
+        },
+        {
+          "word": " woman",
+          "start": 153.4,
+          "end": 153.66,
+          "probability": 0.971
+        },
+        {
+          "word": " elected",
+          "start": 153.66,
+          "end": 154.0,
+          "probability": 0.948
+        },
+        {
+          "word": " to",
+          "start": 154.0,
+          "end": 154.32,
+          "probability": 0.97
+        },
+        {
+          "word": " the",
+          "start": 154.32,
+          "end": 154.42,
+          "probability": 0.956
+        },
+        {
+          "word": " Royal",
+          "start": 154.42,
+          "end": 154.64,
+          "probability": 0.952
+        },
+        {
+          "word": " Statistical",
+          "start": 154.64,
+          "end": 154.92,
+          "probability": 0.945
+        },
+        {
+          "word": " Society",
+          "start": 154.92,
+          "end": 155.64,
+          "probability": 0.998
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.5,
+        "word_count": 8,
+        "words_per_sec": 3.2,
+        "words_per_min": 192.0,
+        "syllables_approx": 16,
+        "syllables_per_sec": 6.4,
+        "avg_rms_energy": 0.0287,
+        "spectral_centroid_hz": 3215.8,
+        "vocal_band_ratio": 0.48
+      }
+    },
+    {
+      "id": 58,
+      "start": 155.64,
+      "end": 158.36,
+      "text": "200 reports on barracks, Indian Famine and hospital designs",
+      "words": [
+        {
+          "word": " 200",
+          "start": 155.64,
+          "end": 155.94,
+          "probability": 0.665
+        },
+        {
+          "word": " reports",
+          "start": 155.94,
+          "end": 156.38,
+          "probability": 0.876
+        },
+        {
+          "word": " on",
+          "start": 156.38,
+          "end": 156.6,
+          "probability": 0.911
+        },
+        {
+          "word": " barracks,",
+          "start": 156.6,
+          "end": 156.84,
+          "probability": 0.388
+        },
+        {
+          "word": " Indian",
+          "start": 157.06,
+          "end": 157.22,
+          "probability": 0.961
+        },
+        {
+          "word": " Famine",
+          "start": 157.22,
+          "end": 157.54,
+          "probability": 0.547
+        },
+        {
+          "word": " and",
+          "start": 157.54,
+          "end": 157.7,
+          "probability": 0.841
+        },
+        {
+          "word": " hospital",
+          "start": 157.7,
+          "end": 157.88,
+          "probability": 0.914
+        },
+        {
+          "word": " designs",
+          "start": 157.88,
+          "end": 158.36,
+          "probability": 0.954
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.72,
+        "word_count": 9,
+        "words_per_sec": 3.31,
+        "words_per_min": 198.6,
+        "syllables_approx": 15,
+        "syllables_per_sec": 5.51,
+        "avg_rms_energy": 0.0312,
+        "spectral_centroid_hz": 2790.1,
+        "vocal_band_ratio": 0.499
+      }
+    },
+    {
+      "id": 59,
+      "start": 158.9,
+      "end": 161.54,
+      "text": "Yet still they come to microwave, the pictures of the normal forest",
+      "words": [
+        {
+          "word": " Yet",
+          "start": 158.7,
+          "end": 158.92,
+          "probability": 0.776
+        },
+        {
+          "word": " still",
+          "start": 158.92,
+          "end": 159.16,
+          "probability": 0.667
+        },
+        {
+          "word": " they",
+          "start": 159.16,
+          "end": 159.28,
+          "probability": 0.852
+        },
+        {
+          "word": " come",
+          "start": 159.28,
+          "end": 159.46,
+          "probability": 0.969
+        },
+        {
+          "word": " to",
+          "start": 159.46,
+          "end": 159.62,
+          "probability": 0.985
+        },
+        {
+          "word": " microwave,",
+          "start": 159.62,
+          "end": 159.84,
+          "probability": 0.313
+        },
+        {
+          "word": " the",
+          "start": 160.26,
+          "end": 160.3,
+          "probability": 0.339
+        },
+        {
+          "word": " pictures",
+          "start": 160.3,
+          "end": 160.52,
+          "probability": 0.945
+        },
+        {
+          "word": " of",
+          "start": 160.52,
+          "end": 160.68,
+          "probability": 0.811
+        },
+        {
+          "word": " the",
+          "start": 160.68,
+          "end": 160.76,
+          "probability": 0.798
+        },
+        {
+          "word": " normal",
+          "start": 160.76,
+          "end": 161.0,
+          "probability": 0.277
+        },
+        {
+          "word": " forest",
+          "start": 161.0,
+          "end": 161.54,
+          "probability": 0.193
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.64,
+        "word_count": 12,
+        "words_per_sec": 4.55,
+        "words_per_min": 273.0,
+        "syllables_approx": 18,
+        "syllables_per_sec": 6.82,
+        "avg_rms_energy": 0.1026,
+        "spectral_centroid_hz": 3372.3,
+        "vocal_band_ratio": 0.439
+      }
+    },
+    {
+      "id": 60,
+      "start": 161.54,
+      "end": 164.4,
+      "text": "But the war won't hit for me as the mind could make",
+      "words": [
+        {
+          "word": " But",
+          "start": 161.54,
+          "end": 162.1,
+          "probability": 0.164
+        },
+        {
+          "word": " the",
+          "start": 162.1,
+          "end": 162.26,
+          "probability": 0.85
+        },
+        {
+          "word": " war",
+          "start": 162.26,
+          "end": 162.44,
+          "probability": 0.533
+        },
+        {
+          "word": " won't",
+          "start": 162.44,
+          "end": 162.88,
+          "probability": 0.522
+        },
+        {
+          "word": " hit",
+          "start": 162.88,
+          "end": 162.88,
+          "probability": 0.053
+        },
+        {
+          "word": " for",
+          "start": 162.88,
+          "end": 163.12,
+          "probability": 0.37
+        },
+        {
+          "word": " me",
+          "start": 163.12,
+          "end": 163.24,
+          "probability": 0.69
+        },
+        {
+          "word": " as",
+          "start": 163.24,
+          "end": 163.58,
+          "probability": 0.762
+        },
+        {
+          "word": " the",
+          "start": 163.58,
+          "end": 163.72,
+          "probability": 0.821
+        },
+        {
+          "word": " mind",
+          "start": 163.72,
+          "end": 163.92,
+          "probability": 0.543
+        },
+        {
+          "word": " could",
+          "start": 163.92,
+          "end": 164.22,
+          "probability": 0.395
+        },
+        {
+          "word": " make",
+          "start": 164.22,
+          "end": 164.4,
+          "probability": 0.74
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.86,
+        "word_count": 12,
+        "words_per_sec": 4.2,
+        "words_per_min": 252.0,
+        "syllables_approx": 13,
+        "syllables_per_sec": 4.55,
+        "avg_rms_energy": 0.1102,
+        "spectral_centroid_hz": 2599.8,
+        "vocal_band_ratio": 0.509
+      }
+    },
+    {
+      "id": 61,
+      "start": 164.4,
+      "end": 167.04,
+      "text": "The empire saved, the cultists have prepared my learning",
+      "words": [
+        {
+          "word": " The",
+          "start": 164.4,
+          "end": 164.74,
+          "probability": 0.483
+        },
+        {
+          "word": " empire",
+          "start": 164.74,
+          "end": 164.9,
+          "probability": 0.386
+        },
+        {
+          "word": " saved,",
+          "start": 164.9,
+          "end": 165.4,
+          "probability": 0.155
+        },
+        {
+          "word": " the",
+          "start": 165.64,
+          "end": 165.68,
+          "probability": 0.907
+        },
+        {
+          "word": " cultists",
+          "start": 165.68,
+          "end": 166.08,
+          "probability": 0.109
+        },
+        {
+          "word": " have",
+          "start": 166.08,
+          "end": 166.18,
+          "probability": 0.282
+        },
+        {
+          "word": " prepared",
+          "start": 166.18,
+          "end": 166.36,
+          "probability": 0.144
+        },
+        {
+          "word": " my",
+          "start": 166.36,
+          "end": 166.68,
+          "probability": 0.654
+        },
+        {
+          "word": " learning",
+          "start": 166.68,
+          "end": 167.04,
+          "probability": 0.782
+        }
+      ],
+      "metrics": {
+        "duration_sec": 2.64,
+        "word_count": 9,
+        "words_per_sec": 3.41,
+        "words_per_min": 204.6,
+        "syllables_approx": 15,
+        "syllables_per_sec": 5.68,
+        "avg_rms_energy": 0.1136,
+        "spectral_centroid_hz": 2778.5,
+        "vocal_band_ratio": 0.501
+      }
+    },
+    {
+      "id": 62,
+      "start": 167.04,
+      "end": 168.76,
+      "text": "The truck was my victory in 1910",
+      "words": [
+        {
+          "word": " The",
+          "start": 167.04,
+          "end": 167.22,
+          "probability": 0.009
+        },
+        {
+          "word": " truck",
+          "start": 167.22,
+          "end": 167.34,
+          "probability": 0.15
+        },
+        {
+          "word": " was",
+          "start": 167.34,
+          "end": 167.54,
+          "probability": 0.992
+        },
+        {
+          "word": " my",
+          "start": 167.54,
+          "end": 167.68,
+          "probability": 0.974
+        },
+        {
+          "word": " victory",
+          "start": 167.68,
+          "end": 167.9,
+          "probability": 0.981
+        },
+        {
+          "word": " in",
+          "start": 167.9,
+          "end": 168.76,
+          "probability": 0.849
+        },
+        {
+          "word": " 1910",
+          "start": 168.76,
+          "end": 168.76,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 1.72,
+        "word_count": 7,
+        "words_per_sec": 4.07,
+        "words_per_min": 244.2,
+        "syllables_approx": 8,
+        "syllables_per_sec": 4.65,
+        "avg_rms_energy": 0.1257,
+        "spectral_centroid_hz": 3135.5,
+        "vocal_band_ratio": 0.442
+      }
+    },
+    {
+      "id": 63,
+      "start": 168.76,
+      "end": 172.32,
+      "text": "The oil now flickers out, the hospital ward is clean and bright",
+      "words": [
+        {
+          "word": " The",
+          "start": 168.76,
+          "end": 169.16,
+          "probability": 0.503
+        },
+        {
+          "word": " oil",
+          "start": 169.16,
+          "end": 169.32,
+          "probability": 0.95
+        },
+        {
+          "word": " now",
+          "start": 169.32,
+          "end": 169.58,
+          "probability": 0.058
+        },
+        {
+          "word": " flickers",
+          "start": 169.58,
+          "end": 169.94,
+          "probability": 0.673
+        },
+        {
+          "word": " out,",
+          "start": 169.94,
+          "end": 170.38,
+          "probability": 0.984
+        },
+        {
+          "word": " the",
+          "start": 170.62,
+          "end": 170.66,
+          "probability": 0.585
+        },
+        {
+          "word": " hospital",
+          "start": 170.66,
+          "end": 170.96,
+          "probability": 0.996
+        },
+        {
+          "word": " ward",
+          "start": 170.96,
+          "end": 171.26,
+          "probability": 0.785
+        },
+        {
+          "word": " is",
+          "start": 171.26,
+          "end": 171.54,
+          "probability": 0.958
+        },
+        {
+          "word": " clean",
+          "start": 171.54,
+          "end": 171.76,
+          "probability": 0.951
+        },
+        {
+          "word": " and",
+          "start": 171.76,
+          "end": 172.06,
+          "probability": 0.311
+        },
+        {
+          "word": " bright",
+          "start": 172.06,
+          "end": 172.32,
+          "probability": 0.234
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.56,
+        "word_count": 12,
+        "words_per_sec": 3.37,
+        "words_per_min": 202.2,
+        "syllables_approx": 15,
+        "syllables_per_sec": 4.21,
+        "avg_rms_energy": 0.1368,
+        "spectral_centroid_hz": 2815.2,
+        "vocal_band_ratio": 0.49
+      }
+    },
+    {
+      "id": 64,
+      "start": 172.32,
+      "end": 175.52,
+      "text": "The more homes I can store balloons in the light",
+      "words": [
+        {
+          "word": " The",
+          "start": 172.32,
+          "end": 172.58,
+          "probability": 0.308
+        },
+        {
+          "word": " more",
+          "start": 172.58,
+          "end": 172.78,
+          "probability": 0.077
+        },
+        {
+          "word": " homes",
+          "start": 172.78,
+          "end": 173.06,
+          "probability": 0.322
+        },
+        {
+          "word": " I",
+          "start": 173.06,
+          "end": 173.28,
+          "probability": 0.679
+        },
+        {
+          "word": " can",
+          "start": 173.28,
+          "end": 173.44,
+          "probability": 0.581
+        },
+        {
+          "word": " store",
+          "start": 173.44,
+          "end": 173.78,
+          "probability": 0.595
+        },
+        {
+          "word": " balloons",
+          "start": 173.78,
+          "end": 174.1,
+          "probability": 0.498
+        },
+        {
+          "word": " in",
+          "start": 174.1,
+          "end": 174.46,
+          "probability": 0.987
+        },
+        {
+          "word": " the",
+          "start": 174.46,
+          "end": 174.58,
+          "probability": 0.843
+        },
+        {
+          "word": " light",
+          "start": 174.58,
+          "end": 175.52,
+          "probability": 0.752
+        }
+      ],
+      "metrics": {
+        "duration_sec": 3.2,
+        "word_count": 10,
+        "words_per_sec": 3.12,
+        "words_per_min": 187.2,
+        "syllables_approx": 12,
+        "syllables_per_sec": 3.75,
+        "avg_rms_energy": 0.1376,
+        "spectral_centroid_hz": 3180.0,
+        "vocal_band_ratio": 0.462
+      }
+    }
+  ]
+}
