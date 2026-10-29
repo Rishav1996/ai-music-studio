@@ -7,16 +7,30 @@ description: CLI execution runbook for running Phase 3 cover art (generate_cover
 
 This skill provides exact CLI commands, arguments, and execution sequences for generating track cover art and continuous AI music videos via Hugging Face and FFmpeg.
 
-## 1. Cover Art Generation (Phase 3)
+## 1. Cover Art & Poster Generation (Phase 4 — 1-Million Dot Pure B&W Standard)
 
-Tool: `_tools/coverart/generate_cover.py`  
-Model: `black-forest-labs/FLUX.1-Krea-dev` (via Space `mcp-tools/FLUX.1-Krea-dev`)
+The studio standard for track cover art, streaming album covers, and fine-art posters is the **1-Million Dot Pure Black & White (Monochrome Binary) Engine**, codified in [`.agents/skills/point-cloud-cover-artist/SKILL.md`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-cover-artist/SKILL.md).
 
+Tool: `_tools/coverart/generate_point_cloud_cover.py`  
+Aesthetic: Strict Pure White (`#FFFFFF`) canvas, Pure Black (`#000000`) dots and typography; zero grayscale, zero tints.
+
+### Standard Commands
+
+#### Generate All Formats (16:9 Landscape 4K, 1:1 Square Album Art, Vertical Poster):
 ```bash
-cd _tools\coverart
-.venv\Scripts\python.exe generate_cover.py --prompt "[Cinematic prompt... no visible faces]" --out "[Track Folder]/[Track Name] (V1) - Cover.png"
+python _tools\coverart\generate_point_cloud_cover.py --motif [motif_name] --title "[Track Title]" --subtitle "[Subtitle]" --format all --out-dir "[Track Folder]"
 ```
-*Note*: Automatically crops and scales output to 1920x1080 (16:9).
+
+#### Generate Single 16:9 YouTube Master Cover (4K UHD):
+```bash
+python _tools\coverart\generate_point_cloud_cover.py --motif [motif_name] --title "[Track Title]" --subtitle "[Subtitle]" --format 16x9 --res 4k --out "[Track Folder]/[Track Name] (V1) - Cover.png"
+```
+
+*(Legacy Photorealism Option via FLUX)*:
+For historical reference or tracks produced prior to Volume 2 Track 6:
+```bash
+python _tools\coverart\generate_cover.py --prompt "[Cinematic prompt... no visible faces]" --out "[Track Folder]/[Track Name] (V1) - Cover.png"
+```
 
 ---
 

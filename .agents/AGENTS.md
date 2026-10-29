@@ -179,20 +179,28 @@ Before designing visuals, keyframes, or animations, measure the audio track to o
 
 ---
 
-### Phase 4 — Visual Theme & Cover Art Generation (Agent Task — Hugging Face)
+### Phase 4 — Visual Theme & Cover Art Generation (Agent Task)
 
-Cover art is generated via **FLUX.2-klein-4B** / **FLUX.1 Krea [dev]** as the visual anchor for the track and thumbnail.
+Cover art and posters are generated using the **1-Million Dot Pure Black & White (Monochrome Binary) Engine**, codified in [`.agents/skills/point-cloud-cover-artist/SKILL.md`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-cover-artist/SKILL.md). This establishes a unified visual identity directly matching the avant-garde mathematical aesthetic of the official music videos.
 
 **Agent Responsibilities:**
-1. Generate a cover image via `_tools/coverart/generate_cover.py`.
-2. Target style: cinematic, high-contrast chiaroscuro, rich period textures — suitable as a YouTube thumbnail and video cover frame.
-3. Aspect ratio: **16:9 widescreen (1920x1080)**.
-4. **Faceless Images (Hard Constraint)**: Every generated image must never contain a human face or close-up portrait (only scientific instruments, tools, manuscripts, and hands).
+1. Generate cover art and promotional posters via `_tools/coverart/generate_point_cloud_cover.py`.
+2. **Strict Binary Palette:** Pure Solid White (`#FFFFFF`) canvas and Pure Solid Black (`#000000`) dots and typography. Strictly zero grayscale, zero color tints, zero feathering.
+3. **1,000,000 Point Density:** 300,000 ambient floating cosmic points and 700,000 volumetric 3D sculpture points matching the track's mathematical narrative.
+4. **Standard Output Formats:**
+   - **Landscape Master:** 16:9 widescreen (**3840×2160 4K UHD** / **1920×1080**) for YouTube Video Cover & Thumbnail.
+   - **Square Album Master:** 1:1 square (**3000×3000**) for Spotify/Apple Music and vinyl covers.
+   - **Vertical Fine-Art Poster:** **2400×3400** for high-resolution physical prints and social feeds.
+5. **Dynamic Typographic Shielding:** Text bounding boxes deflect particles, ensuring 100% legibility and zero character collision.
+
+*(Historical note)*: Released tracks 01–05 utilized Nano Banana (Gemini) and early Volume 2 tracks utilized FLUX.1/FLUX.2 photorealistic chiaroscuro (`_tools/coverart/generate_cover.py`). Going forward, the 1-Million Dot Pure B&W engine is the studio master standard.
 
 **File naming convention:**
 ```
-[Track Name] ([Version]) - Cover.png
-Example: The Brewery Theorem (V1) - Cover.png
+[Track Name] ([Version]) - Cover.png  (16:9 Widescreen Master)
+[Track Name] - Cover (1x1 Square).png (1:1 Album Master)
+[Track Name] - Poster (Vertical Fine Art).png (Poster)
+Example: The Drug That Saved Me (V1) - Cover.png
 ```
 
 ---

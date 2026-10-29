@@ -47,3 +47,4 @@ _tools/analytics/reports/
 *.wav
 *.m4a
 *.mp3
+**/_test_covers/
