@@ -43,6 +43,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Re-rendered all affected scenes at the mandatory Full HD 1080p60 (`-pqh`) standard, re-assembled the full 9-scene silent video, and re-muxed with `The Son's Theorem.mp3` into the final master `The Son's Theorem (Manim Video).mp4`.
 
 ### Added
+- **Master Project Documentation (`README.md`)**:
+  - Authored comprehensive studio `README.md` documenting the project vision, 7-phase production lifecycle, released discography (Volumes 1–3), master 12-series roadmap (180 tracks), production engineering toolchain (`_tools/`), git promotion hierarchy, and channel links.
 - **Volume 2: "The Inference Engine" — Official LinkedIn Newsletter Article Published & Volume 2 Officially Released**:
   - Published master biographical and conceptual deep-dive article on LinkedIn Newsletter *Algorhythm Chronicles*: `https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D`.
   - Injected live article URL across `ARTICLE.md` (canonical URL), `LINKEDIN_POST.md` (launch call-to-action), all 6 `YOUTUBE_METADATA.md` upload packages, and synchronized `SERIES_PLAN.md`.
