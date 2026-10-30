@@ -43,6 +43,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Re-rendered all affected scenes at the mandatory Full HD 1080p60 (`-pqh`) standard, re-assembled the full 9-scene silent video, and re-muxed with `The Son's Theorem.mp3` into the final master `The Son's Theorem (Manim Video).mp4`.
 
 ### Added
+- **Multi-Tier Studio Licensing Agreement & Commercial Framework (`LICENSE.md`)**:
+  - Established a 4-tier intellectual property and licensing architecture:
+    - **Tier 1 (Creative IP & Brand):** Strictly All Rights Reserved covering all master audio (`.wav`, `.mp3`), official videos (`.mp4`), lyrics (`LYRICS.md`), 4K posters, and channel brand trademarks (`_brand/`).
+    - **Tier 2 (Research & GPU Engines):** Source-Available Non-Commercial Research License for the 1-Million Dot ModernGL/Numba GPU engine, `prand3` hashing, and `_research/` benchmark shootouts, with mandatory attribution.
+    - **Tier 3 (Agent Skills):** Studio Tradecraft license for proprietary prompt and directorial intelligence (`lyrics-creator`, `point-cloud-video-director`, `cinematic-music-video-director`, `article-writer`, `analytics-planner`).
+    - **Tier 4 (General Tools):** Permissive MIT License for baseline CLI helpers and analytics tools.
+  - **Commercial Licensing, Profit-Sharing & Future Sponsorship:** Enacted provisions requiring commercial profit-sharing or licensing for commercial applications of the 1M-Dot engine, and pre-architected community sponsorship placeholders for Buy Me a Coffee and GitHub Sponsors.
 - **Master Project Documentation (`README.md`)**:
   - Authored comprehensive studio `README.md` documenting the project vision, 7-phase production lifecycle, released discography (Volumes 1–3), master 12-series roadmap (180 tracks), production engineering toolchain (`_tools/`), git promotion hierarchy, and channel links.
 - **Volume 2: "The Inference Engine" — Official LinkedIn Newsletter Article Published & Volume 2 Officially Released**:

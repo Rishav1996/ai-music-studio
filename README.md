@@ -13,6 +13,7 @@
   <a href="https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/"><img src="https://img.shields.io/badge/LinkedIn-Algorhythm%20Chronicles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Newsletter"></a>
   <a href="https://github.com/Rishav1996/ai-music-studio/releases/tag/vol3-the-pattern-seekers"><img src="https://img.shields.io/badge/Release-Vol%203%20Live-success?style=for-the-badge" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/Released%20Tracks-18%20%2F%20180-blue?style=for-the-badge" alt="Tracks Released">
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-Multi--Tier%20Studio-blueviolet?style=for-the-badge" alt="License"></a>
 </p>
 
 ---
@@ -153,6 +154,26 @@ The repository follows a strict 3-tier promotion hierarchy:
 
 ---
 
+## 🛡️ Intellectual Property & Multi-Tier Licensing
+
+This repository operates under a structured **Multi-Tier Studio Licensing Agreement** codified in [`LICENSE.md`](LICENSE.md):
+
+| Tier | Category & Assets | License Model |
+|:---:|:---|:---|
+| **Tier 1: Creative IP & Brand** | Lossless audio (`.wav`, `.mp3`), lyric manuscripts (`LYRICS.md`), official videos (`.mp4`), 1M-Dot 4K artwork & posters, master 180-track catalog (`SERIES_PLAN.md`), and brand assets (`_brand/`). | **Strictly All Rights Reserved** (Proprietary). No commercial re-selling, streaming re-uploads (Spotify, Apple Music, YouTube), or unauthorized broadcasting. |
+| **Tier 2: Research & GPU Engines** | 1-Million Dot Pure B&W ModernGL/Numba GPU video engine, 32-bit `prand3` hashing, laser-cut typographic shielding, and `_research/` benchmark shootouts. | **Source-Available Non-Commercial Research License**. Free for academic study, personal education, and inspection with attribution. Commercial production requires an express license or profit-sharing agreement. |
+| **Tier 3: Custom Agent Skills** | Bespoke studio agent skills (`point-cloud-video-director`, `lyrics-creator`, `cinematic-music-video-director`, `article-writer`, `analytics-planner`, `youtube-optimizer`). | **Studio Tradecraft**. Educational review permitted with attribution to Rishav Saigal / Algorhythm Chronicles. |
+| **Tier 4: General Tools** | Baseline CLI utilities and analytics helpers in `_tools/analytics/`. | **MIT License** (Permissive Open Source). |
+
+---
+
+## ☕ Commercial Licensing, Profit-Sharing & Support (Future Scope)
+
+* **Commercial Production & Engine Licensing:** If you or your organization wish to utilize the **1-Million Dot GPU video engine**, commission custom animated music video productions, or license the pedagogical discography for corporate training or commercial broadcasting, an agreed profit-sharing arrangement or commercial license must be established. Contact **Rishav Saigal** directly for commercial inquiries.
+* **Community Support & Sponsorship:** Channels for community contributions via **Buy Me a Coffee** and **GitHub Sponsors** are pre-architected in the licensing framework and will be activated to support independent mathematical animation research, educational songwriting, and GPU compute costs.
+
+---
+
 ## 👤 Credits & Brand Identity
 
 * **Concept, Composition, Production & Engineering:** **Rishav Saigal**
@@ -160,3 +181,4 @@ The repository follows a strict 3-tier promotion hierarchy:
 * **YouTube:** [@AlgorhythmChronicles](https://www.youtube.com/@AlgorhythmChronicles)
 * **LinkedIn Newsletter:** [Algorhythm Chronicles](https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/)
 * **Copyright:** © 2026 Rishav Saigal. All rights reserved.
+
