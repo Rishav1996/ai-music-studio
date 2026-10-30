@@ -13,7 +13,7 @@
 The Binary of Being – David Cox, Joseph Berkson & Logistic Regression (Official Dark Electronic Pop / R&B-Soul)
 ```
 
-**Live YouTube URL:** [USER TO PROVIDE UPON UPLOAD]
+**Live YouTube URL:** https://youtu.be/FjOP3rywxVQ
 
 ---
 

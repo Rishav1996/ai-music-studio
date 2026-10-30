@@ -6,12 +6,12 @@ seo_description: "From Francis Galton and Florence Nightingale to modern algorit
 # Algorhythm Chronicles: Volume 3 — The Pattern Seekers
 
 **The Complete Music Video Series:**
-* 👉 Track 1: [Watch "Regression to Mediocrity" on YouTube](https://youtu.be/EXAMPLE_TRACK1) — *Francis Galton, Scatter Plots, and the Universe's Great Equalizer*
-* 👉 Track 2: [Watch "The Average Body" on YouTube](https://youtu.be/EXAMPLE_TRACK2) — *Adolphe Quetelet, L'Homme Moyen, and the Origin of BMI*
-* 👉 Track 3: [Watch "The Lamp and the Graph" on YouTube](https://youtu.be/EXAMPLE_TRACK3) — *Florence Nightingale, The Crimean War, and The Rose of Scutari*
-* 👉 Track 4: [Watch "The Binary of Being" on YouTube](https://youtu.be/EXAMPLE_TRACK4) — *David Cox, Joseph Berkson, and the S-Shaped Curve of Life and Death*
-* 👉 Track 5: [Watch "Fisher's Son-in-Law" on YouTube](https://youtu.be/EXAMPLE_TRACK5) — *George Box, Wartime Chemical Trials, and Why All Models Are Wrong*
-* 👉 Track 6: [Watch "Your Score" on YouTube](https://youtu.be/EXAMPLE_TRACK6) — *Predictive Classifiers, The Confusion Matrix, and Algorithmic Resistance*
+* 👉 Track 1: [Watch "Regression to Mediocrity" on YouTube](https://youtu.be/0_1EuFoy4CA) — *Francis Galton, Scatter Plots, and the Universe's Great Equalizer*
+* 👉 Track 2: [Watch "The Average Body" on YouTube](https://youtu.be/h-4t1i0h-XI) — *Adolphe Quetelet, L'Homme Moyen, and the Origin of BMI*
+* 👉 Track 3: [Watch "The Lamp and the Graph" on YouTube](https://youtu.be/fi1LBVM8YFk) — *Florence Nightingale, The Crimean War, and The Rose of Scutari*
+* 👉 Track 4: [Watch "The Binary of Being" on YouTube](https://youtu.be/FjOP3rywxVQ) — *David Cox, Joseph Berkson, and the S-Shaped Curve of Life and Death*
+* 👉 Track 5: [Watch "Fisher's Son-in-Law" on YouTube](https://youtu.be/ZPIPP1_OR-A) — *George Box, Wartime Chemical Trials, and Why All Models Are Wrong*
+* 👉 Track 6: [Watch "Your Score" on YouTube](https://youtu.be/Hl-kl_dAbCY) — *Predictive Classifiers, The Confusion Matrix, and Algorithmic Resistance*
 
 ---
 

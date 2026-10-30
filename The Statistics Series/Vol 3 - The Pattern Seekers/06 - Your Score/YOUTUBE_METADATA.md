@@ -13,7 +13,7 @@
 Your Score – Predictive Classifiers & Algorithmic Reality (Official Electronic Dance Music (EDM) / Synth-Pop)
 ```
 
-**Live YouTube URL:** [USER TO PROVIDE UPON UPLOAD]
+**Live YouTube URL:** https://youtu.be/Hl-kl_dAbCY
 
 ---
 

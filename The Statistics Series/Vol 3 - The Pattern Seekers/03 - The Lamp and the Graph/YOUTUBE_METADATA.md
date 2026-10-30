@@ -13,7 +13,7 @@
 The Lamp and the Graph – Florence Nightingale & The Polar Area Diagram (Official Anthemic Pop-Rock / Electronic Rock)
 ```
 
-**Live YouTube URL:** [USER TO PROVIDE UPON UPLOAD]
+**Live YouTube URL:** https://youtu.be/fi1LBVM8YFk
 
 ---
 

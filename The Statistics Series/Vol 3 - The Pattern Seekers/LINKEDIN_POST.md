@@ -13,22 +13,22 @@ Volume 3 of The Statistics Series — "The Pattern Seekers" 🚀🎵
 Each track pairs verified historical archives with our new avant-garde 1-Million Dot Pure Black & White visual engine and original music:
 
 🌱 1. Regression to Mediocrity – Francis Galton, Scatter Plots, & Why Nature Resists Royalty
-👉 [YOUTUBE LINK TRACK 1]
+👉 https://youtu.be/0_1EuFoy4CA
 
 ⚖️ 2. The Average Body – Adolphe Quetelet, L'Homme Moyen, & The Hidden Origin of BMI
-👉 [YOUTUBE LINK TRACK 2]
+👉 https://youtu.be/h-4t1i0h-XI
 
 🌹 3. The Lamp and the Graph – Florence Nightingale, Scutari Hospital, & The Rose Diagram
-👉 [YOUTUBE LINK TRACK 3]
+👉 https://youtu.be/fi1LBVM8YFk
 
 🏥 4. The Binary of Being – David Cox, Joseph Berkson, & The S-Shaped Logistic Curve
-👉 [YOUTUBE LINK TRACK 4]
+👉 https://youtu.be/FjOP3rywxVQ
 
 🧪 5. Fisher's Son-in-Law – George Box, Poison Gas Trials, & Why All Models Are Wrong
-👉 [YOUTUBE LINK TRACK 5]
+👉 https://youtu.be/ZPIPP1_OR-A
 
 💻 6. Your Score – Predictive Classifiers, The Confusion Matrix, & The Outlier's Defiance
-👉 [YOUTUBE LINK TRACK 6]
+👉 https://youtu.be/Hl-kl_dAbCY
 
 From Victorian drawing rooms and Crimean battlefield drains to wartime chemical testing bunkers and modern automated credit models, these six tracks tell the story of thinkers who sought patterns until the patterns began to rule the world.
 

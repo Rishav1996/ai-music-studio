@@ -13,7 +13,7 @@
 Regression to Mediocrity – Francis Galton & The Line of Best Fit (Official Country-Rock / Folk-Pop)
 ```
 
-**Live YouTube URL:** [USER TO PROVIDE UPON UPLOAD]
+**Live YouTube URL:** https://youtu.be/0_1EuFoy4CA
 
 ---
 
