@@ -1,9 +1,12 @@
 ---
 seo_title: "The Pattern Seekers: How Math Learned to Predict Human Life"
 seo_description: "From Francis Galton and Florence Nightingale to modern algorithmic credit scoring, discover how six obsessives shaped prediction through music and data."
+canonical_url: "https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof"
 ---
 
 # Algorhythm Chronicles: Volume 3 — The Pattern Seekers
+
+**Published Article:** [Read on LinkedIn](https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof)
 
 **The Complete Music Video Series:**
 * 👉 Track 1: [Watch "Regression to Mediocrity" on YouTube](https://youtu.be/0_1EuFoy4CA) — *Francis Galton, Scatter Plots, and the Universe's Great Equalizer*

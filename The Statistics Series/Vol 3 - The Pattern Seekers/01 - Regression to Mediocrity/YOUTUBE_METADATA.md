@@ -41,6 +41,10 @@ In Victorian London, Francis Galton gathered the measurements of over one thousa
 https://www.flowmusic.app/song/815f0248-be55-48e8-916d-6a8fa6719966
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Visual Concept: 1-Million Dot Pure Black & White Engine (3840×2160 4K UHD)

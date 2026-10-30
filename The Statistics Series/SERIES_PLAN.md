@@ -383,7 +383,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 1 — "Regression to Mediocrity"
 **Inventor:** Francis Galton (1822–1911) — second biographical angle
 **Concept:** Regression to the Mean, Scatter Plots
-**Release Status:** 🟡 Video Live (2026-10-31)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
 **Music Video:** https://youtu.be/0_1EuFoy4CA
 **Flow Music Track:** https://www.flowmusic.app/song/815f0248-be55-48e8-916d-6a8fa6719966
 
@@ -405,7 +406,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 2 — "The Average Body"
 **Inventor:** Adolphe Quetelet (1796–1874)
 **Concept:** Normal Distribution applied to humans, "Average Man," Body Mass Index
-**Release Status:** 🟡 Video Live (2026-10-31)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
 **Music Video:** https://youtu.be/h-4t1i0h-XI
 **Flow Music Track:** https://www.flowmusic.app/song/a7da17cf-a333-4088-8521-c7d2ea2aa5ac
 
@@ -430,7 +432,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 3 — "The Lamp and the Graph"
 **Inventor:** Florence Nightingale (1820–1910)
 **Concept:** Data Visualisation, Polar Area Diagram, Descriptive Epidemiology
-**Release Status:** 🟡 Video Live (2026-10-31)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
 **Music Video:** https://youtu.be/fi1LBVM8YFk
 **Flow Music Track:** https://www.flowmusic.app/song/2b1f7a56-a317-4283-9572-cf4f531a2751
 
@@ -459,7 +462,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 4 — "The Binary of Being"
 **Inventor:** Anchored in Joseph Berkson (1899–1982) and the history of Logistic Regression
 **Concept:** Logistic Regression, Binary Outcomes in Medicine
-**Release Status:** 🟡 Video Live (2026-10-31)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
 **Music Video:** https://youtu.be/FjOP3rywxVQ
 **Flow Music Track:** https://www.flowmusic.app/song/3ac28117-6460-4c80-9721-848c39e58824
 
@@ -481,7 +485,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 5 — "Fisher's Son-in-Law"
 **Inventor:** George Edward Pelham Box (1919–2013)
 **Concept:** Box-Jenkins Method, Model Fitting, "All models are wrong"
-**Release Status:** 🟡 Video Live (2026-10-31)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
 **Music Video:** https://youtu.be/ZPIPP1_OR-A
 **Flow Music Track:** https://www.flowmusic.app/song/ebfea5f4-5d81-4fdb-9e13-a9d9853eab73
 
@@ -509,7 +514,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 6 — "Your Score"
 *(Conceptual — the algorithmic subject, told in second person)*
 **Concept:** Predictive Modelling, Algorithmic Bias, Credit Scoring
-**Release Status:** 🟡 Video Live (2026-10-31)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
 **Music Video:** https://youtu.be/Hl-kl_dAbCY
 **Flow Music Track:** https://www.flowmusic.app/song/aeb33f8c-e4ec-48a4-8fc0-0fec1c434e9c
 

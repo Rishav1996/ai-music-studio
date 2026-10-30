@@ -41,6 +41,10 @@ The culmination of Volume 3 ('The Pattern Seekers'): The tools invented by the m
 https://www.flowmusic.app/song/aeb33f8c-e4ec-48a4-8fc0-0fec1c434e9c
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Visual Concept: 1-Million Dot Pure Black & White Engine (3840×2160 4K UHD)

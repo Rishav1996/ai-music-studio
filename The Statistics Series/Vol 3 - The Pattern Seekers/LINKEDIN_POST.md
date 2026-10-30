@@ -32,6 +32,9 @@ Each track pairs verified historical archives with our new avant-garde 1-Million
 
 From Victorian drawing rooms and Crimean battlefield drains to wartime chemical testing bunkers and modern automated credit models, these six tracks tell the story of thinkers who sought patterns until the patterns began to rule the world.
 
+📖 Read the full historical narrative and mathematical deep-dive in the latest issue of Algorhythm Chronicles:
+👉 https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
+
 Which of these statistical breakthroughs has shaped your own thinking about data, modeling, or human individuality?
 
 Drop your perspective in the comments below! 👇

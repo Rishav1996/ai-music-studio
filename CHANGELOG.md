@@ -43,6 +43,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Re-rendered all affected scenes at the mandatory Full HD 1080p60 (`-pqh`) standard, re-assembled the full 9-scene silent video, and re-muxed with `The Son's Theorem.mp3` into the final master `The Son's Theorem (Manim Video).mp4`.
 
 ### Added
+- **Volume 3: "The Pattern Seekers" — Official LinkedIn Newsletter Article Published & Volume 3 Officially Released**:
+  - Published master biographical and conceptual deep-dive article on LinkedIn Newsletter *Algorhythm Chronicles*: `https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof`.
+  - Injected live article URL across `ARTICLE.md` (canonical URL), `LINKEDIN_POST.md` (launch call-to-action), all 6 `YOUTUBE_METADATA.md` upload packages, and synchronized `SERIES_PLAN.md`.
+  - Advanced Volume 3 release status in `STATUS.md` dashboard to `✅ Released` across all 6 tracks, advancing total studio released tracks to 12.
 - **Volume 3: "The Pattern Seekers" — Official YouTube Music Video Links & Master Article Banner Suite Complete**:
   - **Live YouTube Links Propagated (Rule 9 Gate):** Extracted all 6 individual video links from playlist `PLRUVgOZPsbf8` and propagated them across `ARTICLE.md`, `LINKEDIN_POST.md`, individual `YOUTUBE_METADATA.md` packages, `STATUS.md` dashboard (12 Video Live), and `SERIES_PLAN.md`:
     - Track 01 (Regression to Mediocrity): `https://youtu.be/0_1EuFoy4CA`

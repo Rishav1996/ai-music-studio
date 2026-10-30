@@ -41,6 +41,10 @@ During WWII at Porton Down, chemist George Box was tasked with analyzing poison 
 https://www.flowmusic.app/song/ebfea5f4-5d81-4fdb-9e13-a9d9853eab73
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-3-pattern-seekers-rishav-saigal-vbmof
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Visual Concept: 1-Million Dot Pure Black & White Engine (3840×2160 4K UHD)
