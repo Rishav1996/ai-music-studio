@@ -1,9 +1,12 @@
 ---
 seo_title: "Statistical Inference Explained: The Inference Engine"
 seo_description: "How six rivals turned intuition into evidence-based science. Discover hypothesis testing, clinical trials, and data inference through music. Watch the series."
+canonical_url: "https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D"
 ---
 
 # Algorhythm Chronicles: Volume 2 — The Inference Engine
+
+**Published Article:** [Read on LinkedIn](https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D)
 
 **The Complete Music Video Series:**
 * 👉 Track 1: [Watch "The Brewery Theorem" on YouTube](https://youtu.be/vZiW2oYnDOk) — *Guinness, Trade Secrets, and Small-Sample Science*

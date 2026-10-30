@@ -30,6 +30,10 @@ Confidence Intervals Explained: The Exile's Interval (Official Pop-Rock / Electr
 https://www.flowmusic.app/song/0d50e6e0-18f1-40c5-89ca-c23017c65857
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Series: The Statistics Series — Vol 2: The Inference Engine

@@ -41,6 +41,10 @@ In 1916, Austin Bradford Hill lay in a sanitarium ward, given less than a year t
 https://www.flowmusic.app/song/f7f87e56-46d3-47f2-b0e3-ad1520bad043
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Visual Concept & Animation: Python Manim Community Edition (Full HD 1080p60)

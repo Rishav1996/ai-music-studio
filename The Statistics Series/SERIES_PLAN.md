@@ -206,14 +206,15 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 **Arc:** The brutal intellectual battles that forged modern science —
         ego, betrayal, and the politics of truth
 **Folder:** `Vol 2 - The Inference Engine/`
-**Volume Status:** 🟡 All 6 Videos Live on YouTube (2026-09-13)
+**Volume Status:** ✅ Released (2026-10-31)
 
 ---
 
 ### Track 1 — "The Brewery Theorem"
 **Inventor:** William Sealy Gosset / "Student" (1876–1937)
 **Concept:** Student's t-Test, Small-Sample Statistics
-**Release Status:** 🟡 Video Live (2026-07-29)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 **Music Video:** https://youtu.be/vZiW2oYnDOk
 
 **Verified Biography:**
@@ -244,7 +245,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 2 — "The Angriest Genius"
 **Inventor:** Ronald Aylmer Fisher (1890–1962)
 **Concept:** ANOVA, Maximum Likelihood, p-Values, Experimental Design
-**Release Status:** 🟡 Video Live (2026-08-30)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 **Music Video:** https://youtu.be/JglqJnr4oKE
 
 **Verified Biography:**
@@ -273,7 +275,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 3 — "The Exile's Interval"
 **Inventor:** Jerzy Neyman (1894–1981)
 **Concept:** Confidence Intervals, Neyman-Pearson Hypothesis Testing Framework
-**Release Status:** 🟡 Video Live (2026-09-12)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 **Music Video:** https://youtu.be/UT8ZXKj3Jqw
 
 **Verified Biography:**
@@ -302,7 +305,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 4 — "The Son's Theorem"
 **Inventor:** Egon Sharpe Pearson (1895–1980)
 **Concept:** Neyman-Pearson Lemma, Type I & Type II Errors, Decision Theory
-**Release Status:** 🟡 Video Live (2026-09-12)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 **Music Video:** https://youtu.be/PlJarbEp294
 **Flow Music Track:** https://www.flowmusic.app/song/cda1596e-f108-491d-91e8-981ea98fec55
 
@@ -327,7 +331,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 5 — "Point Zero Five"
 *(Conceptual — voiced from a wrongfully convicted person's perspective)*
 **Concept:** Type I Error (False Positive), p-Value Threshold, Misapplied Statistics
-**Release Status:** 🟡 Video Live (2026-09-13)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 **Music Video:** https://youtu.be/ZrOzTVzbp0A
 **Flow Music Track:** https://www.flowmusic.app/song/cc91fc8a-a56f-4889-babd-6095ae8bb517
 
@@ -348,7 +353,8 @@ mirrors the emotional arc** of their real life — not the concept — and mixes
 ### Track 6 — "The Drug That Saved Me"
 **Inventor:** Austin Bradford Hill (1897–1991)
 **Concept:** Randomised Controlled Trial, Epidemiological Causation, Bradford Hill Criteria
-**Release Status:** 🟡 Video Live (2026-09-13)
+**Release Status:** ✅ Released (2026-10-31)
+**Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 **Music Video:** https://youtu.be/XIMWVetxrzE
 **Flow Music Track:** https://www.flowmusic.app/song/f7f87e56-46d3-47f2-b0e3-ad1520bad043
 

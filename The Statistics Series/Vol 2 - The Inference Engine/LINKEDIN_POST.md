@@ -34,6 +34,9 @@ Each track pairs historical storytelling with mathematical animation and origina
 
 From Dublin brewing vats to the Old Bailey and post-war clinical trials, these six stories prove that behind every clean statistical method is a deeply human struggle.
 
+📖 Read the full historical narrative and conceptual breakdown in the latest issue of Algorhythm Chronicles:
+👉 https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
+
 Which of these six discoveries has had the biggest impact on your own work with data, AI, or decision-making? 
 
 Drop your favorite track or takeaway in the comments! 👇

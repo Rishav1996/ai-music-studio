@@ -50,6 +50,10 @@ After three years of wrongful imprisonment, a public outcry led by the Royal Sta
 https://www.flowmusic.app/song/cc91fc8a-a56f-4889-babd-6095ae8bb517
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Visual Production: Python Manim Community Edition (Full HD 1080p60 Master)

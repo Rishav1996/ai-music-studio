@@ -16,6 +16,7 @@ This song translates statistical inference into intuitive feeling: when sample v
 🎵 LISTEN & CONNECT:
 • Original Flow Music Track: https://www.flowmusic.app/song/3b3b9e64-5c08-4a66-b722-3c514ccd2380
 • Subscribe to the Algorhythm Chronicles Newsletter: https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/
+• Read the Volume 2 Deep-Dive Article: https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
 
 ---
 ⏱️ TIMESTAMPS:

@@ -30,6 +30,10 @@ ANOVA & The F-Test Explained: The Angriest Genius (Official Country-Rock / EDM V
 https://www.flowmusic.app/song/083ab0c9-25b8-4d85-87e1-79151dec8811
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Composed & Produced by: Rishav Saigal
 • Series: The Statistics Series — Vol 2: The Inference Engine

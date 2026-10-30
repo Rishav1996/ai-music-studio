@@ -29,6 +29,10 @@ The Son's Theorem – Neyman-Pearson Lemma & Decision Theory (Official Melodic P
 https://www.flowmusic.app/song/cda1596e-f108-491d-91e8-981ea98fec55
 
 ---
+📰 Read the Algorhythm Chronicles Newsletter Deep-Dive:
+https://www.linkedin.com/pulse/algorhythm-chronicles-volume-2-inference-engine-rishav-saigal-iswif/?trackingId=61fJ8hBbSu%2BLSvDPO7AILg%3D%3D
+
+---
 🛠️ CREDITS & PRODUCTION:
 • Subject: Egon Sharpe Pearson (1895–1980) & Jerzy Neyman (1894–1981)
 • Mathematical Concepts: Neyman-Pearson Lemma, Likelihood Ratio Test, Type I & Type II Errors, Statistical Power (1 - Beta), Critical Rejection Region
