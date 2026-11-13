@@ -79,6 +79,29 @@ canonical example of all four principles applied together.
 
 ---
 
+## 6. New-Generation Musical-First & Danceable Standard (Mandatory from Vol 4 Onward)
+
+Starting with **The Statistics Series — Volume 4** and applying permanently to **all future music across every series**, lyrics must prioritize **musicality, groove, danceability, and future-forward energy** over dense word count.
+
+1. **Less Lyrics, More Music (The Breathing-Room Rule):**
+   * **Line Length:** Target **5–9 syllables per line**. Never write 12–16 syllable rhyming textbook couplets.
+   * **Stanza Budget:** Keep verses to **4–6 short lines** (not 12-line walls of text) and choruses to **4 punchy, infectious hook lines**.
+   * **Zero Spoken-Word Prose Intros:** Never write multi-line spoken exposition in `[Intro]`. Use instrumental mood cues and optional short vocal hooks/chops (e.g., `[Intro: pulsing synth bass, 8 bars, filtered vocal chop]`).
+   * **Mandatory Dance & Groove Space:** Every track **must** include dedicated instrumental sections so the music breathes and listeners can dance:
+     * `[Pre-Chorus: snare build, rising synth]` (2–4 short lines max)
+     * `[Drop: driving bassline, euphoric synth lead, vocal chops]` (Pure instrumental or 1–2 word rhythmic chant)
+     * `[Dance Break]` / `[Instrumental Groove]`
+2. **Groove-to-Flow (Compact Storytelling + Math as Feeling):**
+   * Tell the chronological story in **razor-sharp snapshots** (1–2 concrete images per verse) instead of lengthy biography recitations.
+   * Express the mathematical insight in **4 tight, rhythmic, felt lines** in Verse 3/Bridge — never a classroom lecture.
+3. **New-Generation Sonic Palette (Within the 5 Approved Genres):**
+   * Strictly use the 5 approved genres (**EDM, Pop, Rock, R&B/Soul, Country**) expressed through **modern, playlist-ready, future-thinking sub-styles** (e.g., Melodic House, Future Bass, Dark Nu-Disco, Afro-House, Synth-Pop, Alt-Pop, Driving Synth-Rock, Future R&B, Modern Pop-Country Crossover).
+   * Always specify a **danceable BPM & groove pocket** in the genre header and bracket tags (e.g., `114–128 BPM`, `four-on-the-floor`, `bouncy sub-bass`, `sidechained synth pads`).
+4. **Future-Thinking Resonance:**
+   * Connect the historical story subtly to tomorrow's world (AI, simulation, updating truth, decision-making) so every track feels built for the next generation.
+
+---
+
 ## Reference Template
 
 ```markdown
@@ -86,80 +109,77 @@ canonical example of all four principles applied together.
 **Inventor:** [Name] ([Birth]–[Death])
 **Album:** [Album Name]
 **Statistics Topics:** [Topic 1] · [Topic 2]
-**Genre:** [Genre Description (adapted from SERIES_PLAN.md)]
+**Genre:** [New-Gen Blend from 5-Genre Palette + BPM / Groove]
 **Theme:** [One-sentence summary (adapted from SERIES_PLAN.md)]
 
 ---
 
 ## NARRATIVE STRUCTURE
 
-| Section | Story Beat (Adapted to the Emotional Arc) |
-|---------|-------------------------------------------|
-| Intro | Who [Inventor] is + the topics we are exploring |
-| Verse 1 (Backstory) | Human backstory and origins |
-| [Pre-Chorus] (Optional) | Building tension before the breakthrough |
-| Chorus | The emotional peak of the track |
-| [Post-Chorus] (Optional) | Hook, vocal tag, or rhythmic chant |
-| Verse 2 (Discovery) | How the breakthrough happened |
-| [Pre-Chorus] (Optional) | Building tension before the breakthrough |
-| Chorus | Repeated emotional peak |
-| [Post-Chorus] (Optional) | Hook, vocal tag, or rhythmic chant |
-| Verse 3 (Application) | Formula-to-Flow explanation: how, where, when to use |
-| Chorus | Repeated emotional peak |
-| Bridge | Synthesis of life and math |
-| Outro | Resolution |
+| Section | Story Beat (Compact & Musical-First) |
+|---------|--------------------------------------|
+| Intro | Instrumental groove + atmosphere (no prose monologue) |
+| Verse 1 (Backstory) | 4–6 punchy lines: origin & human tension |
+| Pre-Chorus | 2–4 short lines: rising tension & beat build |
+| Chorus | 4 infectious hook lines: emotional spine + open vowels |
+| Drop / Dance Break | Pure instrumental groove + optional 1–2 word vocal chop |
+| Verse 2 (Discovery) | 4–6 punchy lines: the turning point |
+| Pre-Chorus | 2–4 short lines: rising tension |
+| Chorus | Repeated emotional hook |
+| Drop / Dance Break | Full-energy instrumental drop |
+| Verse 3 (Groove-to-Flow) | 4–6 rhythmic lines: math as felt metaphor & future link |
+| Chorus | Final anthemic hook |
+| Bridge | 2–4 minimal lines: reflective breakdown |
+| Outro | Danceable fade / lingering vocal hook |
 
 ---
 
 [Intro]
-(Tone: [Vocal/Instrumental style instruction])
-[Intro lines]
+(Tone: [Pulsing synth bass, 8 bars, crisp percussion, no prose speech])
 
 [Verse 1: Backstory]
-(Tone: [Vocal/Instrumental style instruction])
-[Backstory lines - syllable-matched to Verse 2]
+(Tone: [Groovy, intimate, rhythmic pocket])
+[4-6 short lines, 5-9 syllables each]
 
 [Pre-Chorus]
-(Tone: [Build up, rising tension])
-[Pre-Chorus lines]
+(Tone: [Snare roll build, rising synth tension])
+[2-4 short lines]
 
 [Chorus]
-(Tone: [Soaring, anthemic, open vowels at ends of lines])
-[Chorus lines]
+(Tone: [Infectious, danceable, soaring hook, open vowels])
+[4 punchy hook lines]
 
-[Post-Chorus]
-(Tone: [Rhythmic hook, vocal tag])
-[Post-Chorus lines]
+[Drop]
+(Tone: [Driving bassline, synth lead, rhythmic vocal chops — let the music breathe])
+(Optional 1-2 word chant)
 
 [Verse 2: Discovery]
-(Tone: [Vocal/Instrumental style instruction])
-[Discovery lines - syllable-matched to Verse 1]
+(Tone: [Groovy, rhythmic, syllable-matched to Verse 1])
+[4-6 short lines]
 
 [Pre-Chorus]
-(Tone: [Build up, rising tension])
-[Pre-Chorus lines]
+(Tone: [Snare roll build, rising tension])
+[2-4 short lines]
 
 [Chorus]
-(Tone: [Soaring, anthemic])
-[Chorus lines]
+(Tone: [Infectious, danceable, full energy])
+[4 punchy hook lines]
 
-[Post-Chorus]
-(Tone: [Rhythmic hook, vocal tag])
-[Post-Chorus lines]
+[Dance Break]
+(Tone: [Instrumental groove, bassline & synth interplay])
 
-[Verse 3: Application]
-(Tone: [Pedagogical, rhythmic, clear delivery])
-[Application teaching lines: Formula-to-Flow conversion]
+[Verse 3: Groove-to-Flow]
+(Tone: [Rhythmic, felt mathematical metaphor])
+[4-6 tight lines]
 
 [Chorus]
-(Tone: [Soaring, anthemic])
-[Chorus lines]
+(Tone: [Anthemic peak])
+[4 punchy hook lines]
 
 [Bridge]
-(Tone: [Emotional peak, contrasting feel])
-[Bridge lines]
+(Tone: [Half-time breakdown, atmospheric pads])
+[2-4 minimal lines]
 
 [Outro]
-(Tone: [Quiet, fading resolution])
-[Outro lines]
+(Tone: [Hypnotic groove fade out, lingering vocal hook])
 ```

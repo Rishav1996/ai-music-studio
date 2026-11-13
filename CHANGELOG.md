@@ -43,6 +43,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - Re-rendered all affected scenes at the mandatory Full HD 1080p60 (`-pqh`) standard, re-assembled the full 9-scene silent video, and re-muxed with `The Son's Theorem.mp3` into the final master `The Son's Theorem (Manim Video).mp4`.
 
 ### Added
+- **New-Generation Musical-First & Danceable Standard + Volume 4 ("The Bayesian Mind") Lyric Overhaul**:
+  - **Permanent Studio Learning (`.agents/AGENTS.md`, `.agents/skills/lyrics-creator/SKILL.md`, `CLAUDE.md`):** Codified the **New-Generation Musical-First & Danceable Standard** for all future music from Volume 4 onward — prioritizing danceable grooves, 5–9 syllable punchy lines, 4–6 line verses, zero prose intros, mandatory `[Drop]` / `[Dance Break]` instrumental breathing space, Groove-to-Flow math as feeling, and modern 5-genre sub-styles (Future R&B / Melodic House, Synth-Pop / Pop-Country Groove, Dark Nu-Disco, Future Bass / Synth-Rock, Anthemic Dance-Pop).
+  - **Volume 4: "The Bayesian Mind" — All 5 Tracks Rewritten:** Overhauled `LYRICS.md` across Track 01 (*What the Minister Didn't Publish*), Track 02 (*The Friend Who Told the World*), Track 03 (*Napoleon's Mathematician*), Track 04 (*Solitaire*), and Track 05 (*Ninety-Eight Years of Being Right*) to eliminate dense 12-line textbook couplets and non-compliant legacy genres, ready for Google Flow Music (Phase 2).
 - **Multi-Tier Studio Licensing Agreement & Commercial Framework (`LICENSE.md`)**:
   - Established a 4-tier intellectual property and licensing architecture:
     - **Tier 1 (Creative IP & Brand):** Strictly All Rights Reserved covering all master audio (`.wav`, `.mp3`), official videos (`.mp4`), lyrics (`LYRICS.md`), 4K posters, and channel brand trademarks (`_brand/`).

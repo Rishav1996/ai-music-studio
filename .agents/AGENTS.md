@@ -73,9 +73,9 @@ This section documents the **full repeatable pipeline** used to create every tra
 **Agent Responsibilities:**
 1. **Apply the `lyrics-creator` Skill**: Read the instructions in [.agents/skills/lyrics-creator/SKILL.md](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/lyrics-creator/SKILL.md) in full before writing any lyrics.
 2. **Apply the Dynamic Adaptation Principle**: Search for the target track in the master plan (e.g., [SERIES_PLAN.md](file:///e:/Workspace/AI%20Music%20Studio/The%20Statistics%20Series/SERIES_PLAN.md)). Tailor the structure, rhythm/cadence, and AI tags dynamically to favor the track's target **Genre Blend**, **Emotional Arc**, and **Verified Biography** using only the approved 5-genre palette (EDM, Pop, Rock, R&B/Soul, Country).
-3. **Advanced Songwriting & Rhythm**: Apply syllable matching (meter consistency), slant/family rhyming, internal rhymes, and open-vowel endings in the chorus to ensure professional quality and singability.
-4. **Formula-to-Flow Pedagogical Writing**: Translate statistical equations in the application verse step-by-step using analogies, active operational verbs, and clear usage parameters.
-5. **AI Tagging**: Format the script with appropriate bracket tags `[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus: style]`, `[Post-Chorus]`, `[Guitar Solo]`, and vocal guides in `(parentheses)` for Google Flow Music/Suno/Udio compatibility.
+3. **Advanced Songwriting & Rhythm (New-Generation Musical-First Standard)**: Prioritize musicality, groove, and danceability over dense word count — target 5–9 syllables per line, 4–6 lines per verse, zero spoken-word prose intros, and mandatory `[Drop]` / `[Dance Break]` instrumental breathing room. Apply syllable matching, slant/family rhyming, and open-vowel chorus endings.
+4. **Groove-to-Flow Pedagogical Writing**: Translate statistical concepts in the application verse through felt human metaphor in 4–6 tight rhythmic lines rather than textbook lectures.
+5. **AI Tagging**: Format the script with appropriate bracket tags `[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus: style]`, `[Drop]`, `[Dance Break]`, `[Bridge]`, and vocal guides in `(parentheses)` for Google Flow Music/Suno/Udio compatibility.
 
 **Script Format Template:**
 ```markdown
@@ -380,17 +380,20 @@ When working with audio assets, respect this quality hierarchy:
   - If a link is missing or not yet shared → **stop and ask the user to provide it** before completing the output.
 - This applies to all link types: YouTube video URLs, Flow Music track URLs, LinkedIn post URLs, and any other external references.
 
-### 11. Storytelling Lyric Standard (All Future Lyrics)
-Every lyric must follow these four confirmed principles (full detail in the `lyrics-creator`
-skill, Section 5):
+### 11. Storytelling & New-Generation Musical-First Standard (All Future Lyrics)
+Every lyric must follow these five confirmed principles (full detail in the `lyrics-creator`
+skill, Sections 5 & 6):
 1. **Clear chronological arc** — a beginning→middle→end the listener can follow like a short
    film; always clear *where they are* in the subject's life.
 2. **Vivid but clear language** — concrete images in everyday words, understandable on first
    listen; no line the listener has to re-read. Rewrite anything that needs decoding.
 3. **Math kept, but as feeling** — teach the concept through the subject's emotion and story
-   (Formula-to-Flow), never as a lecture. Translate the equation into a felt metaphor.
+   (Groove-to-Flow), never as a lecture. Translate the equation into a felt metaphor.
 4. **One clear emotional spine** — a single human dilemma (e.g. faith vs. reason), stated
    plainly in the chorus hook so it recurs as the song's central question.
+5. **New-Generation Musical-First & Danceable (From Vol 4 Onward):**
+   - **Less lyrics, more music:** 4–6 short lines per verse (5–9 syllables/line), 4-line hooks, zero prose intros, and mandatory `[Drop]` / `[Dance Break]` instrumental breathing space.
+   - **Future-focused modern groove:** Express the 5-genre palette through modern, danceable sub-styles (Melodic House, Future Bass, Nu-Disco, Synth-Pop, Future R&B, Pop-Country groove) with explicit BPM and beat-pocket cues.
 
 Canonical worked example: `The Statistics Series/Vol 1 - The Foundation/05 - The Night of Fire/LYRICS.md`.
 

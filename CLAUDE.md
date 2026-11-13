@@ -67,9 +67,9 @@ When a user requests a new track, follow these phases in order. **Key rule:** Ne
 - **Trigger:** User provides topic, emotion/tone, or requests a specific track from a SERIES_PLAN.
 - **Skill:** Apply [.agents/skills/lyrics-creator/SKILL.md](.agents/skills/lyrics-creator/SKILL.md) in full before writing.
 - **Dynamic Adaptation:** Search the target track in its `SERIES_PLAN.md` and tailor lyrics to its genre blend, emotional arc, and verified biography. Never invent facts.
-- **Output:** Lyric script with `[Intro]`, `[Verse]`, `[Chorus]`, `[Bridge]`, `[Outro]` tags and vocal guides in `(parentheses)` for Flow Music compatibility.
+- **Output:** Lyric script with `[Intro]`, `[Verse]`, `[Pre-Chorus]`, `[Chorus]`, `[Drop]`, `[Dance Break]`, `[Bridge]`, `[Outro]` tags and vocal guides in `(parentheses)` for Flow Music compatibility.
 - **Header block fields, exact order:** `Inventor / Album / Statistics Topics (or series topics) / Genre / Theme`, followed by a `## NARRATIVE STRUCTURE` table (`Section | Story Beat`) before the lyrics.
-- **House hook pattern (confirmed from the existing catalog, do not deviate without evidence):** the Intro is atmospheric/factual scene-setting, not a hook; the first quotable line lands at the **first Chorus**, after a full Verse 1 — not front-loaded into the first 15 seconds. Chorus text repeats verbatim on each repeat. Verse 3 is the pedagogical "Formula-to-Flow" section; Bridge is a tonal/instrumental pivot, not new plot; Outro ends quiet with a bracketed sound cue.
+- **New-Generation Musical-First Standard (From Vol 4 Onward):** Prioritize musicality, groove, and danceability over dense word count — target 5–9 syllables per line, 4–6 lines per verse, zero spoken-word prose intros, and mandatory `[Drop]` / `[Dance Break]` instrumental breathing room. Chorus text repeats verbatim as an infectious hook with open vowels; Verse 3 uses tight "Groove-to-Flow" math as feeling; Bridge is a half-time tonal/instrumental pivot; Outro fades on a hypnotic groove. Apply only the approved 5-genre palette expressed through modern, future-facing danceable sub-styles (Melodic House, Future Bass, Nu-Disco, Synth-Pop, Future R&B, Pop-Country groove).
 - **Format:** See AGENTS.md Phase 1 for the full script template and the Machine Minds Ignite reference example.
 
 ### Phase 2 — Music Generation (User Task via Flow Music)
