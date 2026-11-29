@@ -170,6 +170,50 @@ def similarity(a, b):
     return 0.65 * r_seq + 0.35 * r_phon
 
 
+def split_long_whisper_segment(seg):
+    """Break long multi-clause Whisper segments (>6.5s or >10 words) using word timestamps."""
+    words = seg.get("words", [])
+    s0, s1 = float(seg["start"]), float(seg["end"])
+    w_list = [w for w in words if str(w.get("word", "")).strip()]
+    if (s1 - s0) <= 6.5 and len(w_list) <= 10:
+        return [seg]
+    if len(w_list) < 8:
+        return [seg]
+
+    chunks = []
+    cur_words = []
+    for idx, w in enumerate(w_list):
+        cur_words.append(w)
+        txt_w = str(w.get("word", "")).strip()
+        chunk_start = float(cur_words[0].get("start", s0))
+        chunk_end = float(w.get("end", s1))
+        chunk_dur = chunk_end - chunk_start
+        next_gap = (float(w_list[idx + 1].get("start", chunk_end)) - chunk_end) if idx + 1 < len(w_list) else 0.0
+        rem_dur = s1 - chunk_end
+        is_punct = txt_w.endswith((".", "!", "?", ",", ";"))
+        if (len(cur_words) >= 4 and chunk_dur >= 2.2 and rem_dur >= 2.2) and (is_punct or next_gap >= 0.45 or len(cur_words) >= 9):
+            chunks.append({
+                "start": chunk_start,
+                "end": chunk_end,
+                "text": " ".join(str(x.get("word", "")).strip() for x in cur_words),
+                "words": cur_words,
+            })
+            cur_words = []
+    if cur_words:
+        if chunks and (float(cur_words[-1].get("end", s1)) - float(cur_words[0].get("start", s1))) < 2.2:
+            chunks[-1]["end"] = float(cur_words[-1].get("end", s1))
+            chunks[-1]["text"] += " " + " ".join(str(x.get("word", "")).strip() for x in cur_words)
+            chunks[-1]["words"].extend(cur_words)
+        else:
+            chunks.append({
+                "start": float(cur_words[0].get("start", s0)),
+                "end": float(cur_words[-1].get("end", s1)),
+                "text": " ".join(str(x.get("word", "")).strip() for x in cur_words),
+                "words": cur_words,
+            })
+    return chunks if chunks else [seg]
+
+
 def align_segments_with_lyrics(segments, lyrics_entries, clip_start, clip_end):
     """Map Whisper segments inside [clip_start, clip_end] onto canonical LYRICS.md lines."""
     vocal_lines = [e for e in lyrics_entries if not e["is_chop"]]
@@ -188,7 +232,10 @@ def align_segments_with_lyrics(segments, lyrics_entries, clip_start, clip_end):
         avg_prob = (sum(float(w.get("probability", 1.0)) for w in words) / max(1, len(words))) if words else 1.0
         if w_clean in filler_texts or (len(w_clean.split()) <= 2 and avg_prob < 0.15):
             continue
-        raw_in_clip.append(seg)
+        for sub in split_long_whisper_segment(seg):
+            sub0, sub1 = float(sub["start"]), float(sub["end"])
+            if sub1 > clip_start + 0.25 and sub0 < clip_end - 0.25:
+                raw_in_clip.append(sub)
 
     # Start search index near clip offset ratio for clips beginning mid-song
     search_idx = 0
@@ -220,13 +267,32 @@ def align_segments_with_lyrics(segments, lyrics_entries, clip_start, clip_end):
             if sc > best_score:
                 best_score = sc
                 best_idx = j
-        if best_idx is not None and best_score >= 0.34:
+
+        if best_idx is not None and best_score >= 0.46:
             canon = vocal_lines[best_idx]["text"]
             section = vocal_lines[best_idx]["section"]
             search_idx = best_idx + 1
         else:
-            canon = w_text
-            section = "Vocal"
+            # Global fallback across all canonical lines (catches Flow Music chorus reprises or section reordering)
+            g_idx, g_score = None, -1.0
+            for j, vl in enumerate(vocal_lines):
+                sc = similarity(w_text, vl["text"])
+                if sc > g_score:
+                    g_score = sc
+                    g_idx = j
+            if g_idx is not None and g_score >= 0.44:
+                canon = vocal_lines[g_idx]["text"]
+                section = vocal_lines[g_idx]["section"]
+                best_score = g_score
+                if search_idx <= g_idx < search_idx + 12:
+                    search_idx = g_idx + 1
+            elif best_idx is not None and best_score >= 0.34:
+                canon = vocal_lines[best_idx]["text"]
+                section = vocal_lines[best_idx]["section"]
+                search_idx = best_idx + 1
+            else:
+                canon = w_text
+                section = "Vocal"
 
         t0 = max(0.0, float(seg["start"]) - clip_start)
         t1 = min(clip_end - clip_start, float(seg["end"]) - clip_start)

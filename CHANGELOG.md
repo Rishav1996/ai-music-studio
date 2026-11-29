@@ -9,6 +9,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > Changes staged but not yet officially released.
 
+### Added
+- **Volume 4 ("The Bayesian Mind") — Origami Story Director Skill, Phase 3 Timelines, Phase 4 Monochrome Covers & Track 01 Full Master**:
+  - **Gate 1 Promotion (`research` ➔ `release`) & Workspace Skill ([`.agents/skills/origami-story-director/`](./.agents/skills/origami-story-director/SKILL.md)):** Promoted the dynamic lyrics+beats story analyzer (`analyze_origami_story.py`), 12-shape continuous single-sheet lexicon (`origami_shape_lexicon.md`), and strict **Lyrics-Only On-Screen Standard** (zero non-lyric scene labels/badges) onto `release`.
+  - **Production 12-Shape Origami Video & Cover Engine ([`_tools/origami_video/`](./_tools/origami_video/)):** Implemented `story_shaders.py`, `origami_sheet_engine.py` (continuous `24×24` sheet with cumulative Crease Memory and Lyrics-Only HUD), `render_origami_video.py`, and `render_origami_cover.py`.
+  - **Phase 3 Transcription Completion (`_tools/batch_transcribe_vol4.py`):** Generated `audio_timeline.json` via Faster-Whisper (`medium`) + Librosa across Tracks 03–05 (`Napoleon's Mathematician`, `Solitaire`, `Ninety-Eight Years of Being Right`) alongside existing Tracks 01–02. Generated dynamic full-track storyboards (`origami_story_analysis.json` + `origami_story_brief.md`) for all 5 Vol 4 tracks (`N = 39, 37, 40, 41, 39`).
+  - **Phase 4 Cover Art (`_tools/batch_generate_covers_vol4.py`):** Rendered Architectural Museum Monochrome 3-format bundles (`3840×2160` 16:9 Cover, `3000×3000` Square, `2400×3400` Vertical Poster) across all 5 Vol 4 tracks using each track's signature 3D origami sculpture.
+  - **Phase 5 Track 01 Full Master Certified (`What the Minister Didn't Publish (V1) Video 320kbps.mp4`):** Rendered all 10,488 frames (`174.80s` @ `1920x1080` `60fps`, `h264 18.12 Mbps`, `aac 298.0 kbps`, `402.8 MB`) via ModernGL + `h264_nvenc` + FFmpeg, verified cleanly across 12 extracted QA frames (`qa_frames_v1/`).
+
 > **Note (2026-07-29):** this section's `### Added`/`### Changed`/`### Fixed` headers were
 > consolidated from ~9 scattered repeats into one of each, per Keep-a-Changelog's actual format
 > (the header this file already claims to follow). Every entry's text is unchanged; only the

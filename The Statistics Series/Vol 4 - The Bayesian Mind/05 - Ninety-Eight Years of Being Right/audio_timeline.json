@@ -1,0 +1,1568 @@
+{
+  "track_info": {
+    "audio_path": "e:\\Workspace\\AI Music Studio\\The Statistics Series\\Vol 4 - The Bayesian Mind\\05 - Ninety-Eight Years of Being Right\\Ninety-Eight Years of Being Right.mp3",
+    "duration_sec": 171.37,
+    "tempo_bpm": 119.68,
+    "total_beats": 332
+  },
+  "segments": [
+    {
+      "id": 1,
+      "start": 15.28,
+      "end": 27.56,
+      "text": "39 in Cambridge, my book fell flat against the walls, Fisher on the loudest crowd.",
+      "words": [
+        {
+          "word": " 39",
+          "start": 15.28,
+          "end": 16.64,
+          "probability": 0.012
+        },
+        {
+          "word": " in",
+          "start": 16.64,
+          "end": 17.08,
+          "probability": 0.198
+        },
+        {
+          "word": " Cambridge,",
+          "start": 17.08,
+          "end": 17.76,
+          "probability": 0.989
+        },
+        {
+          "word": " my",
+          "start": 18.66,
+          "end": 19.96,
+          "probability": 0.595
+        },
+        {
+          "word": " book",
+          "start": 19.96,
+          "end": 20.46,
+          "probability": 0.957
+        },
+        {
+          "word": " fell",
+          "start": 20.46,
+          "end": 21.0,
+          "probability": 0.933
+        },
+        {
+          "word": " flat",
+          "start": 21.0,
+          "end": 21.6,
+          "probability": 0.992
+        },
+        {
+          "word": " against",
+          "start": 21.6,
+          "end": 22.28,
+          "probability": 0.968
+        },
+        {
+          "word": " the",
+          "start": 22.28,
+          "end": 22.96,
+          "probability": 0.953
+        },
+        {
+          "word": " walls,",
+          "start": 22.96,
+          "end": 23.96,
+          "probability": 0.46
+        },
+        {
+          "word": " Fisher",
+          "start": 24.18,
+          "end": 24.52,
+          "probability": 0.421
+        },
+        {
+          "word": " on",
+          "start": 24.52,
+          "end": 24.9,
+          "probability": 0.958
+        },
+        {
+          "word": " the",
+          "start": 24.9,
+          "end": 25.22,
+          "probability": 0.981
+        },
+        {
+          "word": " loudest",
+          "start": 25.22,
+          "end": 25.9,
+          "probability": 0.881
+        },
+        {
+          "word": " crowd.",
+          "start": 25.9,
+          "end": 27.56,
+          "probability": 0.448
+        }
+      ],
+      "metrics": {
+        "duration_sec": 12.28,
+        "word_count": 15,
+        "words_per_sec": 1.22,
+        "words_per_min": 73.2,
+        "syllables_approx": 18,
+        "syllables_per_sec": 1.47,
+        "avg_rms_energy": 0.1041,
+        "spectral_centroid_hz": 1913.5,
+        "vocal_band_ratio": 0.426
+      }
+    },
+    {
+      "id": 2,
+      "start": 27.56,
+      "end": 38.76,
+      "text": "They laughed my quiet numbers down, let them talk, let decades fly, truth don't care who passes by.",
+      "words": [
+        {
+          "word": " They",
+          "start": 27.56,
+          "end": 28.06,
+          "probability": 0.468
+        },
+        {
+          "word": " laughed",
+          "start": 28.06,
+          "end": 28.44,
+          "probability": 0.457
+        },
+        {
+          "word": " my",
+          "start": 28.44,
+          "end": 29.02,
+          "probability": 0.974
+        },
+        {
+          "word": " quiet",
+          "start": 29.02,
+          "end": 29.78,
+          "probability": 0.905
+        },
+        {
+          "word": " numbers",
+          "start": 29.78,
+          "end": 30.74,
+          "probability": 0.975
+        },
+        {
+          "word": " down,",
+          "start": 30.74,
+          "end": 31.38,
+          "probability": 0.982
+        },
+        {
+          "word": " let",
+          "start": 31.76,
+          "end": 31.8,
+          "probability": 0.728
+        },
+        {
+          "word": " them",
+          "start": 31.8,
+          "end": 32.06,
+          "probability": 0.984
+        },
+        {
+          "word": " talk,",
+          "start": 32.06,
+          "end": 32.6,
+          "probability": 0.998
+        },
+        {
+          "word": " let",
+          "start": 32.98,
+          "end": 33.06,
+          "probability": 0.967
+        },
+        {
+          "word": " decades",
+          "start": 33.06,
+          "end": 33.92,
+          "probability": 0.92
+        },
+        {
+          "word": " fly,",
+          "start": 33.92,
+          "end": 34.98,
+          "probability": 0.992
+        },
+        {
+          "word": " truth",
+          "start": 35.66,
+          "end": 35.76,
+          "probability": 0.42
+        },
+        {
+          "word": " don't",
+          "start": 35.76,
+          "end": 36.18,
+          "probability": 0.993
+        },
+        {
+          "word": " care",
+          "start": 36.18,
+          "end": 36.56,
+          "probability": 0.998
+        },
+        {
+          "word": " who",
+          "start": 36.56,
+          "end": 36.84,
+          "probability": 0.984
+        },
+        {
+          "word": " passes",
+          "start": 36.84,
+          "end": 37.7,
+          "probability": 0.963
+        },
+        {
+          "word": " by.",
+          "start": 37.7,
+          "end": 38.76,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 11.2,
+        "word_count": 18,
+        "words_per_sec": 1.61,
+        "words_per_min": 96.6,
+        "syllables_approx": 24,
+        "syllables_per_sec": 2.14,
+        "avg_rms_energy": 0.1032,
+        "spectral_centroid_hz": 2301.4,
+        "vocal_band_ratio": 0.474
+      }
+    },
+    {
+      "id": 3,
+      "start": 38.76,
+      "end": 45.78,
+      "text": "Stand your ground when the whole room's high, we'll turn the tables around.",
+      "words": [
+        {
+          "word": " Stand",
+          "start": 38.76,
+          "end": 39.6,
+          "probability": 0.148
+        },
+        {
+          "word": " your",
+          "start": 39.6,
+          "end": 40.14,
+          "probability": 0.971
+        },
+        {
+          "word": " ground",
+          "start": 40.14,
+          "end": 40.5,
+          "probability": 0.997
+        },
+        {
+          "word": " when",
+          "start": 40.5,
+          "end": 40.88,
+          "probability": 0.696
+        },
+        {
+          "word": " the",
+          "start": 40.88,
+          "end": 41.32,
+          "probability": 0.978
+        },
+        {
+          "word": " whole",
+          "start": 41.32,
+          "end": 41.62,
+          "probability": 0.201
+        },
+        {
+          "word": " room's",
+          "start": 41.62,
+          "end": 42.4,
+          "probability": 0.547
+        },
+        {
+          "word": " high,",
+          "start": 42.4,
+          "end": 42.54,
+          "probability": 0.196
+        },
+        {
+          "word": " we'll",
+          "start": 42.74,
+          "end": 43.26,
+          "probability": 0.757
+        },
+        {
+          "word": " turn",
+          "start": 43.26,
+          "end": 43.58,
+          "probability": 0.983
+        },
+        {
+          "word": " the",
+          "start": 43.58,
+          "end": 44.14,
+          "probability": 0.997
+        },
+        {
+          "word": " tables",
+          "start": 44.14,
+          "end": 44.96,
+          "probability": 0.92
+        },
+        {
+          "word": " around.",
+          "start": 44.96,
+          "end": 45.78,
+          "probability": 0.43
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.02,
+        "word_count": 13,
+        "words_per_sec": 1.85,
+        "words_per_min": 111.0,
+        "syllables_approx": 17,
+        "syllables_per_sec": 2.42,
+        "avg_rms_energy": 0.1375,
+        "spectral_centroid_hz": 3374.6,
+        "vocal_band_ratio": 0.48
+      }
+    },
+    {
+      "id": 4,
+      "start": 46.3,
+      "end": 53.28,
+      "text": "Ninety-eight years in the cold night light, we long it out for the future's bright.",
+      "words": [
+        {
+          "word": " Ninety",
+          "start": 46.3,
+          "end": 46.76,
+          "probability": 0.709
+        },
+        {
+          "word": "-eight",
+          "start": 46.76,
+          "end": 47.04,
+          "probability": 0.826
+        },
+        {
+          "word": " years",
+          "start": 47.04,
+          "end": 47.58,
+          "probability": 0.991
+        },
+        {
+          "word": " in",
+          "start": 47.58,
+          "end": 47.9,
+          "probability": 0.901
+        },
+        {
+          "word": " the",
+          "start": 47.9,
+          "end": 48.18,
+          "probability": 0.639
+        },
+        {
+          "word": " cold",
+          "start": 48.18,
+          "end": 48.58,
+          "probability": 0.976
+        },
+        {
+          "word": " night",
+          "start": 48.58,
+          "end": 49.14,
+          "probability": 0.947
+        },
+        {
+          "word": " light,",
+          "start": 49.14,
+          "end": 49.58,
+          "probability": 0.81
+        },
+        {
+          "word": " we",
+          "start": 49.9,
+          "end": 50.08,
+          "probability": 0.519
+        },
+        {
+          "word": " long",
+          "start": 50.08,
+          "end": 50.34,
+          "probability": 0.421
+        },
+        {
+          "word": " it",
+          "start": 50.34,
+          "end": 50.64,
+          "probability": 0.828
+        },
+        {
+          "word": " out",
+          "start": 50.64,
+          "end": 50.78,
+          "probability": 0.972
+        },
+        {
+          "word": " for",
+          "start": 50.78,
+          "end": 50.96,
+          "probability": 0.31
+        },
+        {
+          "word": " the",
+          "start": 50.96,
+          "end": 51.24,
+          "probability": 0.991
+        },
+        {
+          "word": " future's",
+          "start": 51.24,
+          "end": 52.56,
+          "probability": 0.745
+        },
+        {
+          "word": " bright.",
+          "start": 52.56,
+          "end": 53.28,
+          "probability": 0.933
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.98,
+        "word_count": 16,
+        "words_per_sec": 2.29,
+        "words_per_min": 137.4,
+        "syllables_approx": 20,
+        "syllables_per_sec": 2.87,
+        "avg_rms_energy": 0.1254,
+        "spectral_centroid_hz": 3755.0,
+        "vocal_band_ratio": 0.491
+      }
+    },
+    {
+      "id": 5,
+      "start": 56.04,
+      "end": 65.96,
+      "text": "When I get back for the future's bright.",
+      "words": [
+        {
+          "word": " When",
+          "start": 56.04,
+          "end": 57.3,
+          "probability": 0.072
+        },
+        {
+          "word": " I",
+          "start": 57.3,
+          "end": 57.74,
+          "probability": 0.433
+        },
+        {
+          "word": " get",
+          "start": 57.74,
+          "end": 58.48,
+          "probability": 0.497
+        },
+        {
+          "word": " back",
+          "start": 58.48,
+          "end": 59.52,
+          "probability": 0.2
+        },
+        {
+          "word": " for",
+          "start": 59.52,
+          "end": 60.56,
+          "probability": 0.04
+        },
+        {
+          "word": " the",
+          "start": 60.56,
+          "end": 61.04,
+          "probability": 0.714
+        },
+        {
+          "word": " future's",
+          "start": 61.04,
+          "end": 62.7,
+          "probability": 0.47
+        },
+        {
+          "word": " bright.",
+          "start": 62.7,
+          "end": 65.96,
+          "probability": 0.007
+        }
+      ],
+      "metrics": {
+        "duration_sec": 9.92,
+        "word_count": 8,
+        "words_per_sec": 0.81,
+        "words_per_min": 48.6,
+        "syllables_approx": 10,
+        "syllables_per_sec": 1.01,
+        "avg_rms_energy": 0.1628,
+        "spectral_centroid_hz": 3732.9,
+        "vocal_band_ratio": 0.442
+      }
+    },
+    {
+      "id": 6,
+      "start": 69.2,
+      "end": 75.6,
+      "text": "Forty winters came and went, every page was time well spent.",
+      "words": [
+        {
+          "word": " Forty",
+          "start": 69.2,
+          "end": 69.62,
+          "probability": 0.628
+        },
+        {
+          "word": " winters",
+          "start": 69.62,
+          "end": 69.98,
+          "probability": 0.979
+        },
+        {
+          "word": " came",
+          "start": 69.98,
+          "end": 70.48,
+          "probability": 0.996
+        },
+        {
+          "word": " and",
+          "start": 70.48,
+          "end": 71.2,
+          "probability": 0.995
+        },
+        {
+          "word": " went,",
+          "start": 71.2,
+          "end": 71.68,
+          "probability": 0.996
+        },
+        {
+          "word": " every",
+          "start": 72.6,
+          "end": 73.0,
+          "probability": 0.703
+        },
+        {
+          "word": " page",
+          "start": 73.0,
+          "end": 73.54,
+          "probability": 0.999
+        },
+        {
+          "word": " was",
+          "start": 73.54,
+          "end": 73.9,
+          "probability": 0.997
+        },
+        {
+          "word": " time",
+          "start": 73.9,
+          "end": 74.34,
+          "probability": 0.989
+        },
+        {
+          "word": " well",
+          "start": 74.34,
+          "end": 74.84,
+          "probability": 0.996
+        },
+        {
+          "word": " spent.",
+          "start": 74.84,
+          "end": 75.6,
+          "probability": 0.951
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.4,
+        "word_count": 11,
+        "words_per_sec": 1.72,
+        "words_per_min": 103.2,
+        "syllables_approx": 15,
+        "syllables_per_sec": 2.34,
+        "avg_rms_energy": 0.1192,
+        "spectral_centroid_hz": 2119.2,
+        "vocal_band_ratio": 0.467
+      }
+    },
+    {
+      "id": 7,
+      "start": 75.6,
+      "end": 83.06,
+      "text": "Then the eighties lit the screen, the sleeping giant woke the machine.",
+      "words": [
+        {
+          "word": " Then",
+          "start": 75.6,
+          "end": 76.82,
+          "probability": 0.102
+        },
+        {
+          "word": " the",
+          "start": 76.82,
+          "end": 77.24,
+          "probability": 0.956
+        },
+        {
+          "word": " eighties",
+          "start": 77.24,
+          "end": 77.8,
+          "probability": 0.661
+        },
+        {
+          "word": " lit",
+          "start": 77.8,
+          "end": 78.16,
+          "probability": 0.971
+        },
+        {
+          "word": " the",
+          "start": 78.16,
+          "end": 78.68,
+          "probability": 0.996
+        },
+        {
+          "word": " screen,",
+          "start": 78.68,
+          "end": 79.28,
+          "probability": 0.668
+        },
+        {
+          "word": " the",
+          "start": 79.3,
+          "end": 79.7,
+          "probability": 0.654
+        },
+        {
+          "word": " sleeping",
+          "start": 79.7,
+          "end": 79.98,
+          "probability": 0.738
+        },
+        {
+          "word": " giant",
+          "start": 79.98,
+          "end": 80.9,
+          "probability": 0.983
+        },
+        {
+          "word": " woke",
+          "start": 80.9,
+          "end": 81.32,
+          "probability": 0.809
+        },
+        {
+          "word": " the",
+          "start": 81.32,
+          "end": 81.94,
+          "probability": 0.936
+        },
+        {
+          "word": " machine.",
+          "start": 81.94,
+          "end": 83.06,
+          "probability": 0.985
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.46,
+        "word_count": 12,
+        "words_per_sec": 1.61,
+        "words_per_min": 96.6,
+        "syllables_approx": 15,
+        "syllables_per_sec": 2.01,
+        "avg_rms_energy": 0.1172,
+        "spectral_centroid_hz": 2463.8,
+        "vocal_band_ratio": 0.435
+      }
+    },
+    {
+      "id": 8,
+      "start": 83.8,
+      "end": 90.6,
+      "text": "Every critic went to sleep, while my silent seat ran deep.",
+      "words": [
+        {
+          "word": " Every",
+          "start": 83.8,
+          "end": 84.02,
+          "probability": 0.827
+        },
+        {
+          "word": " critic",
+          "start": 84.02,
+          "end": 84.76,
+          "probability": 0.982
+        },
+        {
+          "word": " went",
+          "start": 84.76,
+          "end": 85.32,
+          "probability": 0.99
+        },
+        {
+          "word": " to",
+          "start": 85.32,
+          "end": 85.96,
+          "probability": 0.998
+        },
+        {
+          "word": " sleep,",
+          "start": 85.96,
+          "end": 87.12,
+          "probability": 0.999
+        },
+        {
+          "word": " while",
+          "start": 87.62,
+          "end": 87.8,
+          "probability": 0.953
+        },
+        {
+          "word": " my",
+          "start": 87.8,
+          "end": 88.22,
+          "probability": 0.956
+        },
+        {
+          "word": " silent",
+          "start": 88.22,
+          "end": 88.8,
+          "probability": 0.417
+        },
+        {
+          "word": " seat",
+          "start": 88.8,
+          "end": 89.32,
+          "probability": 0.32
+        },
+        {
+          "word": " ran",
+          "start": 89.32,
+          "end": 89.86,
+          "probability": 0.312
+        },
+        {
+          "word": " deep.",
+          "start": 89.86,
+          "end": 90.6,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.8,
+        "word_count": 11,
+        "words_per_sec": 1.62,
+        "words_per_min": 97.2,
+        "syllables_approx": 15,
+        "syllables_per_sec": 2.21,
+        "avg_rms_energy": 0.1085,
+        "spectral_centroid_hz": 3040.5,
+        "vocal_band_ratio": 0.446
+      }
+    },
+    {
+      "id": 9,
+      "start": 91.78,
+      "end": 99.94,
+      "text": "Stand your ground when the whole room's down, time will turn the tables around.",
+      "words": [
+        {
+          "word": " Stand",
+          "start": 91.78,
+          "end": 92.58,
+          "probability": 0.005
+        },
+        {
+          "word": " your",
+          "start": 92.58,
+          "end": 93.2,
+          "probability": 0.968
+        },
+        {
+          "word": " ground",
+          "start": 93.2,
+          "end": 93.52,
+          "probability": 0.998
+        },
+        {
+          "word": " when",
+          "start": 93.52,
+          "end": 93.92,
+          "probability": 0.793
+        },
+        {
+          "word": " the",
+          "start": 93.92,
+          "end": 94.3,
+          "probability": 0.992
+        },
+        {
+          "word": " whole",
+          "start": 94.3,
+          "end": 94.62,
+          "probability": 0.811
+        },
+        {
+          "word": " room's",
+          "start": 94.62,
+          "end": 95.28,
+          "probability": 0.359
+        },
+        {
+          "word": " down,",
+          "start": 95.28,
+          "end": 95.96,
+          "probability": 0.456
+        },
+        {
+          "word": " time",
+          "start": 96.58,
+          "end": 96.58,
+          "probability": 0.18
+        },
+        {
+          "word": " will",
+          "start": 96.58,
+          "end": 97.04,
+          "probability": 0.981
+        },
+        {
+          "word": " turn",
+          "start": 97.04,
+          "end": 97.56,
+          "probability": 0.971
+        },
+        {
+          "word": " the",
+          "start": 97.56,
+          "end": 98.2,
+          "probability": 0.661
+        },
+        {
+          "word": " tables",
+          "start": 98.2,
+          "end": 99.06,
+          "probability": 0.585
+        },
+        {
+          "word": " around.",
+          "start": 99.06,
+          "end": 99.94,
+          "probability": 0.431
+        }
+      ],
+      "metrics": {
+        "duration_sec": 8.16,
+        "word_count": 14,
+        "words_per_sec": 1.72,
+        "words_per_min": 103.2,
+        "syllables_approx": 17,
+        "syllables_per_sec": 2.08,
+        "avg_rms_energy": 0.1392,
+        "spectral_centroid_hz": 3294.6,
+        "vocal_band_ratio": 0.493
+      }
+    },
+    {
+      "id": 10,
+      "start": 100.32,
+      "end": 107.04,
+      "text": "Ninety-eight years in the cold night light, we light it up when the future's bright.",
+      "words": [
+        {
+          "word": " Ninety",
+          "start": 100.32,
+          "end": 100.98,
+          "probability": 0.167
+        },
+        {
+          "word": "-eight",
+          "start": 100.98,
+          "end": 101.22,
+          "probability": 0.58
+        },
+        {
+          "word": " years",
+          "start": 101.22,
+          "end": 101.54,
+          "probability": 0.992
+        },
+        {
+          "word": " in",
+          "start": 101.54,
+          "end": 101.88,
+          "probability": 0.977
+        },
+        {
+          "word": " the",
+          "start": 101.88,
+          "end": 102.24,
+          "probability": 0.709
+        },
+        {
+          "word": " cold",
+          "start": 102.24,
+          "end": 102.58,
+          "probability": 0.982
+        },
+        {
+          "word": " night",
+          "start": 102.58,
+          "end": 103.16,
+          "probability": 0.966
+        },
+        {
+          "word": " light,",
+          "start": 103.16,
+          "end": 103.66,
+          "probability": 0.041
+        },
+        {
+          "word": " we",
+          "start": 103.76,
+          "end": 104.18,
+          "probability": 0.88
+        },
+        {
+          "word": " light",
+          "start": 104.18,
+          "end": 104.4,
+          "probability": 0.775
+        },
+        {
+          "word": " it",
+          "start": 104.4,
+          "end": 104.76,
+          "probability": 0.12
+        },
+        {
+          "word": " up",
+          "start": 104.76,
+          "end": 104.78,
+          "probability": 0.995
+        },
+        {
+          "word": " when",
+          "start": 104.78,
+          "end": 105.0,
+          "probability": 0.924
+        },
+        {
+          "word": " the",
+          "start": 105.0,
+          "end": 105.24,
+          "probability": 0.995
+        },
+        {
+          "word": " future's",
+          "start": 105.24,
+          "end": 106.56,
+          "probability": 0.725
+        },
+        {
+          "word": " bright.",
+          "start": 106.56,
+          "end": 107.04,
+          "probability": 0.994
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.72,
+        "word_count": 16,
+        "words_per_sec": 2.38,
+        "words_per_min": 142.8,
+        "syllables_approx": 20,
+        "syllables_per_sec": 2.98,
+        "avg_rms_energy": 0.1325,
+        "spectral_centroid_hz": 3679.5,
+        "vocal_band_ratio": 0.505
+      }
+    },
+    {
+      "id": 11,
+      "start": 121.76,
+      "end": 129.34,
+      "text": "Start with nothing on the scale, let no hidden bias prevail.",
+      "words": [
+        {
+          "word": " Start",
+          "start": 121.76,
+          "end": 122.76,
+          "probability": 0.017
+        },
+        {
+          "word": " with",
+          "start": 122.76,
+          "end": 123.06,
+          "probability": 0.919
+        },
+        {
+          "word": " nothing",
+          "start": 123.06,
+          "end": 123.58,
+          "probability": 0.918
+        },
+        {
+          "word": " on",
+          "start": 123.58,
+          "end": 123.9,
+          "probability": 0.931
+        },
+        {
+          "word": " the",
+          "start": 123.9,
+          "end": 124.16,
+          "probability": 0.913
+        },
+        {
+          "word": " scale,",
+          "start": 124.16,
+          "end": 124.88,
+          "probability": 0.968
+        },
+        {
+          "word": " let",
+          "start": 124.88,
+          "end": 126.28,
+          "probability": 0.515
+        },
+        {
+          "word": " no",
+          "start": 126.28,
+          "end": 126.56,
+          "probability": 0.985
+        },
+        {
+          "word": " hidden",
+          "start": 126.56,
+          "end": 127.1,
+          "probability": 0.998
+        },
+        {
+          "word": " bias",
+          "start": 127.1,
+          "end": 127.76,
+          "probability": 0.965
+        },
+        {
+          "word": " prevail.",
+          "start": 127.76,
+          "end": 129.34,
+          "probability": 0.991
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.58,
+        "word_count": 11,
+        "words_per_sec": 1.45,
+        "words_per_min": 87.0,
+        "syllables_approx": 14,
+        "syllables_per_sec": 1.85,
+        "avg_rms_energy": 0.0996,
+        "spectral_centroid_hz": 3121.7,
+        "vocal_band_ratio": 0.515
+      }
+    },
+    {
+      "id": 12,
+      "start": 130.8,
+      "end": 137.76,
+      "text": "Keep the room for what may be, tomorrow prove what you can't see.",
+      "words": [
+        {
+          "word": " Keep",
+          "start": 130.8,
+          "end": 130.96,
+          "probability": 0.169
+        },
+        {
+          "word": " the",
+          "start": 130.96,
+          "end": 131.22,
+          "probability": 0.653
+        },
+        {
+          "word": " room",
+          "start": 131.22,
+          "end": 131.5,
+          "probability": 0.931
+        },
+        {
+          "word": " for",
+          "start": 131.5,
+          "end": 131.92,
+          "probability": 0.969
+        },
+        {
+          "word": " what",
+          "start": 131.92,
+          "end": 132.32,
+          "probability": 0.993
+        },
+        {
+          "word": " may",
+          "start": 132.32,
+          "end": 132.88,
+          "probability": 0.473
+        },
+        {
+          "word": " be,",
+          "start": 132.88,
+          "end": 133.66,
+          "probability": 0.998
+        },
+        {
+          "word": " tomorrow",
+          "start": 134.08,
+          "end": 134.52,
+          "probability": 0.969
+        },
+        {
+          "word": " prove",
+          "start": 134.52,
+          "end": 135.06,
+          "probability": 0.663
+        },
+        {
+          "word": " what",
+          "start": 135.06,
+          "end": 135.48,
+          "probability": 0.981
+        },
+        {
+          "word": " you",
+          "start": 135.48,
+          "end": 135.8,
+          "probability": 0.995
+        },
+        {
+          "word": " can't",
+          "start": 135.8,
+          "end": 137.26,
+          "probability": 0.732
+        },
+        {
+          "word": " see.",
+          "start": 137.26,
+          "end": 137.76,
+          "probability": 0.997
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.96,
+        "word_count": 13,
+        "words_per_sec": 1.87,
+        "words_per_min": 112.2,
+        "syllables_approx": 16,
+        "syllables_per_sec": 2.3,
+        "avg_rms_energy": 0.124,
+        "spectral_centroid_hz": 3647.0,
+        "vocal_band_ratio": 0.463
+      }
+    },
+    {
+      "id": 13,
+      "start": 138.04,
+      "end": 145.04,
+      "text": "Stand your ground when the whole room's down, time will turn the tables around.",
+      "words": [
+        {
+          "word": " Stand",
+          "start": 138.04,
+          "end": 138.58,
+          "probability": 0.959
+        },
+        {
+          "word": " your",
+          "start": 138.58,
+          "end": 139.0,
+          "probability": 0.68
+        },
+        {
+          "word": " ground",
+          "start": 139.0,
+          "end": 139.5,
+          "probability": 0.999
+        },
+        {
+          "word": " when",
+          "start": 139.5,
+          "end": 139.86,
+          "probability": 0.786
+        },
+        {
+          "word": " the",
+          "start": 139.86,
+          "end": 140.26,
+          "probability": 0.979
+        },
+        {
+          "word": " whole",
+          "start": 140.26,
+          "end": 140.64,
+          "probability": 0.942
+        },
+        {
+          "word": " room's",
+          "start": 140.64,
+          "end": 141.2,
+          "probability": 0.497
+        },
+        {
+          "word": " down,",
+          "start": 141.2,
+          "end": 141.7,
+          "probability": 0.394
+        },
+        {
+          "word": " time",
+          "start": 142.32,
+          "end": 142.58,
+          "probability": 0.964
+        },
+        {
+          "word": " will",
+          "start": 142.58,
+          "end": 143.12,
+          "probability": 0.986
+        },
+        {
+          "word": " turn",
+          "start": 143.12,
+          "end": 143.62,
+          "probability": 0.758
+        },
+        {
+          "word": " the",
+          "start": 143.62,
+          "end": 144.04,
+          "probability": 0.979
+        },
+        {
+          "word": " tables",
+          "start": 144.04,
+          "end": 145.0,
+          "probability": 0.978
+        },
+        {
+          "word": " around.",
+          "start": 145.0,
+          "end": 145.04,
+          "probability": 0.519
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.0,
+        "word_count": 14,
+        "words_per_sec": 2.0,
+        "words_per_min": 120.0,
+        "syllables_approx": 17,
+        "syllables_per_sec": 2.43,
+        "avg_rms_energy": 0.1663,
+        "spectral_centroid_hz": 3428.8,
+        "vocal_band_ratio": 0.451
+      }
+    },
+    {
+      "id": 14,
+      "start": 145.94,
+      "end": 153.12,
+      "text": "Ninety-eight years in the cold night light, we light it up when the future's bright.",
+      "words": [
+        {
+          "word": " Ninety",
+          "start": 145.94,
+          "end": 146.7,
+          "probability": 0.507
+        },
+        {
+          "word": "-eight",
+          "start": 146.7,
+          "end": 147.28,
+          "probability": 0.763
+        },
+        {
+          "word": " years",
+          "start": 147.28,
+          "end": 147.52,
+          "probability": 0.008
+        },
+        {
+          "word": " in",
+          "start": 147.52,
+          "end": 147.82,
+          "probability": 0.827
+        },
+        {
+          "word": " the",
+          "start": 147.82,
+          "end": 148.2,
+          "probability": 0.616
+        },
+        {
+          "word": " cold",
+          "start": 148.2,
+          "end": 148.6,
+          "probability": 0.992
+        },
+        {
+          "word": " night",
+          "start": 148.6,
+          "end": 149.08,
+          "probability": 0.929
+        },
+        {
+          "word": " light,",
+          "start": 149.08,
+          "end": 149.6,
+          "probability": 0.484
+        },
+        {
+          "word": " we",
+          "start": 149.74,
+          "end": 150.08,
+          "probability": 0.54
+        },
+        {
+          "word": " light",
+          "start": 150.08,
+          "end": 150.36,
+          "probability": 0.0
+        },
+        {
+          "word": " it",
+          "start": 150.36,
+          "end": 150.68,
+          "probability": 0.26
+        },
+        {
+          "word": " up",
+          "start": 150.68,
+          "end": 150.82,
+          "probability": 0.954
+        },
+        {
+          "word": " when",
+          "start": 150.82,
+          "end": 151.02,
+          "probability": 0.005
+        },
+        {
+          "word": " the",
+          "start": 151.02,
+          "end": 151.2,
+          "probability": 0.937
+        },
+        {
+          "word": " future's",
+          "start": 151.2,
+          "end": 152.6,
+          "probability": 0.913
+        },
+        {
+          "word": " bright.",
+          "start": 152.6,
+          "end": 153.12,
+          "probability": 0.968
+        }
+      ],
+      "metrics": {
+        "duration_sec": 7.18,
+        "word_count": 16,
+        "words_per_sec": 2.23,
+        "words_per_min": 133.8,
+        "syllables_approx": 20,
+        "syllables_per_sec": 2.79,
+        "avg_rms_energy": 0.1553,
+        "spectral_centroid_hz": 3490.8,
+        "vocal_band_ratio": 0.475
+      }
+    },
+    {
+      "id": 15,
+      "start": 154.68,
+      "end": 160.74,
+      "text": "Ninety-eight, I saw the dawn, the world caught up before I was gone.",
+      "words": [
+        {
+          "word": " Ninety",
+          "start": 154.68,
+          "end": 155.24,
+          "probability": 0.892
+        },
+        {
+          "word": "-eight,",
+          "start": 155.24,
+          "end": 155.58,
+          "probability": 0.979
+        },
+        {
+          "word": " I",
+          "start": 155.74,
+          "end": 156.16,
+          "probability": 0.951
+        },
+        {
+          "word": " saw",
+          "start": 156.16,
+          "end": 156.54,
+          "probability": 0.987
+        },
+        {
+          "word": " the",
+          "start": 156.54,
+          "end": 156.92,
+          "probability": 0.844
+        },
+        {
+          "word": " dawn,",
+          "start": 156.92,
+          "end": 157.56,
+          "probability": 0.998
+        },
+        {
+          "word": " the",
+          "start": 157.84,
+          "end": 158.1,
+          "probability": 0.853
+        },
+        {
+          "word": " world",
+          "start": 158.1,
+          "end": 158.3,
+          "probability": 0.984
+        },
+        {
+          "word": " caught",
+          "start": 158.3,
+          "end": 158.64,
+          "probability": 0.948
+        },
+        {
+          "word": " up",
+          "start": 158.64,
+          "end": 158.9,
+          "probability": 0.999
+        },
+        {
+          "word": " before",
+          "start": 158.9,
+          "end": 159.38,
+          "probability": 0.989
+        },
+        {
+          "word": " I",
+          "start": 159.38,
+          "end": 159.84,
+          "probability": 0.959
+        },
+        {
+          "word": " was",
+          "start": 159.84,
+          "end": 160.48,
+          "probability": 0.994
+        },
+        {
+          "word": " gone.",
+          "start": 160.48,
+          "end": 160.74,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.06,
+        "word_count": 14,
+        "words_per_sec": 2.31,
+        "words_per_min": 138.6,
+        "syllables_approx": 17,
+        "syllables_per_sec": 2.81,
+        "avg_rms_energy": 0.0947,
+        "spectral_centroid_hz": 2354.0,
+        "vocal_band_ratio": 0.632
+      }
+    },
+    {
+      "id": 16,
+      "start": 161.06,
+      "end": 167.32,
+      "text": "When the future's bright, stand your ground.",
+      "words": [
+        {
+          "word": " When",
+          "start": 161.06,
+          "end": 161.06,
+          "probability": 0.744
+        },
+        {
+          "word": " the",
+          "start": 161.06,
+          "end": 161.16,
+          "probability": 0.987
+        },
+        {
+          "word": " future's",
+          "start": 161.16,
+          "end": 162.76,
+          "probability": 0.986
+        },
+        {
+          "word": " bright,",
+          "start": 162.76,
+          "end": 163.16,
+          "probability": 0.995
+        },
+        {
+          "word": " stand",
+          "start": 165.02,
+          "end": 165.66,
+          "probability": 0.517
+        },
+        {
+          "word": " your",
+          "start": 165.66,
+          "end": 166.38,
+          "probability": 0.918
+        },
+        {
+          "word": " ground.",
+          "start": 166.38,
+          "end": 167.32,
+          "probability": 0.995
+        }
+      ],
+      "metrics": {
+        "duration_sec": 6.26,
+        "word_count": 7,
+        "words_per_sec": 1.12,
+        "words_per_min": 67.2,
+        "syllables_approx": 9,
+        "syllables_per_sec": 1.44,
+        "avg_rms_energy": 0.0856,
+        "spectral_centroid_hz": 1853.1,
+        "vocal_band_ratio": 0.705
+      }
+    }
+  ]
+}
