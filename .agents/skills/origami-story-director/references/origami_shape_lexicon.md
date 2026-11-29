@@ -1,55 +1,58 @@
-# Single-Sheet Origami Shape Lexicon & Crease-Continuity Matrix
+# Origami Shape Lexicon (30 Continuous Single-Sheet Silhouettes)
 
-Every shape in `origami-story-director` is folded from **ONE continuous topological square paper sheet** parametrized cleanly over:
-$$(u, v) \in [-1, 1]^2$$
-All shapes share this persistent fiber map so visible crease scars from Shape `i-1` remain etched on the surface of Shape `i`.
+All 30 shapes are continuous isometric embeddings of one square sheet $(u, v) \in [-1, 1]^2$, maintaining unbroken surface connectivity, `y >= 0.05` floor grounding, and cumulative diagonal crease memory.
 
----
+## 1. Original 12 Foundation Silhouettes
 
-## 1. Twelve Recognizable Narrative Origami Shapes
+| ID | Shape | Semantic Story Role | Lyric Triggers | Continuous $(u,v)$ Crease Topology |
+| :--- | :--- | :--- | :--- | :--- |
+| `sealed_envelope` | **Sealed Envelope** | Suppression, locked notebook, unmailed truth | `drawer`, `desk`, `secret`, `silence`, `hidden`, `sealed`, `letter` | 4-triangle inward flap tuck over sharp diamond crease. |
+| `open_book` | **Open Book** | Treatise, essay, proof, published ledger | `page`, `book`, `paper`, `essay`, `read`, `write`, `margin`, `verse` | Central spine valley (`u = 0`) + dual curved parchment wings. |
+| `balance_scale_split` | **Balance Scale** | Prior vs posterior, doubt vs evidence | `even`, `odds`, `weigh`, `scale`, `prior`, `guess`, `bet`, `chance` | Central fulcrum spire + seesaw wings tipping with vocal beat. |
+| `chapel_doors` | **Chapel Doors** | Solitude, vocation, quiet abbey vigil | `chapel`, `church`, `minister`, `abbey`, `quiet`, `prayer`, `door`, `hall` | Tall bilateral gatefold towers with recessed center portal. |
+| `twin_peaks` | **Twin Peaks** | Steep climb, statistical hills, ascent | `climb`, `peak`, `mountain`, `hill`, `steep`, `height`, `summit`, `sky` | Dual Miura-faceted triangular mountain peaks rising along `+Y`. |
+| `paper_lantern` | **Paper Lantern** | Warm glow, quiet revelation, ember | `light`, `glow`, `burn`, `lantern`, `lamp`, `amber`, `ember`, `fire` | Accordion cylinder ribs enclosing luminous central core. |
+| `compass_star` | **Compass Star** | Hypothesis bearing, north star, convergence | `north`, `true`, `compass`, `star`, `direction`, `guide`, `converge`, `axis` | 4 cardinal + 4 intercardinal pinched origami star spikes. |
+| `soaring_bird` | **Soaring Bird** | Instrumental release, freedom, wingbeat flight | `fly`, `bird`, `wing`, `soar`, `flight`, `drop`, `freedom`, `glide` | Swept gull-wing camber + upturned tail & crisp crane head. |
+| `paper_boat` | **Paper Boat** | Sea voyage, crossing uncertainty | `sea`, `ship`, `sail`, `ocean`, `boat`, `harbor`, `tide`, `voyage` | Traditional triangular sail crest + pitched lower triangular hull. |
+| `hourglass_sundial` | **Hourglass** | Years waiting, posthumous ticking time | `year`, `years`, `time`, `clock`, `hour`, `wait`, `century`, `decade` | Narrow pinched `v = 0` waist flaring into top/bottom chambers. |
+| `folded_crown` | **Folded Crown** | Posterity, honor, theorem legacy | `crown`, `king`, `queen`, `throne`, `legacy`, `rule`, `honor`, `triumph` | Circular folded circlet with 6 sharp upturned triangular points. |
+| `unfurling_scroll` | **Unfurling Scroll** | Opening prologue, blank sheet, chronicle | `scroll`, `once`, `story`, `begin`, `ink`, `unfold`, `history`, `chronicle` | Swept cylindrical top & bottom scroll curls opening wide canvas. |
 
-| # | Shape Name | Story & Emotion Themes | Lyric / Idiom Trigger Words | Typical Fold (`transition_beats`) | $(u, v)$ Topology & Silhouette Signature |
-| :-: | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Sealed Envelope** | Hidden truth, secret, drawer, waiting, withholding | `secret`, `drawer`, `locked`, `hide`, `whole truth`, `pages wait`, `unmarked` | `1.5–2.0b` | Central rectangular pocket (`|u|, |v| < 0.52`); 4 triangular flaps folded inward toward `(0, 0)` with top pointed seal overlapping; stark X-seam on floor. |
-| **2** | **Open Two-Page Book** | Learning, study, discovery, open mind, reading | `learn`, `read`, `book`, `pages`, `way to`, `write`, `story` | `1.5–2.0b` | Deep valley crease along vertical spine (`u = 0`); symmetrically arched left/right pages (`u < 0`, `u > 0`); clean horizontal page profile. |
-| **3** | **Tilting Balance Scale (+ Light-Split)** | Weighing doubt vs. proof, bias, evidence, fairness, breakthrough | `weight`, `shift`, `scale`, `balance`, `break through`, `odds`, `compare` | `2.0b` | Tall center pyramidal fulcrum (`|u| < 0.18`); narrow horizontal balance beam across `|v| < 0.25`; outer cupped pans (`|u| > 0.56`). Supports **compound split**: right pan tips on weight; center fulcrum cracks open bright floor beam on breakthrough. |
-| **4** | **Parting Chapel Doors** | Revelation, entry, doubt knocking, threshold, courage | `door`, `knock`, `break through`, `open`, `enter`, `threshold`, `stone` | `1.5–2.0b` | Tall left/right hinged wing panels (`u < 0`, `u > 0`) standing near vertical and swinging apart along `(u = 0)`, projecting a crisp wedge shadow on the stone floor. |
-| **5** | **Converging Twin Peaks (Prior → Posterior)** | Old belief meeting new evidence, transformation, contrast | `old`, `belief`, `prior`, `posterior`, `meets`, `new`, `rise`, `grow`, `before` | `2.0b` | Accordion-creased continuous mountain ridge with two sharp asymmetric triangular peaks (`u ≈ -0.44` compressing lower, `u ≈ +0.36` rising high). |
-| **6** | **Glowing Paper Lantern** | Illumination out of shadow, inner clarity, candlelight, warmth | `glow`, `shadow`, `light`, `candle`, `spark`, `lantern`, `shine`, `bright` | `1.5b` | Sheet wrapped cylindrically (`theta = u * pi * 0.94`) with horizontal zigzag bellows pleats along `v`, radiating warm monochrome inner paper luminance (`u_glow_boost`). |
-| **7** | **Four-Point Compass Star** | Updating mental model, direction, certainty, re-orientation | `update`, `think`, `know`, `mind`, `direction`, `north`, `true`, `clarity` | `1.5–2.0b` | High central star apex (`(0,0)`) with 4 razor-sharp cardinal needle points along `(±u, 0)` and `(0, ±v)`, and 4 diagonal valleys pulled sharply inward. |
-| **8** | **Soaring Origami Bird / Crane** | Liberation, transcendence, future legacy, melodic drop | `update`, `fly`, `soar`, `free`, `future`, `drop`, `sky`, `wing`, `rise` | `2.0b` | Bird-base fold derived directly from the 4 Compass points: `+v` tapers to elongated neck & bent beak, `-v` flares to swept tail, `±u` spread wide as faceted flapping wings hovering above the floor. |
-| **9** | **Origami Paper Boat** | Journey across uncertainty, navigation, risk, drifting | `sail`, `sea`, `wave`, `drift`, `cross`, `journey`, `storm`, `float` | `2.0b` | Symmetrical diamond hull fold rising cleanly along `(v = 0)` with pointed bow/stern and sharp triangular central sail peaking above the gunwales. |
-| **10** | **Folded Hourglass / Sundial** | Passage of time, waiting decades, legacy, urgency | `time`, `late`, `wait`, `years`, `tomorrow`, `hour`, `memory`, `clock` | `1.5–2.0b` | Conical top & bottom chambers pinched tightly through a wasp-waist bottleneck at `v = 0`, casting a sharp triangular gnomon shadow. |
-| **11** | **Folded Crown / Spire** | Triumph, validation, monument, victory, theorem proved | `prove`, `theorem`, `crown`, `triumph`, `great`, `first`, `law`, `win` | `2.0b` | Alternating high-frequency vertical accordion pleats locked radially into an ascending 5-peak architectural crown/spire. |
-| **12** | **Unfurling Scroll** | Declaration, mathematical proof, written record, history | `write`, `line`, `equation`, `publish`, `record`, `law`, `rule`, `name` | `1.5b` | Rolled cylindrical spiral along bottom edge (`v < -0.45`) with taut architectural parchment rising diagonally along the upper half. |
+## 2. Expanded 18 Architectural Silhouettes (For Zero Non-Chorus Repetition)
 
----
+| ID | Shape | Semantic Story Role | Lyric Triggers | Continuous $(u,v)$ Crease Topology |
+| :--- | :--- | :--- | :--- | :--- |
+| `candle_flame` | **Candle Flame** | Late-night study, flicker of doubt or faith | `candle`, `flame`, `wax`, `flicker`, `midnight`, `night`, `spark` | Rolled cylindrical wax base + narrow twisted teardrop wick peak. |
+| `folded_drawer_box` | **Masu Drawer Box** | Hidden cabinet, manuscript archive, chest | `drawer`, `box`, `chest`, `locked`, `cabinet`, `keep`, `vault` | Crisp orthogonal 4-wall Masu cavity fold resting square on stone. |
+| `origami_lotus` | **Origami Lotus** | Slow bloom of an idea after years of dormancy | `bloom`, `flower`, `petal`, `lotus`, `open`, `grow`, `blossom` | 8 radially pleated upward petals cupping an inner glowing stigma. |
+| `pinwheel_windmill` | **Pinwheel Windmill** | Kinetic spin, relentless sampling, Dance Break drive | `spin`, `wheel`, `wind`, `turn`, `cycle`, `repeat`, `dance`, `dice` | 4 twisted rotary turbine blades pitched forward around central hub. |
+| `origami_butterfly` | **Butterfly** | Delicate transformation, butterfly effect, grace | `butterfly`, `flutter`, `grace`, `gentle`, `soft`, `change`, `drift` | Split symmetric forewings & scalloped hindwings with body ridge. |
+| `origami_bridge` | **Arched Bridge** | Crossing between eras, friend passing work onward | `bridge`, `cross`, `span`, `link`, `connect`, `pass`, `between` | Parabolic central deck arch buttressed by crisp V-folded piers. |
+| `origami_pyramid` | **Stepped Pyramid** | Monumental certainty, foundational axiom | `stone`, `foundation`, `build`, `pyramid`, `tower`, `eternal`, `law` | Square-base 4-face stepped tetrahedron converging to apex. |
+| `folded_fan` | **Accordion Fan** | Rhythmic pulse, distribution tail spread | `fan`, `spread`, `curve`, `wave`, `tail`, `wide`, `accordion`, `air` | Radial fan ribs radiating upward from a tight bottom pivot. |
+| `origami_diamond_orb` | **Billiard Diamond Orb** | Rolling ball experiment, marble precision, chance | `ball`, `billiard`, `roll`, `orb`, `marble`, `coin`, `sphere`, `table` | Faceted octahedral geodesic origami ball balanced on floor cusp. |
+| `wave_crest` | **Wave Crest** | Rising tide of data, storm surge, fluid convergence | `wave`, `surge`, `flood`, `crash`, `flow`, `current`, `storm`, `rush` | Curving parabolic crest curling forward along `+Z` with foam lip. |
+| `origami_quill_feather` | **Quill Feather** | Handwritten ink, careful mathematical draft | `quill`, `pen`, `feather`, `hand`, `draft`, `stroke`, `signed`, `wrote` | Curved tapering spine quill + diagonally serrated paper barbs. |
+| `origami_lighthouse` | **Lighthouse Beacon** | Guiding proof piercing epistemic fog | `beacon`, `lighthouse`, `fog`, `mist`, `shore`, `ray`, `clarity` | Octagonal tapered tower crowned by glowing beveled prism gallery. |
+| `origami_bell` | **Origami Bell** | Proclamation, public echo, royal society call | `bell`, `ring`, `echo`, `sound`, `voice`, `call`, `hear`, `chime` | Flared acoustic origami skirt suspended from pinched crown yoke. |
+| `origami_telescope` | **Telescope Cone** | Observing heavens, Laplace's celestial mechanics | `look`, `lens`, `watch`, `sky`, `planet`, `cosmos`, `observe`, `orbit` | Angled telescopic origami barrel flaring toward raised aperture rim. |
+| `origami_shield` | **Heraldic Shield** | Defending reason against dogma and critics | `shield`, `guard`, `stand`, `defend`, `doubt`, `critic`, `brave`, `hold` | Faceted chevron kite shield standing upright with sharp center ridge. |
+| `origami_staircase` | **Ascending Staircase** | Iterative updates, step-by-step Bayesian inference | `step`, `steps`, `ladder`, `rise`, `stair`, `climb`, `higher`, `update` | 5 crisp horizontal/vertical accordion zig-zag risers ascending `+Y`. |
+| `origami_horizon_sun` | **Horizon Sun** | Dawn of truth, posthumous vindication, final glow | `dawn`, `sun`, `morning`, `gold`, `bright`, `day`, `horizon`, `wake` | Half-disc pleated sunrise corona fan cresting above a flat horizon fold. |
+| `origami_heart_vessel` | **Heart Chalice** | Devotion, friendship, loyalty to lost genius | `heart`, `friend`, `love`, `soul`, `care`, `devotion`, `trust`, `pulse` | Deep faceted origami chalice/heart bowl lifted on a flared stem. |
 
-## 2. Single-Sheet Crease-Continuity Transition Matrix
+## 3. Signature Choreographed Transitions (`TRANSITION_MAP` Highlights)
 
-Never hard-cut or linearly lerp raw `pos_A → pos_B` across empty space. Route transitions through a clean **Mid-Sheet Hinge Waypoint** where existing creases on Object `A` physically unfold/refold into Object `B`:
-
-| From (`A`) → To (`B`) | Active Origami Operation | Anchored Region (Unbroken Ground) | Causal Visual Mechanism |
-| :--- | :--- | :--- | :--- |
-| **Sealed Envelope → Open Book** | `unseal_flap_180` | Center pocket rectangle (`|u|, |v| < 0.45`) | Top wax-flap snaps open `180°` along `v = +0.45`; left/right flaps flatten symmetrically outward around the central vertical spine `u = 0`. |
-| **Open Book → Balance Scale (+ Light-Split)** | `spine_lift_fulcrum` | Central spine (`|u| < 0.16`) & bottom ground contact | Book spine rises sharply into a pyramid fulcrum apex while top/bottom rims tuck inward to narrow the left/right pages into hanging weighing pans. |
-| **Balance Scale → Parting Chapel Doors** | `fulcrum_vertical_split` | Center fulcrum base & outer upright wing edges | Balance beam rotates upright `90°` into tall panels and splits cleanly along `u = 0` so both wings swing open onto the stone floor. |
-| **Balance Scale → Twin Peaks** | `pan_to_ridge_pleat` | Center base ridge & left/right mass centers | Scale beam settles smoothly onto the floor while the cupped weighing pans fold sharply upward into two opposing Prior & Posterior mountain ridges (`u < 0` vs `u > 0`). |
-| **Parting Doors → Twin Peaks** | `wing_accordion_collapse` | Lower rear edge (`v = -1`) & left/right anchors | Upright door wings hinge downward `70°` and fold into dual ascending diagonal slopes. |
-| **Twin Peaks → Glowing Paper Lantern** | `peak_cylindrical_wrap` | Central axis `(u = 0)` & horizontal valley creases | Mountain peaks curl smoothly backward around the vertical axis (`theta = u * pi * 0.94`) while horizontal folds accordion-pleat into glowing bellows ribs. |
-| **Glowing Lantern → Compass Star** | `radial_bellows_flare` | Center apex `(0, 0)` & horizontal/vertical ribs | Wrapped lantern cylinder uncurls rapidly (`1.5–2b`) while diagonal valleys cinch tight inward, snapping out 4 long crisp cardinal compass needles (`±u, ±v`). |
-| **Compass Star → Soaring Origami Bird** | `bird_base_diagonal_snap` | Core diamond (`|u| + |v| < 0.9`) & 4 cardinal tips | Exact traditional Origami Bird-Base continuation: `+v` cardinal point folds narrow into neck + bent beak, `-v` tilts upward as tail fan, `±u` cardinal points unfold broad as swept wings lifting off the floor (`y += 0.85`). |
-| **Any Shape → Unfurling Scroll / Book** | `radial_flatten_curl` | Bottom border (`v = -1`) or center spine (`u = 0`) | Active pleats relax sequentially outward into a taut arched sheet before curling cleanly along the scroll cylinder. |
-
----
-
-## 3. Physical Lyric-to-Paper Interaction Taxonomy
-
-Every lyric phrase triggers a physical impulse on the paper mesh (rather than drifting disconnected in empty air):
-1. **`crease_unseal_pull`:** Spoken phrase tugs vertically on top flap crease (`+v`) until seal releases.
-2. **`weight_drop_impact`:** Key noun (`WEIGHT`, `DOUBT`, `TRUTH`) drops physically onto one side/pan, driving damped spring beam tilt and recoil shake.
-3. **`threshold_split_beam`:** Breakthrough words widen the center crevice (`|u| < 0.15`), increasing key-light floor shaft glow proportionally.
-4. **`prior_posterior_compression`:** Paired contrast words compress left slope height (`u < 0`) while boosting right evidence peak height (`u > 0`).
-5. **`bellows_lantern_breath`:** Peak vocal energy pulses lantern bellows radius and monochrome core glow (`u_glow_boost`).
-6. **`compass_beat_lock`:** Imperative words snap compass yaw `45°` per beat into cardinal lock.
-7. **`wingbeat_resonance`:** Vocal chops and sub-bass drop beats drive sinusoidal wing camber and dihedral flaps during 720° bullet-time orbit.
+- `chapel_doors -> candle_flame`: Abbey doors fold inward and twist along the central vertical crease into a flickering tall taper flame.
+- `open_book -> folded_drawer_box`: Published twin leaves fold up orthogonally 90° at the margins into an enclosed Masu drawer box.
+- `folded_drawer_box -> sealed_envelope`: Box walls collapse flat along diagonal corner gussets into a crisp sealed packet.
+- `candle_flame -> origami_diamond_orb`: Slender spire softens and rounds outward along geodesic creases into a rolling billiard orb.
+- `origami_diamond_orb -> pinwheel_windmill`: Geodesic orb flattens into four rotary corner blades spinning along beat energy.
+- `origami_bridge -> origami_staircase`: Parabolic bridge span pleats sharply into discrete iterative Bayesian risers.
+- `balance_scale_split -> twin_peaks`: Seesaw fulcrum locks upright as weighted pans invert upward into steep twin peaks.
+- `twin_peaks -> paper_lantern`: Mountain summits curl inward cleanly to cup a luminous warm-lit paper lantern.
+- `paper_lantern -> compass_star`: Pleated lantern cylinder pinches radially outward into an 8-point navigation star.
+- `compass_star -> soaring_bird`: Star cardinal wings sweep backward into live flapping gull-wing camber.
+- `origami_shield -> origami_bell`: Upright kite shield curves radially into a resonant flared chime bell.
+- `origami_bell -> origami_horizon_sun`: Flared bell skirt unfolds wide across the horizon line into a rising pleated sunburst.

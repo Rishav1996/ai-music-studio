@@ -1,87 +1,52 @@
 ---
 name: origami-story-director
-description: End-to-end directorial framework and acoustic/lyric analyzer for creating single-sheet monochrome origami lyrical music videos with dynamically derived story object counts, beat-budgeted elastic phrasing, unbroken crease continuity, and 100%-visible physically interacting typography.
+description: End-to-end directorial framework and acoustic/lyric analyzer for creating single-sheet monochrome origami lyrical music videos synced to lyric-completion word timestamps, acoustic energy shifts, strict non-repetition (chorus-only motif reprise) across 30 shapes, unbroken crease continuity, and 100%-visible physically interacting typography.
 ---
 
-# Origami Story Director (`origami-story-director`)
+# Origami Story Director
 
-The **Origami Story Director** skill transforms song lyrics, vocal timing, and acoustic beat telemetry into **one unbroken monochrome origami paper narrative**. Every recognizable shape directly embodies the lyric meaning, folds causally along visible creases out of the previous shape (**Single-Paper Conservation**), hits transitions smoothly on the musical beat (`1.5–2.0 beats`), and dances actively on every beat inside each phrase's elastic time slot.
-
-> **When to use this skill:** Whenever directing, choreographing, or rendering an origami music video (full track or 30-second promo/pilot) where the viewer must *feel the story* and see one continuous sheet of paper transform meaningfully in sync with the music and lyrics.
-
----
-
-## Core Architecture: Dynamic Object Count (`N`) & Beat-Budgeted Elastic Flow
-
-Before writing a single line of rendering code, every track or clip goes through a 3-step pacing pipeline:
-
-1. **Dynamic Story-Driven Object Count (`N`, Never Hardcoded):**
-   `N` is derived strictly from analyzing the clip's real semantic phrases, idioms, and instrumental breaks (`>= 2.5s` / `>= 5 beats`):
-   - **Rule 1 — Semantic Units:** Collect every vocal phrase inside `[start, start + duration]` plus every instrumental drop or breathing break lasting `>= 2.5s`.
-   - **Rule 2 — Dual-Idiom Split:** If a long phrase (`> 6.0s` / `>= 12 beats`) expresses two contrasting visual metaphors or idioms, split it at the internal beat/clause pause into 2 shapes.
-   - **Rule 3 — Minimum-Readability Compound-Action Merge:** If any clause is `< 2.5s` (`< 5 beats`), there is not enough time for a `1.5–2 beat` causal fold *plus* beat-synced hero animation (`>= 3 beats`). Merge short adjacent clauses into **one compound-action origami object** that performs Beat Action A on clause 1 and Beat Action B on clause 2.
-2. **Baseline Budget & Elastic Phrase-Warped Beat Snapping:**
-   Calculate reference slot duration $T_{\text{avg}} = T_{\text{total}} / N$. Rather than slicing the song rigidly at uniform intervals, preserve each phrase/drop's natural **elastic duration** (typically within `±25–40%` of $T_{\text{avg}}$) and snap every internal boundary cleanly to the measured **Librosa beat / downbeat grid**.
-3. **Consistent 3-Phase Beat-Synced Slot Cycle:**
-   Inside every object's elastic slot `[slot_start, slot_end]`, maintain one readable cadence across the entire video:
-   - **Anticipation Freeze (`0.14s` before `slot_start`):** Sudden 5% near-stillness lock right before the downbeat/snare hit so every transformation pops cleanly.
-   - **Beat-Synced Transition-In (`1.5–2.0 beats`):** The *exact same paper* unfolds along existing creases out of Object `i-1` and snaps into Object `i` right on the beat (consistent speed across the whole track so the viewer watches the fold happen).
-   - **Beat-Synced Hero Animation (`hero_anim_start → hero_anim_end`):** Settled Object `i` breathes, tips, splits, ripples, rotates, or wingbeats on every beat in `hero_beat_timestamps`, physically driven by accented lyric words.
+> **Purpose:** Transform an audio track + `LYRICS.md` + `audio_timeline.json` into a causally connected, **lyrics-only** single-sheet monochrome origami motion picture synchronized to **exact lyric-phrase completion** and **Librosa beat/energy shifts**, with **zero non-chorus shape repetition**.
 
 ---
 
-## The 5-Phase Director's Workflow
+## Core Architecture — Four Unbreakable Laws
 
-### Phase 1 — Deep Lyric, Idiom & Story-Arc Extraction
-1. Read `LYRICS.md` (emotional spine, inventor context, narrative table) and `audio_timeline.json` (word/phrase timestamps).
-2. Restore canonical lyrics from `LYRICS.md` whenever Whisper transcription slightly mishears words (e.g., `"Shift away"` vs. `"Shift the weight"`).
-3. Extract concrete nouns and action verbs (*sealed, truth, weight, door, break through, shadows, glow, update*) and sequence the emotional arc: **Containment → Inquiry → Weighing/Breakthrough → Convergence → Illumination → Orientation → Liberation**.
-4. **Anti-Screensaver Rule:** Abstract polyhedra, arbitrary fractals, and unmotivated floating shards are strictly forbidden. Every object must read as a tangible story vessel within 1 second.
+1. **Pure Lyric-Completion & Musical Energy-Shift Timing (Zero Equal Splitting):**
+   - **NEVER** divide durations by `T_avg`, `T_total / N`, `dur / n_chunks`, or `dur * 0.5`.
+   - **Vocal Phrases:** Every vocal slot starts on the phrase onset beat and ends at the **exact spoken completion of that lyric line** (`audio_timeline.json` `words[-1].end`), snapped gently (`<= 0.35s`) to the nearest Librosa beat/downbeat. Multi-line Whisper segments split strictly at the exact inter-word boundary matching each canonical line in `LYRICS.md`.
+   - **Instrumental Breaks (`Intro`, `Drop`, `Dance Break`, `Outro`):** Hold **one continuous evolving origami movement** across the entire break, splitting ONLY at a real measured **Librosa 4-bar downbeat energy shift** (`>= 30%` RMS step change or `>= 0.25` normalized sub-bass shift, leaving `>= 4 bars` per sub-movement and total break length `>= 7.5 * bar_sec`).
+2. **Strict Non-Repetition Rule (Chorus-Only Motif Reprise across `30` Shapes):**
+   - Partition every track's visual lexicon (`30` single-sheet shapes in [origami_shape_lexicon.md](references/origami_shape_lexicon.md)) into **two strictly disjoint sets**:
+     - **`[Chorus]` Signature Set:** Bound 1-to-1 to the Chorus's canonical lines (`Line k -> Signature Shape k`) and **intentionally reprised identically** across Chorus 1, Chorus 2, and Chorus 3 so viewers build motif memory with the hook.
+     - **Non-Chorus Unique Pool (`Intro`, `Verse 1–3`, `Pre-Chorus 1–2`, `Drop`, `Dance Break`, `Bridge`, `Outro`):** **Zero shape may repeat anywhere outside `[Chorus]`**, and **zero non-chorus shape may overlap with the Chorus Signature Set** (`non_chorus_repeat_count == 0`).
+3. **Unbroken Single-Sheet & Crease Memory:**
+   - Every frame evaluates a single parametric square surface $(u, v) \in [-1, 1]^2$.
+   - The sheet never teleports, cuts, or dissolves. Past folds leave faint diagonal **crease scars** (`u_crease_memory`) across later objects.
+   - Front face Cotton Paper (`#F7F5F0`), reverse parchment (`#DBD7CE`), gallery floor (`#EAE7DF`), obsidian crisp ink/shadow (`#0E0E10`), and pure monochrome shadow depth.
+4. **Lyrics-Only On-Screen + Physical Typography + QA Gate:**
+   - **ONLY canonical lyrics** from `LYRICS.md` appear inside floating translucent typography ribbons. **ZERO** scene badges, beat counters, shape labels, or fold sub-captions may ever be rendered. During silent instrumental gaps (`lyric == ""`), zero HUD text appears.
+   - All typography sits anchored cleanly near safe upper/lower bands (`>= 12px` outer margin, `<= 14°` fold tilt, **zero clipping** and **zero intersection** with the 3D paper silhouette).
 
-### Phase 2 — Acoustic Telemetry & Automated Story Analysis (`analyze_origami_story.py`)
-Run the bundled analyzer CLI in `_tools/videogen/.venv`:
+---
 
-```cmd
-cmd /c """e:\Workspace\AI Music Studio\_tools\videogen\.venv\Scripts\python.exe"" ""e:\Workspace\AI Music Studio\.agents\skills\origami-story-director\scripts\analyze_origami_story.py"" --audio ""PATH_TO_AUDIO"" --lyrics ""PATH_TO_LYRICS.md"" --timeline ""PATH_TO_audio_timeline.json"" --start 32.0 --duration 30.0 --out ""OUTPUT_DIR"""
-```
+## Execution Pipeline
 
-- By default, omit `--target-objects` so `N` is **derived dynamically** from the real lyrics + acoustic drops. (Only pass `--target-objects N` as an explicit manual override.)
-- Inspect both generated outputs before coding visuals:
-  - `origami_story_analysis.json`: exact BPM, beat timestamps, downbeats, per-slot beat-snapped boundaries, `freeze_start`, `transition_in_start`, `transition_in_end`, `hero_anim_start`, `hero_anim_end`, `hero_beat_timestamps`, RMS tier, `<150 Hz` sub-bass peaks, and suggested shapes.
-  - `origami_story_brief.md`: human-readable Director's Breakdown table.
+### Phase 1 — Dual Telemetry & Canonical Alignment
+1. Require the track's audio (`.mp3` / `.wav`), canonical `LYRICS.md`, and `audio_timeline.json` (containing Whisper `words[]` with `end` timestamps).
+2. Run [analyze_origami_story.py](scripts/analyze_origami_story.py) with `--start 0.0` (omit `--duration` for full-track builds):
+   - Extracts Librosa BPM, beat grid, downbeats, 4-bar RMS energy steps, spectral centroid, and `30–140 Hz` sub-bass envelope.
+   - Matches Whisper vocal phrases against `LYRICS.md` line boundaries using word-level `end` timestamps (never splitting proportionally or mid-duration).
 
-### Phase 3 — Single-Sheet Causal Story Graph & Crease-Continuity Grammar
-Before writing shader or mesh code, build a **Causal Storyboard Table** using [origami_shape_lexicon.md](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/origami-story-director/references/origami_shape_lexicon.md) enforcing **4 non-negotiable invariants**:
+### Phase 2 — Lyric-Completion & Musical Energy-Shift Segmentation
+1. Each vocal lyric phrase owns `[beat_snapped_onset, beat_snapped_lyric_completion]`. Short couplets below `min_slot_sec` (`2.5s`) merge into adjacent phrasing inside the same section, and if the non-chorus line count exceeds the remaining unique shape capacity (`30 - len(chorus_signature_shapes)`), only the shortest adjacent non-chorus couplet in the same verse merges so every non-chorus slot gets a strictly unique shape.
+2. Each `[Drop]`, `[Intro]`, `[Dance Break]`, or `[Outro]` remains one continuous movement unless Librosa finds a verified `>= 30%` RMS or `>= 0.25` sub-bass 4-bar downbeat regime shift.
+3. All boundaries snap `<= 0.35s` to Librosa beats while enforcing causal fold transitions (`transition_in_start` -> `transition_in_end`) anchored on beats.
 
-1. **Single-Paper Conservation:** ONE unbroken topological square paper sheet $(u, v) \in [-1, 1]^2$ persists across every frame (`0.0s → duration`). Hard cuts and prop swaps are prohibited.
-2. **1-Second Silhouette Readability:** Each settled object must be immediately recognizable from its silhouette and floor shadow alone.
-3. **Explicit Anchored-Crease + 2-Phase Unfold-Refold Continuity:** Never linearly lerp raw `pos_A → pos_B` (which causes self-intersecting flat mush). Route every transition through a staged **mid-sheet hinge waypoint** (`Anchored Region` stays grounded while `Active Creases` open and refold into Shape B), and accumulate **Crease Memory** so earlier folds remain visibly etched into the paper fibers of later shapes.
-4. **Explicit "Because" Meaning Link:** Every transition must complete the causal statement:
-   > *"The sheet folds from `[Object i-1]` into `[Object i]` on `[Beat Event]` **BECAUSE** the lyric/story shifts from `[Meaning A]` to `[Meaning B]`."*
+### Phase 3 — Disjoint Shape Assignment & Causal `"Because"` Linking
+1. Pre-compute `chorus_signature_map` from unique canonical `[Chorus]` lines first, locking in distinct thematic motifs from the 30-shape lexicon.
+2. Remove all `chorus_signature_map` shape IDs from the available pool, then greedily score and assign remaining shapes to non-chorus slots **without replacement** (`non_chorus_repeat_count == 0`).
+3. Output `origami_story_analysis.json` (without `T_avg` / `elastic_ratio_vs_avg` fields) and `origami_story_brief.md` with explicit causal fold rationales linking shape `k-1` to shape `k`.
 
-### Phase 4 — Beat-Synced Motion & 100%-Visible Physical Lyric Choreography
-- **Non-Linear Motion Physics:** Combine `0.14s` anticipation freezes, `whip_ease` fold snaps (`1 - (1 - x)^5`), damped spring overshoot recoils on landing, `720°` sweeping camera orbits during sustained drops, and per-beat (`hero_beat_timestamps`) micro-pulses.
-- **Physical Lyric Interaction Mechanics:** Choose authentic word-to-paper physics for each slot:
-  - *Crease-Unseal Pull* (lyric opens a locked flap),
-  - *Weight-Drop Impact* (key noun lands on scale pan and tips beam),
-  - *Threshold-Split Beam* (phrase parts center doors casting light across the floor),
-  - *Prior→Posterior Compression* (contrast words lower old ridge and raise new peak),
-  - *Beacon Breath* (glow words expand bellows lantern ribs radially),
-  - *Compass Snap* (imperative words snap cardinal axis `45°` per beat),
-  - *Wingbeat Resonance* (drop vocal chops pulse flying wings).
-- **Lyrics-Only On-Screen Rule (No Scene Labels):** Display **ONLY the song's lyrics** as text inside the rendered video. NEVER render corner scene badges, shape-name labels (e.g., `01/07 · SEALED ENVELOPE`), fold-operation sub-captions (e.g., `UNSEAL FLAP 180`), chapter numbers, or technical debug tags on screen — the origami shapes and transitions must communicate the story purely through form and motion.
-- **100% Visibility Guardrail:** Lyrics rendered in razor-sharp Charcoal Ink (`#0E0E10`) must NEVER clip off viewport edges and NEVER pass behind opaque white origami flaps. Keep typography in a clean, unobstructed lower architectural band (or synchronized depth lane) with warm-paper contrast backing while timing word slams, bounces, and emphasis directly to the paper's hinges and beats.
-
-### Phase 5 — Monochrome Paper Standard & Dynamic `2 × N` Continuity QA Gate
-- **Unified Architectural Museum Monochrome Palette (Strict Single-Color Rule):**
-  - **Paper Front:** Matte Cotton White (`#F7F5F0`)
-  - **Paper Back:** Warm Parchment Gray (`#DBD7CE`)
-  - **Floor / Cyclorama Backdrop:** Light Gallery Stone (`#EAE7DF` → `#D5D1C7`)
-  - **Typography & Crease Etching:** Deep Charcoal Ink (`#0E0E10`)
-  - Zero multi-color gradients, zero rainbow themes, zero neon color swaps.
-- **Render Standard:** `1920x1080` (`1080p60`), `h264_nvenc` (`-cq 18 -pix_fmt yuv420p`), `320kbps AAC`, verified via `ffprobe`.
-- **Mandatory `2 × N` Continuity Visual QA Gate:** Extract and visually inspect with `read_file`:
-  - Opening establish frame (`0.5s`),
-  - All **`N` settled hero-shape midpoints** (proving silhouette readability, unobstructed lyrics, and **zero non-lyric scene labels/badges anywhere on screen**),
-  - All **`N - 1` exact 50% mid-fold transition frames** (proving unbroken single-paper unfolding/refolding with zero tangled self-intersections, zero floating shards, and visible Crease Memory).
-  - Fix any visual or textual flaw and re-inspect before certifying completion.
+### Phase 4 — GPU Rendering (`1080p60`) & Mandatory Frame QA Gate
+1. Render via `_tools/origami_video/render_origami_video.py` using `_tools/origami_video/origami_sheet_engine.py` (`30` continuous single-sheet morphologies) at `1920x1080 @ 60fps` (`h264_nvenc` + `320kbps AAC`).
+2. Certify stream integrity via `ffprobe`, extract **16 PNG QA frames** (hero keyframes across new unique shapes + chorus reprises + mid-fold transitions + silent instrumental frames), and visually inspect every extracted frame via `read_file` to guarantee clean geometry (`y >= 0.05` above floor, sunlit front faces), zero shape repetition outside `[Chorus]`, and strict Lyrics-Only zero-overlap compliance.

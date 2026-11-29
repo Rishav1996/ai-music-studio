@@ -1,8 +1,8 @@
-"""Production 12-Shape Continuous Single-Sheet Origami Engine (Lyrics-Only).
+"""Production 30-Shape Continuous Single-Sheet Origami Engine (Lyrics-Only).
 
 Maintains ONE unbroken 24x24 topological square paper sheet (625 vertices, 1,152
 triangles) with exact origami diagonal hinges and persistent Crease Memory across
-all 12 lexicon silhouettes for full-length 1080p60 music videos and 4K covers.
+all 30 lexicon silhouettes for full-length 1080p60 music videos and 4K covers.
 
 Strict Lyrics-Only On-Screen Standard:
   Displays ONLY canonical lyrics inside a folded-corner paper ribbon during
@@ -367,7 +367,7 @@ def eval_twin_peaks(U, V, beat, local_u, rms, beat_phase):
     p_new = np.exp(-((U - 0.38) / 0.35) ** 2) * h_new
     ridge = p_old + p_new + 0.07 * np.cos(U * math.pi * 5.0) * (0.5 + 0.5 * (1.0 - np.abs(V)))
     tent = np.maximum(0.0, 1.0 - np.abs(V) * 0.92)
-    y = 0.06 + ridge * (tent ** 1.12)
+    y = 0.08 + np.maximum(0.0, ridge) * (tent ** 1.12)
     pts = np.stack([U * 1.42, y, V * 0.92], axis=1).astype(np.float32)
     glow = np.exp(-((U - 0.38) / 0.30) ** 2) * tent * smoothstep(0.35, 0.95, local_u) * 0.65
     return pts, glow
@@ -399,7 +399,7 @@ def eval_compass_star(U, V, beat, local_u, rms, beat_phase):
     step = math.floor(local_u * 4.0) + smoothstep(0.0, 0.35, (local_u * 4.0) % 1.0)
     pts = rotate_pts_y(pts, math.radians(step * 45.0), pivot=(0.0, 0.0, 0.0))
     pts = rotate_pts_x(pts, math.radians(48.0), pivot=(0.0, 0.0, 0.0))
-    pts[:, 1] += 1.08
+    pts[:, 1] += 0.14 - float(pts[:, 1].min())
     glow = (1.0 - r_sq) * (0.3 + 0.5 * beat)
     return pts, glow
 
@@ -501,6 +501,293 @@ def eval_unfurling_scroll(U, V, beat, local_u, rms, beat_phase):
     return pts, np.zeros_like(U)
 
 
+def eval_candle_flame(U, V, beat, local_u, rms, beat_phase):
+    # Rolled wax column in lower half rising into a twisted sculpted teardrop flame tip
+    t = (V + 1.0) * 0.5
+    is_flame = smoothstep_arr(0.42, 0.58, t)
+    theta = U * math.pi * 0.96
+    wax_rad = 0.28 + 0.04 * np.cos(U * math.pi * 6.0)
+    flame_t = np.clip((t - 0.50) / 0.50, 0.0, 1.0)
+    flame_rad = 0.32 * (np.maximum(0.0, np.sin(flame_t * math.pi)) ** 0.85) * (1.0 - 0.45 * flame_t) + 0.03
+    rad = ((1.0 - is_flame) * wax_rad + is_flame * flame_rad) * (1.0 + 0.07 * beat)
+    sway = is_flame * (0.14 * np.sin(beat_phase * math.pi * 2.0 + flame_t * 2.8) * (flame_t ** 1.3))
+    x = rad * np.sin(theta + is_flame * flame_t * 1.4) + sway
+    z = rad * np.cos(theta + is_flame * flame_t * 1.4) + 0.10
+    y = 0.08 + t * 1.82
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    glow = is_flame * (0.45 + 0.65 * beat + 0.30 * flame_t)
+    return pts, glow
+
+
+def eval_folded_drawer_box(U, V, beat, local_u, rms, beat_phase):
+    # Classic Masu folded box resting squarely on the floor, tilted forward cleanly to show interior walls
+    inner = 0.56
+    bx = np.clip(U, -inner, inner) * 1.72
+    bz = np.clip(V, -inner, inner) * 1.38
+    wall_u = np.maximum(0.0, np.abs(U) - inner)
+    wall_v = np.maximum(0.0, np.abs(V) - inner)
+    fold_ang = math.radians(82.0 - 10.0 * beat + 8.0 * smoothstep(0.0, 0.4, local_u))
+    lift = (wall_u + wall_v) * 1.68 * math.sin(fold_ang)
+    lip = (wall_u + wall_v) * 1.68 * math.cos(fold_ang)
+    x = bx + np.sign(U) * lip * np.where(wall_u > 0.0, 1.0, 0.0)
+    z = bz + np.sign(V) * lip * np.where(wall_v > 0.0, 1.0, 0.0)
+    y = 0.08 + lift
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts = rotate_pts_x(pts, math.radians(32.0), pivot=(0.0, 0.15, 0.70))
+    pts[:, 1] += 0.09 - float(pts[:, 1].min())
+    return pts, np.zeros_like(U)
+
+
+def eval_origami_lotus(U, V, beat, local_u, rms, beat_phase):
+    # Radial 8-petal pleated origami blossom blooming outward from floor plinth
+    r_inf = np.maximum(np.abs(U), np.abs(V))
+    phi = np.arctan2(V, U)
+    petals = 0.5 + 0.5 * np.cos(4.0 * phi)
+    bloom = 0.75 + 0.25 * smoothstep(0.05, 0.85, local_u) + 0.08 * beat
+    rad = r_inf * (0.72 + 0.64 * petals) * bloom
+    cup = 1.25 * (r_inf ** 1.35) * (0.42 + 0.58 * petals)
+    lip_flare = 0.18 * np.sin(r_inf * math.pi)
+    x = rad * np.cos(phi)
+    z = rad * np.sin(phi)
+    y = 0.10 + cup + lip_flare
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts = rotate_pts_x(pts, math.radians(24.0), pivot=(0.0, 0.12, 0.65))
+    pts[:, 1] += 0.08 - float(pts[:, 1].min())
+    glow = (1.0 - smoothstep_arr(0.15, 0.72, r_inf)) * (0.45 + 0.45 * beat)
+    return pts, glow
+
+
+def eval_pinwheel_windmill(U, V, beat, local_u, rms, beat_phase):
+    # 4 twisted spinning rotary origami turbine fins radiating cleanly around central front-facing hub
+    r_sq = np.maximum(np.abs(U), np.abs(V))
+    phi = np.arctan2(V, U)
+    spin = local_u * math.pi * 2.8 + beat * 0.25
+    ang = phi + spin
+    blades = np.cos(2.0 * phi)
+    saw = np.sin(4.0 * phi)
+    rad = r_sq * (0.40 + 0.90 * np.abs(blades)) * (1.0 + 0.06 * beat)
+    x = rad * np.cos(ang)
+    y = 1.48 + rad * np.sin(ang)
+    z = 0.26 * (1.0 - r_sq) + 0.30 * r_sq * saw
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts[:, 1] = np.maximum(0.08, pts[:, 1])
+    glow = (1.0 - smoothstep_arr(0.0, 0.45, r_sq)) * (0.35 + 0.45 * beat)
+    return pts, glow
+
+
+def eval_origami_butterfly(U, V, beat, local_u, rms, beat_phase):
+    # Symmetrical forewing/hindwing origami butterfly tilted sunlit toward viewer with live wingbeat flap
+    au = np.abs(U)
+    wing_lobe = np.where(V >= -0.08, 1.38 * (0.55 + 0.45 * np.sin(np.clip((V + 0.1) * 1.4, 0.0, math.pi))), 0.96 * np.maximum(0.25, 1.0 + V * 0.72))
+    flap = math.sin(beat_phase * math.pi * 2.0) * (0.42 + 0.22 * beat)
+    pleat = 0.06 * np.cos(V * math.pi * 5.0) * smoothstep_arr(0.15, 0.85, au)
+    x = np.sign(U) * (au ** 0.92) * wing_lobe * (1.0 - 0.14 * abs(flap))
+    z = V * (0.88 - 0.22 * au)
+    y = 0.22 * (1.0 - au) + au * (0.38 + flap) + pleat
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts = rotate_pts_x(pts, math.radians(46.0), pivot=(0.0, 0.20, 0.35))
+    pts[:, 1] += 0.72 - float(pts[:, 1].min())
+    return pts, (1.0 - smoothstep_arr(0.0, 0.35, au)) * (0.25 + 0.35 * beat)
+
+
+def eval_origami_bridge(U, V, beat, local_u, rms, beat_phase):
+    # Architectural parabolic origami arch bridge anchored cleanly at both stone abutments
+    au, av = np.abs(U), np.abs(V)
+    arch = np.cos(np.clip(au, 0.0, 1.0) * math.pi * 0.48) ** 1.45
+    parapet = 0.26 * smoothstep_arr(0.55, 0.92, av) * (0.4 + 0.6 * arch)
+    x = U * 1.65
+    y = 0.08 + 0.96 * arch + parapet + 0.04 * beat * arch
+    z = V * (0.72 + 0.22 * (1.0 - arch))
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts[:, 1] += 0.06 - float(pts[:, 1].min())
+    return pts, np.zeros_like(U)
+
+
+def eval_origami_pyramid(U, V, beat, local_u, rms, beat_phase):
+    # Four-face architectural stepped pyramid Monument rising crisply to apex
+    r_inf = np.maximum(np.abs(U), np.abs(V))
+    t = 1.0 - r_inf
+    steps = (np.floor(t * 5.0) + smoothstep_arr(0.0, 0.22, (t * 5.0) % 1.0)) / 5.0
+    x = U * (1.42 - 0.06 * steps)
+    z = V * (1.42 - 0.06 * steps)
+    y = 0.08 + 1.64 * (0.68 * steps + 0.32 * t) + 0.05 * beat * t
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    return pts, smoothstep_arr(0.75, 1.0, t) * (0.25 + 0.35 * beat)
+
+
+def eval_folded_fan(U, V, beat, local_u, rms, beat_phase):
+    # Upright semi-circular pleated radial origami hand fan pulsing with acoustic breath
+    spread = math.radians(74.0 + 10.0 * beat + 6.0 * math.sin(local_u * math.pi))
+    theta = U * spread
+    r = 0.28 + 1.32 * ((V + 1.0) * 0.5)
+    pleat = np.cos(U * math.pi * 12.0)
+    x = r * np.sin(theta)
+    y = 0.14 + r * np.cos(theta)
+    z = 0.18 + 0.16 * pleat * smoothstep_arr(0.0, 1.0, (V + 1.0) * 0.5)
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts[:, 1] += 0.08 - float(pts[:, 1].min())
+    return pts, np.zeros_like(U)
+
+
+def eval_origami_diamond_orb(U, V, beat, local_u, rms, beat_phase):
+    # Faceted octahedral geodesic origami billiard sphere rolling cleanly on stone
+    phi = U * math.pi
+    th = V * (math.pi * 0.48)
+    facet = 0.86 + 0.16 * np.abs(np.cos(2.0 * phi) * np.cos(2.0 * th))
+    rad = 0.78 * facet * (1.0 + 0.05 * beat)
+    x = rad * np.cos(th) * np.sin(phi)
+    y = rad * np.sin(th)
+    z = rad * np.cos(th) * np.cos(phi)
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    roll = -local_u * math.pi * 1.4
+    pts = rotate_pts_z(pts, roll, pivot=(0.0, 0.0, 0.0))
+    pts[:, 0] += 0.32 * (local_u - 0.5)
+    pts[:, 1] += 0.08 - float(pts[:, 1].min())
+    return pts, np.zeros_like(U)
+
+
+def eval_wave_crest(U, V, beat, local_u, rms, beat_phase):
+    # Curling origami barrel wave cresting smoothly forward toward the camera
+    t = (V + 1.0) * 0.5
+    ang = t * math.pi * (0.95 + 0.12 * smoothstep(0.1, 0.9, local_u))
+    rad = 0.96 - 0.32 * (t ** 1.4)
+    crest_rip = 0.08 * np.cos(U * math.pi * 5.0) * t
+    x = U * 1.48
+    y = 0.10 + 1.24 * np.sin(ang * 0.82) + crest_rip + 0.08 * beat * t
+    z = -0.58 + 1.18 * (1.0 - np.cos(ang)) * rad
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts[:, 1] += 0.06 - float(pts[:, 1].min())
+    return pts, smoothstep_arr(0.65, 1.0, t) * (0.25 + 0.40 * beat)
+
+
+def eval_origami_quill_feather(U, V, beat, local_u, rms, beat_phase):
+    # Tapered sculptural paper feather quill poised upright at a graceful diagonal
+    t = (V + 1.0) * 0.5
+    barbs = 0.5 + 0.5 * np.cos(V * math.pi * 9.0)
+    envelope = np.sin(np.clip(t, 0.04, 0.98) * math.pi) ** 0.72
+    au = np.abs(U)
+    x = U * (0.14 + 0.74 * envelope * (0.78 + 0.22 * barbs))
+    y = 0.12 + t * 1.88
+    z = 0.24 - 0.36 * au + 0.08 * np.sin(t * math.pi * 2.0 + local_u * 2.0)
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts = rotate_pts_z(pts, math.radians(-18.0 + 5.0 * math.sin(beat_phase * math.pi * 2.0)), pivot=(0.0, 0.12, 0.0))
+    pts[:, 1] += 0.08 - float(pts[:, 1].min())
+    return pts, np.zeros_like(U)
+
+
+def eval_origami_lighthouse(U, V, beat, local_u, rms, beat_phase):
+    # Octagonal tapered origami beacon tower crowned with a glowing lens gallery
+    t = (V + 1.0) * 0.5
+    theta = U * math.pi * 0.96
+    oct_facet = 0.92 + 0.08 * np.cos(U * math.pi * 8.0)
+    is_lantern = smoothstep_arr(0.66, 0.78, t) * (1.0 - smoothstep_arr(0.86, 0.94, t))
+    taper = 0.68 * (1.0 - 0.58 * t) + 0.16 * is_lantern
+    rad = taper * oct_facet * (1.0 + 0.05 * beat * is_lantern)
+    x = rad * np.sin(theta)
+    z = rad * np.cos(theta)
+    y = 0.08 + t * 1.94
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    glow = is_lantern * (0.75 + 0.55 * beat)
+    return pts, glow
+
+
+def eval_origami_bell(U, V, beat, local_u, rms, beat_phase):
+    # Suspended fluted chime bell flaring outward toward open bottom rim, swinging lightly on beat
+    t = (V + 1.0) * 0.5
+    theta = U * math.pi * 0.96
+    flutes = 0.88 + 0.12 * np.cos(U * math.pi * 8.0)
+    rad = (0.86 - 0.64 * (t ** 1.35)) * flutes
+    x = rad * np.sin(theta)
+    z = rad * np.cos(theta)
+    y = 0.22 + t * 1.62
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    swing = math.radians(9.0 * math.sin(beat_phase * math.pi * 2.0) * (0.5 + 0.5 * beat))
+    pts = rotate_pts_z(pts, swing, pivot=(0.0, 1.84, 0.0))
+    pts[:, 1] += 0.14 - float(np.minimum(0.0, pts[:, 1].min() - 0.14))
+    return pts, (1.0 - t) * 0.30 * beat
+
+
+def eval_origami_telescope(U, V, beat, local_u, rms, beat_phase):
+    # Stepped 3-collar telescoping optical cone angled diagonally upward toward the sky
+    t = (V + 1.0) * 0.5
+    theta = U * math.pi * 0.96
+    rings = (np.floor(t * 3.0) + smoothstep_arr(0.0, 0.18, (t * 3.0) % 1.0)) / 3.0
+    rad = (0.20 + 0.38 * rings) * (0.94 + 0.06 * np.cos(U * math.pi * 8.0))
+    x = rad * np.sin(theta)
+    z_l = rad * np.cos(theta)
+    y_l = t * 1.92
+    pts = np.stack([x, y_l, z_l], axis=1).astype(np.float32)
+    pts = rotate_pts_x(pts, math.radians(38.0), pivot=(0.0, 0.5, 0.0))
+    pts = rotate_pts_y(pts, math.radians(-22.0 + 10.0 * (local_u - 0.5)), pivot=(0.0, 0.5, 0.0))
+    pts[:, 1] += 0.18 - float(pts[:, 1].min())
+    return pts, smoothstep_arr(0.82, 1.0, t) * (0.30 + 0.40 * beat)
+
+
+def eval_origami_shield(U, V, beat, local_u, rms, beat_phase):
+    # Standing faceted chevron kite armor shield with strong central forward crease
+    t = (V + 1.0) * 0.5
+    au = np.abs(U)
+    w_prof = np.where(t < 0.55, 0.18 + 1.48 * (t / 0.55) ** 0.72, 1.12 - 0.25 * ((t - 0.55) / 0.45))
+    x = U * w_prof * (1.0 + 0.04 * beat)
+    y = 0.10 + t * 1.72 + 0.10 * (1.0 - au) * smoothstep_arr(0.6, 1.0, t)
+    z = 0.38 - 0.48 * au - 0.10 * (1.0 - t)
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    return pts, np.zeros_like(U)
+
+
+def eval_origami_staircase(U, V, beat, local_u, rms, beat_phase):
+    # Five crisp ascending left-to-right accordion risers representing step-by-step updating
+    s = (U + 1.0) * 0.5
+    step_idx = s * 5.0
+    riser = np.floor(step_idx) + smoothstep_arr(0.0, 0.18, step_idx % 1.0)
+    y_step = riser / 5.0
+    x = U * 1.48
+    y = 0.12 + 1.48 * y_step + 0.04 * beat * y_step
+    z = V * 0.68
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    pts = rotate_pts_x(pts, math.radians(24.0), pivot=(0.0, 0.20, 0.55))
+    pts[:, 1] += 0.08 - float(pts[:, 1].min())
+    return pts, smoothstep_arr(0.70, 1.0, s) * (0.20 + 0.35 * beat)
+
+
+def eval_origami_horizon_sun(U, V, beat, local_u, rms, beat_phase):
+    # Wide pleated horizon floor supporting a fan-folded semicircular rising sun corona
+    is_sun = smoothstep_arr(-0.34, -0.20, V)
+    ang = U * (math.pi * 0.48)
+    rays = 0.86 + 0.14 * np.cos(U * math.pi * 10.0)
+    sun_t = np.clip((V + 0.28) / 1.28, 0.0, 1.0)
+    sun_r = (0.18 + 1.12 * sun_t) * rays * (0.88 + 0.16 * smoothstep(0.05, 0.85, local_u) + 0.06 * beat)
+    x_sun = sun_r * np.sin(ang)
+    y_sun = 0.18 + sun_r * np.cos(ang)
+    z_sun = -0.14 + 0.08 * rays * sun_t
+    x_fld = U * 1.62
+    y_fld = 0.10 + 0.08 * np.abs(np.cos(U * math.pi * 3.0)) * (-V)
+    z_fld = 0.32 + V * 0.72
+    pts = np.stack([
+        is_sun * x_sun + (1.0 - is_sun) * x_fld,
+        is_sun * y_sun + (1.0 - is_sun) * y_fld,
+        is_sun * z_sun + (1.0 - is_sun) * z_fld,
+    ], axis=1).astype(np.float32)
+    glow = is_sun * (0.45 + 0.45 * beat + 0.25 * (1.0 - sun_t))
+    return pts, glow
+
+
+def eval_origami_heart_vessel(U, V, beat, local_u, rms, beat_phase):
+    # Faceted geometric chalice-heart lifted on a flared architectural pedestal stem
+    t = (V + 1.0) * 0.5
+    au = np.abs(U)
+    w_ped = np.where(t < 0.28, 0.48 - 0.30 * (t / 0.28), 0.18)
+    w_bowl = 0.18 + 1.18 * np.sin(np.clip((t - 0.24) / 0.76, 0.0, 1.0) * math.pi * 0.78)
+    w = np.where(t < 0.28, w_ped, w_bowl) * (1.0 + 0.05 * beat)
+    cleft = np.where(t > 0.65, -0.34 * ((1.0 - au) ** 2) * smoothstep_arr(0.65, 1.0, t), 0.0)
+    x = U * w
+    y = 0.08 + t * 1.68 + cleft
+    z = 0.32 - 0.36 * au + 0.18 * smoothstep_arr(0.28, 0.75, t) * (1.0 - au)
+    pts = np.stack([x, y, z], axis=1).astype(np.float32)
+    glow = smoothstep_arr(0.35, 0.90, t) * (1.0 - au) * (0.25 + 0.45 * beat)
+    return pts, glow
+
+
 def eval_flat_initial_sheet(U, V):
     pts = np.stack([U * 1.15, np.full_like(U, 0.04) + 0.03 * np.sin(U * 1.5), V * 1.15], axis=1).astype(np.float32)
     return pts, np.zeros_like(U)
@@ -529,6 +816,24 @@ SHAPE_EVALUATORS = {
     "hourglass_sundial": eval_hourglass_sundial,
     "folded_crown": eval_folded_crown,
     "unfurling_scroll": eval_unfurling_scroll,
+    "candle_flame": eval_candle_flame,
+    "folded_drawer_box": eval_folded_drawer_box,
+    "origami_lotus": eval_origami_lotus,
+    "pinwheel_windmill": eval_pinwheel_windmill,
+    "origami_butterfly": eval_origami_butterfly,
+    "origami_bridge": eval_origami_bridge,
+    "origami_pyramid": eval_origami_pyramid,
+    "folded_fan": eval_folded_fan,
+    "origami_diamond_orb": eval_origami_diamond_orb,
+    "wave_crest": eval_wave_crest,
+    "origami_quill_feather": eval_origami_quill_feather,
+    "origami_lighthouse": eval_origami_lighthouse,
+    "origami_bell": eval_origami_bell,
+    "origami_telescope": eval_origami_telescope,
+    "origami_shield": eval_origami_shield,
+    "origami_staircase": eval_origami_staircase,
+    "origami_horizon_sun": eval_origami_horizon_sun,
+    "origami_heart_vessel": eval_origami_heart_vessel,
 }
 
 
@@ -683,18 +988,23 @@ class FullTrackOrigamiDirector:
         if s["shape_id"] in ("balance_scale_split", "chapel_doors"):
             split_beam = smoothstep(0.40, 0.80, local_u)
             glow_boost += 0.36 * split_beam
-        elif s["shape_id"] in ("paper_lantern", "folded_crown"):
-            glow_boost += 0.45 + 0.30 * beat
-        elif s["shape_id"] == "soaring_bird":
-            glow_boost += 0.32 + 0.26 * beat
+        elif s["shape_id"] in ("paper_lantern", "folded_crown", "candle_flame", "origami_lighthouse", "origami_horizon_sun", "origami_lotus"):
+            glow_boost += 0.42 + 0.28 * beat
+        elif s["shape_id"] in ("soaring_bird", "pinwheel_windmill", "origami_butterfly"):
+            glow_boost += 0.28 + 0.24 * beat
 
         mesh_bytes, vert_count = self.sheet.pack_frame(pts, glow_w)
 
         az = math.radians(self._cam_azimuth_deg(t))
-        is_drop = s["shape_id"] == "soaring_bird" or s["kind"] == "instrumental_drop"
+        is_drop = s["shape_id"] in ("soaring_bird", "pinwheel_windmill") or s["kind"] == "instrumental_drop"
         dist = (4.25 if is_drop else 4.55) - 0.15 * beat
         elev = (1.85 + 0.55 * math.sin(t * 0.6)) if is_drop else (2.15 + 0.28 * math.sin(t * 0.35))
-        tgt_y = 1.05 if s["shape_id"] in ("soaring_bird", "paper_lantern", "chapel_doors", "hourglass_sundial") else 0.78
+        tall_shapes = {
+            "soaring_bird", "paper_lantern", "chapel_doors", "hourglass_sundial",
+            "candle_flame", "origami_lighthouse", "origami_bell", "origami_shield",
+            "origami_staircase", "origami_quill_feather", "pinwheel_windmill", "origami_heart_vessel",
+        }
+        tgt_y = 1.02 if s["shape_id"] in tall_shapes else 0.78
         target = np.array([0.0, tgt_y, 0.0], dtype=np.float32)
 
         eye = np.array([math.sin(az) * dist, elev, math.cos(az) * dist], dtype=np.float32)

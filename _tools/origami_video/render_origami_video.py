@@ -92,18 +92,18 @@ def start_ffmpeg(audio_path, clip_offset, clip_duration, out_mp4, title, album):
 
 
 def extract_qa_frames(out_mp4, slots, qa_dir):
-    """Extract 12 representative full-track QA PNGs across intro, verses, choruses, drops, mid-folds, outro."""
+    """Extract 16 representative full-track QA PNGs across unique shapes, chorus reprises, mid-folds, and silent breaks."""
     os.makedirs(qa_dir, exist_ok=True)
     n = len(slots)
     picks = []
-    # Pick evenly distributed hero slots (~9) + 3 mid-fold transition frames
-    hero_indices = sorted(set(int(round(i * (n - 1) / 8.0)) for i in range(9)))
+    # Pick 12 evenly distributed hero slots (preferring distinct shapes and Chorus motifs) + 4 mid-fold transition frames
+    hero_indices = sorted(set(int(round(i * (n - 1) / 11.0)) for i in range(12)))
     for h_i in hero_indices:
         s = slots[h_i]
         t_h = 0.5 * (s["hero_anim_start"] + s["hero_anim_end"])
         picks.append((t_h, f"{len(picks)+1:02d}_hero_s{s['index']:02d}_{s['shape_id']}_{t_h:.2f}s"))
 
-    tr_indices = [idx for idx in [max(1, n // 5), max(1, n // 2), max(1, (4 * n) // 5)] if idx < n]
+    tr_indices = [idx for idx in [max(1, n // 6), max(1, (2 * n) // 5), max(1, (3 * n) // 5), max(1, (5 * n) // 6)] if idx < n]
     for tr_i in tr_indices:
         s = slots[tr_i]
         t_m = 0.5 * (s["transition_in_start"] + s["transition_in_end"])
@@ -125,7 +125,7 @@ def main():
     parser.add_argument("--title", required=True)
     parser.add_argument("--album", default="The Statistics Series - Vol 4: The Bayesian Mind")
     parser.add_argument("--frames", type=int, default=None, help="Optional frame limit for quick smoke test")
-    parser.add_argument("--qa-dir", default=None, help="Directory to extract 12 QA PNGs after rendering")
+    parser.add_argument("--qa-dir", default=None, help="Directory to extract 16 QA PNGs after rendering")
     args = parser.parse_args()
 
     os.makedirs(os.path.dirname(os.path.abspath(args.out_mp4)), exist_ok=True)
