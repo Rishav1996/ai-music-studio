@@ -1,13 +1,13 @@
 ---
 name: point-cloud-video-director
-description: End-to-end framework and GPU execution pipeline for creating avant-garde 1-million dot pure black-and-white (monochrome binary) interactive lyrical music videos using Python Numba parallel JIT, ModernGL point sprites, kinetic typography repulsion, and hardware NVENC encoding.
+description: End-to-end framework and GPU execution pipeline for creating avant-garde 1-million dot pure black-and-white (monochrome binary) interactive lyrical music videos synchronized to dynamic lyric-completion timing, beat-quantized object transitions/animations, strict non-repetition (chorus-only motif reprise) across 30 3D sculptures, Numba parallel JIT physics, and hardware NVENC encoding.
 ---
 
 # Point Cloud Video Director Framework (`point-cloud-video-director`)
 
 The **Point Cloud Video Director** skill provides an end-to-end production framework and high-performance Python GPU pipeline for creating full-length, avant-garde, 1-million dot pure black-and-white interactive lyrical music videos.
 
-Inspired by the visual masterworks of Max Cooper, Ryoji Ikeda, Universal Everything, and Radiohead's *House of Cards*, this system transforms acoustic telemetry and song lyrics into a living cosmos of 1,000,000 discrete black particles floating across a pure white canvas, morphing seamlessly into tangible 3D sculptures that react interactively to vocal transients and typography.
+Inspired by the visual masterworks of Max Cooper, Ryoji Ikeda, Universal Everything, and Radiohead's *House of Cards*, this system transforms acoustic telemetry and song lyrics into a living cosmos of 1,000,000 discrete black particles floating across a pure white canvas, morphing seamlessly on the beat into tangible 3D sculptures that embody the storyline and react interactively to vocal transients and typography.
 
 ---
 
@@ -27,11 +27,40 @@ Every frame renders exactly 1,000,000 active 3D particles divided into two compl
    - Breathes with global acoustic RMS loudness and tempo beat grids.
 2. **Dense Volumetric 3D Sculptures (700,000 points):**
    - Clustered into high-density 3D physical metaphors that embody the lyrical narrative.
-   - Smoothly morphs from one sculpture to the next across song sections using Hermite smoothstep interpolation and dynamic turbulence.
+   - Morphs seamlessly from one sculpture to the next across storyline slots on measured beat cues using Hermite smoothstep interpolation and dynamic beat turbulence.
 
 ---
 
-## 2. Mathematical 3D Particle Sampler Architecture
+## 2. Dynamic Storyline Choreography, Beat-Synced Transitions & Non-Repetition Flow
+
+### 2.1 Dynamic Object Count & Placement Thought Process (Never Fixed, Never Equal)
+Before writing any particle sampler or rendering frame, analyze the full storyline across `LYRICS.md`, Faster-Whisper word-level timestamps (`audio_timeline.json`), and Librosa beat/downbeat/energy telemetry to determine **which 3D point-cloud sculptures are needed and how many total objects (`N`)** fit the song's narrative phrases, idioms, and instrumental breaks:
+
+- **Read Storyline First ➔ Derive `N` Dynamically:** Every distinct lyrical phrase, idiom, or instrumental regime switch earns its own visual object. Never hardcode a scene count or arbitrary time bucket.
+- **Illustrative 30-Second Thought Process (Example Only — Never a Fixed Rule):** Imagine a 30-second music clip whose lyrics and narrative beats call for roughly **8 distinct 3D objects**. Taking an average shows those 8 objects sit roughly ~3–4 seconds apart (`30 / 8`), **giving a mental sense of pacing scale — NOT equal spacing**. In execution, they are **never placed equally apart**: one fast lyrical idiom might hold for `2.6s` before folding into the next metaphor, while an expansive contemplative phrase holds for `5.1s`, and each transition launches in crisp alignment with the musical beats (`<= 0.35s` beat snap). Always derive object count and placement dynamically after understanding the actual lyrics and music.
+
+### 2.2 Pure Lyric-Completion & Musical Energy-Shift Boundaries (Zero `T_avg` Splitting)
+- **NEVER** divide time equally using `T_avg`, `T_total / N`, `dur / n_chunks`, or `dur * 0.5`.
+- **Vocal Slots:** Start on the beat of a phrase onset and hold until the **exact spoken completion of that lyric phrase** (`audio_timeline.json` `words[-1].end`), snapping gently (`<= 0.35s`) to the nearest Librosa beat/downbeat. Multi-line Whisper segments split strictly at real punctuation/pause gaps (`>= 0.40s`) or exact canonical line word-completion boundaries (`words[k-1].end`).
+- **Instrumental Sections (`Intro`, `Drop`, `Dance Break`, `Outro`):** Hold **one continuous evolving 3D point-cloud sculpture** across the entire instrumental section, splitting ONLY when Librosa detects a genuine **4-bar downbeat energy shift** (`>= 30%` RMS step change or `>= 0.25` normalized sub-bass shift over breaks `>= 7.5 * bar_sec`, leaving `>= 4 bars` per sub-movement).
+
+### 2.3 Beat-Synced 3-Stage Micro-Choreography Inside Every Slot
+Within every dynamic `[slot_start, slot_end]` window, both the transition and hero animation are locked directly to measured Librosa beats:
+1. **Stage A — Beat-Synced Morph-In (`transition_in_start -> transition_in_end`, `1.5–2.0 beats`):** At `slot_start`, particles disperse gently with vortex curl (`sin(blend * pi) * (0.28 + kick * 0.35)`) and coalesce along Hermite easing into the new 3D sculpture on beat (`1.5 beats` for short hooks, `2.0 beats` for fuller phrases, capped `<= 42%` of slot duration).
+2. **Stage B — Beat-Synced Hero Animation (`hero_anim_start -> hero_anim_end`):** While formed, every measured beat in `hero_beat_timestamps` plus `kick_env`, `rms`, and Faster-Whisper active word ripples drives physical pulsing, scale tilt, orbital drift, and particle breathing (`blend = 0.0`).
+3. **Stage C — Pre-Boundary Settle (`freeze_start`) ➔ Beat-Synced Morph-Out:** Just as the final spoken word completes (`slot_end - 0.14s`), particle drift settles briefly before launching seamlessly on-beat into the next slot's Morph-In vortex.
+
+### 2.4 Strict Non-Repetition Rule (Chorus-Only Motif Reprise across 30 Sculptures)
+Select sculptures from the 30-object catalog in [point_cloud_shape_lexicon.md](references/point_cloud_shape_lexicon.md) using **two strictly disjoint sets**:
+- **`[Chorus]` Signature Set:** Bound 1-to-1 to the Chorus's canonical lines (`Line k -> Signature Sculpture k`) and **intentionally reprised identically** across `Chorus 1`, `Chorus 2`, and `Chorus 3` so viewers form instant motif memory with the hook.
+- **Non-Chorus Unique Pool (`Intro`, `Verse 1–3`, `Pre-Chorus 1–2`, `Drop`, `Dance Break`, `Bridge`, `Outro`):** **Zero 3D sculpture may repeat anywhere outside `[Chorus]`**, and zero non-chorus sculpture may overlap with the Chorus Signature Set (`non_chorus_repeat_count == 0`). If a track has more non-chorus lines than remaining catalog capacity (`30 - len(chorus_signature_shapes)`), merge only the shortest adjacent non-chorus couplet in the same verse so uniqueness holds 100%.
+
+### 2.5 Strict Lyrics-Only On-Screen Standard
+- Render **ONLY canonical lyrics** from `LYRICS.md` (with zero act header badges, zero shape labels, and zero fold captions anywhere on screen). Pure instrumental breaks display zero typography.
+
+---
+
+## 3. Mathematical 3D Particle Sampler Architecture
 
 ### The Bit-Avalanche Integer Hash Principle
 When generating 1,000,000 points, floating-point modulo operations like `(i * 127.1) % 1.0` collapse into periodic patterns, creating visible moire lines and Kronecker lattices across the screen.
@@ -58,39 +87,37 @@ def prand3(i):
     return sd1, sd2, sd3
 ```
 
-### Parametric 3D Object Formulas (`point_cloud_atlas_1m.py`)
-Model tangible 3D objects using continuous mathematical coordinate transformations. Examples from production:
+### Volumetric 30-Sculpture Catalog & Production Formulations
+See [references/point_cloud_shape_lexicon.md](references/point_cloud_shape_lexicon.md) for the complete 30-sculpture catalog, parametric equations, and story triggers. Production formulations include:
 
 | Object Metaphor | Mathematical Formulation | Key Visual Features |
 |---|---|---|
 | **Aviation / Biplane** | Cylindrical fuselage $r(z)$, parabolic wing cambers $y = \pm c_0 - (z - z_0)^2$, rotating propeller disc $r \cdot e^{i \omega t}$, helical wingtip vortices $x \pm r_v \cos(4z - \omega t)$ | Fuselage, double wings, spinning propeller, wake vortices |
 | **Anatomical Lungs** | Trachea cylinder + twin ellipsoidal bronchial lobes deformed by asymmetric sine ribbing and scaled by respiratory envelope $1.0 + 0.14 \sin(3.8t) + 0.22 \cdot \text{rms}$ | Realistic anatomical breathing, bronchial tree, cough mist |
-| **Balance Scales to Normal Curve** | Central fulcrum column, crossbeam tilting with bias angle $\theta_b(t)$, dual hemispherical scale pans $\to$ Gaussian bell curve $y = A e^{-(x/\sigma)^2}$ | Tilting scales of bias resolving into mathematical proof |
-| **Clinical Trial Envelopes & Dice** | Planar envelope cards with wax seal discs beside rotating 3D cubes $[x, y, z] \cdot R(\theta)$ splitting into Group S and Group C | Tangible randomization, clinical protocol, tumbling dice |
-| **Starling Murmuration** | Torus attractor $x = (R + r \cos \phi)\cos \theta$, $y = (R + r \cos \phi)\sin \theta$, $z = r \sin \phi$ with turbulent velocity shear | 1,000,000-bird murmuration swooping on chorus drops |
-| **Cigarette Smoke & Territory Map** | Dense horizontal cylinder (cigarette) + vertical logarithmic spiral $r(y) \propto \sqrt{y}$, $\theta(y) = 3y - \omega t$ with Perlin curl noise beside 3D boundary map | Smoldering cigarette tip, spiraling smoke plumes, geographic map |
-| **Rotating Earth Globe** | Spherical coordinates $x = R \cos \phi \cos \theta$, $y = R \sin \phi$, $z = R \cos \phi \sin \theta$ with latitude rings and orbital transit chords | Revolving point-cloud Earth, global hospital highway |
-| **Sacred Geometry Mandala** | 9 radial beacon monoliths $P_k = [R \cos \theta_k, y, R \sin \theta_k]$ connected by inter-node chords and pulsating focal nodes | Cathedral of causation, Bradford Hill criteria |
-| **Time & Stilled Waters** | Cylindrical pocket watch bezel with ticking hands + razor-flat horizontal water line $y = -0.55 + 0.01 \sin(4x - 1.5t)$ dissolving into white silence | Mortality, quiet resolution, eternal peace |
+| **Balance Scales to Posterior Bell** | Central fulcrum column, crossbeam tilting with bias angle $\theta_b(t)$, dual hemispherical scale pans $\to$ Prior bell converging to sharp Posterior peak | Tilting scales resolving into updated probability density |
+| **Bayes 1763 Billiard Table** | Tilted rectangular felt table with outer rails, primary white sphere + vertical partition line, and rolling trial spheres with motion arcs | Prior reference throw & iterative evidence balls |
+| **Starling Murmuration** | Torus attractor $x = (R + r \cos \phi)\cos \theta$, $y = (R + r \cos \phi)\sin \theta$, $z = r \sin \phi$ with turbulent velocity shear | 700,000-bird murmuration swooping on chorus drops |
+| **Rotating Earth Globe** | Spherical coordinates $x = R \cos \phi \cos \theta$, $y = R \sin \phi$, $z = R \cos \phi \sin \theta$ with latitude rings and orbital transit chords | Revolving point-cloud Earth, global transit arcs |
+| **Sacred Geometry Mandala** | Radial beacon monoliths $P_k = [R \cos \theta_k, y, R \sin \theta_k]$ connected by inter-node chords and pulsating focal nodes | Architectural symmetry & causal harmony |
 
 ---
 
-## 3. Kinetic Typography & Negative-Space Shielding
+## 4. Kinetic Typography & Negative-Space Shielding
 
-### Zero-Collision Typography Shield (`lyric_atlas_builder.py`)
+### Zero-Collision Typography Shield (`lyric_builder.py`)
 To prevent the dense particle cloud from obscuring lyrics, the renderer implements **real-time typographic negative-space shields**:
 
 1. **Repulsion Pockets:**
-   Every active lyric plate calculates a screen-space bounding box:
-   - Spoken / Verses (Lower Third): `text_cy = -0.56`, `text_hh = 0.17`, `text_hw = 0.66`
-   - Hero Centered Hooks (e.g. "I SURVIVED"): `text_cy = 0.0`, `text_hh = 0.16`, `text_hw = 0.48`
-   - Radial Mandalas / Bridge: `text_cy = -0.64`, `text_hh = 0.15`, `text_hw = 0.66`
+   Every active lyric plate calculates a screen-space bounding box (`bbox = (ndc_cx, ndc_cy, ndc_hw, ndc_hh)`):
+   - Verses (Lower Third, `Segoe UI Semi-Light 38pt`): `is_chorus = False`
+   - Chorus Hooks (Lower Third Uppercase, `Bahnschrift 52pt`): `is_chorus = True`
+   - Centered Hero Drops (e.g. `LET IT GLOW!`, `Bahnschrift / Georgia Bold 60pt`): `is_hero = True`
+   - *Act Header Badges:* Omitted completely (`0` badges on screen).
    When any particle falls inside this pocket, it is smoothly deflected outward to the nearest margin.
 
 2. **Acoustic Word Ripple Pulses:**
-   Word timestamps from Faster-Whisper trigger radial shockwaves centered on the active sung word:
+   Word timestamps from Faster-Whisper / ground-truth alignment trigger radial shockwaves centered on the active sung word:
    ```python
-   # Active word ripple pulse in Numba solver
    if word_pulse > 0.01:
        w_dx = ndc_x - active_word_cx
        w_dy = ndc_y - active_word_cy
@@ -101,17 +128,9 @@ To prevent the dense particle cloud from obscuring lyrics, the renderer implemen
            ndc_y += (w_dy / w_dist) * repel
    ```
 
-3. **Font Sizing Standard for 1080p Pure Binary Videos:**
-   - Spoken Main (Georgia Italic): `42pt`
-   - Spoken Hero (Georgia Bold): `64pt`
-   - Verse Main (Segoe UI Semi-Light): `40pt`
-   - Chorus Hero (Bahnschrift Semi-Bold / Upper): `56pt`
-   - Beacon Labels: `22pt`
-   - *Act Header Badges:* Omitted entirely to maintain minimal, uncluttered cinematic focus.
-
 ---
 
-## 4. High-Performance GPU Rendering & NVENC Pipeline
+## 5. High-Performance GPU Rendering & NVENC Pipeline
 
 ### ModernGL GLSL Shaders
 ```glsl
@@ -157,7 +176,6 @@ void main() {
 ```
 
 ### Hardware NVENC Encoding Pipe
-Pipe raw video frames directly into FFmpeg using NVIDIA NVENC hardware acceleration:
 ```python
 def spawn_ffmpeg_encoder(out_path: str, audio_path: str, fps: int = 60, width: int = 1920, height: int = 1080):
     cmd = [
@@ -171,29 +189,28 @@ def spawn_ffmpeg_encoder(out_path: str, audio_path: str, fps: int = 60, width: i
         "-pix_fmt", "yuv420p",
         "-c:a", "aac", "-b:a", "320k",
         "-metadata:g", 'artist=Rishav Saigal',
-        "-metadata:g", 'genre=Avant-Garde Minimalist Monochrome Video',
+        "-metadata:g", 'genre=Avant-Garde Monochrome Point Cloud Video',
         "-shortest", out_path
     ]
     return subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.DEVNULL)
 ```
-*Performance:* Hardware NVENC encodes 1080p60 at **15+ fps** with negligible CPU usage, allowing all CPU threads to run Numba particle physics at full capacity (a full 3-minute video completes in ~11–12 minutes).
 
 ---
 
-## 5. End-to-End Production Checklist for a New Track
+## 6. End-to-End Production Checklist for a New Track
 
-When assigned to produce a point-cloud monochrome video for a track:
+When assigned to produce a 1-Million Dot Pure B&W point-cloud video for a track:
 
-1. **Acoustic Profiling:** Run Faster-Whisper to extract word-level timestamps and Librosa for BPM, 4/4 beat grid, and RMS energy envelope (`audio_telemetry.json`).
-2. **Lyrical Metaphor Deconstruction:** Divide the song into 8–10 distinct narrative acts. Map each act to a concrete, tangible 3D physical object (e.g. instruments, vessels, mechanisms, natural phenomena, mathematical models).
-3. **Parametric Sampler Implementation:** In `point_cloud_atlas_1m.py`, implement a Numba JIT sampling function for each object using `prand3(i)` integer hashing and 3D coordinate transformations.
-4. **Kinetic Typography Plates:** In `lyric_atlas_builder.py`, pre-render all lyric segments to high-resolution RGBA plates with natural word kerning and negative-space repulsion bounding boxes.
-5. **Preview Verification:** Render a 120–150 frame test clip (`test_preview.py`) and visually inspect the frame using `read_file` to certify zero lattice artifacts and zero typography collisions.
-6. **Full-Length NVENC Render:** Run `render_1m_dot_monochrome_video.py` in the background with `h264_nvenc`.
-7. **Rule 15 Visual QA Certification:** Extract 10 still frames across all acts directly from the final `.mp4` and certify:
-   - Strictly binary `#000000` on `#FFFFFF` (zero gray shades).
-   - Zero character collisions or clipping.
-   - Distinct, recognizable 3D object silhouettes.
-   - Perfect audio/video synchronization.
-8. **Delivery:** Update `walkthrough.md`, changelog, and present deliverables to the user.
-
+1. **Acoustic Profiling & Ground-Truth Alignment:** Run Faster-Whisper + Librosa (`audio_timeline.json`), then verify/align lines verbatim against canonical `LYRICS.md` with explicit `is_chorus` / `is_hero` flags.
+2. **Dynamic Storyline & Beat-Synced Planning (`scripts/analyze_point_cloud_story.py`):**
+   - Run `python .agents/skills/point-cloud-video-director/scripts/analyze_point_cloud_story.py --audio <mp3> --lyrics LYRICS.md --timeline audio_timeline.json --start 0.0 --out <track_dir>`.
+   - Inspect generated `point_cloud_story_analysis.json` and `point_cloud_story_brief.md` to certify:
+     - Zero `T_avg` / `dur / n_chunks` / `dur * 0.5` splits (every vocal boundary snapped `<= 0.35s` to beat on exact lyric completion; instrumental breaks kept whole unless `>= 30%` 4-bar RMS or `>= 0.25` sub-bass shift occurs).
+     - `non_chorus_repeat_count == 0` and disjoint `[Chorus]` Signature Set across all Chorus repeats.
+     - Beat-quantized morph windows (`1.5–2.0 beats`) and beat-synced hero pulses across every slot.
+3. **Volumetric 3D Sampler Implementation:** Map each assigned sculpture ID in `point_cloud_story_analysis.json` to a Numba JIT `@njit(fastmath=True, parallel=True)` sampler using `prand3(i)` (`300k` ambient + `700k` sculpture).
+4. **Kinetic Typography Plates (`lyric_builder.py`):** Pre-render all canonical lyric segments to 1080p RGBA plates with negative-space repulsion pockets and zero act header badges.
+5. **150-Frame Binary Preview Verification:** Render a 150-frame smoke test, assert strict binary `{0, 255}` raw framebuffer values, and inspect the preview PNG via `read_file`.
+6. **Full-Length `1080p60` NVENC Render:** Render all frames in the background with `h264_nvenc` + `320kbps AAC`.
+7. **Rule 15 Visual QA Certification:** Extract at least 10 still PNGs across all sections/transitions directly from the final `.mp4` and visually inspect every frame via `read_file` to certify strict `#000000` on `#FFFFFF`, crisp recognizable 3D silhouettes, beat-synced continuity, zero moire, and zero typography collisions.
+8. **Delivery:** Update `walkthrough.md` and `CHANGELOG.md`, commit cleanly on `release`, and present deliverables to the user.
