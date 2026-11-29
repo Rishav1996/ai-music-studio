@@ -8,1813 +8,1847 @@
   "segments": [
     {
       "id": 1,
-      "start": 11.38,
-      "end": 12.42,
-      "text": "Music",
-      "words": [
-        {
-          "word": " Music",
-          "start": 11.38,
-          "end": 12.42,
-          "probability": 0.004
-        }
-      ],
-      "metrics": {
-        "duration_sec": 1.04,
-        "word_count": 1,
-        "words_per_sec": 0.96,
-        "words_per_min": 57.6,
-        "syllables_approx": 2,
-        "syllables_per_sec": 1.92,
-        "avg_rms_energy": 0.0365,
-        "spectral_centroid_hz": 963.7,
-        "vocal_band_ratio": 0.55
-      }
-    },
-    {
-      "id": 2,
+      "seek": 1680,
       "start": 16.8,
       "end": 20.02,
       "text": "Candlelight on quiet stone",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Candlelight",
+          "word": "Candlelight",
           "start": 16.8,
-          "end": 17.84,
-          "probability": 0.591
+          "end": 18.34,
+          "probability": 1.0
         },
         {
-          "word": " on",
-          "start": 17.84,
-          "end": 18.3,
-          "probability": 0.829
+          "word": "on",
+          "start": 18.34,
+          "end": 18.62,
+          "probability": 1.0
         },
         {
-          "word": " quiet",
-          "start": 18.3,
-          "end": 18.7,
-          "probability": 0.88
+          "word": "quiet",
+          "start": 18.62,
+          "end": 19.32,
+          "probability": 1.0
         },
         {
-          "word": " stone",
-          "start": 18.7,
+          "word": "stone",
+          "start": 19.32,
           "end": 20.02,
-          "probability": 0.941
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.22,
-        "word_count": 4,
-        "words_per_sec": 1.24,
-        "words_per_min": 74.4,
-        "syllables_approx": 6,
-        "syllables_per_sec": 1.86,
-        "avg_rms_energy": 0.084,
-        "spectral_centroid_hz": 2155.3,
-        "vocal_band_ratio": 0.433
-      }
+      ]
     },
     {
-      "id": 3,
+      "id": 2,
+      "seek": 2002,
       "start": 20.02,
       "end": 23.96,
       "text": "Doubt is knocking at my door",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Doubt",
+          "word": "Doubt",
           "start": 20.02,
-          "end": 20.96,
-          "probability": 0.815
+          "end": 20.877,
+          "probability": 1.0
         },
         {
-          "word": " is",
-          "start": 20.96,
-          "end": 21.5,
-          "probability": 0.987
+          "word": "is",
+          "start": 20.877,
+          "end": 21.219,
+          "probability": 1.0
         },
         {
-          "word": " knocking",
-          "start": 21.5,
-          "end": 21.98,
-          "probability": 0.872
+          "word": "knocking",
+          "start": 21.219,
+          "end": 22.59,
+          "probability": 1.0
         },
         {
-          "word": " at",
-          "start": 21.98,
-          "end": 22.48,
-          "probability": 0.988
+          "word": "at",
+          "start": 22.59,
+          "end": 22.932,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 22.48,
-          "end": 22.94,
-          "probability": 0.997
+          "word": "my",
+          "start": 22.932,
+          "end": 23.275,
+          "probability": 1.0
         },
         {
-          "word": " door",
-          "start": 22.94,
+          "word": "door",
+          "start": 23.275,
           "end": 23.96,
-          "probability": 0.999
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.94,
-        "word_count": 6,
-        "words_per_sec": 1.52,
-        "words_per_min": 91.2,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.78,
-        "avg_rms_energy": 0.0776,
-        "spectral_centroid_hz": 1967.4,
-        "vocal_band_ratio": 0.438
-      }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 2396,
+      "start": 23.96,
+      "end": 27.94,
+      "text": "Can we trust what we can't see?",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Can",
+          "start": 23.96,
+          "end": 24.479,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 24.479,
+          "end": 24.825,
+          "probability": 1.0
+        },
+        {
+          "word": "trust",
+          "start": 24.825,
+          "end": 25.69,
+          "probability": 1.0
+        },
+        {
+          "word": "what",
+          "start": 25.69,
+          "end": 26.383,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 26.383,
+          "end": 26.729,
+          "probability": 1.0
+        },
+        {
+          "word": "can't",
+          "start": 26.729,
+          "end": 27.421,
+          "probability": 1.0
+        },
+        {
+          "word": "see?",
+          "start": 27.421,
+          "end": 27.94,
+          "probability": 1.0
+        }
+      ]
     },
     {
       "id": 4,
-      "start": 23.96,
-      "end": 27.94,
-      "text": "Can we trust what we can't see",
+      "seek": 2794,
+      "start": 27.94,
+      "end": 31.68,
+      "text": "Or is faith just memory?",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Can",
-          "start": 23.96,
-          "end": 24.86,
-          "probability": 0.946
+          "word": "Or",
+          "start": 27.94,
+          "end": 28.334,
+          "probability": 1.0
         },
         {
-          "word": " we",
-          "start": 24.86,
-          "end": 25.26,
-          "probability": 0.646
+          "word": "is",
+          "start": 28.334,
+          "end": 28.727,
+          "probability": 1.0
         },
         {
-          "word": " trust",
-          "start": 25.26,
-          "end": 25.76,
-          "probability": 0.999
+          "word": "faith",
+          "start": 28.727,
+          "end": 29.712,
+          "probability": 1.0
         },
         {
-          "word": " what",
-          "start": 25.76,
-          "end": 26.04,
-          "probability": 0.693
+          "word": "just",
+          "start": 29.712,
+          "end": 30.499,
+          "probability": 1.0
         },
         {
-          "word": " we",
-          "start": 26.04,
-          "end": 26.42,
-          "probability": 0.998
-        },
-        {
-          "word": " can't",
-          "start": 26.42,
-          "end": 27.02,
-          "probability": 0.974
-        },
-        {
-          "word": " see",
-          "start": 27.02,
-          "end": 27.94,
-          "probability": 0.998
+          "word": "memory?",
+          "start": 30.499,
+          "end": 31.68,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.98,
-        "word_count": 7,
-        "words_per_sec": 1.76,
-        "words_per_min": 105.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.01,
-        "avg_rms_energy": 0.0844,
-        "spectral_centroid_hz": 2344.6,
-        "vocal_band_ratio": 0.409
-      }
+      ]
     },
     {
       "id": 5,
-      "start": 27.94,
-      "end": 31.68,
-      "text": "Or is faith just memory",
-      "words": [
-        {
-          "word": " Or",
-          "start": 27.94,
-          "end": 28.96,
-          "probability": 0.461
-        },
-        {
-          "word": " is",
-          "start": 28.96,
-          "end": 29.38,
-          "probability": 0.409
-        },
-        {
-          "word": " faith",
-          "start": 29.38,
-          "end": 29.76,
-          "probability": 0.25
-        },
-        {
-          "word": " just",
-          "start": 29.76,
-          "end": 30.12,
-          "probability": 0.968
-        },
-        {
-          "word": " memory",
-          "start": 30.12,
-          "end": 31.68,
-          "probability": 0.867
-        }
-      ],
-      "metrics": {
-        "duration_sec": 3.74,
-        "word_count": 5,
-        "words_per_sec": 1.34,
-        "words_per_min": 80.4,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.87,
-        "avg_rms_energy": 0.0813,
-        "spectral_centroid_hz": 2520.5,
-        "vocal_band_ratio": 0.402
-      }
-    },
-    {
-      "id": 6,
+      "seek": 3168,
       "start": 31.68,
       "end": 37.24,
       "text": "I don't need the whole truth now",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
+          "word": "I",
           "start": 31.68,
-          "end": 33.42,
-          "probability": 0.112
+          "end": 31.902,
+          "probability": 1.0
         },
         {
-          "word": " don't",
-          "start": 33.42,
-          "end": 34.08,
-          "probability": 0.981
+          "word": "don't",
+          "start": 31.902,
+          "end": 32.792,
+          "probability": 1.0
         },
         {
-          "word": " need",
-          "start": 34.08,
-          "end": 34.68,
-          "probability": 0.994
+          "word": "need",
+          "start": 32.792,
+          "end": 33.682,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 34.68,
-          "end": 35.22,
-          "probability": 0.975
+          "word": "the",
+          "start": 33.682,
+          "end": 34.349,
+          "probability": 1.0
         },
         {
-          "word": " whole",
-          "start": 35.22,
-          "end": 35.6,
-          "probability": 0.991
+          "word": "whole",
+          "start": 34.349,
+          "end": 35.461,
+          "probability": 1.0
         },
         {
-          "word": " truth",
-          "start": 35.6,
-          "end": 36.28,
-          "probability": 0.998
+          "word": "truth",
+          "start": 35.461,
+          "end": 36.573,
+          "probability": 1.0
         },
         {
-          "word": " now",
-          "start": 36.28,
+          "word": "now",
+          "start": 36.573,
           "end": 37.24,
-          "probability": 0.954
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.56,
-        "word_count": 7,
-        "words_per_sec": 1.26,
-        "words_per_min": 75.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.44,
-        "avg_rms_energy": 0.0647,
-        "spectral_centroid_hz": 2748.4,
-        "vocal_band_ratio": 0.527
-      }
+      ]
     },
     {
-      "id": 7,
+      "id": 6,
+      "seek": 3724,
       "start": 37.24,
       "end": 43.02,
       "text": "Just a way to learn somehow",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Just",
+          "word": "Just",
           "start": 37.24,
-          "end": 37.9,
-          "probability": 0.893
+          "end": 38.291,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 37.9,
-          "end": 38.16,
-          "probability": 0.991
+          "word": "a",
+          "start": 38.291,
+          "end": 38.554,
+          "probability": 1.0
         },
         {
-          "word": " way",
-          "start": 38.16,
-          "end": 38.56,
-          "probability": 0.999
+          "word": "way",
+          "start": 38.554,
+          "end": 39.342,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 38.56,
-          "end": 38.98,
-          "probability": 0.998
+          "word": "to",
+          "start": 39.342,
+          "end": 39.867,
+          "probability": 1.0
         },
         {
-          "word": " learn",
-          "start": 38.98,
-          "end": 39.54,
-          "probability": 0.999
+          "word": "learn",
+          "start": 39.867,
+          "end": 41.181,
+          "probability": 1.0
         },
         {
-          "word": " somehow",
-          "start": 39.54,
+          "word": "somehow",
+          "start": 41.181,
           "end": 43.02,
-          "probability": 0.914
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.78,
-        "word_count": 6,
-        "words_per_sec": 1.04,
-        "words_per_min": 62.4,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.38,
-        "avg_rms_energy": 0.0893,
-        "spectral_centroid_hz": 3100.9,
-        "vocal_band_ratio": 0.515
-      }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 4302,
+      "start": 43.02,
+      "end": 46.86,
+      "text": "Shift the weight, let the truth break through",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Shift",
+          "start": 43.02,
+          "end": 43.539,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 43.539,
+          "end": 43.85,
+          "probability": 1.0
+        },
+        {
+          "word": "weight,",
+          "start": 43.85,
+          "end": 44.473,
+          "probability": 1.0
+        },
+        {
+          "word": "let",
+          "start": 44.473,
+          "end": 44.784,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 44.784,
+          "end": 45.096,
+          "probability": 1.0
+        },
+        {
+          "word": "truth",
+          "start": 45.096,
+          "end": 45.615,
+          "probability": 1.0
+        },
+        {
+          "word": "break",
+          "start": 45.615,
+          "end": 46.134,
+          "probability": 1.0
+        },
+        {
+          "word": "through",
+          "start": 46.134,
+          "end": 46.86,
+          "probability": 1.0
+        }
+      ]
     },
     {
       "id": 8,
-      "start": 43.02,
-      "end": 46.86,
-      "text": "Shift away, let the truth break through",
+      "seek": 4686,
+      "start": 46.86,
+      "end": 50.42,
+      "text": "Old belief meets something new",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 43.02,
-          "end": 43.82,
-          "probability": 0.556
+          "word": "Old",
+          "start": 46.86,
+          "end": 47.271,
+          "probability": 1.0
         },
         {
-          "word": " away,",
-          "start": 43.82,
-          "end": 44.46,
-          "probability": 0.75
+          "word": "belief",
+          "start": 47.271,
+          "end": 48.092,
+          "probability": 1.0
         },
         {
-          "word": " let",
-          "start": 44.7,
-          "end": 44.78,
-          "probability": 0.267
+          "word": "meets",
+          "start": 48.092,
+          "end": 48.777,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 44.78,
-          "end": 45.1,
-          "probability": 0.965
+          "word": "something",
+          "start": 48.777,
+          "end": 50.009,
+          "probability": 1.0
         },
         {
-          "word": " truth",
-          "start": 45.1,
-          "end": 45.52,
-          "probability": 0.997
-        },
-        {
-          "word": " break",
-          "start": 45.52,
-          "end": 46.04,
-          "probability": 0.629
-        },
-        {
-          "word": " through",
-          "start": 46.04,
-          "end": 46.86,
-          "probability": 0.839
+          "word": "new",
+          "start": 50.009,
+          "end": 50.42,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.84,
-        "word_count": 7,
-        "words_per_sec": 1.82,
-        "words_per_min": 109.2,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.08,
-        "avg_rms_energy": 0.0905,
-        "spectral_centroid_hz": 3938.7,
-        "vocal_band_ratio": 0.514
-      }
+      ]
     },
     {
       "id": 9,
-      "start": 46.86,
-      "end": 50.42,
-      "text": "Oh, believe me, something new",
+      "seek": 5042,
+      "start": 50.42,
+      "end": 53.34,
+      "text": "Watch the shadows start to glow",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Oh,",
-          "start": 46.86,
-          "end": 47.74,
-          "probability": 0.551
+          "word": "Watch",
+          "start": 50.42,
+          "end": 50.982,
+          "probability": 1.0
         },
         {
-          "word": " believe",
-          "start": 47.88,
-          "end": 48.4,
-          "probability": 0.604
+          "word": "the",
+          "start": 50.982,
+          "end": 51.318,
+          "probability": 1.0
         },
         {
-          "word": " me,",
-          "start": 48.4,
-          "end": 48.98,
-          "probability": 0.212
+          "word": "shadows",
+          "start": 51.318,
+          "end": 52.105,
+          "probability": 1.0
         },
         {
-          "word": " something",
-          "start": 48.98,
-          "end": 49.96,
-          "probability": 0.714
+          "word": "start",
+          "start": 52.105,
+          "end": 52.666,
+          "probability": 1.0
         },
         {
-          "word": " new",
-          "start": 49.96,
-          "end": 50.42,
-          "probability": 0.997
+          "word": "to",
+          "start": 52.666,
+          "end": 52.891,
+          "probability": 1.0
+        },
+        {
+          "word": "glow",
+          "start": 52.891,
+          "end": 53.34,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.56,
-        "word_count": 5,
-        "words_per_sec": 1.4,
-        "words_per_min": 84.0,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.25,
-        "avg_rms_energy": 0.136,
-        "spectral_centroid_hz": 3691.9,
-        "vocal_band_ratio": 0.422
-      }
+      ]
     },
     {
       "id": 10,
-      "start": 50.42,
-      "end": 53.34,
-      "text": "Watch the shadows start to blow",
+      "seek": 5334,
+      "start": 53.34,
+      "end": 57.34,
+      "text": "Update what you think you know!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Watch",
-          "start": 50.42,
-          "end": 50.84,
-          "probability": 0.981
+          "word": "Update",
+          "start": 53.34,
+          "end": 54.3,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 50.84,
-          "end": 51.16,
-          "probability": 0.991
+          "word": "what",
+          "start": 54.3,
+          "end": 54.94,
+          "probability": 1.0
         },
         {
-          "word": " shadows",
-          "start": 51.16,
-          "end": 51.5,
-          "probability": 0.869
+          "word": "you",
+          "start": 54.94,
+          "end": 55.42,
+          "probability": 1.0
         },
         {
-          "word": " start",
-          "start": 51.5,
-          "end": 51.9,
-          "probability": 0.991
+          "word": "think",
+          "start": 55.42,
+          "end": 56.22,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 51.9,
-          "end": 52.22,
-          "probability": 0.999
+          "word": "you",
+          "start": 56.22,
+          "end": 56.7,
+          "probability": 1.0
         },
         {
-          "word": " blow",
-          "start": 52.22,
-          "end": 53.34,
-          "probability": 0.601
+          "word": "know!",
+          "start": 56.7,
+          "end": 57.34,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.92,
-        "word_count": 6,
-        "words_per_sec": 2.05,
-        "words_per_min": 123.0,
-        "syllables_approx": 7,
-        "syllables_per_sec": 2.4,
-        "avg_rms_energy": 0.1529,
-        "spectral_centroid_hz": 3145.1,
-        "vocal_band_ratio": 0.431
-      }
+      ]
     },
     {
       "id": 11,
-      "start": 53.34,
-      "end": 57.34,
-      "text": "Oh, I think what you're thinking of",
+      "seek": 6234,
+      "start": 62.34,
+      "end": 64.52,
+      "text": "Update... update...",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Oh,",
-          "start": 53.34,
-          "end": 54.0,
-          "probability": 0.101
+          "word": "Update...",
+          "start": 62.34,
+          "end": 63.43,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 54.0,
-          "end": 54.24,
-          "probability": 0.451
-        },
-        {
-          "word": " think",
-          "start": 54.24,
-          "end": 54.46,
-          "probability": 0.961
-        },
-        {
-          "word": " what",
-          "start": 54.46,
-          "end": 54.84,
-          "probability": 0.226
-        },
-        {
-          "word": " you're",
-          "start": 54.84,
-          "end": 55.48,
-          "probability": 0.795
-        },
-        {
-          "word": " thinking",
-          "start": 55.48,
-          "end": 55.82,
-          "probability": 0.955
-        },
-        {
-          "word": " of",
-          "start": 55.82,
-          "end": 57.34,
-          "probability": 0.342
+          "word": "update...",
+          "start": 63.43,
+          "end": 64.52,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.0,
-        "word_count": 7,
-        "words_per_sec": 1.75,
-        "words_per_min": 105.0,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.25,
-        "avg_rms_energy": 0.1475,
-        "spectral_centroid_hz": 3497.3,
-        "vocal_band_ratio": 0.424
-      }
+      ]
     },
     {
       "id": 12,
-      "start": 62.34,
-      "end": 64.52,
-      "text": "What you're thinking of",
-      "words": [
-        {
-          "word": " What",
-          "start": 62.28,
-          "end": 62.78,
-          "probability": 0.378
-        },
-        {
-          "word": " you're",
-          "start": 62.78,
-          "end": 63.42,
-          "probability": 0.97
-        },
-        {
-          "word": " thinking",
-          "start": 63.42,
-          "end": 63.78,
-          "probability": 0.998
-        },
-        {
-          "word": " of",
-          "start": 63.78,
-          "end": 64.52,
-          "probability": 0.977
-        }
-      ],
-      "metrics": {
-        "duration_sec": 2.18,
-        "word_count": 4,
-        "words_per_sec": 1.83,
-        "words_per_min": 109.8,
-        "syllables_approx": 6,
-        "syllables_per_sec": 2.75,
-        "avg_rms_energy": 0.1447,
-        "spectral_centroid_hz": 3948.0,
-        "vocal_band_ratio": 0.418
-      }
-    },
-    {
-      "id": 13,
+      "seek": 6452,
       "start": 64.52,
       "end": 69.98,
-      "text": "Oh, I think, oh, I think, oh, I think",
+      "text": "Update... update...",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Oh,",
+          "word": "Update...",
           "start": 64.52,
-          "end": 65.1,
-          "probability": 0.503
+          "end": 67.25,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 65.2,
-          "end": 65.32,
-          "probability": 0.956
-        },
-        {
-          "word": " think,",
-          "start": 65.32,
-          "end": 65.82,
-          "probability": 0.995
-        },
-        {
-          "word": " oh,",
-          "start": 65.82,
-          "end": 67.08,
-          "probability": 0.826
-        },
-        {
-          "word": " I",
-          "start": 67.08,
-          "end": 67.28,
-          "probability": 0.989
-        },
-        {
-          "word": " think,",
-          "start": 67.28,
-          "end": 67.72,
-          "probability": 0.999
-        },
-        {
-          "word": " oh,",
-          "start": 67.72,
-          "end": 69.08,
-          "probability": 0.92
-        },
-        {
-          "word": " I",
-          "start": 69.08,
-          "end": 69.2,
-          "probability": 0.998
-        },
-        {
-          "word": " think",
-          "start": 69.2,
+          "word": "update...",
+          "start": 67.25,
           "end": 69.98,
           "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.46,
-        "word_count": 9,
-        "words_per_sec": 1.65,
-        "words_per_min": 99.0,
-        "syllables_approx": 9,
-        "syllables_per_sec": 1.65,
-        "avg_rms_energy": 0.1552,
-        "spectral_centroid_hz": 3792.4,
-        "vocal_band_ratio": 0.4
-      }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 6998,
+      "start": 69.98,
+      "end": 72.2,
+      "text": "Let it glow!",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Let",
+          "start": 69.98,
+          "end": 70.72,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 70.72,
+          "end": 71.213,
+          "probability": 1.0
+        },
+        {
+          "word": "glow!",
+          "start": 71.213,
+          "end": 72.2,
+          "probability": 1.0
+        }
+      ]
     },
     {
       "id": 14,
-      "start": 69.98,
-      "end": 72.2,
-      "text": "Let it go",
+      "seek": 7220,
+      "start": 72.2,
+      "end": 76.08,
+      "text": "One white ball across the felt",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Let",
-          "start": 69.98,
-          "end": 71.48,
-          "probability": 0.327
+          "word": "One",
+          "start": 72.2,
+          "end": 72.666,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 71.48,
-          "end": 71.82,
-          "probability": 0.751
+          "word": "white",
+          "start": 72.666,
+          "end": 73.442,
+          "probability": 1.0
         },
         {
-          "word": " go",
-          "start": 71.82,
-          "end": 72.2,
-          "probability": 0.572
+          "word": "ball",
+          "start": 73.442,
+          "end": 74.062,
+          "probability": 1.0
+        },
+        {
+          "word": "across",
+          "start": 74.062,
+          "end": 74.994,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 74.994,
+          "end": 75.459,
+          "probability": 1.0
+        },
+        {
+          "word": "felt",
+          "start": 75.459,
+          "end": 76.08,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.22,
-        "word_count": 3,
-        "words_per_sec": 1.35,
-        "words_per_min": 81.0,
-        "syllables_approx": 3,
-        "syllables_per_sec": 1.35,
-        "avg_rms_energy": 0.1361,
-        "spectral_centroid_hz": 3489.8,
-        "vocal_band_ratio": 0.382
-      }
+      ]
     },
     {
       "id": 15,
-      "start": 72.2,
-      "end": 76.08,
-      "text": "One light bulb across the fell",
-      "words": [
-        {
-          "word": " One",
-          "start": 72.2,
-          "end": 72.9,
-          "probability": 0.856
-        },
-        {
-          "word": " light",
-          "start": 72.9,
-          "end": 73.36,
-          "probability": 0.995
-        },
-        {
-          "word": " bulb",
-          "start": 73.36,
-          "end": 73.84,
-          "probability": 0.696
-        },
-        {
-          "word": " across",
-          "start": 73.84,
-          "end": 74.42,
-          "probability": 0.931
-        },
-        {
-          "word": " the",
-          "start": 74.42,
-          "end": 74.92,
-          "probability": 0.997
-        },
-        {
-          "word": " fell",
-          "start": 74.92,
-          "end": 76.08,
-          "probability": 0.38
-        }
-      ],
-      "metrics": {
-        "duration_sec": 3.88,
-        "word_count": 6,
-        "words_per_sec": 1.55,
-        "words_per_min": 93.0,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.8,
-        "avg_rms_energy": 0.0874,
-        "spectral_centroid_hz": 2414.7,
-        "vocal_band_ratio": 0.449
-      }
-    },
-    {
-      "id": 16,
+      "seek": 7608,
       "start": 76.08,
       "end": 79.02,
       "text": "Tracing where the second fell",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Tracing",
+          "word": "Tracing",
           "start": 76.08,
-          "end": 77.24,
-          "probability": 0.872
+          "end": 76.903,
+          "probability": 1.0
         },
         {
-          "word": " where",
-          "start": 77.24,
-          "end": 77.8,
-          "probability": 0.996
+          "word": "where",
+          "start": 76.903,
+          "end": 77.491,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 77.8,
-          "end": 78.22,
-          "probability": 0.993
+          "word": "the",
+          "start": 77.491,
+          "end": 77.844,
+          "probability": 1.0
         },
         {
-          "word": " second",
-          "start": 78.22,
-          "end": 78.74,
-          "probability": 0.979
+          "word": "second",
+          "start": 77.844,
+          "end": 78.55,
+          "probability": 1.0
         },
         {
-          "word": " fell",
-          "start": 78.74,
+          "word": "fell",
+          "start": 78.55,
           "end": 79.02,
-          "probability": 0.99
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.94,
-        "word_count": 5,
-        "words_per_sec": 1.7,
-        "words_per_min": 102.0,
-        "syllables_approx": 7,
-        "syllables_per_sec": 2.38,
-        "avg_rms_energy": 0.0805,
-        "spectral_centroid_hz": 3083.4,
-        "vocal_band_ratio": 0.368
-      }
+      ]
     },
     {
-      "id": 17,
+      "id": 16,
+      "seek": 7902,
       "start": 79.02,
       "end": 84.02,
       "text": "I wrote down the secret line",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
+          "word": "I",
           "start": 79.02,
-          "end": 80.9,
-          "probability": 0.355
+          "end": 79.237,
+          "probability": 1.0
         },
         {
-          "word": " wrote",
-          "start": 80.9,
-          "end": 81.3,
-          "probability": 0.815
+          "word": "wrote",
+          "start": 79.237,
+          "end": 80.324,
+          "probability": 1.0
         },
         {
-          "word": " down",
-          "start": 81.3,
-          "end": 81.84,
-          "probability": 0.99
+          "word": "down",
+          "start": 80.324,
+          "end": 81.194,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 81.84,
-          "end": 82.18,
-          "probability": 0.94
+          "word": "the",
+          "start": 81.194,
+          "end": 81.846,
+          "probability": 1.0
         },
         {
-          "word": " secret",
-          "start": 82.18,
-          "end": 82.76,
-          "probability": 0.989
+          "word": "secret",
+          "start": 81.846,
+          "end": 83.15,
+          "probability": 1.0
         },
         {
-          "word": " line",
-          "start": 82.76,
+          "word": "line",
+          "start": 83.15,
           "end": 84.02,
-          "probability": 0.133
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.0,
-        "word_count": 6,
-        "words_per_sec": 1.2,
-        "words_per_min": 72.0,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.4,
-        "avg_rms_energy": 0.0886,
-        "spectral_centroid_hz": 2476.0,
-        "vocal_band_ratio": 0.481
-      }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 8834,
+      "start": 88.34,
+      "end": 93.0,
+      "text": "Locked the pages out of time",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Locked",
+          "start": 88.34,
+          "end": 89.556,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 89.556,
+          "end": 90.163,
+          "probability": 1.0
+        },
+        {
+          "word": "pages",
+          "start": 90.163,
+          "end": 91.177,
+          "probability": 1.0
+        },
+        {
+          "word": "out",
+          "start": 91.177,
+          "end": 91.784,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 91.784,
+          "end": 92.19,
+          "probability": 1.0
+        },
+        {
+          "word": "time",
+          "start": 92.19,
+          "end": 93.0,
+          "probability": 1.0
+        }
+      ]
     },
     {
       "id": 18,
-      "start": 88.34,
-      "end": 93.0,
-      "text": "Lock the pages out of time",
-      "words": [
-        {
-          "word": " Lock",
-          "start": 88.34,
-          "end": 89.44,
-          "probability": 0.026
-        },
-        {
-          "word": " the",
-          "start": 89.44,
-          "end": 90.16,
-          "probability": 0.796
-        },
-        {
-          "word": " pages",
-          "start": 90.16,
-          "end": 91.02,
-          "probability": 0.918
-        },
-        {
-          "word": " out",
-          "start": 91.02,
-          "end": 91.68,
-          "probability": 0.899
-        },
-        {
-          "word": " of",
-          "start": 91.68,
-          "end": 92.04,
-          "probability": 0.994
-        },
-        {
-          "word": " time",
-          "start": 92.04,
-          "end": 93.0,
-          "probability": 0.996
-        }
-      ],
-      "metrics": {
-        "duration_sec": 4.66,
-        "word_count": 6,
-        "words_per_sec": 1.29,
-        "words_per_min": 77.4,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.5,
-        "avg_rms_energy": 0.0748,
-        "spectral_centroid_hz": 2465.0,
-        "vocal_band_ratio": 0.55
-      }
-    },
-    {
-      "id": 19,
+      "seek": 9300,
       "start": 93.0,
       "end": 96.02,
       "text": "Not for battles, not for fame",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Not",
+          "word": "Not",
           "start": 93.0,
-          "end": 93.54,
-          "probability": 0.911
+          "end": 93.394,
+          "probability": 1.0
         },
         {
-          "word": " for",
-          "start": 93.54,
-          "end": 94.0,
-          "probability": 0.987
+          "word": "for",
+          "start": 93.394,
+          "end": 93.788,
+          "probability": 1.0
         },
         {
-          "word": " battles,",
-          "start": 94.0,
-          "end": 94.96,
-          "probability": 0.982
+          "word": "battles,",
+          "start": 93.788,
+          "end": 94.707,
+          "probability": 1.0
         },
         {
-          "word": " not",
-          "start": 95.32,
-          "end": 95.54,
-          "probability": 0.988
+          "word": "not",
+          "start": 94.707,
+          "end": 95.101,
+          "probability": 1.0
         },
         {
-          "word": " for",
-          "start": 95.54,
-          "end": 95.9,
-          "probability": 0.996
+          "word": "for",
+          "start": 95.101,
+          "end": 95.495,
+          "probability": 1.0
         },
         {
-          "word": " fame",
-          "start": 95.9,
-          "end": 96.45,
-          "probability": 0.998
+          "word": "fame",
+          "start": 95.495,
+          "end": 96.02,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.02,
-        "word_count": 6,
-        "words_per_sec": 1.99,
-        "words_per_min": 119.4,
-        "syllables_approx": 7,
-        "syllables_per_sec": 2.32,
-        "avg_rms_energy": 0.0781,
-        "spectral_centroid_hz": 2812.1,
-        "vocal_band_ratio": 0.596
-      }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 9694,
+      "start": 96.94,
+      "end": 99.48,
+      "text": "Left a spark without a name",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Left",
+          "start": 96.94,
+          "end": 97.402,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 97.402,
+          "end": 97.517,
+          "probability": 1.0
+        },
+        {
+          "word": "spark",
+          "start": 97.517,
+          "end": 98.095,
+          "probability": 1.0
+        },
+        {
+          "word": "without",
+          "start": 98.095,
+          "end": 98.903,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 98.903,
+          "end": 99.018,
+          "probability": 1.0
+        },
+        {
+          "word": "name",
+          "start": 99.018,
+          "end": 99.48,
+          "probability": 1.0
+        }
+      ]
     },
     {
       "id": 20,
-      "start": 96.94,
-      "end": 99.48,
-      "text": "Let the spark not fade",
+      "seek": 9948,
+      "start": 99.48,
+      "end": 102.84,
+      "text": "Shift the weight, let the truth break through",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Let",
-          "start": 96.94,
-          "end": 97.54,
-          "probability": 0.903
+          "word": "Shift",
+          "start": 99.48,
+          "end": 99.934,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 97.54,
-          "end": 97.94,
-          "probability": 0.957
+          "word": "the",
+          "start": 99.934,
+          "end": 100.206,
+          "probability": 1.0
         },
         {
-          "word": " spark",
-          "start": 97.94,
-          "end": 98.42,
-          "probability": 0.956
+          "word": "weight,",
+          "start": 100.206,
+          "end": 100.751,
+          "probability": 1.0
         },
         {
-          "word": " not",
-          "start": 98.42,
-          "end": 99.12,
-          "probability": 0.213
+          "word": "let",
+          "start": 100.751,
+          "end": 101.024,
+          "probability": 1.0
         },
         {
-          "word": " fade",
-          "start": 99.12,
-          "end": 99.48,
-          "probability": 0.686
+          "word": "the",
+          "start": 101.024,
+          "end": 101.296,
+          "probability": 1.0
+        },
+        {
+          "word": "truth",
+          "start": 101.296,
+          "end": 101.75,
+          "probability": 1.0
+        },
+        {
+          "word": "break",
+          "start": 101.75,
+          "end": 102.204,
+          "probability": 1.0
+        },
+        {
+          "word": "through",
+          "start": 102.204,
+          "end": 102.84,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.54,
-        "word_count": 5,
-        "words_per_sec": 1.97,
-        "words_per_min": 118.2,
-        "syllables_approx": 5,
-        "syllables_per_sec": 1.97,
-        "avg_rms_energy": 0.0934,
-        "spectral_centroid_hz": 3257.1,
-        "vocal_band_ratio": 0.449
-      }
+      ]
     },
     {
       "id": 21,
-      "start": 99.48,
-      "end": 102.84,
-      "text": "Shift away, let the truth break through",
+      "seek": 10284,
+      "start": 102.84,
+      "end": 106.42,
+      "text": "Old belief meets something new",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 99.48,
-          "end": 99.84,
-          "probability": 0.013
+          "word": "Old",
+          "start": 102.84,
+          "end": 103.253,
+          "probability": 1.0
         },
         {
-          "word": " away,",
-          "start": 99.84,
-          "end": 100.4,
-          "probability": 0.096
+          "word": "belief",
+          "start": 103.253,
+          "end": 104.079,
+          "probability": 1.0
         },
         {
-          "word": " let",
-          "start": 100.68,
-          "end": 100.8,
-          "probability": 0.936
+          "word": "meets",
+          "start": 104.079,
+          "end": 104.768,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 100.8,
-          "end": 101.16,
-          "probability": 0.998
+          "word": "something",
+          "start": 104.768,
+          "end": 106.007,
+          "probability": 1.0
         },
         {
-          "word": " truth",
-          "start": 101.16,
-          "end": 101.48,
-          "probability": 0.99
-        },
-        {
-          "word": " break",
-          "start": 101.48,
-          "end": 102.04,
-          "probability": 0.932
-        },
-        {
-          "word": " through",
-          "start": 102.04,
-          "end": 102.84,
-          "probability": 0.952
+          "word": "new",
+          "start": 106.007,
+          "end": 106.42,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.36,
-        "word_count": 7,
-        "words_per_sec": 2.08,
-        "words_per_min": 124.8,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.38,
-        "avg_rms_energy": 0.0813,
-        "spectral_centroid_hz": 4148.5,
-        "vocal_band_ratio": 0.493
-      }
+      ]
     },
     {
       "id": 22,
-      "start": 102.84,
-      "end": 106.42,
-      "text": "Oh, believe me, something new",
+      "seek": 10642,
+      "start": 106.42,
+      "end": 109.38,
+      "text": "Watch the shadows start to glow",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Oh,",
-          "start": 102.84,
-          "end": 103.8,
-          "probability": 0.38
+          "word": "Watch",
+          "start": 106.42,
+          "end": 106.989,
+          "probability": 1.0
         },
         {
-          "word": " believe",
-          "start": 104.0,
-          "end": 104.36,
-          "probability": 0.973
+          "word": "the",
+          "start": 106.989,
+          "end": 107.331,
+          "probability": 1.0
         },
         {
-          "word": " me,",
-          "start": 104.36,
-          "end": 104.94,
-          "probability": 0.53
+          "word": "shadows",
+          "start": 107.331,
+          "end": 108.128,
+          "probability": 1.0
         },
         {
-          "word": " something",
-          "start": 104.94,
-          "end": 105.76,
-          "probability": 0.018
+          "word": "start",
+          "start": 108.128,
+          "end": 108.697,
+          "probability": 1.0
         },
         {
-          "word": " new",
-          "start": 105.76,
-          "end": 106.42,
-          "probability": 0.996
+          "word": "to",
+          "start": 108.697,
+          "end": 108.925,
+          "probability": 1.0
+        },
+        {
+          "word": "glow",
+          "start": 108.925,
+          "end": 109.38,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.58,
-        "word_count": 5,
-        "words_per_sec": 1.4,
-        "words_per_min": 84.0,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.23,
-        "avg_rms_energy": 0.1365,
-        "spectral_centroid_hz": 3628.1,
-        "vocal_band_ratio": 0.436
-      }
+      ]
     },
     {
       "id": 23,
-      "start": 106.42,
-      "end": 109.38,
-      "text": "Watch the shadows start to blow",
+      "seek": 10938,
+      "start": 109.38,
+      "end": 113.42,
+      "text": "Update what you think you know!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Watch",
-          "start": 106.42,
-          "end": 106.78,
-          "probability": 0.484
+          "word": "Update",
+          "start": 109.38,
+          "end": 110.35,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 106.78,
-          "end": 107.1,
-          "probability": 0.938
+          "word": "what",
+          "start": 110.35,
+          "end": 110.996,
+          "probability": 1.0
         },
         {
-          "word": " shadows",
-          "start": 107.1,
-          "end": 107.54,
-          "probability": 0.88
+          "word": "you",
+          "start": 110.996,
+          "end": 111.481,
+          "probability": 1.0
         },
         {
-          "word": " start",
-          "start": 107.54,
-          "end": 107.9,
-          "probability": 0.917
+          "word": "think",
+          "start": 111.481,
+          "end": 112.289,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 107.9,
-          "end": 108.2,
-          "probability": 0.994
+          "word": "you",
+          "start": 112.289,
+          "end": 112.774,
+          "probability": 1.0
         },
         {
-          "word": " blow",
-          "start": 108.2,
-          "end": 109.38,
-          "probability": 0.006
+          "word": "know!",
+          "start": 112.774,
+          "end": 113.42,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.96,
-        "word_count": 6,
-        "words_per_sec": 2.03,
-        "words_per_min": 121.8,
-        "syllables_approx": 7,
-        "syllables_per_sec": 2.36,
-        "avg_rms_energy": 0.1534,
-        "spectral_centroid_hz": 3180.3,
-        "vocal_band_ratio": 0.425
-      }
+      ]
     },
     {
       "id": 24,
-      "start": 109.38,
-      "end": 113.42,
-      "text": "Oh, I think what you're thinking of",
-      "words": [
-        {
-          "word": " Oh,",
-          "start": 109.38,
-          "end": 110.08,
-          "probability": 0.006
-        },
-        {
-          "word": " I",
-          "start": 110.12,
-          "end": 110.3,
-          "probability": 0.062
-        },
-        {
-          "word": " think",
-          "start": 110.3,
-          "end": 110.48,
-          "probability": 0.053
-        },
-        {
-          "word": " what",
-          "start": 110.48,
-          "end": 110.84,
-          "probability": 0.714
-        },
-        {
-          "word": " you're",
-          "start": 110.84,
-          "end": 111.44,
-          "probability": 0.523
-        },
-        {
-          "word": " thinking",
-          "start": 111.44,
-          "end": 111.84,
-          "probability": 0.959
-        },
-        {
-          "word": " of",
-          "start": 111.84,
-          "end": 113.42,
-          "probability": 0.163
-        }
-      ],
-      "metrics": {
-        "duration_sec": 4.04,
-        "word_count": 7,
-        "words_per_sec": 1.73,
-        "words_per_min": 103.8,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.23,
-        "avg_rms_energy": 0.151,
-        "spectral_centroid_hz": 3448.8,
-        "vocal_band_ratio": 0.422
-      }
-    },
-    {
-      "id": 25,
+      "seek": 12856,
       "start": 128.56,
       "end": 132.62,
       "text": "Start with what you felt before",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Start",
+          "word": "Start",
           "start": 128.56,
-          "end": 129.44,
-          "probability": 0.675
+          "end": 129.341,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 129.44,
-          "end": 130.0,
-          "probability": 0.992
+          "word": "with",
+          "start": 129.341,
+          "end": 129.965,
+          "probability": 1.0
         },
         {
-          "word": " what",
-          "start": 130.0,
-          "end": 130.58,
-          "probability": 0.994
+          "word": "what",
+          "start": 129.965,
+          "end": 130.59,
+          "probability": 1.0
         },
         {
-          "word": " you",
-          "start": 130.58,
-          "end": 131.16,
-          "probability": 0.997
+          "word": "you",
+          "start": 130.59,
+          "end": 131.058,
+          "probability": 1.0
         },
         {
-          "word": " felt",
-          "start": 131.16,
-          "end": 131.6,
-          "probability": 0.928
+          "word": "felt",
+          "start": 131.058,
+          "end": 131.683,
+          "probability": 1.0
         },
         {
-          "word": " before",
-          "start": 131.6,
+          "word": "before",
+          "start": 131.683,
           "end": 132.62,
-          "probability": 0.994
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.06,
-        "word_count": 6,
-        "words_per_sec": 1.48,
-        "words_per_min": 88.8,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.72,
-        "avg_rms_energy": 0.0429,
-        "spectral_centroid_hz": 3623.0,
-        "vocal_band_ratio": 0.523
-      }
+      ]
+    },
+    {
+      "id": 25,
+      "seek": 13262,
+      "start": 132.62,
+      "end": 136.84,
+      "text": "Add the signal at your door",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Add",
+          "start": 132.62,
+          "end": 133.195,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 133.195,
+          "end": 133.771,
+          "probability": 1.0
+        },
+        {
+          "word": "signal",
+          "start": 133.771,
+          "end": 134.922,
+          "probability": 1.0
+        },
+        {
+          "word": "at",
+          "start": 134.922,
+          "end": 135.305,
+          "probability": 1.0
+        },
+        {
+          "word": "your",
+          "start": 135.305,
+          "end": 136.073,
+          "probability": 1.0
+        },
+        {
+          "word": "door",
+          "start": 136.073,
+          "end": 136.84,
+          "probability": 1.0
+        }
+      ]
     },
     {
       "id": 26,
-      "start": 132.62,
-      "end": 136.84,
-      "text": "At the signal at your door",
+      "seek": 13684,
+      "start": 136.84,
+      "end": 140.84,
+      "text": "Every step, the picture clears",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " At",
-          "start": 132.62,
-          "end": 133.68,
-          "probability": 0.556
+          "word": "Every",
+          "start": 136.84,
+          "end": 137.64,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 133.68,
-          "end": 134.1,
-          "probability": 0.957
+          "word": "step,",
+          "start": 137.64,
+          "end": 138.28,
+          "probability": 1.0
         },
         {
-          "word": " signal",
-          "start": 134.1,
-          "end": 135.1,
-          "probability": 0.741
+          "word": "the",
+          "start": 138.28,
+          "end": 138.76,
+          "probability": 1.0
         },
         {
-          "word": " at",
-          "start": 135.1,
-          "end": 135.68,
-          "probability": 0.658
+          "word": "picture",
+          "start": 138.76,
+          "end": 139.88,
+          "probability": 1.0
         },
         {
-          "word": " your",
-          "start": 135.68,
-          "end": 135.96,
-          "probability": 0.669
-        },
-        {
-          "word": " door",
-          "start": 135.96,
-          "end": 136.84,
-          "probability": 0.997
+          "word": "clears",
+          "start": 139.88,
+          "end": 140.84,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.22,
-        "word_count": 6,
-        "words_per_sec": 1.42,
-        "words_per_min": 85.2,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.66,
-        "avg_rms_energy": 0.0391,
-        "spectral_centroid_hz": 2927.0,
-        "vocal_band_ratio": 0.533
-      }
+      ]
     },
     {
       "id": 27,
-      "start": 136.84,
-      "end": 140.84,
-      "text": "Every step the picture clears",
+      "seek": 14084,
+      "start": 140.84,
+      "end": 143.98,
+      "text": "Future minds will lose their fears",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Every",
-          "start": 136.84,
-          "end": 137.82,
-          "probability": 0.421
+          "word": "Future",
+          "start": 140.84,
+          "end": 141.49,
+          "probability": 1.0
         },
         {
-          "word": " step",
-          "start": 137.82,
-          "end": 138.54,
-          "probability": 0.964
+          "word": "minds",
+          "start": 141.49,
+          "end": 142.031,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 138.54,
-          "end": 139.14,
-          "probability": 0.605
+          "word": "will",
+          "start": 142.031,
+          "end": 142.464,
+          "probability": 1.0
         },
         {
-          "word": " picture",
-          "start": 139.14,
-          "end": 139.74,
-          "probability": 0.983
+          "word": "lose",
+          "start": 142.464,
+          "end": 142.897,
+          "probability": 1.0
         },
         {
-          "word": " clears",
-          "start": 139.74,
-          "end": 140.84,
-          "probability": 0.919
+          "word": "their",
+          "start": 142.897,
+          "end": 143.439,
+          "probability": 1.0
+        },
+        {
+          "word": "fears",
+          "start": 143.439,
+          "end": 143.98,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.0,
-        "word_count": 5,
-        "words_per_sec": 1.25,
-        "words_per_min": 75.0,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.0,
-        "avg_rms_energy": 0.0426,
-        "spectral_centroid_hz": 3471.3,
-        "vocal_band_ratio": 0.522
-      }
+      ]
     },
     {
       "id": 28,
-      "start": 140.84,
-      "end": 143.98,
-      "text": "Future minds will lose their",
+      "seek": 14636,
+      "start": 146.36,
+      "end": 150.86,
+      "text": "Shift the weight, let the truth break through",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Future",
-          "start": 140.84,
-          "end": 141.9,
-          "probability": 0.646
+          "word": "Shift",
+          "start": 146.36,
+          "end": 146.968,
+          "probability": 1.0
         },
         {
-          "word": " minds",
-          "start": 141.9,
-          "end": 142.52,
-          "probability": 0.885
+          "word": "the",
+          "start": 146.968,
+          "end": 147.333,
+          "probability": 1.0
         },
         {
-          "word": " will",
-          "start": 142.52,
-          "end": 143.12,
-          "probability": 0.946
+          "word": "weight,",
+          "start": 147.333,
+          "end": 148.063,
+          "probability": 1.0
         },
         {
-          "word": " lose",
-          "start": 143.12,
-          "end": 143.68,
-          "probability": 0.88
+          "word": "let",
+          "start": 148.063,
+          "end": 148.428,
+          "probability": 1.0
         },
         {
-          "word": " their",
-          "start": 143.68,
-          "end": 143.98,
-          "probability": 0.868
+          "word": "the",
+          "start": 148.428,
+          "end": 148.792,
+          "probability": 1.0
+        },
+        {
+          "word": "truth",
+          "start": 148.792,
+          "end": 149.401,
+          "probability": 1.0
+        },
+        {
+          "word": "break",
+          "start": 149.401,
+          "end": 150.009,
+          "probability": 1.0
+        },
+        {
+          "word": "through",
+          "start": 150.009,
+          "end": 150.86,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.14,
-        "word_count": 5,
-        "words_per_sec": 1.59,
-        "words_per_min": 95.4,
-        "syllables_approx": 6,
-        "syllables_per_sec": 1.91,
-        "avg_rms_energy": 0.0675,
-        "spectral_centroid_hz": 3853.0,
-        "vocal_band_ratio": 0.463
-      }
+      ]
     },
     {
       "id": 29,
-      "start": 146.36,
-      "end": 150.86,
-      "text": "Shift away, let the truth break through",
+      "seek": 15086,
+      "start": 150.86,
+      "end": 154.54,
+      "text": "Old belief meets something new",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 146.36,
-          "end": 147.52,
-          "probability": 0.0
+          "word": "Old",
+          "start": 150.86,
+          "end": 151.285,
+          "probability": 1.0
         },
         {
-          "word": " away,",
-          "start": 147.52,
-          "end": 148.4,
-          "probability": 0.813
+          "word": "belief",
+          "start": 151.285,
+          "end": 152.134,
+          "probability": 1.0
         },
         {
-          "word": " let",
-          "start": 148.84,
-          "end": 148.96,
-          "probability": 0.964
+          "word": "meets",
+          "start": 152.134,
+          "end": 152.842,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 148.96,
-          "end": 149.16,
-          "probability": 0.885
+          "word": "something",
+          "start": 152.842,
+          "end": 154.115,
+          "probability": 1.0
         },
         {
-          "word": " truth",
-          "start": 149.16,
-          "end": 149.48,
-          "probability": 0.98
-        },
-        {
-          "word": " break",
-          "start": 149.48,
-          "end": 150.04,
-          "probability": 0.882
-        },
-        {
-          "word": " through",
-          "start": 150.04,
-          "end": 150.86,
-          "probability": 0.904
+          "word": "new",
+          "start": 154.115,
+          "end": 154.54,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.5,
-        "word_count": 7,
-        "words_per_sec": 1.56,
-        "words_per_min": 93.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.78,
-        "avg_rms_energy": 0.1568,
-        "spectral_centroid_hz": 3468.3,
-        "vocal_band_ratio": 0.45
-      }
+      ]
     },
     {
       "id": 30,
-      "start": 150.86,
-      "end": 154.54,
-      "text": "Oh, believe me, something new",
+      "seek": 15454,
+      "start": 154.54,
+      "end": 156.44,
+      "text": "Watch the shadows start to glow",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Oh,",
-          "start": 150.86,
-          "end": 151.58,
-          "probability": 0.184
+          "word": "Watch",
+          "start": 154.54,
+          "end": 154.905,
+          "probability": 1.0
         },
         {
-          "word": " believe",
-          "start": 151.9,
-          "end": 152.48,
-          "probability": 0.893
+          "word": "the",
+          "start": 154.905,
+          "end": 155.125,
+          "probability": 1.0
         },
         {
-          "word": " me,",
-          "start": 152.48,
-          "end": 152.92,
-          "probability": 0.645
+          "word": "shadows",
+          "start": 155.125,
+          "end": 155.636,
+          "probability": 1.0
         },
         {
-          "word": " something",
-          "start": 152.92,
-          "end": 153.9,
-          "probability": 0.114
+          "word": "start",
+          "start": 155.636,
+          "end": 156.002,
+          "probability": 1.0
         },
         {
-          "word": " new",
-          "start": 153.9,
-          "end": 154.54,
-          "probability": 0.932
+          "word": "to",
+          "start": 156.002,
+          "end": 156.148,
+          "probability": 1.0
+        },
+        {
+          "word": "glow",
+          "start": 156.148,
+          "end": 156.44,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.68,
-        "word_count": 5,
-        "words_per_sec": 1.36,
-        "words_per_min": 81.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.17,
-        "avg_rms_energy": 0.1561,
-        "spectral_centroid_hz": 3872.8,
-        "vocal_band_ratio": 0.409
-      }
+      ]
     },
     {
       "id": 31,
-      "start": 154.54,
-      "end": 156.44,
-      "text": "Watch the shadows start to blow",
+      "seek": 15644,
+      "start": 156.44,
+      "end": 160.8,
+      "text": "Update what you think you know!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Watch",
-          "start": 154.54,
-          "end": 154.88,
-          "probability": 0.847
+          "word": "Update",
+          "start": 156.44,
+          "end": 157.486,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 154.88,
-          "end": 155.14,
-          "probability": 0.982
+          "word": "what",
+          "start": 157.486,
+          "end": 158.184,
+          "probability": 1.0
         },
         {
-          "word": " shadows",
-          "start": 155.14,
-          "end": 155.52,
-          "probability": 0.925
+          "word": "you",
+          "start": 158.184,
+          "end": 158.707,
+          "probability": 1.0
         },
         {
-          "word": " start",
-          "start": 155.52,
-          "end": 155.88,
-          "probability": 0.962
+          "word": "think",
+          "start": 158.707,
+          "end": 159.579,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 155.88,
-          "end": 156.18,
-          "probability": 0.999
+          "word": "you",
+          "start": 159.579,
+          "end": 160.102,
+          "probability": 1.0
         },
         {
-          "word": " blow",
-          "start": 156.18,
-          "end": 156.44,
-          "probability": 0.015
+          "word": "know!",
+          "start": 160.102,
+          "end": 160.8,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 1.9,
-        "word_count": 6,
-        "words_per_sec": 3.16,
-        "words_per_min": 189.6,
-        "syllables_approx": 7,
-        "syllables_per_sec": 3.68,
-        "avg_rms_energy": 0.1519,
-        "spectral_centroid_hz": 3887.2,
-        "vocal_band_ratio": 0.396
-      }
+      ]
     },
     {
       "id": 32,
-      "start": 156.44,
-      "end": 160.8,
-      "text": "Oh, I think what you're thinking of",
-      "words": [
-        {
-          "word": " Oh,",
-          "start": 156.44,
-          "end": 156.86,
-          "probability": 0.013
-        },
-        {
-          "word": " I",
-          "start": 156.92,
-          "end": 156.92,
-          "probability": 0.232
-        },
-        {
-          "word": " think",
-          "start": 156.92,
-          "end": 157.34,
-          "probability": 0.007
-        },
-        {
-          "word": " what",
-          "start": 157.34,
-          "end": 158.62,
-          "probability": 0.023
-        },
-        {
-          "word": " you're",
-          "start": 158.62,
-          "end": 159.74,
-          "probability": 0.487
-        },
-        {
-          "word": " thinking",
-          "start": 159.74,
-          "end": 159.76,
-          "probability": 0.86
-        },
-        {
-          "word": " of",
-          "start": 159.76,
-          "end": 160.8,
-          "probability": 0.108
-        }
-      ],
-      "metrics": {
-        "duration_sec": 4.36,
-        "word_count": 7,
-        "words_per_sec": 1.61,
-        "words_per_min": 96.6,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.06,
-        "avg_rms_energy": 0.1491,
-        "spectral_centroid_hz": 3461.4,
-        "vocal_band_ratio": 0.474
-      }
-    },
-    {
-      "id": 33,
+      "seek": 16080,
       "start": 160.8,
       "end": 165.02,
       "text": "In the drawer, the pages wait",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " In",
+          "word": "In",
           "start": 160.8,
-          "end": 161.58,
-          "probability": 0.65
+          "end": 161.167,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 161.58,
-          "end": 162.0,
-          "probability": 0.915
+          "word": "the",
+          "start": 161.167,
+          "end": 161.717,
+          "probability": 1.0
         },
         {
-          "word": " drawer,",
-          "start": 162.0,
-          "end": 162.7,
-          "probability": 0.082
+          "word": "drawer,",
+          "start": 161.717,
+          "end": 162.818,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 163.14,
-          "end": 163.3,
-          "probability": 0.924
+          "word": "the",
+          "start": 162.818,
+          "end": 163.369,
+          "probability": 1.0
         },
         {
-          "word": " pages",
-          "start": 163.3,
-          "end": 163.74,
-          "probability": 0.904
+          "word": "pages",
+          "start": 163.369,
+          "end": 164.286,
+          "probability": 1.0
         },
         {
-          "word": " wait",
-          "start": 163.74,
+          "word": "wait",
+          "start": 164.286,
           "end": 165.02,
-          "probability": 0.733
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.22,
-        "word_count": 6,
-        "words_per_sec": 1.42,
-        "words_per_min": 85.2,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.9,
-        "avg_rms_energy": 0.0748,
-        "spectral_centroid_hz": 2777.9,
-        "vocal_band_ratio": 0.572
-      }
+      ]
     },
     {
-      "id": 34,
+      "id": 33,
+      "seek": 16502,
       "start": 165.02,
       "end": 169.88,
       "text": "Tomorrow won't arrive too late",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Tomorrow",
+          "word": "Tomorrow",
           "start": 165.02,
-          "end": 166.46,
-          "probability": 0.788
+          "end": 166.575,
+          "probability": 1.0
         },
         {
-          "word": " won't",
-          "start": 166.46,
-          "end": 167.24,
-          "probability": 0.958
+          "word": "won't",
+          "start": 166.575,
+          "end": 167.353,
+          "probability": 1.0
         },
         {
-          "word": " arrive",
-          "start": 167.24,
-          "end": 167.54,
-          "probability": 0.998
+          "word": "arrive",
+          "start": 167.353,
+          "end": 168.519,
+          "probability": 1.0
         },
         {
-          "word": " too",
-          "start": 167.54,
-          "end": 168.2,
-          "probability": 0.546
+          "word": "too",
+          "start": 168.519,
+          "end": 169.102,
+          "probability": 1.0
         },
         {
-          "word": " late",
-          "start": 168.2,
+          "word": "late",
+          "start": 169.102,
           "end": 169.88,
-          "probability": 0.984
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.86,
-        "word_count": 5,
-        "words_per_sec": 1.03,
-        "words_per_min": 61.8,
-        "syllables_approx": 9,
-        "syllables_per_sec": 1.85,
-        "avg_rms_energy": 0.0618,
-        "spectral_centroid_hz": 2238.5,
-        "vocal_band_ratio": 0.692
-      }
+      ]
+    }
+  ],
+  "whisper_segments": [
+    {
+      "id": 1,
+      "start": 16.8,
+      "end": 20.02,
+      "text": "Candlelight on quiet stone"
+    },
+    {
+      "id": 2,
+      "start": 20.02,
+      "end": 23.96,
+      "text": "Doubt is knocking at my door"
+    },
+    {
+      "id": 3,
+      "start": 23.96,
+      "end": 27.94,
+      "text": "Can we trust what we can't see?"
+    },
+    {
+      "id": 4,
+      "start": 27.94,
+      "end": 31.68,
+      "text": "Or is faith just memory?"
+    },
+    {
+      "id": 5,
+      "start": 31.68,
+      "end": 37.24,
+      "text": "I don't need the whole truth now"
+    },
+    {
+      "id": 6,
+      "start": 37.24,
+      "end": 43.02,
+      "text": "Just a way to learn somehow"
+    },
+    {
+      "id": 7,
+      "start": 43.02,
+      "end": 46.86,
+      "text": "Shift the weight, let the truth break through"
+    },
+    {
+      "id": 8,
+      "start": 46.86,
+      "end": 50.42,
+      "text": "Old belief meets something new"
+    },
+    {
+      "id": 9,
+      "start": 50.42,
+      "end": 53.34,
+      "text": "Watch the shadows start to glow"
+    },
+    {
+      "id": 10,
+      "start": 53.34,
+      "end": 57.34,
+      "text": "Update what you think you know!"
+    },
+    {
+      "id": 11,
+      "start": 62.34,
+      "end": 64.52,
+      "text": "Update... update..."
+    },
+    {
+      "id": 12,
+      "start": 64.52,
+      "end": 69.98,
+      "text": "Update... update..."
+    },
+    {
+      "id": 13,
+      "start": 69.98,
+      "end": 72.2,
+      "text": "Let it glow!"
+    },
+    {
+      "id": 14,
+      "start": 72.2,
+      "end": 76.08,
+      "text": "One white ball across the felt"
+    },
+    {
+      "id": 15,
+      "start": 76.08,
+      "end": 79.02,
+      "text": "Tracing where the second fell"
+    },
+    {
+      "id": 16,
+      "start": 79.02,
+      "end": 84.02,
+      "text": "I wrote down the secret line"
+    },
+    {
+      "id": 17,
+      "start": 88.34,
+      "end": 93.0,
+      "text": "Locked the pages out of time"
+    },
+    {
+      "id": 18,
+      "start": 93.0,
+      "end": 96.02,
+      "text": "Not for battles, not for fame"
+    },
+    {
+      "id": 19,
+      "start": 96.94,
+      "end": 99.48,
+      "text": "Left a spark without a name"
+    },
+    {
+      "id": 20,
+      "start": 99.48,
+      "end": 102.84,
+      "text": "Shift the weight, let the truth break through"
+    },
+    {
+      "id": 21,
+      "start": 102.84,
+      "end": 106.42,
+      "text": "Old belief meets something new"
+    },
+    {
+      "id": 22,
+      "start": 106.42,
+      "end": 109.38,
+      "text": "Watch the shadows start to glow"
+    },
+    {
+      "id": 23,
+      "start": 109.38,
+      "end": 113.42,
+      "text": "Update what you think you know!"
+    },
+    {
+      "id": 24,
+      "start": 128.56,
+      "end": 132.62,
+      "text": "Start with what you felt before"
+    },
+    {
+      "id": 25,
+      "start": 132.62,
+      "end": 136.84,
+      "text": "Add the signal at your door"
+    },
+    {
+      "id": 26,
+      "start": 136.84,
+      "end": 140.84,
+      "text": "Every step, the picture clears"
+    },
+    {
+      "id": 27,
+      "start": 140.84,
+      "end": 143.98,
+      "text": "Future minds will lose their fears"
+    },
+    {
+      "id": 28,
+      "start": 146.36,
+      "end": 150.86,
+      "text": "Shift the weight, let the truth break through"
+    },
+    {
+      "id": 29,
+      "start": 150.86,
+      "end": 154.54,
+      "text": "Old belief meets something new"
+    },
+    {
+      "id": 30,
+      "start": 154.54,
+      "end": 156.44,
+      "text": "Watch the shadows start to glow"
+    },
+    {
+      "id": 31,
+      "start": 156.44,
+      "end": 160.8,
+      "text": "Update what you think you know!"
+    },
+    {
+      "id": 32,
+      "start": 160.8,
+      "end": 165.02,
+      "text": "In the drawer, the pages wait"
+    },
+    {
+      "id": 33,
+      "start": 165.02,
+      "end": 169.88,
+      "text": "Tomorrow won't arrive too late"
     }
   ]
 }

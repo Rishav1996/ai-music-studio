@@ -63,13 +63,18 @@ def extract_track_telemetry(audio_path: str, timeline_path: str) -> dict:
                 "start": float(w.get("start", s["start"])),
                 "end": float(w.get("end", s["end"])),
             })
-        segments.append({
+        seg_obj = {
             "id": s.get("id", len(segments) + 1),
             "start": float(s["start"]),
             "end": float(s["end"]),
             "text": s.get("text", "").strip(),
             "words": clean_words,
-        })
+        }
+        if "is_chorus" in s:
+            seg_obj["is_chorus"] = bool(s["is_chorus"])
+        if "is_hero" in s:
+            seg_obj["is_hero"] = bool(s["is_hero"])
+        segments.append(seg_obj)
 
     return {
         "meta": {

@@ -142,14 +142,23 @@ def build_segment_plate(seg: dict) -> tuple[np.ndarray, list[tuple[float, float]
     n_words = len(words)
     word_windows = [(float(w["start"]), float(w["end"])) for w in words]
 
-    # Detect style based on text clues
+    # Detect style based on explicit segment flags (Vol 4+) or Vol 3 text clues
     txt_lower = text_full.lower()
-    is_hero = any(k in txt_lower for k in ["i survived", "your score", "we randomize", "regression to mediocrity"]) and n_words <= 4
-    is_chorus = any(k in txt_lower for k in [
-        "must answer to the ground", "regression to mediocrity", "the average man",
-        "rose of scutari", "between zero and one", "all models are wrong",
-        "they never see the person"
-    ]) or n_words <= 6
+    if "is_hero" in seg:
+        is_hero = bool(seg["is_hero"])
+    else:
+        is_hero = any(k in txt_lower for k in ["i survived", "your score", "we randomize", "regression to mediocrity"]) and n_words <= 4
+
+    if "is_chorus" in seg:
+        is_chorus = bool(seg["is_chorus"])
+    else:
+        is_chorus = any(k in txt_lower for k in [
+            "must answer to the ground", "regression to mediocrity", "the average man",
+            "rose of scutari", "between zero and one", "all models are wrong",
+            "they never see the person",
+            "shift the weight", "old belief meets", "watch the shadows start to glow",
+            "update what you think you know", "let it glow",
+        ]) or n_words <= 6
 
     if is_hero:
         font_use = FONT_HERO
