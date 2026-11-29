@@ -25,6 +25,11 @@ from numba import njit, prange
 
 import point_cloud_atlas as pca
 
+_VIDEOGEN_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "videogen"))
+if _VIDEOGEN_DIR not in sys.path:
+    sys.path.insert(0, _VIDEOGEN_DIR)
+from point_cloud_atlas_vol4 import SCULPTURE_SAMPLERS as VOL4_SAMPLERS
+
 N_POINTS = 1000000
 
 # ==============================================================================
@@ -291,6 +296,8 @@ def render_cover_image(
         "response_surface": pca.sample_response_surface_1m,
         "confusion_matrix": pca.sample_confusion_matrix_1m,
     }
+    for _k, _fn in VOL4_SAMPLERS.items():
+        motif_map.setdefault(_k, _fn)
 
     if motif_key not in motif_map:
         raise ValueError(f"Unknown motif: '{motif_key}'. Available: {list(motif_map.keys())}")
@@ -328,9 +335,9 @@ def render_cover_image(
     vao = ctx.vertex_array(prog, [(vbo, "2f 1f", "in_pos", "in_size")])
     vao.render(moderngl.POINTS)
 
-    # Read back rendered points framebuffer (RGB)
+    # Read back rendered points framebuffer (RGB) and flip OpenGL bottom-up rows to top-down image coords
     raw_bytes = fbo.read(components=3, dtype="f1")
-    dots_arr = np.frombuffer(raw_bytes, dtype=np.uint8).reshape((h, w, 3))
+    dots_arr = np.frombuffer(raw_bytes, dtype=np.uint8).reshape((h, w, 3))[::-1]
 
     # 5. Composite Typography onto Points with Elegant Laser-Cut Dilation Shield
     # Dots channel (0=Black dot, 255=White background)
