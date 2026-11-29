@@ -62,21 +62,23 @@ graph LR
     Release -->|Condition 2: Complete Whole Volume| Main["main branch<br>(Master Production Trunk)"]
 ```
 
-### Gate 1: `research` ➔ `release`
-- **Promotion Condition:** **Merge ONLY when the research, optimization, or technique is finalized and validated.**
+### Gate 1: `research` ➔ `release` (Mandatory HITL Gate)
+- **Promotion Condition:** **Merge ONLY when the research, optimization, or technique is finalized, validated, AND explicitly approved by the user via Human-in-the-Loop (HITL) review.**
 - **Criteria Checklist:**
-  1. The new tool, model, script, or generation flow has been tested end-to-end with verified outputs.
+  1. The new tool, model, script, or generation flow has been tested end-to-end with verified outputs on `research`.
   2. Quota efficiency, cost, and stability are certified (no unstable dependencies or broken scripts).
   3. Visual/acoustic quality meets the channel's high standard (1080p60, zero text overlap, faceless constraint, approved genre palette).
-- **Execution:** Once research is finalized, merge `research` into `release` so the production pipeline immediately adopts the upgrade.
+  4. **Mandatory HITL Sign-Off:** The agent **MUST STOP** after generating R&D prototypes/trailers on `research`, present the outputs and QA frames to the user, and wait for explicit user approval. **Nothing may be merged into `release` without explicit HITL approval.**
+- **Execution:** Only after explicit user approval, merge `research` into `release` so the production pipeline adopts the upgrade.
 
-### Gate 2: `release` ➔ `main`
-- **Promotion Condition:** **Merge ONLY when an entire volume is completed.**
+### Gate 2: `release` ➔ `main` (Mandatory HITL Gate)
+- **Promotion Condition:** **Merge ONLY when an entire volume is completed AND approved by the user.**
 - **Criteria Checklist:**
-  1. Every single track in the volume (e.g., all 6 tracks of Volume 2) has completed all 7 production phases.
+  1. Every single track in the volume (e.g., all tracks of the volume) has completed all 7 production phases.
   2. All videos are rendered, visual QA is certified, and all videos are live on YouTube.
   3. The master Volume-Level Launch Package is authored (`ARTICLE.md` and `LINKEDIN_POST.md` for the entire volume).
   4. Launch dashboards (`STATUS.md` and `CHANGELOG.md`) are completely synchronized.
+  5. **Mandatory HITL Sign-Off:** Explicit user approval to merge `release` into `main`.
 - **Execution:** Merge `release` into `main` and tag the volume milestone.
 
 ---
@@ -85,5 +87,5 @@ graph LR
 
 1. **For new track production, video builds, or release packages:** Work on `release`.
 2. **For workflow optimization, model evaluation, and creative experiments:** Work on `research`.
-3. **When research finishes:** Open/merge PR from `research` to `release`.
-4. **When a volume finishes:** Open/merge PR from `release` to `main`.
+3. **When research finishes:** **STOP and invoke HITL review.** Only merge from `research` to `release` after explicit user approval.
+4. **When a volume finishes:** Merge from `release` to `main` upon user confirmation.

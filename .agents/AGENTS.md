@@ -478,9 +478,9 @@ Claude), report on **both**, since they're separate systems:
 - **`research` Branch:**
   - **Role:** Dedicated to R&D and pipeline optimization.
   - **Focus:** Optimizing video generation workflows, evaluating new AI video/image models (ZeroGPU quota efficiency, resolution, prompt fidelity), experimenting with storylines, creative lyric structures, faceless visual styles, and music generation methods.
-- **Sequential Promotion Pipeline & Non-Negotiable Gates:**
-  1. **`research` ➔ `release`:** Merged **only when research is finalized and validated** (the new model, workflow, script, or optimization has been tested end-to-end, verified stable, and confirmed to enhance production).
-  2. **`release` ➔ `main`:** Merged **only when one whole volume is complete** (all tracks in the volume have finished all 7 phases, all videos are live on YouTube, volume master LinkedIn article/post are authored, and dashboards are synchronized).
+- **Sequential Promotion Pipeline & Non-Negotiable HITL Gates:**
+  1. **`research` ➔ `release` (Mandatory HITL Gate):** Merged **only when research is finalized, validated, AND explicitly approved by the user via Human-in-the-Loop (HITL) review**. After building R&D prototypes or trailers on `research`, the agent **MUST STOP**, present the results to the user, and wait for explicit user sign-off. **Nothing may be merged to `release` without explicit user approval.**
+  2. **`release` ➔ `main` (Mandatory HITL Gate):** Merged **only when one whole volume is complete** (all tracks in the volume have finished all 7 phases, all videos are live on YouTube, volume master LinkedIn article/post are authored, and dashboards are synchronized) and approved by the user.
 - Full guidelines codified in [.agents/rules/branching-strategy.md](file:///e:/Workspace/AI%20Music%20Studio/.agents/rules/branching-strategy.md).
 
 ---
