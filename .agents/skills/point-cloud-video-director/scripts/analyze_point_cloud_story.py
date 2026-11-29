@@ -797,8 +797,8 @@ def score_shape_for_unit(cand, unit, idx, total_n):
             score += 10.0 + len(kw) * 0.4
 
     if idx == 0 or is_intro:
-        arc_pref = ["chapel_candle", "quill_manuscript_scroll", "open_treatise_book"]
-    elif is_drop or "dance" in sec_l:
+        arc_pref = ["quill_manuscript_scroll", "open_treatise_book", "chapel_candle"]
+    elif is_drop or "dance" in sec_l or "update..." in text_l:
         arc_pref = ["starling_murmuration", "likelihood_wave_lattice", "biplane_vortices", "rolling_dice_cards"]
     elif "pre" in sec_l:
         arc_pref = ["sacred_mandala", "ascending_staircase", "blooming_lotus"]
@@ -813,6 +813,8 @@ def score_shape_for_unit(cand, unit, idx, total_n):
 
     if cid in arc_pref:
         score += 4.5 - arc_pref.index(cid) * 0.8
+    if (is_drop or "update..." in text_l or not text_l.strip()) and cid in {"billiard_table", "chapel_candle"}:
+        score -= 20.0
     if unit.get("compound_clauses") and cid == "balance_scales_bell":
         score += 3.5
     if is_drop and cid in {"starling_murmuration", "likelihood_wave_lattice"}:

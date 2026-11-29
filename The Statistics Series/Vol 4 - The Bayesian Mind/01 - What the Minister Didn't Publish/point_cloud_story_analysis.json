@@ -510,9 +510,9 @@
   "slots": [
     {
       "index": 1,
-      "shape_id": "chapel_candle",
-      "shape_name": "Chapel Arch & Taper Candle",
-      "story_role": "vigil",
+      "shape_id": "quill_manuscript_scroll",
+      "shape_name": "Quill & Unfurling Scroll",
+      "story_role": "declaration",
       "is_chorus_motif": false,
       "kind": "instrumental_intro",
       "section": "Intro",
@@ -569,13 +569,13 @@
       "spectral_centroid_hz": 1194.4,
       "vocal_band_ratio": 0.442,
       "sub_bass_peak": 1.0,
-      "because_link": "300k ambient + 700k sculpture particles coalesce on opening beats into Chapel Arch & Taper Candle around ''."
+      "because_link": "300k ambient + 700k sculpture particles coalesce on opening beats into Quill & Unfurling Scroll around ''."
     },
     {
       "index": 2,
-      "shape_id": "sigmoid_ribbon",
-      "shape_name": "Logistic Sigmoid S-Curve",
-      "story_role": "bounds",
+      "shape_id": "chapel_candle",
+      "shape_name": "Chapel Arch & Taper Candle",
+      "story_role": "vigil",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 1: Backstory",
@@ -589,7 +589,7 @@
       "transition_in_start": 16.556,
       "transition_in_end": 17.578,
       "transition_beats": 2.0,
-      "transition_morph_name": "ribbon_inflection_bend",
+      "transition_morph_name": "column_extrude_vortex",
       "hero_anim_start": 17.578,
       "hero_anim_end": 20.039,
       "hero_beat_timestamps": [
@@ -605,7 +605,7 @@
       "spectral_centroid_hz": 1797.5,
       "vocal_band_ratio": 0.363,
       "sub_bass_peak": 0.999,
-      "because_link": "Morphs from Chapel Arch & Taper Candle into Logistic Sigmoid S-Curve (2.0 beats) BECAUSE story shifts to 'Candlelight on quiet stone'. 1M particle field disperses from Chapel Arch & Taper Candle along beat turbulence into Logistic Sigmoid S-Curve."
+      "because_link": "Morphs from Quill & Unfurling Scroll into Chapel Arch & Taper Candle (2.0 beats) BECAUSE story shifts to 'Candlelight on quiet stone'. 1M particle field disperses from Quill & Unfurling Scroll along beat turbulence into Chapel Arch & Taper Candle."
     },
     {
       "index": 3,
@@ -643,7 +643,7 @@
       "spectral_centroid_hz": 1588.5,
       "vocal_band_ratio": 0.354,
       "sub_bass_peak": 0.996,
-      "because_link": "Morphs from Logistic Sigmoid S-Curve into Parting Sanctuary Doorway (2.0 beats) BECAUSE story shifts to 'Doubt is knocking at my door'. 1M particle field disperses from Logistic Sigmoid S-Curve along beat turbulence into Parting Sanctuary Doorway."
+      "because_link": "Morphs from Chapel Arch & Taper Candle into Parting Sanctuary Doorway (2.0 beats) BECAUSE story shifts to 'Doubt is knocking at my door'. Candle flame stretches along the central seam as flanking archway pillars swing outward into abbey doors."
     },
     {
       "index": 4,
@@ -992,9 +992,9 @@
     },
     {
       "index": 13,
-      "shape_id": "billiard_table",
-      "shape_name": "1763 Bayes Billiard Table",
-      "story_role": "experiment",
+      "shape_id": "likelihood_wave_lattice",
+      "shape_name": "3D Likelihood-Ratio Wave Lattice",
+      "story_role": "surge",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Drop",
@@ -1011,7 +1011,7 @@
       "transition_in_start": 62.299,
       "transition_in_end": 63.321,
       "transition_beats": 2.0,
-      "transition_morph_name": "planar_deck_condense",
+      "transition_morph_name": "harmonic_grid_unfold",
       "hero_anim_start": 63.321,
       "hero_anim_end": 69.799,
       "hero_beat_timestamps": [
@@ -1036,13 +1036,13 @@
       "spectral_centroid_hz": 2964.8,
       "vocal_band_ratio": 0.316,
       "sub_bass_peak": 0.99,
-      "because_link": "Morphs from Rising Sunburst & Ocean Line into 1763 Bayes Billiard Table (2.0 beats) BECAUSE story shifts to 'Update... update... / Update... update...'. 1M particle field disperses from Rising Sunburst & Ocean Line along beat turbulence into 1763 Bayes Billiard Table."
+      "because_link": "Morphs from Rising Sunburst & Ocean Line into 3D Likelihood-Ratio Wave Lattice (2.0 beats) BECAUSE story shifts to 'Update... update... / Update... update...'. 1M particle field disperses from Rising Sunburst & Ocean Line along beat turbulence into 3D Likelihood-Ratio Wave Lattice."
     },
     {
       "index": 14,
-      "shape_id": "revolving_globe",
-      "shape_name": "Latitudinal Point-Cloud Globe",
-      "story_role": "reach",
+      "shape_id": "billiard_table",
+      "shape_name": "1763 Bayes Billiard Table",
+      "story_role": "experiment",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Drop",
@@ -1059,7 +1059,7 @@
       "transition_in_start": 69.799,
       "transition_in_end": 70.821,
       "transition_beats": 2.0,
-      "transition_morph_name": "spherical_shell_wrap",
+      "transition_morph_name": "planar_deck_condense",
       "hero_anim_start": 70.821,
       "hero_anim_end": 76.069,
       "hero_beat_timestamps": [
@@ -1080,13 +1080,13 @@
       "spectral_centroid_hz": 2292.2,
       "vocal_band_ratio": 0.364,
       "sub_bass_peak": 0.987,
-      "because_link": "Morphs from 1763 Bayes Billiard Table into Latitudinal Point-Cloud Globe (2.0 beats) BECAUSE story shifts to 'Let it glow! / One white ball across the felt'. 1M particle field disperses from 1763 Bayes Billiard Table along beat turbulence into Latitudinal Point-Cloud Globe."
+      "because_link": "Morphs from 3D Likelihood-Ratio Wave Lattice into 1763 Bayes Billiard Table (2.0 beats) BECAUSE story shifts to 'Let it glow! / One white ball across the felt'. 1M particle field disperses from 3D Likelihood-Ratio Wave Lattice along beat turbulence into 1763 Bayes Billiard Table."
     },
     {
       "index": 15,
-      "shape_id": "likelihood_wave_lattice",
-      "shape_name": "3D Likelihood-Ratio Wave Lattice",
-      "story_role": "surge",
+      "shape_id": "drawer_sealed_envelope",
+      "shape_name": "Desk Drawer & Wax-Sealed Envelope",
+      "story_role": "archive",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 2: Discovery",
@@ -1100,7 +1100,7 @@
       "transition_in_start": 76.069,
       "transition_in_end": 76.835,
       "transition_beats": 1.5,
-      "transition_morph_name": "harmonic_grid_unfold",
+      "transition_morph_name": "orthogonal_box_enclose",
       "hero_anim_start": 76.835,
       "hero_anim_end": 79.064,
       "hero_beat_timestamps": [
@@ -1116,7 +1116,7 @@
       "spectral_centroid_hz": 2391.1,
       "vocal_band_ratio": 0.325,
       "sub_bass_peak": 0.97,
-      "because_link": "Morphs from Latitudinal Point-Cloud Globe into 3D Likelihood-Ratio Wave Lattice (1.5 beats) BECAUSE story shifts to 'Tracing where the second fell'. 1M particle field disperses from Latitudinal Point-Cloud Globe along beat turbulence into 3D Likelihood-Ratio Wave Lattice."
+      "because_link": "Morphs from 1763 Bayes Billiard Table into Desk Drawer & Wax-Sealed Envelope (1.5 beats) BECAUSE story shifts to 'Tracing where the second fell'. 1M particle field disperses from 1763 Bayes Billiard Table along beat turbulence into Desk Drawer & Wax-Sealed Envelope."
     },
     {
       "index": 16,
@@ -1155,7 +1155,7 @@
       "spectral_centroid_hz": 2095.3,
       "vocal_band_ratio": 0.442,
       "sub_bass_peak": 0.951,
-      "because_link": "Morphs from 3D Likelihood-Ratio Wave Lattice into Galton Scatter & Best-Fit Line (2.0 beats) BECAUSE story shifts to 'I wrote down the secret line'. 1M particle field disperses from 3D Likelihood-Ratio Wave Lattice along beat turbulence into Galton Scatter & Best-Fit Line."
+      "because_link": "Morphs from Desk Drawer & Wax-Sealed Envelope into Galton Scatter & Best-Fit Line (2.0 beats) BECAUSE story shifts to 'I wrote down the secret line'. 1M particle field disperses from Desk Drawer & Wax-Sealed Envelope along beat turbulence into Galton Scatter & Best-Fit Line."
     },
     {
       "index": 17,
@@ -1197,9 +1197,9 @@
     },
     {
       "index": 18,
-      "shape_id": "drawer_sealed_envelope",
-      "shape_name": "Desk Drawer & Wax-Sealed Envelope",
-      "story_role": "archive",
+      "shape_id": "celestial_telescope",
+      "shape_name": "Brass Observatory Telescope",
+      "story_role": "observation",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 2: Discovery",
@@ -1213,7 +1213,7 @@
       "transition_in_start": 88.561,
       "transition_in_end": 89.583,
       "transition_beats": 2.0,
-      "transition_morph_name": "orthogonal_box_enclose",
+      "transition_morph_name": "barrel_ring_align",
       "hero_anim_start": 89.583,
       "hero_anim_end": 93.066,
       "hero_beat_timestamps": [
@@ -1231,7 +1231,7 @@
       "spectral_centroid_hz": 2255.4,
       "vocal_band_ratio": 0.546,
       "sub_bass_peak": 0.881,
-      "because_link": "Morphs from Vintage Biplane & Wingtip Vortices into Desk Drawer & Wax-Sealed Envelope (2.0 beats) BECAUSE story shifts to 'Locked the pages out of time'. 1M particle field disperses from Vintage Biplane & Wingtip Vortices along beat turbulence into Desk Drawer & Wax-Sealed Envelope."
+      "because_link": "Morphs from Vintage Biplane & Wingtip Vortices into Brass Observatory Telescope (2.0 beats) BECAUSE story shifts to 'Locked the pages out of time'. 1M particle field disperses from Vintage Biplane & Wingtip Vortices along beat turbulence into Brass Observatory Telescope."
     },
     {
       "index": 19,
@@ -1270,7 +1270,7 @@
       "spectral_centroid_hz": 2519.2,
       "vocal_band_ratio": 0.755,
       "sub_bass_peak": 0.326,
-      "because_link": "Morphs from Desk Drawer & Wax-Sealed Envelope into Acoustic Resonance Chime Bell (1.5 beats) BECAUSE story shifts to 'Not for battles, not for fame'. 1M particle field disperses from Desk Drawer & Wax-Sealed Envelope along beat turbulence into Acoustic Resonance Chime Bell."
+      "because_link": "Morphs from Brass Observatory Telescope into Acoustic Resonance Chime Bell (1.5 beats) BECAUSE story shifts to 'Not for battles, not for fame'. 1M particle field disperses from Brass Observatory Telescope along beat turbulence into Acoustic Resonance Chime Bell."
     },
     {
       "index": 20,
@@ -1557,9 +1557,9 @@
     },
     {
       "index": 27,
-      "shape_id": "celestial_telescope",
-      "shape_name": "Brass Observatory Telescope",
-      "story_role": "observation",
+      "shape_id": "revolving_globe",
+      "shape_name": "Latitudinal Point-Cloud Globe",
+      "story_role": "reach",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 3: Groove-to-Flow",
@@ -1573,7 +1573,7 @@
       "transition_in_start": 132.563,
       "transition_in_end": 133.585,
       "transition_beats": 2.0,
-      "transition_morph_name": "barrel_ring_align",
+      "transition_morph_name": "spherical_shell_wrap",
       "hero_anim_start": 133.585,
       "hero_anim_end": 137.044,
       "hero_beat_timestamps": [
@@ -1591,13 +1591,13 @@
       "spectral_centroid_hz": 2452.8,
       "vocal_band_ratio": 0.588,
       "sub_bass_peak": 0.448,
-      "because_link": "Morphs from 8-Petal Radial Lotus into Brass Observatory Telescope (2.0 beats) BECAUSE story shifts to 'Add the signal at your door'. 1M particle field disperses from 8-Petal Radial Lotus along beat turbulence into Brass Observatory Telescope."
+      "because_link": "Morphs from 8-Petal Radial Lotus into Latitudinal Point-Cloud Globe (2.0 beats) BECAUSE story shifts to 'Add the signal at your door'. 1M particle field disperses from 8-Petal Radial Lotus along beat turbulence into Latitudinal Point-Cloud Globe."
     },
     {
       "index": 28,
-      "shape_id": "response_saddle",
-      "shape_name": "Response Surface Saddle",
-      "story_role": "optimization",
+      "shape_id": "sigmoid_ribbon",
+      "shape_name": "Logistic Sigmoid S-Curve",
+      "story_role": "bounds",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 3: Groove-to-Flow",
@@ -1614,7 +1614,7 @@
       "transition_in_start": 137.044,
       "transition_in_end": 138.066,
       "transition_beats": 2.0,
-      "transition_morph_name": "saddle_contour_lift",
+      "transition_morph_name": "ribbon_inflection_bend",
       "hero_anim_start": 138.066,
       "hero_anim_end": 141.061,
       "hero_beat_timestamps": [
@@ -1632,7 +1632,7 @@
       "spectral_centroid_hz": 3125.8,
       "vocal_band_ratio": 0.658,
       "sub_bass_peak": 0.32,
-      "because_link": "Morphs from Brass Observatory Telescope into Response Surface Saddle (2.0 beats) BECAUSE story shifts to 'Every step, the picture clears'. 1M particle field disperses from Brass Observatory Telescope along beat turbulence into Response Surface Saddle."
+      "because_link": "Morphs from Latitudinal Point-Cloud Globe into Logistic Sigmoid S-Curve (2.0 beats) BECAUSE story shifts to 'Every step, the picture clears'. 1M particle field disperses from Latitudinal Point-Cloud Globe along beat turbulence into Logistic Sigmoid S-Curve."
     },
     {
       "index": 29,
@@ -1667,7 +1667,7 @@
       "spectral_centroid_hz": 3182.2,
       "vocal_band_ratio": 0.636,
       "sub_bass_peak": 0.703,
-      "because_link": "Morphs from Response Surface Saddle into Light-Splitting Triangular Prism (1.5 beats) BECAUSE story shifts to 'Future minds will lose their fears'. 1M particle field disperses from Response Surface Saddle along beat turbulence into Light-Splitting Triangular Prism."
+      "because_link": "Morphs from Logistic Sigmoid S-Curve into Light-Splitting Triangular Prism (1.5 beats) BECAUSE story shifts to 'Future minds will lose their fears'. 1M particle field disperses from Logistic Sigmoid S-Curve along beat turbulence into Light-Splitting Triangular Prism."
     },
     {
       "index": 30,
@@ -1906,9 +1906,9 @@
     },
     {
       "index": 36,
-      "shape_id": "quill_manuscript_scroll",
-      "shape_name": "Quill & Unfurling Scroll",
-      "story_role": "declaration",
+      "shape_id": "response_saddle",
+      "shape_name": "Response Surface Saddle",
+      "story_role": "optimization",
       "is_chorus_motif": false,
       "kind": "instrumental_drop",
       "section": "Outro",
@@ -1922,7 +1922,7 @@
       "transition_in_start": 170.063,
       "transition_in_end": 171.085,
       "transition_beats": 2.0,
-      "transition_morph_name": "spiral_scroll_unroll",
+      "transition_morph_name": "saddle_contour_lift",
       "hero_anim_start": 171.085,
       "hero_anim_end": 174.805,
       "hero_beat_timestamps": [
@@ -1941,7 +1941,7 @@
       "spectral_centroid_hz": 1588.5,
       "vocal_band_ratio": 0.993,
       "sub_bass_peak": 0.002,
-      "because_link": "Morphs from Breathing Bronchial Tree into Quill & Unfurling Scroll (2.0 beats) BECAUSE story shifts to 'Update what you think you know... / Let it glow...'. 1M particle field disperses from Breathing Bronchial Tree along beat turbulence into Quill & Unfurling Scroll."
+      "because_link": "Morphs from Breathing Bronchial Tree into Response Surface Saddle (2.0 beats) BECAUSE story shifts to 'Update what you think you know... / Let it glow...'. 1M particle field disperses from Breathing Bronchial Tree along beat turbulence into Response Surface Saddle."
     }
   ]
 }

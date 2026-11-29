@@ -36,20 +36,8 @@ TRACK_CONFIGS = {
         "title": "What the Minister Didn't Publish",
         "audio": os.path.join(BASE_VOL4, "01 - What the Minister Didn't Publish", "What the Minister Didn't Publish.mp3"),
         "timeline": os.path.join(BASE_VOL4, "01 - What the Minister Didn't Publish", "audio_timeline.json"),
+        "analysis": os.path.join(BASE_VOL4, "01 - What the Minister Didn't Publish", "point_cloud_story_analysis.json"),
         "out_mp4": os.path.join(BASE_VOL4, "01 - What the Minister Didn't Publish", "What the Minister Didn't Publish (Official Video 1080p60).mp4"),
-        "acts": [
-            (0.00, 16.80, pca.sample_bayes_chapel_candle),
-            (16.80, 43.02, pca.sample_bayes_doubt_doorway),
-            (43.02, 57.34, pca.sample_bayes_prior_posterior_scales),
-            (57.34, 72.20, pca.sample_bayes_starling_bloom),
-            (72.20, 99.48, pca.sample_bayes_billiard_table),
-            (99.48, 113.42, pca.sample_bayes_prior_posterior_scales),
-            (113.42, 128.56, pca.sample_bayes_posterior_lattice),
-            (128.56, 146.36, pca.sample_bayes_iterative_convergence),
-            (146.36, 160.80, pca.sample_bayes_prior_posterior_scales),
-            (160.80, 999.0, pca.sample_bayes_drawer_envelope_legacy),
-        ],
-        "qa_times": [8.5, 25.0, 48.5, 65.0, 75.0, 105.0, 120.0, 135.0, 152.0, 166.0],
     },
 }
 
@@ -230,15 +218,30 @@ def spawn_ffmpeg_encoder(out_path: str, audio_path: str, title: str) -> subproce
     return subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=subprocess.DEVNULL)
 
 
-def extract_qa_stills(out_mp4: str, qa_times: list[float], qa_dir: str):
+def extract_qa_stills(out_mp4: str, slots: list[dict], qa_dir: str):
+    """Extract 16 representative QA PNGs (12 hero frames + 4 mid-morph transitions)."""
     os.makedirs(qa_dir, exist_ok=True)
-    for i, t in enumerate(qa_times, 1):
-        out_img = os.path.join(qa_dir, f"qa_{i:02d}_{t:.2f}s.png")
+    n = len(slots)
+    picks = []
+    hero_indices = sorted(set(int(round(i * (n - 1) / 11.0)) for i in range(12)))
+    for h_i in hero_indices:
+        s = slots[h_i]
+        t_h = 0.5 * (s["hero_anim_start"] + s["hero_anim_end"])
+        picks.append((t_h, f"{len(picks) + 1:02d}_hero_s{s['index']:02d}_{s['shape_id']}_{t_h:.2f}s.png"))
+
+    tr_indices = [idx for idx in [max(1, n // 6), max(1, (2 * n) // 5), max(1, (3 * n) // 5), max(1, (5 * n) // 6)] if idx < n]
+    for tr_i in tr_indices:
+        s = slots[tr_i]
+        t_m = 0.5 * (s["transition_in_start"] + s["transition_in_end"])
+        picks.append((t_m, f"{len(picks) + 1:02d}_midmorph_s{s['index']:02d}_{s['shape_id']}_{t_m:.2f}s.png"))
+
+    for t, fname in picks:
+        out_img = os.path.join(qa_dir, fname)
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", out_mp4, "-frames:v", "1", out_img],
             check=True,
         )
-    print(f"[QA] Extracted {len(qa_times)} stills into {qa_dir}", flush=True)
+    print(f"[QA] Extracted {len(picks)} stills into {qa_dir}", flush=True)
 
 
 def render_track(track_id: int, max_frames: int = None, preview_png: str = None, qa_dir: str = None, start_sec: float = 0.0):
@@ -246,12 +249,17 @@ def render_track(track_id: int, max_frames: int = None, preview_png: str = None,
     title = cfg["title"]
     audio_path = cfg["audio"]
     timeline_path = cfg["timeline"]
+    analysis_path = cfg["analysis"]
     out_mp4 = cfg["out_mp4"]
-    acts = cfg["acts"]
+
+    with open(analysis_path, "r", encoding="utf-8") as f:
+        analysis = json.load(f)
+    slots = analysis["slots"]
 
     print("=" * 80)
     print(f"RENDERING VOL 4 TRACK {track_id:02d}: {title}")
     print(f"Audio: {audio_path}")
+    print(f"Storyboard: {analysis_path} ({len(slots)} beat-synced slots)")
     print(f"Output: {out_mp4}")
     print("=" * 80)
 
@@ -307,9 +315,13 @@ def render_track(track_id: int, max_frames: int = None, preview_png: str = None,
     pos_a = np.zeros((N_POINTS, 3), dtype=np.float32)
     pos_b = np.zeros((N_POINTS, 3), dtype=np.float32)
 
-    acts[0][2](pos_a, 0.0, 0.0, 0.0)
-    acts[min(1, len(acts) - 1)][2](pos_b, 0.0, 0.0, 0.0)
+    # Pre-warm Numba JIT once for ambient starter + all unique track sculpture samplers
+    pca.sample_ambient_only(pos_a, 0.0, 0.0, 0.0)
+    used_shape_ids = sorted({s["shape_id"] for s in slots})
+    for sid in used_shape_ids:
+        pca.SCULPTURE_SAMPLERS[sid](pos_b, 0.0, 0.0, 0.0)
     morph_and_project_1m(pos_a, pos_b, point_vbo_np, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)
+    print(f"[JIT] Pre-warmed {len(used_shape_ids)} unique sculptures.", flush=True)
 
     proc = None
     if max_frames is None:
@@ -361,27 +373,41 @@ def render_track(track_id: int, max_frames: int = None, preview_png: str = None,
                     active_w_cx = (w_i - len(sp["word_windows"]) * 0.5) * 0.10
                     break
 
-        cur_act_idx = 0
-        for a_i, (a_s, a_e, _) in enumerate(acts):
-            if a_s <= t < a_e:
-                cur_act_idx = a_i
+        # Active beat-synced storyboard slot
+        slot_idx = len(slots) - 1
+        for s_i, sl in enumerate(slots):
+            if sl["slot_start"] <= t < sl["slot_end"]:
+                slot_idx = s_i
                 break
+        sl = slots[slot_idx]
+        nxt = slots[slot_idx + 1] if slot_idx + 1 < len(slots) else None
 
-        trans_dur = 1.25
-        next_act_idx = min(len(acts) - 1, cur_act_idx + 1)
-        cur_end = acts[cur_act_idx][1]
+        # Beat-synced pulse decay from hero_beat_timestamps layered cleanly over kick_env
+        beat_decay = 0.0
+        for hb in sl.get("hero_beat_timestamps", ()):
+            if hb <= t:
+                beat_decay = math.exp(-(t - hb) * 6.5)
+            else:
+                break
+        eff_kick = max(kick, beat_decay * 0.85)
+        if nxt is not None and nxt["freeze_start"] <= t < nxt["transition_in_start"]:
+            eff_kick *= 0.15
 
-        if (cur_end - trans_dur) <= t < cur_end and cur_act_idx < len(acts) - 1:
-            blend = (t - (cur_end - trans_dur)) / trans_dur
-            acts[cur_act_idx][2](pos_a, t, kick, rms)
-            acts[next_act_idx][2](pos_b, t, kick, rms)
+        cur_fn = pca.SCULPTURE_SAMPLERS[sl["shape_id"]]
+        if t <= sl["transition_in_end"]:
+            tr_dur = max(0.05, sl["transition_in_end"] - sl["transition_in_start"])
+            u = min(1.0, max(0.0, (t - sl["transition_in_start"]) / tr_dur))
+            blend = u * u * (3.0 - 2.0 * u)
+            prev_fn = pca.sample_ambient_only if slot_idx == 0 else pca.SCULPTURE_SAMPLERS[slots[slot_idx - 1]["shape_id"]]
+            prev_fn(pos_a, t, eff_kick, rms)
+            cur_fn(pos_b, t, eff_kick, rms)
         else:
             blend = 0.0
-            acts[cur_act_idx][2](pos_a, t, kick, rms)
+            cur_fn(pos_a, t, eff_kick, rms)
 
         morph_and_project_1m(
             pos_a, pos_b, point_vbo_np,
-            t, kick, rms, blend,
+            t, eff_kick, rms, blend,
             has_text, ndc_cx, ndc_cy, ndc_hw, ndc_hh,
             active_w_cx, active_w_cy, word_pulse,
         )
@@ -429,7 +455,7 @@ def render_track(track_id: int, max_frames: int = None, preview_png: str = None,
         print(f"[SUCCESS] COMPLETED {title}: Rendered {n_render} frames in {total_time / 60:.2f} min ({total_time:.1f}s)")
         print(f"Master Video saved to: {out_mp4}")
         if qa_dir:
-            extract_qa_stills(out_mp4, cfg["qa_times"], qa_dir)
+            extract_qa_stills(out_mp4, slots, qa_dir)
 
 
 def main():
