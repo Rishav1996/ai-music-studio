@@ -1,5 +1,8 @@
 # LinkedIn Volume Launch Post: The Statistics Series — Vol 4: The Bayesian Mind
 
+**Live LinkedIn Post:** https://www.linkedin.com/feed/update/urn:li:activity:7533104249665220608/  
+**Live LinkedIn Newsletter Article:** https://www.linkedin.com/pulse/algorhythm-chronicles-volume-4-bayesian-mind-rishav-saigal-emm5f/
+
 **Copy and paste the text block below directly into your LinkedIn update:**
 
 ```text
@@ -31,7 +34,7 @@ Watch the full album playlist in order (1-Million Dot Pure Black & White 1080p60
 Every video renders 1,000,000 discrete black particles on pure white with beat-synced 3D sculptures that never repeat outside the chorus — paired with verified historical stories and zero textbook lectures.
 
 📖 Read the full deep-dive edition on the Algorhythm Chronicles LinkedIn Newsletter:
-👉 https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838
+👉 https://www.linkedin.com/pulse/algorhythm-chronicles-volume-4-bayesian-mind-rishav-saigal-emm5f/
 
 When was the last time new evidence forced you to update a belief you were completely sure about? Drop your story in the comments! 👇
 
