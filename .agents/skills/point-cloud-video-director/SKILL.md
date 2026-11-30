@@ -5,6 +5,12 @@ description: End-to-end framework and GPU execution pipeline for creating avant-
 
 # Point Cloud Video Director Framework (`point-cloud-video-director`)
 
+## Pipeline Position & Handoff
+- **Phase:** `Phase 3` (Transcription & Ground-Truth Lyric Alignment) → `Phase 4` (30-Sculpture Storyboard) → `Phase 6` (`1080p60` Master Video, `[Web 320kbps].mp4` & 16-Frame QA)
+- **Entry Gate:** `Phase 1` `LYRICS.md` + `Phase 2` master `.mp3`/`.wav` present in track directory
+- **Exit Gate:** Verbatim aligned `audio_timeline.json`, `point_cloud_story_analysis.json` (`non_chorus_repeat_count == 0`, `<= 0.35s` beat snap), `ffprobe`-certified `1080p60` master & `[Web 320kbps].mp4`, and 16 visually verified stills in `qa_frames_1m_v2/`
+- **Next Phase Handoff:** Between `Phase 4` and `Phase 6`, run `Phase 5` [`point-cloud-cover-artist`](../point-cloud-cover-artist/SKILL.md); after `Phase 6`, advance to `Phase 7` [`youtube-optimizer`](../youtube-optimizer/SKILL.md) + `_tools/qa/audit_volume.py`
+
 The **Point Cloud Video Director** skill provides an end-to-end production framework and high-performance Python GPU pipeline for creating full-length, avant-garde, 1-million dot pure black-and-white interactive lyrical music videos.
 
 Inspired by the visual masterworks of Max Cooper, Ryoji Ikeda, Universal Everything, and Radiohead's *House of Cards*, this system transforms acoustic telemetry and song lyrics into a living cosmos of 1,000,000 discrete black particles floating across a pure white canvas, morphing seamlessly on the beat into tangible 3D sculptures that embody the storyline and react interactively to vocal transients and typography.

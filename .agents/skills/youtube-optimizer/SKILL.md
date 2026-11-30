@@ -5,6 +5,12 @@ description: Guidelines and search workflow for creating highly SEO-optimized Yo
 
 # YouTube SEO & Metadata Optimization Framework (youtube-optimizer)
 
+## Pipeline Position & Handoff
+- **Phase:** `Phase 7A` (SEO Research & `YOUTUBE_METADATA.md` Authoring)
+- **Entry Gate:** `Phase 5` 4K covers + `Phase 6` `1080p60` videos verified, plus real Flow Music URLs (Rule 9 — zero placeholders)
+- **Exit Gate:** Vol 3/4-parity `YOUTUBE_METADATA.md` (`<= 100`-char title, `<= 500` effective tags ending with `<VolumeTag>`, `RishavSaigal`, `0` `<`/`>` chars, exact ascending chapters)
+- **Next Phase Handoff:** `Phase 7B` 8-Pillar Sanity Gate (`_tools/qa/audit_volume.py`) + `Phase 8` [`youtube-uploader`](../youtube-uploader/SKILL.md)
+
 This skill outlines the process for generating high-performance, search-engine-optimized YouTube metadata (titles, descriptions, tags, and category settings) for tracks in the AI Music Studio, incorporating a real-time learning loop.
 
 ## Objective

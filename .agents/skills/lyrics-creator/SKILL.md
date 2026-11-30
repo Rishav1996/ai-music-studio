@@ -5,6 +5,12 @@ description: Framework for writing dynamically adapted, structured, and rhythmic
 
 # Biographical & Educational Lyrics Creation Framework (lyrics-creator)
 
+## Pipeline Position & Handoff
+- **Phase:** `Phase 1` (Script & Lyrics Writing)
+- **Entry Gate:** Explicit user request for target track/volume + verified entry in `SERIES_PLAN.md` (and optional `Phase 0` analytics brief)
+- **Exit Gate:** `LYRICS.md` written using the approved 5-genre palette and musical-first standard
+- **Next Phase Handoff:** `Phase 2` (User generates audio in Google Flow Music & shares `.mp3`/`.wav` + Flow Music URL) → `Phase 3` [`point-cloud-video-director`](../point-cloud-video-director/SKILL.md)
+
 This skill establishes a repeatable, advanced songwriting framework for writing song lyrics that blend historical biography, deep human emotion, and rigorous mathematical teaching, optimized for AI music generation.
 
 ---

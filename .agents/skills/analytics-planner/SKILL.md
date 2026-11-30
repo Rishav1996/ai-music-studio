@@ -5,6 +5,12 @@ description: Guide for running the _tools/analytics/ Python pipeline to ingest Y
 
 # Channel Performance Analytics & Content Planning Framework (analytics-planner)
 
+## Pipeline Position & Handoff
+- **Phase:** `Phase 0` *(Optional Pre-Production)*
+- **Entry Gate:** YouTube Studio CSV exports placed in `_tools/analytics/exports/`
+- **Exit Gate:** Data-driven creative brief generated in `_tools/analytics/reports/`
+- **Next Phase Handoff:** `Phase 1` → [`lyrics-creator`](../lyrics-creator/SKILL.md)
+
 This skill documents the execution workflow for the Python-based analytics toolkit (`_tools/analytics/`) used to analyze YouTube Studio performance data and inform future track songwriting.
 
 ## 1. Setup & Environment

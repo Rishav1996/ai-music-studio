@@ -5,6 +5,12 @@ description: Framework for writing short, concise, SEO-optimized LinkedIn Newsle
 
 # LinkedIn Newsletter Article Writing Framework (article-writer)
 
+## Pipeline Position & Handoff
+- **Phase:** `Phase 9B` (Volume-Level LinkedIn Newsletter, Launch Post & Release Closeout)
+- **Entry Gate:** `Phase 8` all volume tracks live on YouTube (real `https://youtu.be/...` URLs + separate playlist URL) + `Phase 9A` Volume `Article Banner (16x9 1080p).png` verified
+- **Exit Gate:** `ARTICLE.md` (YAML SEO header, all live YouTube links at top, zero formulas) + `LINKEDIN_POST.md` + updated `STATUS.md` & `CHANGELOG.md` committed on `release`
+- **Next Phase Handoff:** Volume complete — return to `Phase 0` [`analytics-planner`](../analytics-planner/SKILL.md) or `Phase 1` [`lyrics-creator`](../lyrics-creator/SKILL.md) for the next volume
+
 This skill outlines the process and templates for generating short, high-engagement, story-driven educational newsletter articles for **Algorhythm Chronicles** on LinkedIn, incorporating a real-time learning loop.
 
 ## Objective

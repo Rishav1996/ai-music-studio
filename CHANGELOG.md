@@ -10,6 +10,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 > Changes staged but not yet officially released.
 
 ### Added
+- **Skill Pruning, 9-Phase Sequential Pipeline Lock-In & Reusable Volume Auditor ([`_tools/qa/audit_volume.py`](./_tools/qa/audit_volume.py))**:
+  - Removed 17 redundant/unused workspace skills from `.agents/skills/` (all 12 `remotion-*` skills, `cinematic-music-video-director`, `kinetic-lyric-director`, `music-video-director`, `python-manim`, and `video-pipeline-runner`) and cleared stale entries in [`skills-lock.json`](./skills-lock.json), leaving exactly 7 active skills.
+  - Added standardized `## Pipeline Position & Handoff` blocks (Phase, Entry Gate, Exit Gate, Next Phase Handoff) to all 7 active `SKILL.md` files (`analytics-planner`, `lyrics-creator`, `point-cloud-video-director`, `point-cloud-cover-artist`, `youtube-optimizer`, `youtube-uploader`, `article-writer`) and locked the proven Vol 3 / Vol 4 9-Phase Sequential Volume Production Pipeline into [`.agents/AGENTS.md`](./.agents/AGENTS.md).
+  - Promoted the 8-pillar pre-upload sanity checker into reusable CLI [`_tools/qa/audit_volume.py`](./_tools/qa/audit_volume.py) (`--vol-dir`, `--playlist-title`, `--vol-tag`, optional `--json-out`) and verified `116/116 PASSED (0 FAILED, 0 WARN)` on Volume 4 (*The Bayesian Mind*).
 - **Volume 4 ("The Bayesian Mind") — Full Public YouTube Launch (`PLBDjY_pE6Dxw`) & LinkedIn Editorial Suite (`ARTICLE.md`, `LINKEDIN_POST.md`)**:
   - Added real Flow Music URLs into Tracks 02–05 `YOUTUBE_METADATA.md` and upgraded [`_tools/youtube/upload_youtube.py`](./_tools/youtube/upload_youtube.py) with OAuth revoked-token auto-recovery (`RefreshError`) and chronological playlist append ordering (`01 → 05`).
   - Deployed Tracks 02–05 publicly with 4K custom thumbnails and switched Track 01 (`lWm3rBysDyc`) + separate Vol 4 playlist `Statistics | Vol 4 - The Bayesian Mind` (`https://www.youtube.com/playlist?list=PLBDjY_pE6Dxw`) to `public`: `lWm3rBysDyc` (01), `U4SNg1Trvuc` (02), `5KQRa7K_ebs` (03), `GE-tXyxMH0k` (04), `MkZYFHOcVLc` (05) — verified live via `audit_channel.py` (`4` playlists, `24` public videos).

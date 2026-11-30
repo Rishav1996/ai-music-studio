@@ -5,6 +5,12 @@ description: End-to-end YouTube Data API v3 workflow for auditing @algorythmchro
 
 # YouTube Uploader Workflow (`youtube-uploader`)
 
+## Pipeline Position & Handoff
+- **Phase:** `Phase 7B` (Pre-Flight `--dry-run` & 8-Pillar Sanity Gate) → `Phase 8` (Live Resumable YouTube Deployment)
+- **Entry Gate:** `Phase 7A` `YOUTUBE_METADATA.md` complete + `_tools/qa/audit_volume.py` `100% PASS` + `upload_youtube.py --dry-run` `PASS`
+- **Exit Gate:** All volume tracks uploaded with 4K thumbnails into a **separate** `Statistics | Vol N - <Title>` playlist, live URLs written into each `YOUTUBE_METADATA.md`, and live channel verified via `audit_channel.py --summary`
+- **Next Phase Handoff:** `Phase 9A` [`point-cloud-cover-artist`](../point-cloud-cover-artist/SKILL.md) (Volume Article Banner) → `Phase 9B` [`article-writer`](../article-writer/SKILL.md)
+
 Production runbook for auditing the **Algorhythm Chronicles (`@algorythmchronicles`)** channel and pushing track releases via YouTube Data API v3 (`_tools/youtube/`).
 
 ---

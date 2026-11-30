@@ -1,7 +1,7 @@
 # AI Music Studio — Agent Rules & Guidelines
 
 > Workspace-scoped rules for AI agents working on this project.
-> Last updated: 2026-07-07
+> Last updated: 2026-11-30
 
 ---
 
@@ -13,18 +13,15 @@
 
 | Tool | Role |
 |------|------|
-| **Google Flow Music** | AI music generation from lyric scripts |
-| **Faster-Whisper & Librosa** | Audio transcription (word/sentence millisecond timestamps), tempo BPM tracking, 4/4 beat grid, RMS loudness, and acoustic analytics (`audio_timeline.json`) |
-| **Hugging Face** (FLUX.2-klein-4B / FLUX.1 Krea [dev]) | AI master cover art and visual theme anchor (1920x1080 16:9 widescreen, strictly faceless) |
-| **Python Manim** (Community Edition 0.21.0) | Production mathematical and narrative animation engine (modular scenes, LaTeX formula derivations, dynamic parameter sweeps, frame-accurate synchronization) |
-| **Wan 2.2 FLF2V** (Hugging Face ZeroGPU) | Optional AI scene video clip generation (first+last frame conditioning) |
-| **FFmpeg 8.1.2** | Local audio-to-video concatenation, lossless PCM / 320kbps AAC encoding, and global metadata tagging |
-| **YouTube** | Primary video distribution platform (Individual track uploads + Volume playlists) |
-| **LinkedIn** | Professional promotional channel (Volume-level deep-dive newsletter articles + launch posts) |
+| **Google Flow Music** | AI music generation from lyric scripts (Phase 2) |
+| **Faster-Whisper & Librosa** | Audio transcription, ground-truth `LYRICS.md` alignment, BPM tracking, 4/4 beat grid, RMS loudness (`audio_timeline.json`, Phase 3) |
+| **Python ModernGL + Numba (1-Million Dot Engine)** | Pure monochrome binary (`#FFFFFF` / `#000000`) 3D sculpture covers (`3840x2160`, `3000x3000`, `2400x3400`), Volume banners (`1920x1080`), and `1080p60` kinetic lyric music videos (Phases 4–6, 9A) |
+| **FFmpeg 8.1.2 (NVENC)** | Hardware-accelerated `1080p60` H.264 master encoding, `[Web 320kbps].mp4` (`+faststart`) transcoding, 320kbps AAC 48kHz muxing, and global metadata tagging (Phase 6) |
+| **Volume Sanity Auditor (`_tools/qa/audit_volume.py`)** | Automated 8-pillar pre-upload QA gate checking audio, lyrics, storyboards, videos, 16-frame pixel integrity, 4K binary covers, YouTube dry-run, and git hygiene (Phase 7B) |
+| **YouTube Data API v3 (`_tools/youtube/`)** | Channel audit, resumable OAuth video upload, 4K thumbnail attachment, and separate Volume playlist publishing on `@AlgorhythmChronicles` (Phase 8) |
+| **LinkedIn Newsletter (`article-writer`)** | Volume-level deep-dive newsletter articles (`ARTICLE.md`) + launch posts (`LINKEDIN_POST.md`) + unified Volume banner (Phase 9) |
 
-> **Historical note:** Nano Banana (Gemini) generated cover art for tracks 01-05. Phase 3
-> now generates cover art via Hugging Face going forward (see Phase 3 below) — this is
-> forward-looking only; released tracks' existing cover art is not regenerated (Rule 1).
+> **Historical note:** Tracks 01–05 (Vol 1) used Nano Banana (Gemini) for cover art, early Vol 2 tracks used Hugging Face FLUX (`generate_cover.py`), Python Manim, and optional Wan 2.2 FLF2V clips. Those legacy tools are retired for new production; released tracks' existing assets are never retroactively overwritten (Rule 1).
 
 ### Channel Branding & Identity
 
@@ -60,9 +57,32 @@
 
 ---
 
-## End-to-End Music Production & Volume Launch Workflow
+## End-to-End 9-Phase Sequential Volume Production Pipeline
 
-This section documents the **full repeatable pipeline** used to create every track and launch entire volumes in the AI Music Studio. When producing a track or an entire volume, follow these phases in order.
+This section documents the **strict, repeatable 9-phase pipeline** (proven on Volumes 3 & 4) used to create every track and launch entire volumes in the AI Music Studio. **Do not skip phases or deviate from the order below** — every phase has an explicit entry gate, active skill, and exit gate before advancing to the next phase.
+
+| Phase | Name | Active Skill | Primary Output / Gate |
+|---|---|---|---|
+| **0** | Analytics & Volume Brief *(optional)* | `analytics-planner` | `_tools/analytics/output/` brief |
+| **1** | Script & Lyrics Writing | `lyrics-creator` | `LYRICS.md` (5-genre palette, musical-first) |
+| **2** | Music Generation *(User)* | *(Google Flow Music)* | `[Track Title].mp3` / `.wav` + Flow URL |
+| **3** | Audio Transcription & Ground-Truth Alignment | `point-cloud-video-director` | `audio_timeline.json` (100% verbatim `LYRICS.md`, 0 hallucinations) |
+| **4** | 30-Sculpture Storyboard Planning | `point-cloud-video-director` | `point_cloud_story_analysis.json` (`0` non-chorus repeats) |
+| **5** | 4K Binary Cover Art & Posters | `point-cloud-cover-artist` | 16:9 4K (`<= 2 MB`), 1:1 `3000x3000`, 2:3 `2400x3400` (`[0, 255]` pure B&W) |
+| **6** | 1M-Dot Video Render, Web Copy & 16-Frame QA | `point-cloud-video-director` | `(Official Video 1080p60).mp4`, `[Web 320kbps].mp4`, 16 QA PNGs inspected |
+| **7** | YouTube Metadata & 8-Pillar Sanity Audit | `youtube-optimizer` + `youtube-uploader` | `YOUTUBE_METADATA.md` + `_tools/qa/audit_volume.py` 100% PASS (`--dry-run`) |
+| **8** | YouTube Upload & Separate Volume Playlist | `youtube-uploader` | All tracks live & `public` in Volume's own playlist |
+| **9** | Volume Banner, LinkedIn Editorial & Git Closeout | `point-cloud-cover-artist` + `article-writer` | Volume `Article Banner` + `ARTICLE.md` + `LINKEDIN_POST.md` + `STATUS.md`/`CHANGELOG.md` commit |
+
+---
+
+### Phase 0 — Analytics & Volume Brief (Optional Pre-Production)
+
+**Skill:** [`analytics-planner`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/analytics-planner/SKILL.md)
+
+**Agent Responsibilities:**
+1. When YouTube Studio CSV exports are available, run the `_tools/analytics/` Python pipeline to correlate track performance against creative metadata in `SERIES_PLAN.md`.
+2. Generate a data-driven lyrics and genre brief to feed into Phase 1.
 
 ---
 
@@ -162,162 +182,104 @@ Example: The Brewery Theorem.wav  OR  Six Grains.mp3
 
 ---
 
-### Phase 3 — Audio Transcription & Acoustic Analytics (Agent Task)
+### Phase 3 — Audio Transcription & Ground-Truth Lyric Alignment (Agent Task)
 
-Before designing visuals, keyframes, or animations, measure the audio track to obtain millisecond-accurate timing and acoustic metrics.
+**Skill:** [`point-cloud-video-director`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-video-director/SKILL.md)
 
-**Agent Responsibilities:**
-1. **Transcribe with Faster-Whisper**: Extract word-level and sentence-level timestamps, duration, speech rates (Words Per Minute, Words Per Second, Syllables Per Second), and confidence scores.
-2. **Acoustic Profiling with Librosa**:
-   - Precise global BPM tempo and 4/4 beat grid (`bar_seconds = 240 / BPM`).
-   - Root Mean Square (RMS) energy envelope over time (loudness dynamics).
-   - Spectral centroid (brightness / timbral curve).
-   - Vocal band energy ratio (300 Hz – 3400 Hz).
-3. **Outputs**:
-   - `audio_timeline.json`: Complete machine-readable timeline used by animation and video scripts.
-   - `the_[track]_audio_analysis.md`: Diagnostic report detailing tempo, pacing variation (e.g. 88 WPM to 470 WPM in rap verses), and emotional arc.
-
----
-
-### Phase 4 — Visual Theme & Cover Art Generation (Agent Task)
-
-Cover art and posters are generated using the **1-Million Dot Pure Black & White (Monochrome Binary) Engine**, codified in [`.agents/skills/point-cloud-cover-artist/SKILL.md`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-cover-artist/SKILL.md). This establishes a unified visual identity directly matching the avant-garde mathematical aesthetic of the official music videos.
+Before designing storyboards or rendering visuals, extract millisecond-accurate timing and lock every spoken/sung line verbatim to `LYRICS.md`.
 
 **Agent Responsibilities:**
-1. Generate cover art and promotional posters via `_tools/coverart/generate_point_cloud_cover.py`.
-2. **Strict Binary Palette:** Pure Solid White (`#FFFFFF`) canvas and Pure Solid Black (`#000000`) dots and typography. Strictly zero grayscale, zero color tints, zero feathering.
-3. **1,000,000 Point Density:** 300,000 ambient floating cosmic points and 700,000 volumetric 3D sculpture points matching the track's mathematical narrative.
-4. **Standard Output Formats:**
-   - **Landscape Master:** 16:9 widescreen (**3840×2160 4K UHD** / **1920×1080**) for YouTube Video Cover & Thumbnail.
-   - **Square Album Master:** 1:1 square (**3000×3000**) for Spotify/Apple Music and vinyl covers.
-   - **Vertical Fine-Art Poster:** **2400×3400** for high-resolution physical prints and social feeds.
-5. **Dynamic Typographic Shielding:** Text bounding boxes deflect particles, ensuring 100% legibility and zero character collision.
-
-*(Historical note)*: Released tracks 01–05 utilized Nano Banana (Gemini) and early Volume 2 tracks utilized FLUX.1/FLUX.2 photorealistic chiaroscuro (`_tools/coverart/generate_cover.py`). Going forward, the 1-Million Dot Pure B&W engine is the studio master standard.
-
-**File naming convention:**
-```
-[Track Name] ([Version]) - Cover.png  (16:9 Widescreen Master)
-[Track Name] - Cover (1x1 Square).png (1:1 Album Master)
-[Track Name] - Poster (Vertical Fine Art).png (Poster)
-Example: The Drug That Saved Me (V1) - Cover.png
-```
+1. **Transcribe with Faster-Whisper & Profile with Librosa**: Extract word-level timestamps, global BPM tempo, 4/4 beat grid (`bar_seconds = 240 / BPM`), RMS energy envelope, and spectral centroid.
+2. **Ground-Truth Alignment**: Align all transcribed segments against `LYRICS.md` to eliminate Whisper hallucinations, fix dropped/misheard words, enforce monotonically increasing timestamps within track duration, and populate `words[]`, `is_chorus`, and `is_hero` flags.
+3. **Exit Gate**: `audio_timeline.json` exists for every track with `0` hallucinations, `100%` verbatim `LYRICS.md` text fidelity, and monotonic timestamps.
 
 ---
 
-### Phase 5 — Video Production Engine: Manim Animation & AI Video (Agent Task)
+### Phase 4 — 30-Sculpture Storyboard Planning (Agent Task)
 
-The master video production utilizes **Python Manim** (Manim Community Edition) to produce frame-accurate mathematical, geometric, and biographical animated videos synchronized to `audio_timeline.json`.
+**Skill:** [`point-cloud-video-director`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-video-director/SKILL.md)
 
-#### Modular Manim Architecture (`_manim/`):
-```
-[Track Folder]/
-└── _manim/
-    ├── theme.py               # Color palette (Dublin 1899, vintage dark slate, amber gold), glass cards, typography
-    ├── audio_sync.py          # Timing helper loading audio_timeline.json cues
-    ├── scenes/
-    │   ├── scene_01_intro.py         # Section 1: Atmospheric intro & problem setup
-    │   ├── scene_02_verse1.py        # Section 2: Historical context & sampling histograms
-    │   ├── scene_03_chorus1.py       # Section 3: Distribution emergence & heavy tails
-    │   ├── scene_04_verse2.py        # Section 4: Biographical narrative & academic network
-    │   ├── scene_05_chorus2.py       # Section 5: Dynamic parameter sweep (df = nu -> infinity)
-    │   ├── scene_06_verse3_proof.py  # Section 6: Formula-to-Flow rapid step-by-step proof
-    │   ├── scene_07_chorus3.py       # Section 7: Hypothesis testing, rejection tails, confidence intervals
-    │   ├── scene_08_bridge.py        # Section 8: Minimal philosophical reflection
-    │   └── scene_09_outro.py         # Section 9: Historical resolution & eternal legacy
-    └── build_full_movie.py    # Batch renderer, concat assembler, and FFmpeg muxer
-```
-
-#### Video Encoding & Muxing Standards:
-- **Mandatory 1K Standard:** All production master scenes MUST be rendered at Full HD 1080p60 (`-pqh`, 1920×1080 @ 60fps). Lower resolutions (480p15 `-pql`, 720p30 `-pqm`) are strictly permitted only for quick local previews and scene debugging.
-- Concatenated silent video muxed with master audio (`.wav` or `.mp3`) via FFmpeg into:
-  - **Pipeline A (Lossless Master):** 1080p60 H.264 video + PCM / Copy audio in MP4 container.
-  - **Pipeline B (320kbps Web Master):** 1080p60 H.264 video + 320kbps AAC 48kHz stereo.
-  - **Global Metadata Tags:** `-metadata:g title="..." -metadata:g artist="Rishav Saigal" -metadata:g copyright="2026 Rishav Saigal" ...`
-- **Mandatory Post-Generation QA Gate (Zero-Overlap Standard):** Video production is **never complete upon rendering/muxing**. The agent must execute the post-generation frame verification protocol (Rule 15): extract still frames across all scenes directly from the final `.mp4` and visually certify that all typography and container boundaries have zero character collisions and zero overflow.
-
-*(Alternative/Hybrid AI Video via Wan 2.2 FLF2V)*: If AI video clips are requested, use `_tools/videogen/plan_scenes.py`, `generate_keyframes.py`, and `generate_scenes.py` following the 4-step human-gated workflow.
+**Agent Responsibilities:**
+1. Build or verify the volume's 30-sculpture 3D point-cloud atlas (e.g., `_tools/videogen/point_cloud_atlas_vol4.py`) with 30 distinct mathematical/biographical motifs.
+2. Generate `point_cloud_story_analysis.json` mapping every lyric slot (`slot_start`..`slot_end`) continuously from `0.00s` to track end, beat-quantized to BPM.
+3. **Strict Non-Repetition Rule**: Chorus lines reprise the track's signature chorus motif (`is_chorus_motif: true`); non-chorus slots MUST have `non_chorus_repeat_count == 0`.
+4. **Exit Gate**: `point_cloud_story_analysis.json` covers `0.00s`..track end with `0` non-chorus repeats and every `shape_id` present in the atlas.
 
 ---
 
-### Phase 6 — YouTube Upload Packages (Per Track)
+### Phase 5 — 4K Binary Cover Art & Posters (Agent Task)
 
-Provide a complete, copy-paste ready YouTube upload package for each track in the volume.
+**Skill:** [`point-cloud-cover-artist`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-cover-artist/SKILL.md)
+
+Cover art and posters are generated using the **1-Million Dot Pure Black & White (Monochrome Binary) Engine** so every track's visual identity matches its music video.
+
+**Agent Responsibilities:**
+1. Generate 3 standard PNG formats per track via `_tools/coverart/generate_point_cloud_cover.py` (or the volume's cover generator):
+   - **Landscape 4K Master (YouTube Thumbnail):** `[Track Title] - Cover (16x9 4K).png` — `3840×2160`, strictly `<= 2 MB` (2,097,152 bytes) for YouTube Data API v3 thumbnail upload.
+   - **Square Album Master:** `[Track Title] - Cover (1x1 Square).png` — `3000×3000`.
+   - **Vertical Fine-Art Poster:** `[Track Title] - Poster (Vertical Fine Art).png` — `2400×3400`.
+2. **Strict Binary Palette**: Pure Solid White (`#FFFFFF`) canvas and Pure Solid Black (`#000000`) dots and typography (`unique pixel values subset of {0, 255}`). Strictly zero grayscale, zero color tints.
+3. **Dynamic Typographic Shielding**: Text bounding boxes deflect particles, ensuring 100% legibility and zero character collision.
+4. **Exit Gate**: All 3 formats per track exist, pass exact dimensions and `{0, 255}` binary pixel check, and 16:9 4K thumbnail is `<= 2 MB`.
+
+---
+
+### Phase 6 — 1M-Dot Video Rendering, Web Copy & 16-Frame QA Gate (Agent Task)
+
+**Skill:** [`point-cloud-video-director`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-video-director/SKILL.md)
+
+**Agent Responsibilities:**
+1. **Render 1080p60 Master**: Execute the ModernGL + Numba 1-million dot renderer (`_tools/videogen/render_point_cloud_video.py`) piped to FFmpeg NVENC H.264 (`1920×1080`, `60/1` fps, `yuv420p`, `>= 35 Mbps`) + `320kbps` AAC `48kHz` stereo audio with global metadata tags (`title`, `artist="Rishav Saigal"`, `album`, `copyright="2026 Rishav Saigal"`):
+   - Output: `[Track Title] (Official Video 1080p60).mp4`
+2. **Transcode Web Distribution Copy**: Transcode to H.264 Main Profile (`9–16 Mbps`), `320kbps` AAC, `-movflags +faststart` (`moov` atom before `mdat`), preserving global metadata tags:
+   - Output: `[Track Title] (Official Video 1080p60) [Web 320kbps].mp4`
+3. **Mandatory 16-Frame Post-Generation QA Gate (Rule 15)**: Extract 16 evenly-spaced stills from the final `.mp4` into `qa_frames_1m_v2/` and visually inspect + verify pixel monochrome integrity (zero color tint, zero blank frames, zero typography overlap).
+4. **Exit Gate**: Both `.mp4` files pass FFprobe spec + A/V duration sync (`<= 0.15s` delta) and all 16 QA frames pass visual and pixel inspection.
+
+---
+
+### Phase 7 — YouTube Metadata & 8-Pillar Pre-Upload Sanity Audit (Agent Task)
+
+**Skills:** [`youtube-optimizer`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/youtube-optimizer/SKILL.md) (7A) + [`youtube-uploader`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/youtube-uploader/SKILL.md) (7B)
 
 > [!IMPORTANT]
-> **No Angled Brackets**: YouTube descriptions do not allow angled brackets (`<` or `>`) as they are treated as invalid/unsafe HTML characters. Avoid using `<` or `>` (e.g. use "at least" or "greater than or equal to" instead of `>=`).
+> **No Angled Brackets & Empty Link Policy (Rule 9):** YouTube descriptions do not allow angled brackets (`<` or `>`). Never leave placeholder URLs (`[Flow Music URL]`, `TBD`) in `YOUTUBE_METADATA.md` — ask the user for real Flow Music links first or omit the section cleanly until provided.
 
-#### Title Format:
-```
-[Track Name] – [Subtitle / Theme Tagline] (Official [Genre Label])
-Example: The Brewery Theorem – Small Samples & Student's t-Test (Official Country-Rock)
-```
-
-#### Description Template:
-```
-🚀 [Hook sentence — what is this track about and what feeling does it evoke?]
-
-[2–3 sentence expanded description of the theme and journey of the track.]
-
----
-⏱️ TIMESTAMPS:
-0:00 - Dublin 1899 & The Six Grains
-0:16 - Verse 1: The Brewery & Small Sample Limits
-0:48 - Chorus: Signed by Student (t-Distribution)
-1:07 - Verse 2: 38 Years as Head Brewer
-1:34 - Chorus: Degrees of Freedom Convergence
-1:53 - Verse 3: The Small Sample Formula Proof
-2:07 - Chorus: Hypothesis Testing & Confidence Intervals
-2:25 - Bridge: The Unmarked Page
-2:48 - Outro: William Sealy Gosset & Eternal Legacy
-
----
-🎵 Listen / Stream the Original Track:
-[Flow Music URL]
-
----
-🛠️ CREDITS & PRODUCTION:
-• Composed & Produced by: Rishav Saigal
-• Mathematical Animation: Python Manim Community Edition
-• Production Platforms: Google Flow Music & Hugging Face FLUX
-• Genre: [Genre String]
-
-© 2026 Rishav Saigal. All rights reserved.
-
-[Hashtags — 10–15 relevant tags]
-```
-
-
-**Reference — Machine Minds Ignite LinkedIn Post:**
-```
-When you have nothing to do on a Sunday night, this is what you do. 👇
-
-I channeled the entire journey of AI—from early statistics and machine learning to deep learning and Gen AI—into a heavy, motivational cyber-metal anthem called Machine Minds Ignite 🚀🔥
-
-How the creative stack came together:
-🎵 @Flow Music: Used to seamlessly engineer my conceptual tech timeline into a high-octane metal track.
-🤖 @Google & @Gemini: Powering the core AI tools that made this musical workflow possible.
-🎨 @Nano Banana: Handled the visual side, generating the gritty, futuristic laboratory artwork.
-
-Kudos to these incredible tech labs—the speed at which we can go from a late-night idea to a fully realized, polished multimedia asset is absolutely mind-blowing. 🤯
-
-Check out the quick video breakdown here: https://youtube.com/shorts/LI4Oh8Bt0lE?si=rZkQga197iV7SXjR
-
-#AIMusic #DataScience #CyberMetal #Innovation #SideProject #ArtificialIntelligence #GenerativeAI #MachineLearning #DeepLearning #TechCommunity #Metalcore #IndustrialMetal #TechInnovation #NanoBanana #FlowMusic #GoogleAI #Gemini
-```
+**Agent Responsibilities:**
+1. **Phase 7A (`youtube-optimizer`)**: Create `YOUTUBE_METADATA.md` per track with `## VIDEO TITLE` (`<= 100` chars), `## VIDEO DESCRIPTION` (with monotonically increasing `0:00` chapters, Flow Music link, credits, hashtags), and `## TAGS` (`<= 500` effective chars, volume-specific tag present, prior-volume tags excluded).
+2. **Phase 7B (`_tools/qa/audit_volume.py`)**: Run the automated 8-pillar Volume Sanity Auditor across all tracks (Audio & Lyrics, Storyboard, 1080p60 Master, Web 320kbps Copy, 16 QA Stills, 4K Binary Covers, YouTube Metadata + `upload_youtube.py --dry-run`, and Git Secret Hygiene):
+   ```powershell
+   cmd /c """_tools\videogen\.venv\Scripts\python.exe"" _tools\qa\audit_volume.py --vol-dir ""<Volume Folder>"" --playlist-title ""Statistics | Vol N - <Title>"" --vol-tag <VolumeTag>"
+   ```
+3. **Exit Gate**: `audit_volume.py` exits `0` with `0 FAILED` across all 8 pillars before any live YouTube API write is attempted.
 
 ---
 
-### Phase 7 — LinkedIn Newsletter Article (Agent Task)
+### Phase 8 — YouTube Upload & Separate Volume Playlist (Agent Task)
 
-Generate a short, concise article for the LinkedIn Newsletter **"Algorhythm Chronicles"** linking to the released track. Follow the guidelines and template defined in the **`article-writer`** workspace skill at [.agents/skills/article-writer/SKILL.md](file:///.agents/skills/article-writer/SKILL.md).
+**Skill:** [`youtube-uploader`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/youtube-uploader/SKILL.md)
 
-#### Newsletter Article Template:
-1. **Headline & Video Embed (Always First):** Place the official YouTube video link prominently as the headline/top section.
-2. **Concise Hook:** A brief paragraph aligning the historical human story to modern data science/AI.
-3. **Short Biography (Human Element):** A summary of the inventor's life and struggle.
-4. **Simple Concept Explanation:** A quick, clear summary of the mathematical/statistical discovery (DO NOT use formulas, equations, or formal mathematical notations).
-5. **Creative Connection & Lyrics:** Rationale for the genre blend, followed by the lyric script.
+**Agent Responsibilities:**
+1. Audit `@algorythmchronicles` with `python _tools\youtube\audit_channel.py` to confirm existing playlists and prevent duplicate uploads.
+2. Upload each track using `python _tools\youtube\upload_youtube.py --track-dir "<dir>" --playlist-title "Statistics | Vol N - <Title>" --privacy public` (or `--privacy unlisted` if user requests private staging first).
+   - **Strict Playlist Separation**: Every volume MUST have its own dedicated playlist (`Statistics | Vol N - <Title>`). Never append new volume tracks into a previous volume's playlist.
+3. Attach each track's 4K 16:9 thumbnail (`<= 2 MB`), verify live status/privacy/playlist membership via `audit_channel.py`, and record all live YouTube URLs and playlist URL.
+4. **Exit Gate**: All tracks are live with confirmed URLs, custom 4K thumbnails, and verified placement in the Volume's own playlist.
+
+---
+
+### Phase 9 — Volume Banner, LinkedIn Editorial & Git Closeout (Agent Task)
+
+**Skills:** [`point-cloud-cover-artist`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/point-cloud-cover-artist/SKILL.md) (9A) + [`article-writer`](file:///e:/Workspace/AI%20Music%20Studio/.agents/skills/article-writer/SKILL.md) (9B)
+
+**Agent Responsibilities:**
+1. **Phase 9A — Unified Volume Cover & Article Banner**: Generate the unified pure B&W Volume artwork (`Vol N - <Title> - Article Banner (16x9).png` `1920×1080` and `Vol N - <Title> - Cover (1x1 Square).png` `3000×3000`) uniting the volume's signature motifs.
+2. **Phase 9B — LinkedIn Newsletter & Launch Post (`article-writer`)**:
+   - Write `ARTICLE.md` (LinkedIn Newsletter *"Algorhythm Chronicles"*) embedding the real YouTube playlist and track URLs, concise human story, accessible non-formula statistical intuition, and creative connection.
+   - Write `LINKEDIN_POST.md` (short punchy launch post with playlist link and newsletter link).
+3. **Phase 9C — Registry & Git Closeout**:
+   - Once the user shares the published LinkedIn Newsletter and Launch Post URLs, record all YouTube + LinkedIn URLs in `STATUS.md` and log the release in `CHANGELOG.md`.
+   - Commit all tracked assets on `release` (verifying zero `.mp4`, OAuth secrets, or tokens are staged).
 
 ---
 
