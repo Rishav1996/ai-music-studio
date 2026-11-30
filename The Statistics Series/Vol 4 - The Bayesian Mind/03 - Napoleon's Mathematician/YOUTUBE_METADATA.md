@@ -18,6 +18,9 @@
 Napoleon's Mathematician – Pierre-Simon Laplace & Bayesian Inference (Official Nu-Disco / EDM)
 ```
 
+**Live YouTube URL:** https://youtu.be/5KQRa7K_ebs  
+**Live Playlist URL:** https://www.youtube.com/playlist?list=PLBDjY_pE6Dxw
+
 ---
 
 ## VIDEO DESCRIPTION
@@ -42,6 +45,10 @@ Pierre-Simon Laplace (1749–1827) turned inverse probability into the sweeping 
 2:20 - Chorus: Anthemic Electro-Pop Peak
 2:35 - Bridge: Crowns Turn to Dust, the Rule Stays the Same
 2:46 - Outro: Shift With the Tide
+
+---
+🎵 Listen / Stream the Original Track:
+https://www.flowmusic.app/song/07d58122-55cb-417f-bdbe-5cefcf4fe6f2
 
 ---
 🛠️ CREDITS & PRODUCTION:

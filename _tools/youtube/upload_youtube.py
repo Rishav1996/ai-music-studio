@@ -226,6 +226,7 @@ def validate_upload_payload(
 
 def get_authenticated_youtube(client_secret_path: Path, token_path: Path):
     """Performs or refreshes OAuth 2.0 credentials for YouTube Data API v3."""
+    from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
@@ -236,8 +237,12 @@ def get_authenticated_youtube(client_secret_path: Path, token_path: Path):
 
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
-            creds.refresh(Request())
-        else:
+            try:
+                creds.refresh(Request())
+            except RefreshError:
+                print("  Cached OAuth token was revoked or expired; launching fresh browser OAuth consent...", flush=True)
+                creds = None
+        if not creds or not creds.valid:
             flow = InstalledAppFlow.from_client_secrets_file(str(client_secret_path), SCOPES)
             creds = flow.run_local_server(port=0, prompt="consent")
         token_path.parent.mkdir(parents=True, exist_ok=True)
@@ -370,6 +375,7 @@ def main() -> None:
     parser.add_argument("--chunk-mb", type=float, default=8.0, help="Resumable chunk size in MB (multiple of 0.25 MB)")
     parser.add_argument("--no-notify", action="store_true", help="Pass notifySubscribers=False on videos.insert")
     parser.add_argument("--synthetic-media", action="store_true", help="Set status.containsSyntheticMedia=True")
+    parser.add_argument("--position", type=int, default=None, help="Optional 0-based playlist position (default: append in order)")
     parser.add_argument("--client-secret", help="Optional explicit path to Google OAuth client_secret*.json")
     parser.add_argument("--dry-run", action="store_true", help="Validate payload and print exact plan without calling write APIs")
     args = parser.parse_args()
@@ -475,18 +481,18 @@ def main() -> None:
     if playlist_contains_video(youtube, playlist_id, video_id):
         print(f"  Skipped insert: videoId={video_id} already in playlist {playlist_id}", flush=True)
     else:
+        item_snippet = {
+            "playlistId": playlist_id,
+            "resourceId": {
+                "kind": "youtube#video",
+                "videoId": video_id,
+            },
+        }
+        if args.position is not None:
+            item_snippet["position"] = args.position
         youtube.playlistItems().insert(
             part="snippet",
-            body={
-                "snippet": {
-                    "playlistId": playlist_id,
-                    "position": 0,
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": video_id,
-                    },
-                }
-            },
+            body={"snippet": item_snippet},
         ).execute()
         print(f"  Added videoId={video_id} to playlist {playlist_id}", flush=True)
 

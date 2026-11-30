@@ -18,6 +18,9 @@
 Solitaire – Stanisław Ulam, John von Neumann & Monte Carlo Simulation (Official EDM / Synth-Rock)
 ```
 
+**Live YouTube URL:** https://youtu.be/GE-tXyxMH0k  
+**Live Playlist URL:** https://www.youtube.com/playlist?list=PLBDjY_pE6Dxw
+
 ---
 
 ## VIDEO DESCRIPTION
@@ -42,6 +45,10 @@ Playing endless hands of solitaire on his hospital bedsheet, Polish-American mat
 2:17 - Chorus: Festival Peak — Out of Noise, the Shape Breaks Free
 2:37 - Bridge: From a Sickbed Deck to Digital Worlds
 2:48 - Outro: Deal the Deck... Monte Carlo!
+
+---
+🎵 Listen / Stream the Original Track:
+https://www.flowmusic.app/song/524b2b49-f42d-4b4b-9e6d-7c8153d60e21
 
 ---
 🛠️ CREDITS & PRODUCTION:

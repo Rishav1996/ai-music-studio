@@ -127,4 +127,8 @@ Codified from Google's official **Uploading a Video** guide (`developers.google.
 
 | Track | Video ID | Playlist ID | Status |
 |---|---|---|---|
-| **Track 01 — What the Minister Didn't Publish** | `lWm3rBysDyc` (`https://youtu.be/lWm3rBysDyc`) | `PLBDjY_pE6Dxw` (`Statistics \| Vol 4 - The Bayesian Mind`) | Uploaded (`unlisted`, `processed`, 4K UHD thumbnail active) |
+| **Track 01 — What the Minister Didn't Publish** | `lWm3rBysDyc` (`https://youtu.be/lWm3rBysDyc`) | `PLBDjY_pE6Dxw` (`Statistics \| Vol 4 - The Bayesian Mind`) | Live (`public`, `processed`, 4K UHD thumbnail active) |
+| **Track 02 — The Friend Who Told the World** | `U4SNg1Trvuc` (`https://youtu.be/U4SNg1Trvuc`) | `PLBDjY_pE6Dxw` (`Statistics \| Vol 4 - The Bayesian Mind`) | Live (`public`, 4K UHD thumbnail active) |
+| **Track 03 — Napoleon's Mathematician** | `5KQRa7K_ebs` (`https://youtu.be/5KQRa7K_ebs`) | `PLBDjY_pE6Dxw` (`Statistics \| Vol 4 - The Bayesian Mind`) | Live (`public`, 4K UHD thumbnail active) |
+| **Track 04 — Solitaire** | `GE-tXyxMH0k` (`https://youtu.be/GE-tXyxMH0k`) | `PLBDjY_pE6Dxw` (`Statistics \| Vol 4 - The Bayesian Mind`) | Live (`public`, 4K UHD thumbnail active) |
+| **Track 05 — Ninety-Eight Years of Being Right** | `MkZYFHOcVLc` (`https://youtu.be/MkZYFHOcVLc`) | `PLBDjY_pE6Dxw` (`Statistics \| Vol 4 - The Bayesian Mind`) | Live (`public`, 4K UHD thumbnail active) |

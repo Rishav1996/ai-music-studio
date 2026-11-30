@@ -18,6 +18,9 @@
 Ninety-Eight Years of Being Right – Harold Jeffreys & Objective Bayesianism (Official Pop / EDM)
 ```
 
+**Live YouTube URL:** https://youtu.be/MkZYFHOcVLc  
+**Live Playlist URL:** https://www.youtube.com/playlist?list=PLBDjY_pE6Dxw
+
 ---
 
 ## VIDEO DESCRIPTION
@@ -42,6 +45,10 @@ When Sir Harold Jeffreys (1891–1989) published Theory of Probability in 1939, 
 2:18 - Chorus: Peak Festival Finale
 2:34 - Bridge: Ninety-Eight, I Saw the Dawn
 2:41 - Outro: The Future's Bright... Stand Your Ground
+
+---
+🎵 Listen / Stream the Original Track:
+https://www.flowmusic.app/song/30eefabd-1bfb-419e-a02e-f41e4e0d32fa
 
 ---
 🛠️ CREDITS & PRODUCTION:

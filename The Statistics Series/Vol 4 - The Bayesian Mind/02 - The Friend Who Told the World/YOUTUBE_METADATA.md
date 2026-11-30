@@ -18,6 +18,9 @@
 The Friend Who Told the World – Richard Price & Preserving Bayes' Theorem (Official Pop / Country)
 ```
 
+**Live YouTube URL:** https://youtu.be/U4SNg1Trvuc  
+**Live Playlist URL:** https://www.youtube.com/playlist?list=PLBDjY_pE6Dxw
+
 ---
 
 ## VIDEO DESCRIPTION
@@ -42,6 +45,10 @@ When English minister Thomas Bayes passed away, his family asked his close frien
 2:25 - Chorus: Anthemic Final Hook
 2:41 - Bridge: You Wrote It Down, I Set It Free
 2:50 - Outro: Never Meant to Die
+
+---
+🎵 Listen / Stream the Original Track:
+https://www.flowmusic.app/song/94bc8494-4b0f-48b1-9d6f-c0dc95cf8e11
 
 ---
 🛠️ CREDITS & PRODUCTION:
