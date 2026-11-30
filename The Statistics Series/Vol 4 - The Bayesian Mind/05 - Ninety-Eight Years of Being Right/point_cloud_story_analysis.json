@@ -459,7 +459,7 @@
   "story_summary": {
     "derivation_mode": "lyric_completion_and_energy_shift_rules",
     "timing_rule": "Pure lyric-phrase word completion + measured 4-bar downbeat energy shifts (snapped <= 0.35s to Librosa beats)",
-    "total_objects": 35,
+    "total_objects": 36,
     "lexicon_capacity": 30,
     "chorus_signature_shapes": {
       "stand your ground when the whole room doubts": "parting_doorway",
@@ -467,7 +467,7 @@
       "ninety eight years in the cold night light": "chapel_candle",
       "wait long enough and the future's bright": "ascending_staircase"
     },
-    "non_chorus_unique_shapes": 21,
+    "non_chorus_unique_shapes": 24,
     "non_chorus_repeat_count": 0,
     "chorus_non_chorus_disjoint": true
   },
@@ -917,25 +917,25 @@
     },
     {
       "index": 12,
-      "shape_id": "ascending_staircase",
-      "shape_name": "5-Tier Iterative Staircase",
-      "story_role": "ascent",
-      "is_chorus_motif": true,
+      "shape_id": "drawer_sealed_envelope",
+      "shape_name": "Desk Drawer & Wax-Sealed Envelope",
+      "story_role": "archive",
+      "is_chorus_motif": false,
       "kind": "vocal",
-      "section": "Chorus",
-      "lyric": "Wait long enough and the future's bright!",
+      "section": "Drop",
+      "lyric": "Wait long enough!",
       "compound_clauses": [],
       "slot_start": 56.192,
-      "slot_end": 65.829,
-      "slot_duration": 9.637,
-      "slot_beats": 18.87,
+      "slot_end": 60.325,
+      "slot_duration": 4.133,
+      "slot_beats": 8.09,
       "freeze_start": 56.052,
       "transition_in_start": 56.192,
       "transition_in_end": 57.214,
       "transition_beats": 2.0,
-      "transition_morph_name": "cantilever_step_rise",
+      "transition_morph_name": "orthogonal_box_enclose",
       "hero_anim_start": 57.214,
-      "hero_anim_end": 65.829,
+      "hero_anim_end": 60.325,
       "hero_beat_timestamps": [
         57.3068,
         57.8177,
@@ -943,9 +943,41 @@
         58.8161,
         59.3038,
         59.8146,
-        60.3254,
-        60.8363,
-        61.3239,
+        60.3254
+      ],
+      "avg_rms_raw": 0.1652,
+      "avg_rms_norm": 0.742,
+      "energy_tier": "drive",
+      "spectral_centroid_hz": 2861.0,
+      "vocal_band_ratio": 0.406,
+      "sub_bass_peak": 0.988,
+      "because_link": "Morphs from 3D Likelihood-Ratio Wave Lattice into Desk Drawer & Wax-Sealed Envelope (2.0 beats) BECAUSE story shifts to 'Wait long enough!'. 1M particle field disperses from 3D Likelihood-Ratio Wave Lattice along beat turbulence into Desk Drawer & Wax-Sealed Envelope."
+    },
+    {
+      "index": 13,
+      "shape_id": "rising_horizon_sun",
+      "shape_name": "Rising Sunburst & Ocean Line",
+      "story_role": "vindication",
+      "is_chorus_motif": false,
+      "kind": "vocal",
+      "section": "Drop",
+      "lyric": "Oh-oh, the future's bright!",
+      "compound_clauses": [
+        "Oh-oh",
+        "the future's bright!"
+      ],
+      "slot_start": 60.325,
+      "slot_end": 65.829,
+      "slot_duration": 5.504,
+      "slot_beats": 10.78,
+      "freeze_start": 60.185,
+      "transition_in_start": 60.325,
+      "transition_in_end": 61.347,
+      "transition_beats": 2.0,
+      "transition_morph_name": "horizon_corona_rise",
+      "hero_anim_start": 61.347,
+      "hero_anim_end": 65.829,
+      "hero_beat_timestamps": [
         61.8115,
         62.3224,
         62.8332,
@@ -956,16 +988,16 @@
         65.3177,
         65.8286
       ],
-      "avg_rms_raw": 0.1623,
-      "avg_rms_norm": 0.729,
+      "avg_rms_raw": 0.1602,
+      "avg_rms_norm": 0.719,
       "energy_tier": "drive",
-      "spectral_centroid_hz": 2979.2,
-      "vocal_band_ratio": 0.453,
-      "sub_bass_peak": 0.988,
-      "because_link": "Morphs from 3D Likelihood-Ratio Wave Lattice into 5-Tier Iterative Staircase (2.0 beats) BECAUSE story shifts to 'Wait long enough and the future's bright!'. 1M particle field disperses from 3D Likelihood-Ratio Wave Lattice along beat turbulence into 5-Tier Iterative Staircase."
+      "spectral_centroid_hz": 3067.6,
+      "vocal_band_ratio": 0.489,
+      "sub_bass_peak": 0.921,
+      "because_link": "Morphs from Desk Drawer & Wax-Sealed Envelope into Rising Sunburst & Ocean Line (2.0 beats) BECAUSE story shifts to 'Oh-oh, the future's bright!'. 1M particle field disperses from Desk Drawer & Wax-Sealed Envelope along beat turbulence into Rising Sunburst & Ocean Line."
     },
     {
-      "index": 13,
+      "index": 14,
       "shape_id": "biplane_vortices",
       "shape_name": "Vintage Biplane & Wingtip Vortices",
       "story_role": "momentum",
@@ -998,10 +1030,10 @@
       "spectral_centroid_hz": 3272.7,
       "vocal_band_ratio": 0.471,
       "sub_bass_peak": 0.848,
-      "because_link": "Morphs from 5-Tier Iterative Staircase into Vintage Biplane & Wingtip Vortices (1.5 beats) BECAUSE story shifts to ''. 1M particle field disperses from 5-Tier Iterative Staircase along beat turbulence into Vintage Biplane & Wingtip Vortices."
+      "because_link": "Morphs from Rising Sunburst & Ocean Line into Vintage Biplane & Wingtip Vortices (1.5 beats) BECAUSE story shifts to ''. 1M particle field disperses from Rising Sunburst & Ocean Line along beat turbulence into Vintage Biplane & Wingtip Vortices."
     },
     {
-      "index": 14,
+      "index": 15,
       "shape_id": "hourglass_pendulum",
       "shape_name": "Particle Hourglass & Escapement",
       "story_role": "time",
@@ -1046,7 +1078,7 @@
       "because_link": "Morphs from Vintage Biplane & Wingtip Vortices into Particle Hourglass & Escapement (2.0 beats) BECAUSE story shifts to 'Forty winters came and went / Every page was time well spent'. 1M particle field disperses from Vintage Biplane & Wingtip Vortices along beat turbulence into Particle Hourglass & Escapement."
     },
     {
-      "index": 15,
+      "index": 16,
       "shape_id": "iterative_posterior_shells",
       "shape_name": "Nested Posterior Density Shells",
       "story_role": "convergence",
@@ -1082,10 +1114,10 @@
       "because_link": "Morphs from Particle Hourglass & Escapement into Nested Posterior Density Shells (2.0 beats) BECAUSE story shifts to 'Then the eighties lit the screen'. 1M particle field disperses from Particle Hourglass & Escapement along beat turbulence into Nested Posterior Density Shells."
     },
     {
-      "index": 16,
-      "shape_id": "drawer_sealed_envelope",
-      "shape_name": "Desk Drawer & Wax-Sealed Envelope",
-      "story_role": "archive",
+      "index": 17,
+      "shape_id": "open_treatise_book",
+      "shape_name": "Open Mathematical Treatise",
+      "story_role": "inquiry",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 2: Discovery",
@@ -1099,7 +1131,7 @@
       "transition_in_start": 79.064,
       "transition_in_end": 80.086,
       "transition_beats": 2.0,
-      "transition_morph_name": "orthogonal_box_enclose",
+      "transition_morph_name": "spine_leaf_unfold",
       "hero_anim_start": 80.086,
       "hero_anim_end": 83.058,
       "hero_beat_timestamps": [
@@ -1116,13 +1148,13 @@
       "spectral_centroid_hz": 2078.8,
       "vocal_band_ratio": 0.268,
       "sub_bass_peak": 0.927,
-      "because_link": "Morphs from Nested Posterior Density Shells into Desk Drawer & Wax-Sealed Envelope (2.0 beats) BECAUSE story shifts to 'The sleeping giant woke the machine'. 1M particle field disperses from Nested Posterior Density Shells along beat turbulence into Desk Drawer & Wax-Sealed Envelope."
+      "because_link": "Morphs from Nested Posterior Density Shells into Open Mathematical Treatise (2.0 beats) BECAUSE story shifts to 'The sleeping giant woke the machine'. 1M particle field disperses from Nested Posterior Density Shells along beat turbulence into Open Mathematical Treatise."
     },
     {
-      "index": 17,
-      "shape_id": "open_treatise_book",
-      "shape_name": "Open Mathematical Treatise",
-      "story_role": "inquiry",
+      "index": 18,
+      "shape_id": "compass_navigation_star",
+      "shape_name": "Four-Point Navigation Star",
+      "story_role": "orientation",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Pre-Chorus",
@@ -1136,7 +1168,7 @@
       "transition_in_start": 83.058,
       "transition_in_end": 84.08,
       "transition_beats": 2.0,
-      "transition_morph_name": "spine_leaf_unfold",
+      "transition_morph_name": "radial_needle_snap",
       "hero_anim_start": 84.08,
       "hero_anim_end": 87.075,
       "hero_beat_timestamps": [
@@ -1153,13 +1185,13 @@
       "spectral_centroid_hz": 2484.6,
       "vocal_band_ratio": 0.409,
       "sub_bass_peak": 0.738,
-      "because_link": "Morphs from Desk Drawer & Wax-Sealed Envelope into Open Mathematical Treatise (2.0 beats) BECAUSE story shifts to 'Every critic went to sleep'. 1M particle field disperses from Desk Drawer & Wax-Sealed Envelope along beat turbulence into Open Mathematical Treatise."
+      "because_link": "Morphs from Open Mathematical Treatise into Four-Point Navigation Star (2.0 beats) BECAUSE story shifts to 'Every critic went to sleep'. 1M particle field disperses from Open Mathematical Treatise along beat turbulence into Four-Point Navigation Star."
     },
     {
-      "index": 18,
-      "shape_id": "compass_navigation_star",
-      "shape_name": "Four-Point Navigation Star",
-      "story_role": "orientation",
+      "index": 19,
+      "shape_id": "celestial_telescope",
+      "shape_name": "Brass Observatory Telescope",
+      "story_role": "observation",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Pre-Chorus",
@@ -1173,7 +1205,7 @@
       "transition_in_start": 87.075,
       "transition_in_end": 88.097,
       "transition_beats": 2.0,
-      "transition_morph_name": "radial_needle_snap",
+      "transition_morph_name": "barrel_ring_align",
       "hero_anim_start": 88.097,
       "hero_anim_end": 90.558,
       "hero_beat_timestamps": [
@@ -1189,10 +1221,10 @@
       "spectral_centroid_hz": 2583.8,
       "vocal_band_ratio": 0.515,
       "sub_bass_peak": 0.865,
-      "because_link": "Morphs from Open Mathematical Treatise into Four-Point Navigation Star (2.0 beats) BECAUSE story shifts to 'While my silent seed ran deep!'. 1M particle field disperses from Open Mathematical Treatise along beat turbulence into Four-Point Navigation Star."
+      "because_link": "Morphs from Four-Point Navigation Star into Brass Observatory Telescope (2.0 beats) BECAUSE story shifts to 'While my silent seed ran deep!'. 1M particle field disperses from Four-Point Navigation Star along beat turbulence into Brass Observatory Telescope."
     },
     {
-      "index": 19,
+      "index": 20,
       "shape_id": "parting_doorway",
       "shape_name": "Parting Sanctuary Doorway",
       "story_role": "threshold",
@@ -1230,10 +1262,10 @@
       "spectral_centroid_hz": 2632.8,
       "vocal_band_ratio": 0.576,
       "sub_bass_peak": 0.72,
-      "because_link": "Morphs from Four-Point Navigation Star into Parting Sanctuary Doorway (2.0 beats) BECAUSE story shifts to 'Stand your ground when the whole room doubts!'. 1M particle field disperses from Four-Point Navigation Star along beat turbulence into Parting Sanctuary Doorway."
+      "because_link": "Morphs from Brass Observatory Telescope into Parting Sanctuary Doorway (2.0 beats) BECAUSE story shifts to 'Stand your ground when the whole room doubts!'. 1M particle field disperses from Brass Observatory Telescope along beat turbulence into Parting Sanctuary Doorway."
     },
     {
-      "index": 20,
+      "index": 21,
       "shape_id": "billiard_table",
       "shape_name": "1763 Bayes Billiard Table",
       "story_role": "experiment",
@@ -1270,7 +1302,7 @@
       "because_link": "Morphs from Parting Sanctuary Doorway into 1763 Bayes Billiard Table (2.0 beats) BECAUSE story shifts to 'Time will turn the tables round'. 1M particle field disperses from Parting Sanctuary Doorway along beat turbulence into 1763 Bayes Billiard Table."
     },
     {
-      "index": 21,
+      "index": 22,
       "shape_id": "chapel_candle",
       "shape_name": "Chapel Arch & Taper Candle",
       "story_role": "vigil",
@@ -1306,7 +1338,7 @@
       "because_link": "Morphs from 1763 Bayes Billiard Table into Chapel Arch & Taper Candle (2.0 beats) BECAUSE story shifts to 'Ninety-eight years in the cold night light'. 1M particle field disperses from 1763 Bayes Billiard Table along beat turbulence into Chapel Arch & Taper Candle."
     },
     {
-      "index": 22,
+      "index": 23,
       "shape_id": "ascending_staircase",
       "shape_name": "5-Tier Iterative Staircase",
       "story_role": "ascent",
@@ -1342,7 +1374,7 @@
       "because_link": "Morphs from Chapel Arch & Taper Candle into 5-Tier Iterative Staircase (1.5 beats) BECAUSE story shifts to 'Wait long enough and the future's bright!'. 1M particle field disperses from Chapel Arch & Taper Candle along beat turbulence into 5-Tier Iterative Staircase."
     },
     {
-      "index": 23,
+      "index": 24,
       "shape_id": "rolling_dice_cards",
       "shape_name": "Tumbling Monte Carlo Dice",
       "story_role": "stochastic",
@@ -1400,10 +1432,10 @@
       "because_link": "Morphs from 5-Tier Iterative Staircase into Tumbling Monte Carlo Dice (2.0 beats) BECAUSE story shifts to ''. 1M particle field disperses from 5-Tier Iterative Staircase along beat turbulence into Tumbling Monte Carlo Dice."
     },
     {
-      "index": 24,
-      "shape_id": "celestial_telescope",
-      "shape_name": "Brass Observatory Telescope",
-      "story_role": "observation",
+      "index": 25,
+      "shape_id": "revolving_globe",
+      "shape_name": "Latitudinal Point-Cloud Globe",
+      "story_role": "reach",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 3: Groove-to-Flow",
@@ -1417,7 +1449,7 @@
       "transition_in_start": 121.464,
       "transition_in_end": 122.486,
       "transition_beats": 2.0,
-      "transition_morph_name": "barrel_ring_align",
+      "transition_morph_name": "spherical_shell_wrap",
       "hero_anim_start": 122.486,
       "hero_anim_end": 125.086,
       "hero_beat_timestamps": [
@@ -1434,13 +1466,13 @@
       "spectral_centroid_hz": 3002.6,
       "vocal_band_ratio": 0.521,
       "sub_bass_peak": 0.872,
-      "because_link": "Morphs from Tumbling Monte Carlo Dice into Brass Observatory Telescope (2.0 beats) BECAUSE story shifts to 'Start with nothing on the scale'. 1M particle field disperses from Tumbling Monte Carlo Dice along beat turbulence into Brass Observatory Telescope."
+      "because_link": "Morphs from Tumbling Monte Carlo Dice into Latitudinal Point-Cloud Globe (2.0 beats) BECAUSE story shifts to 'Start with nothing on the scale'. 1M particle field disperses from Tumbling Monte Carlo Dice along beat turbulence into Latitudinal Point-Cloud Globe."
     },
     {
-      "index": 25,
-      "shape_id": "revolving_globe",
-      "shape_name": "Latitudinal Point-Cloud Globe",
-      "story_role": "reach",
+      "index": 26,
+      "shape_id": "scatter_regression_cloud",
+      "shape_name": "Galton Scatter & Best-Fit Line",
+      "story_role": "trend",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 3: Groove-to-Flow",
@@ -1454,7 +1486,7 @@
       "transition_in_start": 125.086,
       "transition_in_end": 126.108,
       "transition_beats": 2.0,
-      "transition_morph_name": "spherical_shell_wrap",
+      "transition_morph_name": "axis_cloud_align",
       "hero_anim_start": 126.108,
       "hero_anim_end": 129.567,
       "hero_beat_timestamps": [
@@ -1472,13 +1504,13 @@
       "spectral_centroid_hz": 2490.6,
       "vocal_band_ratio": 0.645,
       "sub_bass_peak": 0.5,
-      "because_link": "Morphs from Brass Observatory Telescope into Latitudinal Point-Cloud Globe (2.0 beats) BECAUSE story shifts to 'Let no hidden bias prevail'. 1M particle field disperses from Brass Observatory Telescope along beat turbulence into Latitudinal Point-Cloud Globe."
+      "because_link": "Morphs from Latitudinal Point-Cloud Globe into Galton Scatter & Best-Fit Line (2.0 beats) BECAUSE story shifts to 'Let no hidden bias prevail'. 1M particle field disperses from Latitudinal Point-Cloud Globe along beat turbulence into Galton Scatter & Best-Fit Line."
     },
     {
-      "index": 26,
-      "shape_id": "scatter_regression_cloud",
-      "shape_name": "Galton Scatter & Best-Fit Line",
-      "story_role": "trend",
+      "index": 27,
+      "shape_id": "sigmoid_ribbon",
+      "shape_name": "Logistic Sigmoid S-Curve",
+      "story_role": "bounds",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 3: Groove-to-Flow",
@@ -1492,7 +1524,7 @@
       "transition_in_start": 129.567,
       "transition_in_end": 130.589,
       "transition_beats": 2.0,
-      "transition_morph_name": "axis_cloud_align",
+      "transition_morph_name": "ribbon_inflection_bend",
       "hero_anim_start": 130.589,
       "hero_anim_end": 133.561,
       "hero_beat_timestamps": [
@@ -1509,13 +1541,13 @@
       "spectral_centroid_hz": 2938.3,
       "vocal_band_ratio": 0.4,
       "sub_bass_peak": 0.806,
-      "because_link": "Morphs from Latitudinal Point-Cloud Globe into Galton Scatter & Best-Fit Line (2.0 beats) BECAUSE story shifts to 'Equal room for what may be'. 1M particle field disperses from Latitudinal Point-Cloud Globe along beat turbulence into Galton Scatter & Best-Fit Line."
+      "because_link": "Morphs from Galton Scatter & Best-Fit Line into Logistic Sigmoid S-Curve (2.0 beats) BECAUSE story shifts to 'Equal room for what may be'. 1M particle field disperses from Galton Scatter & Best-Fit Line along beat turbulence into Logistic Sigmoid S-Curve."
     },
     {
-      "index": 27,
-      "shape_id": "sigmoid_ribbon",
-      "shape_name": "Logistic Sigmoid S-Curve",
-      "story_role": "bounds",
+      "index": 28,
+      "shape_id": "response_saddle",
+      "shape_name": "Response Surface Saddle",
+      "story_role": "optimization",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Verse 3: Groove-to-Flow",
@@ -1529,7 +1561,7 @@
       "transition_in_start": 133.561,
       "transition_in_end": 134.583,
       "transition_beats": 2.0,
-      "transition_morph_name": "ribbon_inflection_bend",
+      "transition_morph_name": "saddle_contour_lift",
       "hero_anim_start": 134.583,
       "hero_anim_end": 137.718,
       "hero_beat_timestamps": [
@@ -1546,10 +1578,10 @@
       "spectral_centroid_hz": 3130.7,
       "vocal_band_ratio": 0.6,
       "sub_bass_peak": 0.762,
-      "because_link": "Morphs from Galton Scatter & Best-Fit Line into Logistic Sigmoid S-Curve (2.0 beats) BECAUSE story shifts to 'Tomorrow proves what you can't see'. 1M particle field disperses from Galton Scatter & Best-Fit Line along beat turbulence into Logistic Sigmoid S-Curve."
+      "because_link": "Morphs from Logistic Sigmoid S-Curve into Response Surface Saddle (2.0 beats) BECAUSE story shifts to 'Tomorrow proves what you can't see'. 1M particle field disperses from Logistic Sigmoid S-Curve along beat turbulence into Response Surface Saddle."
     },
     {
-      "index": 28,
+      "index": 29,
       "shape_id": "parting_doorway",
       "shape_name": "Parting Sanctuary Doorway",
       "story_role": "threshold",
@@ -1584,10 +1616,10 @@
       "spectral_centroid_hz": 2915.6,
       "vocal_band_ratio": 0.425,
       "sub_bass_peak": 0.869,
-      "because_link": "Morphs from Logistic Sigmoid S-Curve into Parting Sanctuary Doorway (2.0 beats) BECAUSE story shifts to 'Stand your ground when the whole room doubts!'. 1M particle field disperses from Logistic Sigmoid S-Curve along beat turbulence into Parting Sanctuary Doorway."
+      "because_link": "Morphs from Response Surface Saddle into Parting Sanctuary Doorway (2.0 beats) BECAUSE story shifts to 'Stand your ground when the whole room doubts!'. 1M particle field disperses from Response Surface Saddle along beat turbulence into Parting Sanctuary Doorway."
     },
     {
-      "index": 29,
+      "index": 30,
       "shape_id": "billiard_table",
       "shape_name": "1763 Bayes Billiard Table",
       "story_role": "experiment",
@@ -1623,7 +1655,7 @@
       "because_link": "Morphs from Parting Sanctuary Doorway into 1763 Bayes Billiard Table (1.5 beats) BECAUSE story shifts to 'Time will turn the tables round'. 1M particle field disperses from Parting Sanctuary Doorway along beat turbulence into 1763 Bayes Billiard Table."
     },
     {
-      "index": 30,
+      "index": 31,
       "shape_id": "chapel_candle",
       "shape_name": "Chapel Arch & Taper Candle",
       "story_role": "vigil",
@@ -1662,7 +1694,7 @@
       "because_link": "Morphs from 1763 Bayes Billiard Table into Chapel Arch & Taper Candle (2.0 beats) BECAUSE story shifts to 'Ninety-eight years in the cold night light'. 1M particle field disperses from 1763 Bayes Billiard Table along beat turbulence into Chapel Arch & Taper Candle."
     },
     {
-      "index": 31,
+      "index": 32,
       "shape_id": "ascending_staircase",
       "shape_name": "5-Tier Iterative Staircase",
       "story_role": "ascent",
@@ -1698,10 +1730,10 @@
       "because_link": "Morphs from Chapel Arch & Taper Candle into 5-Tier Iterative Staircase (2.0 beats) BECAUSE story shifts to 'Wait long enough and the future's bright!'. 1M particle field disperses from Chapel Arch & Taper Candle along beat turbulence into 5-Tier Iterative Staircase."
     },
     {
-      "index": 32,
-      "shape_id": "rising_horizon_sun",
-      "shape_name": "Rising Sunburst & Ocean Line",
-      "story_role": "vindication",
+      "index": 33,
+      "shape_id": "anatomical_lungs",
+      "shape_name": "Breathing Bronchial Tree",
+      "story_role": "vitality",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Bridge",
@@ -1718,7 +1750,7 @@
       "transition_in_start": 153.321,
       "transition_in_end": 154.343,
       "transition_beats": 2.0,
-      "transition_morph_name": "horizon_corona_rise",
+      "transition_morph_name": "bilateral_lobe_swell",
       "hero_anim_start": 154.343,
       "hero_anim_end": 157.338,
       "hero_beat_timestamps": [
@@ -1735,69 +1767,73 @@
       "spectral_centroid_hz": 2376.1,
       "vocal_band_ratio": 0.673,
       "sub_bass_peak": 0.509,
-      "because_link": "Morphs from 5-Tier Iterative Staircase into Rising Sunburst & Ocean Line (2.0 beats) BECAUSE story shifts to 'Ninety-eight, I saw the dawn'. 1M particle field disperses from 5-Tier Iterative Staircase along beat turbulence into Rising Sunburst & Ocean Line."
+      "because_link": "Morphs from 5-Tier Iterative Staircase into Breathing Bronchial Tree (2.0 beats) BECAUSE story shifts to 'Ninety-eight, I saw the dawn'. 1M particle field disperses from 5-Tier Iterative Staircase along beat turbulence into Breathing Bronchial Tree."
     },
     {
-      "index": 33,
-      "shape_id": "anatomical_lungs",
-      "shape_name": "Breathing Bronchial Tree",
-      "story_role": "vitality",
+      "index": 34,
+      "shape_id": "confusion_cube",
+      "shape_name": "2x2 Volumetric Classifier Matrix",
+      "story_role": "classification",
       "is_chorus_motif": false,
       "kind": "vocal",
       "section": "Bridge",
-      "lyric": "The world caught up before I was gone",
-      "compound_clauses": [],
+      "lyric": "The world caught up before I was gone / The future's bright...",
+      "compound_clauses": [
+        "The world caught up before I was gone",
+        "The future's bright..."
+      ],
       "slot_start": 157.338,
-      "slot_end": 160.914,
-      "slot_duration": 3.576,
-      "slot_beats": 7.0,
+      "slot_end": 162.934,
+      "slot_duration": 5.596,
+      "slot_beats": 10.96,
       "freeze_start": 157.198,
       "transition_in_start": 157.338,
       "transition_in_end": 158.36,
       "transition_beats": 2.0,
-      "transition_morph_name": "bilateral_lobe_swell",
+      "transition_morph_name": "quadrant_cube_split",
       "hero_anim_start": 158.36,
-      "hero_anim_end": 160.914,
+      "hero_anim_end": 162.934,
       "hero_beat_timestamps": [
         158.8245,
         159.3353,
         159.8694,
         160.4034,
-        160.9143
+        160.9143,
+        161.4251,
+        161.9127,
+        162.4236,
+        162.9344
       ],
-      "avg_rms_raw": 0.0902,
+      "avg_rms_raw": 0.0903,
       "avg_rms_norm": 0.405,
       "energy_tier": "tension",
-      "spectral_centroid_hz": 2215.9,
-      "vocal_band_ratio": 0.843,
+      "spectral_centroid_hz": 2176.5,
+      "vocal_band_ratio": 0.869,
       "sub_bass_peak": 0.115,
-      "because_link": "Morphs from Rising Sunburst & Ocean Line into Breathing Bronchial Tree (2.0 beats) BECAUSE story shifts to 'The world caught up before I was gone'. 1M particle field disperses from Rising Sunburst & Ocean Line along beat turbulence into Breathing Bronchial Tree."
+      "because_link": "Morphs from Breathing Bronchial Tree into 2x2 Volumetric Classifier Matrix (2.0 beats) BECAUSE story shifts to 'The world caught up before I was gone / The future's bright...'. 1M particle field disperses from Breathing Bronchial Tree along beat turbulence into 2x2 Volumetric Classifier Matrix."
     },
     {
-      "index": 34,
-      "shape_id": "ascending_staircase",
-      "shape_name": "5-Tier Iterative Staircase",
-      "story_role": "ascent",
-      "is_chorus_motif": true,
+      "index": 35,
+      "shape_id": "beacon_lighthouse",
+      "shape_name": "Rotating Lighthouse Beam",
+      "story_role": "guidance",
+      "is_chorus_motif": false,
       "kind": "vocal",
-      "section": "Chorus",
-      "lyric": "Wait long enough and the future's bright!",
+      "section": "Outro",
+      "lyric": "Stand your ground...",
       "compound_clauses": [],
-      "slot_start": 160.914,
+      "slot_start": 162.934,
       "slot_end": 167.137,
-      "slot_duration": 6.223,
-      "slot_beats": 12.18,
-      "freeze_start": 160.774,
-      "transition_in_start": 160.914,
-      "transition_in_end": 161.936,
+      "slot_duration": 4.203,
+      "slot_beats": 8.23,
+      "freeze_start": 162.794,
+      "transition_in_start": 162.934,
+      "transition_in_end": 163.956,
       "transition_beats": 2.0,
-      "transition_morph_name": "cantilever_step_rise",
-      "hero_anim_start": 161.936,
+      "transition_morph_name": "cone_sweep_turret",
+      "hero_anim_start": 163.956,
       "hero_anim_end": 167.137,
       "hero_beat_timestamps": [
-        162.4236,
-        162.9344,
-        163.4453,
         164.0025,
         164.5598,
         165.0707,
@@ -1806,19 +1842,19 @@
         166.6264,
         167.1372
       ],
-      "avg_rms_raw": 0.0865,
-      "avg_rms_norm": 0.389,
+      "avg_rms_raw": 0.0846,
+      "avg_rms_norm": 0.38,
       "energy_tier": "tension",
-      "spectral_centroid_hz": 1747.1,
-      "vocal_band_ratio": 0.792,
+      "spectral_centroid_hz": 1574.2,
+      "vocal_band_ratio": 0.733,
       "sub_bass_peak": 0.48,
-      "because_link": "Morphs from Breathing Bronchial Tree into 5-Tier Iterative Staircase (2.0 beats) BECAUSE story shifts to 'Wait long enough and the future's bright!'. 1M particle field disperses from Breathing Bronchial Tree along beat turbulence into 5-Tier Iterative Staircase."
+      "because_link": "Morphs from 2x2 Volumetric Classifier Matrix into Rotating Lighthouse Beam (2.0 beats) BECAUSE story shifts to 'Stand your ground...'. 1M particle field disperses from 2x2 Volumetric Classifier Matrix along beat turbulence into Rotating Lighthouse Beam."
     },
     {
-      "index": 35,
-      "shape_id": "confusion_cube",
-      "shape_name": "2x2 Volumetric Classifier Matrix",
-      "story_role": "classification",
+      "index": 36,
+      "shape_id": "coxcomb_rose",
+      "shape_name": "Nightingale Polar Area Rose",
+      "story_role": "proof",
       "is_chorus_motif": false,
       "kind": "instrumental_drop",
       "section": "Outro",
@@ -1832,7 +1868,7 @@
       "transition_in_start": 167.137,
       "transition_in_end": 168.159,
       "transition_beats": 2.0,
-      "transition_morph_name": "quadrant_cube_split",
+      "transition_morph_name": "polar_sector_flare",
       "hero_anim_start": 168.159,
       "hero_anim_end": 171.371,
       "hero_beat_timestamps": [
@@ -1850,7 +1886,7 @@
       "spectral_centroid_hz": 755.7,
       "vocal_band_ratio": 0.376,
       "sub_bass_peak": 0.449,
-      "because_link": "Morphs from 5-Tier Iterative Staircase into 2x2 Volumetric Classifier Matrix (2.0 beats) BECAUSE story shifts to 'The future's bright... / Stand your ground...'. 1M particle field disperses from 5-Tier Iterative Staircase along beat turbulence into 2x2 Volumetric Classifier Matrix."
+      "because_link": "Morphs from Rotating Lighthouse Beam into Nightingale Polar Area Rose (2.0 beats) BECAUSE story shifts to 'The future's bright... / Stand your ground...'. 1M particle field disperses from Rotating Lighthouse Beam along beat turbulence into Nightingale Polar Area Rose."
     }
   ]
 }

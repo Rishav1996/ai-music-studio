@@ -8,1541 +8,2045 @@
   "segments": [
     {
       "id": 1,
+      "seek": 1780,
       "start": 17.8,
-      "end": 29.98,
-      "text": "1761, the room is still, my friend is gone, beyond the hill, his family hands me every page, a quiet life, he's gone, he's gone, he's gone, he's gone, he's gone, he's gone.",
+      "end": 20.42,
+      "text": "Seventeen sixty-one, the room is still",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " 1761,",
+          "word": "Seventeen",
           "start": 17.8,
-          "end": 18.76,
-          "probability": 0.474
+          "end": 18.561,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 18.76,
-          "end": 19.1,
-          "probability": 0.741
+          "word": "sixty-one,",
+          "start": 18.561,
+          "end": 19.237,
+          "probability": 1.0
         },
         {
-          "word": " room",
-          "start": 19.1,
-          "end": 19.46,
-          "probability": 0.9
+          "word": "the",
+          "start": 19.237,
+          "end": 19.49,
+          "probability": 1.0
         },
         {
-          "word": " is",
-          "start": 19.46,
-          "end": 19.9,
-          "probability": 0.992
+          "word": "room",
+          "start": 19.49,
+          "end": 19.828,
+          "probability": 1.0
         },
         {
-          "word": " still,",
-          "start": 19.9,
+          "word": "is",
+          "start": 19.828,
+          "end": 19.997,
+          "probability": 1.0
+        },
+        {
+          "word": "still",
+          "start": 19.997,
           "end": 20.42,
-          "probability": 0.992
-        },
-        {
-          "word": " my",
-          "start": 20.74,
-          "end": 21.08,
-          "probability": 0.842
-        },
-        {
-          "word": " friend",
-          "start": 21.08,
-          "end": 21.48,
-          "probability": 0.995
-        },
-        {
-          "word": " is",
-          "start": 21.48,
-          "end": 21.96,
-          "probability": 0.994
-        },
-        {
-          "word": " gone,",
-          "start": 21.96,
-          "end": 22.62,
-          "probability": 0.996
-        },
-        {
-          "word": " beyond",
-          "start": 23.1,
-          "end": 23.42,
-          "probability": 0.906
-        },
-        {
-          "word": " the",
-          "start": 23.42,
-          "end": 23.94,
-          "probability": 0.991
-        },
-        {
-          "word": " hill,",
-          "start": 23.94,
-          "end": 24.42,
-          "probability": 0.957
-        },
-        {
-          "word": " his",
-          "start": 24.84,
-          "end": 25.16,
-          "probability": 0.858
-        },
-        {
-          "word": " family",
-          "start": 25.16,
-          "end": 26.14,
-          "probability": 0.998
-        },
-        {
-          "word": " hands",
-          "start": 26.14,
-          "end": 26.76,
-          "probability": 0.735
-        },
-        {
-          "word": " me",
-          "start": 26.76,
-          "end": 27.32,
-          "probability": 0.997
-        },
-        {
-          "word": " every",
-          "start": 27.32,
-          "end": 27.92,
-          "probability": 0.991
-        },
-        {
-          "word": " page,",
-          "start": 27.92,
-          "end": 28.58,
-          "probability": 0.997
-        },
-        {
-          "word": " a",
-          "start": 29.02,
-          "end": 29.2,
-          "probability": 0.94
-        },
-        {
-          "word": " quiet",
-          "start": 29.2,
-          "end": 29.76,
-          "probability": 0.995
-        },
-        {
-          "word": " life,",
-          "start": 29.76,
-          "end": 29.98,
-          "probability": 0.476
-        },
-        {
-          "word": " he's",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.148
-        },
-        {
-          "word": " gone,",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.14
-        },
-        {
-          "word": " he's",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.485
-        },
-        {
-          "word": " gone,",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.7
-        },
-        {
-          "word": " he's",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.783
-        },
-        {
-          "word": " gone,",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.907
-        },
-        {
-          "word": " he's",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.89
-        },
-        {
-          "word": " gone,",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.936
-        },
-        {
-          "word": " he's",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.913
-        },
-        {
-          "word": " gone,",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.958
-        },
-        {
-          "word": " he's",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.941
-        },
-        {
-          "word": " gone.",
-          "start": 29.98,
-          "end": 29.98,
-          "probability": 0.967
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 12.18,
-        "word_count": 33,
-        "words_per_sec": 2.71,
-        "words_per_min": 162.6,
-        "syllables_approx": 42,
-        "syllables_per_sec": 3.45,
-        "avg_rms_energy": 0.0846,
-        "spectral_centroid_hz": 3167.8,
-        "vocal_band_ratio": 0.45
-      }
+      ]
     },
     {
       "id": 2,
-      "start": 29.98,
-      "end": 57.5,
-      "text": "An empty stage, inside the dust, a spark of gold, a story waiting to be told, I won't let the light fade out, I'll carry a voice past every doubt, from the silent ground to the open sky, some truths were never meant to die.",
+      "seek": 2074,
+      "start": 20.74,
+      "end": 24.42,
+      "text": "My friend is gone beyond the hill",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " An",
-          "start": 29.98,
-          "end": 31.04,
-          "probability": 0.207
+          "word": "My",
+          "start": 20.74,
+          "end": 21.013,
+          "probability": 1.0
         },
         {
-          "word": " empty",
-          "start": 31.04,
-          "end": 31.72,
-          "probability": 0.997
+          "word": "friend",
+          "start": 21.013,
+          "end": 21.83,
+          "probability": 1.0
         },
         {
-          "word": " stage,",
-          "start": 31.72,
-          "end": 32.72,
-          "probability": 0.883
+          "word": "is",
+          "start": 21.83,
+          "end": 22.103,
+          "probability": 1.0
         },
         {
-          "word": " inside",
-          "start": 32.74,
-          "end": 33.4,
-          "probability": 0.796
+          "word": "gone",
+          "start": 22.103,
+          "end": 22.648,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 33.4,
-          "end": 33.88,
-          "probability": 0.979
+          "word": "beyond",
+          "start": 22.648,
+          "end": 23.466,
+          "probability": 1.0
         },
         {
-          "word": " dust,",
-          "start": 33.88,
-          "end": 34.54,
-          "probability": 0.966
+          "word": "the",
+          "start": 23.466,
+          "end": 23.875,
+          "probability": 1.0
         },
         {
-          "word": " a",
-          "start": 34.98,
-          "end": 35.1,
-          "probability": 0.74
-        },
-        {
-          "word": " spark",
-          "start": 35.1,
-          "end": 35.46,
-          "probability": 0.995
-        },
-        {
-          "word": " of",
-          "start": 35.46,
-          "end": 36.02,
-          "probability": 0.995
-        },
-        {
-          "word": " gold,",
-          "start": 36.02,
-          "end": 36.6,
-          "probability": 0.983
-        },
-        {
-          "word": " a",
-          "start": 37.2,
-          "end": 37.2,
-          "probability": 0.681
-        },
-        {
-          "word": " story",
-          "start": 37.2,
-          "end": 37.74,
-          "probability": 0.995
-        },
-        {
-          "word": " waiting",
-          "start": 37.74,
-          "end": 38.68,
-          "probability": 0.988
-        },
-        {
-          "word": " to",
-          "start": 38.68,
-          "end": 39.34,
-          "probability": 0.996
-        },
-        {
-          "word": " be",
-          "start": 39.34,
-          "end": 39.92,
-          "probability": 0.999
-        },
-        {
-          "word": " told,",
-          "start": 39.92,
-          "end": 40.94,
-          "probability": 0.999
-        },
-        {
-          "word": " I",
-          "start": 41.0,
-          "end": 41.3,
-          "probability": 0.946
-        },
-        {
-          "word": " won't",
-          "start": 41.3,
-          "end": 41.52,
-          "probability": 0.977
-        },
-        {
-          "word": " let",
-          "start": 41.52,
-          "end": 41.9,
-          "probability": 0.998
-        },
-        {
-          "word": " the",
-          "start": 41.9,
-          "end": 42.34,
-          "probability": 0.958
-        },
-        {
-          "word": " light",
-          "start": 42.34,
-          "end": 43.04,
-          "probability": 0.902
-        },
-        {
-          "word": " fade",
-          "start": 43.04,
-          "end": 43.86,
-          "probability": 0.999
-        },
-        {
-          "word": " out,",
-          "start": 43.86,
-          "end": 44.58,
-          "probability": 0.994
-        },
-        {
-          "word": " I'll",
-          "start": 45.16,
-          "end": 45.16,
-          "probability": 0.754
-        },
-        {
-          "word": " carry",
-          "start": 45.16,
-          "end": 45.64,
-          "probability": 0.998
-        },
-        {
-          "word": " a",
-          "start": 45.64,
-          "end": 46.04,
-          "probability": 0.691
-        },
-        {
-          "word": " voice",
-          "start": 46.04,
-          "end": 46.52,
-          "probability": 0.999
-        },
-        {
-          "word": " past",
-          "start": 46.52,
-          "end": 47.08,
-          "probability": 0.939
-        },
-        {
-          "word": " every",
-          "start": 47.08,
-          "end": 47.92,
-          "probability": 0.993
-        },
-        {
-          "word": " doubt,",
-          "start": 47.92,
-          "end": 48.32,
-          "probability": 0.974
-        },
-        {
-          "word": " from",
-          "start": 48.52,
-          "end": 48.86,
-          "probability": 0.555
-        },
-        {
-          "word": " the",
-          "start": 48.86,
-          "end": 49.22,
-          "probability": 0.896
-        },
-        {
-          "word": " silent",
-          "start": 49.22,
-          "end": 49.84,
-          "probability": 0.993
-        },
-        {
-          "word": " ground",
-          "start": 49.84,
-          "end": 50.5,
-          "probability": 0.646
-        },
-        {
-          "word": " to",
-          "start": 50.5,
-          "end": 50.84,
-          "probability": 0.834
-        },
-        {
-          "word": " the",
-          "start": 50.84,
-          "end": 51.26,
-          "probability": 0.995
-        },
-        {
-          "word": " open",
-          "start": 51.26,
-          "end": 51.76,
-          "probability": 0.995
-        },
-        {
-          "word": " sky,",
-          "start": 51.76,
-          "end": 52.64,
-          "probability": 0.995
-        },
-        {
-          "word": " some",
-          "start": 53.62,
-          "end": 53.82,
-          "probability": 0.697
-        },
-        {
-          "word": " truths",
-          "start": 53.82,
-          "end": 54.3,
-          "probability": 0.789
-        },
-        {
-          "word": " were",
-          "start": 54.3,
-          "end": 54.64,
-          "probability": 0.482
-        },
-        {
-          "word": " never",
-          "start": 54.64,
-          "end": 55.08,
-          "probability": 0.999
-        },
-        {
-          "word": " meant",
-          "start": 55.08,
-          "end": 55.54,
-          "probability": 0.996
-        },
-        {
-          "word": " to",
-          "start": 55.54,
-          "end": 56.94,
-          "probability": 0.999
-        },
-        {
-          "word": " die.",
-          "start": 56.94,
-          "end": 57.5,
-          "probability": 0.998
+          "word": "hill",
+          "start": 23.875,
+          "end": 24.42,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 27.52,
-        "word_count": 45,
-        "words_per_sec": 1.64,
-        "words_per_min": 98.4,
-        "syllables_approx": 57,
-        "syllables_per_sec": 2.07,
-        "avg_rms_energy": 0.1162,
-        "spectral_centroid_hz": 3448.5,
-        "vocal_band_ratio": 0.488
-      }
+      ]
     },
     {
       "id": 3,
-      "start": 59.98,
-      "end": 89.96,
-      "text": "Some truths were never meant to die, I'll carry a voice past every doubt, from the silent ground to the open sky, some truths were never meant to die, I'll carry a voice past every doubt.",
+      "seek": 2484,
+      "start": 24.84,
+      "end": 28.58,
+      "text": "His family hands me every page",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Some",
-          "start": 59.98,
-          "end": 59.98,
-          "probability": 0.0
+          "word": "His",
+          "start": 24.84,
+          "end": 25.289,
+          "probability": 1.0
         },
         {
-          "word": " truths",
-          "start": 59.98,
-          "end": 59.98,
-          "probability": 0.0
+          "word": "family",
+          "start": 25.289,
+          "end": 26.186,
+          "probability": 1.0
         },
         {
-          "word": " were",
-          "start": 59.98,
-          "end": 59.98,
-          "probability": 0.004
+          "word": "hands",
+          "start": 26.186,
+          "end": 26.934,
+          "probability": 1.0
         },
         {
-          "word": " never",
-          "start": 59.98,
-          "end": 59.98,
-          "probability": 0.038
+          "word": "me",
+          "start": 26.934,
+          "end": 27.234,
+          "probability": 1.0
         },
         {
-          "word": " meant",
-          "start": 59.98,
-          "end": 61.62,
-          "probability": 0.006
+          "word": "every",
+          "start": 27.234,
+          "end": 27.982,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 61.62,
-          "end": 62.34,
-          "probability": 0.972
-        },
-        {
-          "word": " die,",
-          "start": 62.34,
-          "end": 62.72,
-          "probability": 0.16
-        },
-        {
-          "word": " I'll",
-          "start": 62.72,
-          "end": 64.1,
-          "probability": 0.143
-        },
-        {
-          "word": " carry",
-          "start": 64.1,
-          "end": 64.46,
-          "probability": 0.86
-        },
-        {
-          "word": " a",
-          "start": 64.46,
-          "end": 64.86,
-          "probability": 0.008
-        },
-        {
-          "word": " voice",
-          "start": 64.86,
-          "end": 65.52,
-          "probability": 0.0
-        },
-        {
-          "word": " past",
-          "start": 65.52,
-          "end": 66.56,
-          "probability": 0.0
-        },
-        {
-          "word": " every",
-          "start": 66.56,
-          "end": 66.58,
-          "probability": 0.003
-        },
-        {
-          "word": " doubt,",
-          "start": 66.58,
-          "end": 67.04,
-          "probability": 0.001
-        },
-        {
-          "word": " from",
-          "start": 77.36,
-          "end": 77.44,
-          "probability": 0.001
-        },
-        {
-          "word": " the",
-          "start": 77.44,
-          "end": 77.46,
-          "probability": 0.205
-        },
-        {
-          "word": " silent",
-          "start": 77.46,
-          "end": 79.12,
-          "probability": 0.004
-        },
-        {
-          "word": " ground",
-          "start": 79.12,
-          "end": 89.96,
-          "probability": 0.001
-        },
-        {
-          "word": " to",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.275
-        },
-        {
-          "word": " the",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.659
-        },
-        {
-          "word": " open",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.005
-        },
-        {
-          "word": " sky,",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.082
-        },
-        {
-          "word": " some",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.002
-        },
-        {
-          "word": " truths",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.056
-        },
-        {
-          "word": " were",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.765
-        },
-        {
-          "word": " never",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.956
-        },
-        {
-          "word": " meant",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.984
-        },
-        {
-          "word": " to",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.998
-        },
-        {
-          "word": " die,",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.978
-        },
-        {
-          "word": " I'll",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.837
-        },
-        {
-          "word": " carry",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.967
-        },
-        {
-          "word": " a",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.979
-        },
-        {
-          "word": " voice",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.988
-        },
-        {
-          "word": " past",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.685
-        },
-        {
-          "word": " every",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.996
-        },
-        {
-          "word": " doubt.",
-          "start": 89.96,
-          "end": 89.96,
-          "probability": 0.994
+          "word": "page",
+          "start": 27.982,
+          "end": 28.58,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 29.98,
-        "word_count": 36,
-        "words_per_sec": 1.2,
-        "words_per_min": 72.0,
-        "syllables_approx": 48,
-        "syllables_per_sec": 1.6,
-        "avg_rms_energy": 0.121,
-        "spectral_centroid_hz": 3541.5,
-        "vocal_band_ratio": 0.45
-      }
+      ]
     },
     {
       "id": 4,
-      "start": 89.96,
-      "end": 113.46,
-      "text": "Days to revolutions wide, truth moves faster when we don't hide, I won't let the light fade out, I'll carry a voice past every doubt, from the silent ground to the open sky, some truths were never meant to die.",
+      "seek": 2902,
+      "start": 29.02,
+      "end": 32.72,
+      "text": "A quiet life, an empty stage",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Days",
-          "start": 89.96,
-          "end": 90.38,
-          "probability": 0.012
+          "word": "A",
+          "start": 29.02,
+          "end": 29.188,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 90.38,
-          "end": 90.76,
-          "probability": 0.78
+          "word": "quiet",
+          "start": 29.188,
+          "end": 30.029,
+          "probability": 1.0
         },
         {
-          "word": " revolutions",
-          "start": 90.76,
-          "end": 91.78,
-          "probability": 0.95
+          "word": "life,",
+          "start": 30.029,
+          "end": 30.702,
+          "probability": 1.0
         },
         {
-          "word": " wide,",
-          "start": 91.78,
-          "end": 92.68,
-          "probability": 0.699
+          "word": "an",
+          "start": 30.702,
+          "end": 31.038,
+          "probability": 1.0
         },
         {
-          "word": " truth",
-          "start": 93.24,
-          "end": 93.4,
-          "probability": 0.518
+          "word": "empty",
+          "start": 31.038,
+          "end": 31.879,
+          "probability": 1.0
         },
         {
-          "word": " moves",
-          "start": 93.4,
-          "end": 93.78,
-          "probability": 0.985
-        },
-        {
-          "word": " faster",
-          "start": 93.78,
-          "end": 94.74,
-          "probability": 0.994
-        },
-        {
-          "word": " when",
-          "start": 94.74,
-          "end": 95.06,
-          "probability": 0.916
-        },
-        {
-          "word": " we",
-          "start": 95.06,
-          "end": 95.42,
-          "probability": 0.984
-        },
-        {
-          "word": " don't",
-          "start": 95.42,
-          "end": 96.76,
-          "probability": 0.992
-        },
-        {
-          "word": " hide,",
-          "start": 96.76,
-          "end": 96.96,
-          "probability": 0.99
-        },
-        {
-          "word": " I",
-          "start": 96.98,
-          "end": 97.3,
-          "probability": 0.952
-        },
-        {
-          "word": " won't",
-          "start": 97.3,
-          "end": 97.56,
-          "probability": 0.977
-        },
-        {
-          "word": " let",
-          "start": 97.56,
-          "end": 97.8,
-          "probability": 0.999
-        },
-        {
-          "word": " the",
-          "start": 97.8,
-          "end": 98.34,
-          "probability": 0.989
-        },
-        {
-          "word": " light",
-          "start": 98.34,
-          "end": 99.02,
-          "probability": 0.63
-        },
-        {
-          "word": " fade",
-          "start": 99.02,
-          "end": 99.94,
-          "probability": 0.999
-        },
-        {
-          "word": " out,",
-          "start": 99.94,
-          "end": 100.5,
-          "probability": 0.997
-        },
-        {
-          "word": " I'll",
-          "start": 100.84,
-          "end": 101.2,
-          "probability": 0.923
-        },
-        {
-          "word": " carry",
-          "start": 101.2,
-          "end": 101.64,
-          "probability": 0.999
-        },
-        {
-          "word": " a",
-          "start": 101.64,
-          "end": 102.0,
-          "probability": 0.396
-        },
-        {
-          "word": " voice",
-          "start": 102.0,
-          "end": 102.52,
-          "probability": 0.999
-        },
-        {
-          "word": " past",
-          "start": 102.52,
-          "end": 103.22,
-          "probability": 0.947
-        },
-        {
-          "word": " every",
-          "start": 103.22,
-          "end": 103.96,
-          "probability": 0.968
-        },
-        {
-          "word": " doubt,",
-          "start": 103.96,
-          "end": 104.34,
-          "probability": 0.954
-        },
-        {
-          "word": " from",
-          "start": 104.5,
-          "end": 104.86,
-          "probability": 0.325
-        },
-        {
-          "word": " the",
-          "start": 104.86,
-          "end": 105.1,
-          "probability": 0.11
-        },
-        {
-          "word": " silent",
-          "start": 105.1,
-          "end": 105.76,
-          "probability": 0.978
-        },
-        {
-          "word": " ground",
-          "start": 105.76,
-          "end": 106.48,
-          "probability": 0.01
-        },
-        {
-          "word": " to",
-          "start": 106.48,
-          "end": 106.92,
-          "probability": 0.906
-        },
-        {
-          "word": " the",
-          "start": 106.92,
-          "end": 107.16,
-          "probability": 0.994
-        },
-        {
-          "word": " open",
-          "start": 107.16,
-          "end": 107.72,
-          "probability": 0.995
-        },
-        {
-          "word": " sky,",
-          "start": 107.72,
-          "end": 108.62,
-          "probability": 0.996
-        },
-        {
-          "word": " some",
-          "start": 109.74,
-          "end": 109.76,
-          "probability": 0.616
-        },
-        {
-          "word": " truths",
-          "start": 109.76,
-          "end": 110.3,
-          "probability": 0.802
-        },
-        {
-          "word": " were",
-          "start": 110.3,
-          "end": 110.6,
-          "probability": 0.01
-        },
-        {
-          "word": " never",
-          "start": 110.6,
-          "end": 111.08,
-          "probability": 0.999
-        },
-        {
-          "word": " meant",
-          "start": 111.08,
-          "end": 111.58,
-          "probability": 0.983
-        },
-        {
-          "word": " to",
-          "start": 111.58,
-          "end": 112.7,
-          "probability": 0.998
-        },
-        {
-          "word": " die.",
-          "start": 112.7,
-          "end": 113.46,
-          "probability": 0.998
+          "word": "stage",
+          "start": 31.879,
+          "end": 32.72,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 23.5,
-        "word_count": 40,
-        "words_per_sec": 1.7,
-        "words_per_min": 102.0,
-        "syllables_approx": 54,
-        "syllables_per_sec": 2.3,
-        "avg_rms_energy": 0.1222,
-        "spectral_centroid_hz": 3509.5,
-        "vocal_band_ratio": 0.493
-      }
+      ]
     },
     {
       "id": 5,
-      "start": 128.26,
-      "end": 144.9,
-      "text": "Take one small spark, pass it along, each new witness makes it strong, yesterday's note, tomorrow's code, we light the dark along the road.",
+      "seek": 3274,
+      "start": 32.74,
+      "end": 36.6,
+      "text": "Inside the dust, a spark of gold",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Take",
-          "start": 128.26,
-          "end": 129.38,
-          "probability": 0.134
+          "word": "Inside",
+          "start": 32.74,
+          "end": 33.666,
+          "probability": 1.0
         },
         {
-          "word": " one",
-          "start": 129.38,
-          "end": 129.8,
-          "probability": 0.935
+          "word": "the",
+          "start": 33.666,
+          "end": 34.13,
+          "probability": 1.0
         },
         {
-          "word": " small",
-          "start": 129.8,
-          "end": 130.24,
-          "probability": 0.944
+          "word": "dust,",
+          "start": 34.13,
+          "end": 34.747,
+          "probability": 1.0
         },
         {
-          "word": " spark,",
-          "start": 130.24,
-          "end": 130.82,
-          "probability": 0.762
+          "word": "a",
+          "start": 34.747,
+          "end": 34.902,
+          "probability": 1.0
         },
         {
-          "word": " pass",
-          "start": 131.4,
-          "end": 131.4,
-          "probability": 0.949
+          "word": "spark",
+          "start": 34.902,
+          "end": 35.674,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 131.4,
-          "end": 131.82,
-          "probability": 0.999
+          "word": "of",
+          "start": 35.674,
+          "end": 35.982,
+          "probability": 1.0
         },
         {
-          "word": " along,",
-          "start": 131.82,
-          "end": 132.38,
-          "probability": 0.998
-        },
-        {
-          "word": " each",
-          "start": 133.22,
-          "end": 133.44,
-          "probability": 0.407
-        },
-        {
-          "word": " new",
-          "start": 133.44,
-          "end": 133.84,
-          "probability": 0.999
-        },
-        {
-          "word": " witness",
-          "start": 133.84,
-          "end": 134.72,
-          "probability": 0.988
-        },
-        {
-          "word": " makes",
-          "start": 134.72,
-          "end": 135.34,
-          "probability": 0.981
-        },
-        {
-          "word": " it",
-          "start": 135.34,
-          "end": 135.78,
-          "probability": 0.996
-        },
-        {
-          "word": " strong,",
-          "start": 135.78,
-          "end": 136.58,
-          "probability": 0.995
-        },
-        {
-          "word": " yesterday's",
-          "start": 137.54,
-          "end": 138.16,
-          "probability": 0.721
-        },
-        {
-          "word": " note,",
-          "start": 138.16,
-          "end": 138.42,
-          "probability": 0.844
-        },
-        {
-          "word": " tomorrow's",
-          "start": 139.02,
-          "end": 140.34,
-          "probability": 0.974
-        },
-        {
-          "word": " code,",
-          "start": 140.34,
-          "end": 140.48,
-          "probability": 0.997
-        },
-        {
-          "word": " we",
-          "start": 140.92,
-          "end": 141.12,
-          "probability": 0.945
-        },
-        {
-          "word": " light",
-          "start": 141.12,
-          "end": 141.4,
-          "probability": 0.957
-        },
-        {
-          "word": " the",
-          "start": 141.4,
-          "end": 141.94,
-          "probability": 0.997
-        },
-        {
-          "word": " dark",
-          "start": 141.94,
-          "end": 142.6,
-          "probability": 0.995
-        },
-        {
-          "word": " along",
-          "start": 142.6,
-          "end": 143.58,
-          "probability": 0.926
-        },
-        {
-          "word": " the",
-          "start": 143.58,
-          "end": 144.58,
-          "probability": 0.998
-        },
-        {
-          "word": " road.",
-          "start": 144.58,
-          "end": 144.9,
-          "probability": 0.96
+          "word": "gold",
+          "start": 35.982,
+          "end": 36.6,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 16.64,
-        "word_count": 24,
-        "words_per_sec": 1.44,
-        "words_per_min": 86.4,
-        "syllables_approx": 34,
-        "syllables_per_sec": 2.04,
-        "avg_rms_energy": 0.095,
-        "spectral_centroid_hz": 3202.7,
-        "vocal_band_ratio": 0.495
-      }
+      ]
     },
     {
       "id": 6,
-      "start": 144.9,
-      "end": 160.9,
-      "text": "I won't let the light fade out, I'll carry a voice past every doubt, from the silent ground to the open sky, some truths were never meant to die.",
+      "seek": 3720,
+      "start": 37.2,
+      "end": 40.94,
+      "text": "A story waiting to be told",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 144.9,
-          "end": 145.28,
-          "probability": 0.741
+          "word": "A",
+          "start": 37.2,
+          "end": 37.378,
+          "probability": 1.0
         },
         {
-          "word": " won't",
-          "start": 145.28,
-          "end": 145.56,
-          "probability": 0.966
+          "word": "story",
+          "start": 37.378,
+          "end": 38.269,
+          "probability": 1.0
         },
         {
-          "word": " let",
-          "start": 145.56,
-          "end": 145.8,
-          "probability": 0.998
+          "word": "waiting",
+          "start": 38.269,
+          "end": 39.515,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 145.8,
-          "end": 146.26,
-          "probability": 0.994
+          "word": "to",
+          "start": 39.515,
+          "end": 39.871,
+          "probability": 1.0
         },
         {
-          "word": " light",
-          "start": 146.26,
-          "end": 147.02,
-          "probability": 0.636
+          "word": "be",
+          "start": 39.871,
+          "end": 40.228,
+          "probability": 1.0
         },
         {
-          "word": " fade",
-          "start": 147.02,
-          "end": 147.96,
-          "probability": 0.996
-        },
-        {
-          "word": " out,",
-          "start": 147.96,
-          "end": 148.54,
-          "probability": 0.998
-        },
-        {
-          "word": " I'll",
-          "start": 148.54,
-          "end": 149.22,
-          "probability": 0.954
-        },
-        {
-          "word": " carry",
-          "start": 149.22,
-          "end": 149.7,
-          "probability": 0.998
-        },
-        {
-          "word": " a",
-          "start": 149.7,
-          "end": 150.04,
-          "probability": 0.254
-        },
-        {
-          "word": " voice",
-          "start": 150.04,
-          "end": 150.5,
-          "probability": 0.984
-        },
-        {
-          "word": " past",
-          "start": 150.5,
-          "end": 151.14,
-          "probability": 0.903
-        },
-        {
-          "word": " every",
-          "start": 151.14,
-          "end": 151.96,
-          "probability": 0.978
-        },
-        {
-          "word": " doubt,",
-          "start": 151.96,
-          "end": 152.36,
-          "probability": 0.684
-        },
-        {
-          "word": " from",
-          "start": 152.62,
-          "end": 152.86,
-          "probability": 0.369
-        },
-        {
-          "word": " the",
-          "start": 152.86,
-          "end": 153.16,
-          "probability": 0.693
-        },
-        {
-          "word": " silent",
-          "start": 153.16,
-          "end": 153.76,
-          "probability": 0.99
-        },
-        {
-          "word": " ground",
-          "start": 153.76,
-          "end": 154.5,
-          "probability": 0.006
-        },
-        {
-          "word": " to",
-          "start": 154.5,
-          "end": 154.86,
-          "probability": 0.852
-        },
-        {
-          "word": " the",
-          "start": 154.86,
-          "end": 155.16,
-          "probability": 0.996
-        },
-        {
-          "word": " open",
-          "start": 155.16,
-          "end": 155.7,
-          "probability": 0.994
-        },
-        {
-          "word": " sky,",
-          "start": 155.7,
-          "end": 156.54,
-          "probability": 0.988
-        },
-        {
-          "word": " some",
-          "start": 157.72,
-          "end": 157.96,
-          "probability": 0.012
-        },
-        {
-          "word": " truths",
-          "start": 157.96,
-          "end": 158.36,
-          "probability": 0.314
-        },
-        {
-          "word": " were",
-          "start": 158.36,
-          "end": 158.66,
-          "probability": 0.011
-        },
-        {
-          "word": " never",
-          "start": 158.66,
-          "end": 159.14,
-          "probability": 0.999
-        },
-        {
-          "word": " meant",
-          "start": 159.14,
-          "end": 159.48,
-          "probability": 0.997
-        },
-        {
-          "word": " to",
-          "start": 159.48,
-          "end": 160.08,
-          "probability": 0.999
-        },
-        {
-          "word": " die.",
-          "start": 160.08,
-          "end": 160.9,
-          "probability": 0.996
+          "word": "told",
+          "start": 40.228,
+          "end": 40.94,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 16.0,
-        "word_count": 29,
-        "words_per_sec": 1.81,
-        "words_per_min": 108.6,
-        "syllables_approx": 37,
-        "syllables_per_sec": 2.31,
-        "avg_rms_energy": 0.1543,
-        "spectral_centroid_hz": 3857.9,
-        "vocal_band_ratio": 0.446
-      }
+      ]
     },
     {
       "id": 7,
-      "start": 161.9,
-      "end": 169.98,
-      "text": "You wrote it down and set it free, now our future knows what we could see.",
+      "seek": 4100,
+      "start": 41.0,
+      "end": 44.58,
+      "text": "I won't let the light fade out!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " You",
-          "start": 161.54,
-          "end": 162.06,
-          "probability": 0.319
+          "word": "I",
+          "start": 41.0,
+          "end": 41.156,
+          "probability": 1.0
         },
         {
-          "word": " wrote",
-          "start": 162.06,
-          "end": 162.58,
-          "probability": 0.138
+          "word": "won't",
+          "start": 41.156,
+          "end": 41.778,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 162.58,
-          "end": 163.02,
-          "probability": 0.746
+          "word": "let",
+          "start": 41.778,
+          "end": 42.245,
+          "probability": 1.0
         },
         {
-          "word": " down",
-          "start": 163.02,
-          "end": 163.62,
-          "probability": 0.967
+          "word": "the",
+          "start": 42.245,
+          "end": 42.712,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 163.62,
-          "end": 164.14,
-          "probability": 0.437
+          "word": "light",
+          "start": 42.712,
+          "end": 43.49,
+          "probability": 1.0
         },
         {
-          "word": " set",
-          "start": 164.14,
-          "end": 164.4,
-          "probability": 0.989
+          "word": "fade",
+          "start": 43.49,
+          "end": 44.113,
+          "probability": 1.0
         },
         {
-          "word": " it",
-          "start": 164.4,
-          "end": 164.92,
-          "probability": 0.922
-        },
-        {
-          "word": " free,",
-          "start": 164.92,
-          "end": 165.4,
-          "probability": 0.999
-        },
-        {
-          "word": " now",
-          "start": 165.7,
-          "end": 165.9,
-          "probability": 0.683
-        },
-        {
-          "word": " our",
-          "start": 165.9,
-          "end": 166.08,
-          "probability": 0.907
-        },
-        {
-          "word": " future",
-          "start": 166.08,
-          "end": 166.7,
-          "probability": 0.979
-        },
-        {
-          "word": " knows",
-          "start": 166.7,
-          "end": 167.44,
-          "probability": 0.184
-        },
-        {
-          "word": " what",
-          "start": 167.44,
-          "end": 168.0,
-          "probability": 0.923
-        },
-        {
-          "word": " we",
-          "start": 168.0,
-          "end": 168.56,
-          "probability": 0.995
-        },
-        {
-          "word": " could",
-          "start": 168.56,
-          "end": 169.2,
-          "probability": 0.805
-        },
-        {
-          "word": " see.",
-          "start": 169.2,
-          "end": 169.98,
-          "probability": 0.968
+          "word": "out!",
+          "start": 44.113,
+          "end": 44.58,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 8.08,
-        "word_count": 16,
-        "words_per_sec": 1.98,
-        "words_per_min": 118.8,
-        "syllables_approx": 17,
-        "syllables_per_sec": 2.1,
-        "avg_rms_energy": 0.1639,
-        "spectral_centroid_hz": 3890.5,
-        "vocal_band_ratio": 0.444
-      }
+      ]
     },
     {
       "id": 8,
-      "start": 170.02,
-      "end": 174.7,
-      "text": "Never meant to die, never meant to die.",
+      "seek": 4516,
+      "start": 45.16,
+      "end": 48.32,
+      "text": "I'll carry your voice past every doubt",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Never",
-          "start": 170.02,
-          "end": 170.52,
-          "probability": 0.212
+          "word": "I'll",
+          "start": 45.16,
+          "end": 45.466,
+          "probability": 1.0
         },
         {
-          "word": " meant",
-          "start": 170.52,
-          "end": 170.86,
-          "probability": 0.003
+          "word": "carry",
+          "start": 45.466,
+          "end": 45.975,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 170.86,
-          "end": 171.36,
-          "probability": 0.997
+          "word": "your",
+          "start": 45.975,
+          "end": 46.383,
+          "probability": 1.0
         },
         {
-          "word": " die,",
-          "start": 171.36,
-          "end": 172.22,
-          "probability": 0.793
+          "word": "voice",
+          "start": 46.383,
+          "end": 46.893,
+          "probability": 1.0
         },
         {
-          "word": " never",
-          "start": 172.54,
-          "end": 173.12,
-          "probability": 0.93
+          "word": "past",
+          "start": 46.893,
+          "end": 47.301,
+          "probability": 1.0
         },
         {
-          "word": " meant",
-          "start": 173.12,
-          "end": 173.64,
-          "probability": 0.994
+          "word": "every",
+          "start": 47.301,
+          "end": 47.81,
+          "probability": 1.0
         },
         {
-          "word": " to",
-          "start": 173.64,
-          "end": 174.06,
-          "probability": 0.998
-        },
-        {
-          "word": " die.",
-          "start": 174.06,
-          "end": 174.7,
-          "probability": 0.998
+          "word": "doubt",
+          "start": 47.81,
+          "end": 48.32,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.68,
-        "word_count": 8,
-        "words_per_sec": 1.71,
-        "words_per_min": 102.6,
-        "syllables_approx": 10,
-        "syllables_per_sec": 2.14,
-        "avg_rms_energy": 0.0694,
-        "spectral_centroid_hz": 2402.7,
-        "vocal_band_ratio": 0.619
-      }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 4852,
+      "start": 48.52,
+      "end": 52.64,
+      "text": "From a silent room to the open sky",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "From",
+          "start": 48.52,
+          "end": 49.13,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 49.13,
+          "end": 49.283,
+          "probability": 1.0
+        },
+        {
+          "word": "silent",
+          "start": 49.283,
+          "end": 50.199,
+          "probability": 1.0
+        },
+        {
+          "word": "room",
+          "start": 50.199,
+          "end": 50.809,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 50.809,
+          "end": 51.114,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 51.114,
+          "end": 51.572,
+          "probability": 1.0
+        },
+        {
+          "word": "open",
+          "start": 51.572,
+          "end": 52.182,
+          "probability": 1.0
+        },
+        {
+          "word": "sky",
+          "start": 52.182,
+          "end": 52.64,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 5362,
+      "start": 53.62,
+      "end": 57.5,
+      "text": "Some truths are never meant to die!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Some",
+          "start": 53.62,
+          "end": 54.174,
+          "probability": 1.0
+        },
+        {
+          "word": "truths",
+          "start": 54.174,
+          "end": 55.006,
+          "probability": 1.0
+        },
+        {
+          "word": "are",
+          "start": 55.006,
+          "end": 55.421,
+          "probability": 1.0
+        },
+        {
+          "word": "never",
+          "start": 55.421,
+          "end": 56.114,
+          "probability": 1.0
+        },
+        {
+          "word": "meant",
+          "start": 56.114,
+          "end": 56.807,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 56.807,
+          "end": 57.084,
+          "probability": 1.0
+        },
+        {
+          "word": "die!",
+          "start": 57.084,
+          "end": 57.5,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 5998,
+      "start": 59.98,
+      "end": 62.72,
+      "text": "Never meant to die!",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Never",
+          "start": 59.98,
+          "end": 60.893,
+          "probability": 1.0
+        },
+        {
+          "word": "meant",
+          "start": 60.893,
+          "end": 61.807,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 61.807,
+          "end": 62.172,
+          "probability": 1.0
+        },
+        {
+          "word": "die!",
+          "start": 62.172,
+          "end": 62.72,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 6272,
+      "start": 62.72,
+      "end": 67.04,
+      "text": "Oh-oh, carry the light!",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Oh-oh,",
+          "start": 62.72,
+          "end": 63.736,
+          "probability": 1.0
+        },
+        {
+          "word": "carry",
+          "start": 63.736,
+          "end": 65.007,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 65.007,
+          "end": 65.769,
+          "probability": 1.0
+        },
+        {
+          "word": "light!",
+          "start": 65.769,
+          "end": 67.04,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 7320,
+      "start": 73.2,
+      "end": 77.3,
+      "text": "I trace the ink, I clear the frame",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "I",
+          "start": 73.2,
+          "end": 73.358,
+          "probability": 1.0
+        },
+        {
+          "word": "trace",
+          "start": 73.358,
+          "end": 74.146,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 74.146,
+          "end": 74.619,
+          "probability": 1.0
+        },
+        {
+          "word": "ink,",
+          "start": 74.619,
+          "end": 75.092,
+          "probability": 1.0
+        },
+        {
+          "word": "I",
+          "start": 75.092,
+          "end": 75.25,
+          "probability": 1.0
+        },
+        {
+          "word": "clear",
+          "start": 75.25,
+          "end": 76.038,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 76.038,
+          "end": 76.512,
+          "probability": 1.0
+        },
+        {
+          "word": "frame",
+          "start": 76.512,
+          "end": 77.3,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 7736,
+      "start": 77.36,
+      "end": 81.4,
+      "text": "I write the preface in his name",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "I",
+          "start": 77.36,
+          "end": 77.522,
+          "probability": 1.0
+        },
+        {
+          "word": "write",
+          "start": 77.522,
+          "end": 78.33,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 78.33,
+          "end": 78.814,
+          "probability": 1.0
+        },
+        {
+          "word": "preface",
+          "start": 78.814,
+          "end": 79.946,
+          "probability": 1.0
+        },
+        {
+          "word": "in",
+          "start": 79.946,
+          "end": 80.269,
+          "probability": 1.0
+        },
+        {
+          "word": "his",
+          "start": 80.269,
+          "end": 80.754,
+          "probability": 1.0
+        },
+        {
+          "word": "name",
+          "start": 80.754,
+          "end": 81.4,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 8150,
+      "start": 81.5,
+      "end": 85.6,
+      "text": "To London halls, across the sea",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "To",
+          "start": 81.5,
+          "end": 81.828,
+          "probability": 1.0
+        },
+        {
+          "word": "London",
+          "start": 81.828,
+          "end": 82.812,
+          "probability": 1.0
+        },
+        {
+          "word": "halls,",
+          "start": 82.812,
+          "end": 83.632,
+          "probability": 1.0
+        },
+        {
+          "word": "across",
+          "start": 83.632,
+          "end": 84.616,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 84.616,
+          "end": 85.108,
+          "probability": 1.0
+        },
+        {
+          "word": "sea",
+          "start": 85.108,
+          "end": 85.6,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 8570,
+      "start": 85.7,
+      "end": 89.6,
+      "text": "A rule for minds that dare to see",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "A",
+          "start": 85.7,
+          "end": 85.85,
+          "probability": 1.0
+        },
+        {
+          "word": "rule",
+          "start": 85.85,
+          "end": 86.45,
+          "probability": 1.0
+        },
+        {
+          "word": "for",
+          "start": 86.45,
+          "end": 86.9,
+          "probability": 1.0
+        },
+        {
+          "word": "minds",
+          "start": 86.9,
+          "end": 87.65,
+          "probability": 1.0
+        },
+        {
+          "word": "that",
+          "start": 87.65,
+          "end": 88.25,
+          "probability": 1.0
+        },
+        {
+          "word": "dare",
+          "start": 88.25,
+          "end": 88.85,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 88.85,
+          "end": 89.15,
+          "probability": 1.0
+        },
+        {
+          "word": "see",
+          "start": 89.15,
+          "end": 89.6,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 8996,
+      "start": 89.96,
+      "end": 92.68,
+      "text": "From quiet rooms to revolutions wide",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "From",
+          "start": 89.96,
+          "end": 90.311,
+          "probability": 1.0
+        },
+        {
+          "word": "quiet",
+          "start": 90.311,
+          "end": 90.75,
+          "probability": 1.0
+        },
+        {
+          "word": "rooms",
+          "start": 90.75,
+          "end": 91.188,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 91.188,
+          "end": 91.364,
+          "probability": 1.0
+        },
+        {
+          "word": "revolutions",
+          "start": 91.364,
+          "end": 92.329,
+          "probability": 1.0
+        },
+        {
+          "word": "wide",
+          "start": 92.329,
+          "end": 92.68,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "seek": 9324,
+      "start": 93.24,
+      "end": 96.96,
+      "text": "Truth moves faster when we don't hide",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Truth",
+          "start": 93.24,
+          "end": 93.86,
+          "probability": 1.0
+        },
+        {
+          "word": "moves",
+          "start": 93.86,
+          "end": 94.48,
+          "probability": 1.0
+        },
+        {
+          "word": "faster",
+          "start": 94.48,
+          "end": 95.224,
+          "probability": 1.0
+        },
+        {
+          "word": "when",
+          "start": 95.224,
+          "end": 95.72,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 95.72,
+          "end": 95.968,
+          "probability": 1.0
+        },
+        {
+          "word": "don't",
+          "start": 95.968,
+          "end": 96.464,
+          "probability": 1.0
+        },
+        {
+          "word": "hide",
+          "start": 96.464,
+          "end": 96.96,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 9698,
+      "start": 96.98,
+      "end": 100.5,
+      "text": "I won't let the light fade out!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "I",
+          "start": 96.98,
+          "end": 97.133,
+          "probability": 1.0
+        },
+        {
+          "word": "won't",
+          "start": 97.133,
+          "end": 97.745,
+          "probability": 1.0
+        },
+        {
+          "word": "let",
+          "start": 97.745,
+          "end": 98.204,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 98.204,
+          "end": 98.663,
+          "probability": 1.0
+        },
+        {
+          "word": "light",
+          "start": 98.663,
+          "end": 99.429,
+          "probability": 1.0
+        },
+        {
+          "word": "fade",
+          "start": 99.429,
+          "end": 100.041,
+          "probability": 1.0
+        },
+        {
+          "word": "out!",
+          "start": 100.041,
+          "end": 100.5,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "seek": 10084,
+      "start": 100.84,
+      "end": 104.34,
+      "text": "I'll carry your voice past every doubt",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "I'll",
+          "start": 100.84,
+          "end": 101.179,
+          "probability": 1.0
+        },
+        {
+          "word": "carry",
+          "start": 101.179,
+          "end": 101.743,
+          "probability": 1.0
+        },
+        {
+          "word": "your",
+          "start": 101.743,
+          "end": 102.195,
+          "probability": 1.0
+        },
+        {
+          "word": "voice",
+          "start": 102.195,
+          "end": 102.759,
+          "probability": 1.0
+        },
+        {
+          "word": "past",
+          "start": 102.759,
+          "end": 103.211,
+          "probability": 1.0
+        },
+        {
+          "word": "every",
+          "start": 103.211,
+          "end": 103.775,
+          "probability": 1.0
+        },
+        {
+          "word": "doubt",
+          "start": 103.775,
+          "end": 104.34,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "seek": 10450,
+      "start": 104.5,
+      "end": 108.62,
+      "text": "From a silent room to the open sky",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "From",
+          "start": 104.5,
+          "end": 105.11,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 105.11,
+          "end": 105.263,
+          "probability": 1.0
+        },
+        {
+          "word": "silent",
+          "start": 105.263,
+          "end": 106.179,
+          "probability": 1.0
+        },
+        {
+          "word": "room",
+          "start": 106.179,
+          "end": 106.789,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 106.789,
+          "end": 107.094,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 107.094,
+          "end": 107.552,
+          "probability": 1.0
+        },
+        {
+          "word": "open",
+          "start": 107.552,
+          "end": 108.162,
+          "probability": 1.0
+        },
+        {
+          "word": "sky",
+          "start": 108.162,
+          "end": 108.62,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "seek": 10974,
+      "start": 109.74,
+      "end": 113.46,
+      "text": "Some truths are never meant to die!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Some",
+          "start": 109.74,
+          "end": 110.271,
+          "probability": 1.0
+        },
+        {
+          "word": "truths",
+          "start": 110.271,
+          "end": 111.069,
+          "probability": 1.0
+        },
+        {
+          "word": "are",
+          "start": 111.069,
+          "end": 111.467,
+          "probability": 1.0
+        },
+        {
+          "word": "never",
+          "start": 111.467,
+          "end": 112.131,
+          "probability": 1.0
+        },
+        {
+          "word": "meant",
+          "start": 112.131,
+          "end": 112.796,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 112.796,
+          "end": 113.061,
+          "probability": 1.0
+        },
+        {
+          "word": "die!",
+          "start": 113.061,
+          "end": 113.46,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "seek": 12826,
+      "start": 128.26,
+      "end": 132.38,
+      "text": "Take one small spark, pass it along",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Take",
+          "start": 128.26,
+          "end": 128.849,
+          "probability": 1.0
+        },
+        {
+          "word": "one",
+          "start": 128.849,
+          "end": 129.29,
+          "probability": 1.0
+        },
+        {
+          "word": "small",
+          "start": 129.29,
+          "end": 130.026,
+          "probability": 1.0
+        },
+        {
+          "word": "spark,",
+          "start": 130.026,
+          "end": 130.761,
+          "probability": 1.0
+        },
+        {
+          "word": "pass",
+          "start": 130.761,
+          "end": 131.35,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 131.35,
+          "end": 131.644,
+          "probability": 1.0
+        },
+        {
+          "word": "along",
+          "start": 131.644,
+          "end": 132.38,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "seek": 13322,
+      "start": 133.22,
+      "end": 136.58,
+      "text": "Each new witness makes it strong",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Each",
+          "start": 133.22,
+          "end": 133.718,
+          "probability": 1.0
+        },
+        {
+          "word": "new",
+          "start": 133.718,
+          "end": 134.091,
+          "probability": 1.0
+        },
+        {
+          "word": "witness",
+          "start": 134.091,
+          "end": 134.962,
+          "probability": 1.0
+        },
+        {
+          "word": "makes",
+          "start": 134.962,
+          "end": 135.584,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 135.584,
+          "end": 135.833,
+          "probability": 1.0
+        },
+        {
+          "word": "strong",
+          "start": 135.833,
+          "end": 136.58,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "seek": 13754,
+      "start": 137.54,
+      "end": 140.48,
+      "text": "Yesterday's note, tomorrow's code",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Yesterday's",
+          "start": 137.54,
+          "end": 138.629,
+          "probability": 1.0
+        },
+        {
+          "word": "note,",
+          "start": 138.629,
+          "end": 139.064,
+          "probability": 1.0
+        },
+        {
+          "word": "tomorrow's",
+          "start": 139.064,
+          "end": 140.044,
+          "probability": 1.0
+        },
+        {
+          "word": "code",
+          "start": 140.044,
+          "end": 140.48,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "seek": 14091,
+      "start": 140.92,
+      "end": 144.9,
+      "text": "We light the dark along the road",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "We",
+          "start": 140.92,
+          "end": 141.226,
+          "probability": 1.0
+        },
+        {
+          "word": "light",
+          "start": 141.226,
+          "end": 141.992,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 141.992,
+          "end": 142.451,
+          "probability": 1.0
+        },
+        {
+          "word": "dark",
+          "start": 142.451,
+          "end": 143.063,
+          "probability": 1.0
+        },
+        {
+          "word": "along",
+          "start": 143.063,
+          "end": 143.828,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 143.828,
+          "end": 144.288,
+          "probability": 1.0
+        },
+        {
+          "word": "road",
+          "start": 144.288,
+          "end": 144.9,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "seek": 14490,
+      "start": 144.9,
+      "end": 148.54,
+      "text": "I won't let the light fade out!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "I",
+          "start": 144.9,
+          "end": 145.058,
+          "probability": 1.0
+        },
+        {
+          "word": "won't",
+          "start": 145.058,
+          "end": 145.691,
+          "probability": 1.0
+        },
+        {
+          "word": "let",
+          "start": 145.691,
+          "end": 146.166,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 146.166,
+          "end": 146.641,
+          "probability": 1.0
+        },
+        {
+          "word": "light",
+          "start": 146.641,
+          "end": 147.432,
+          "probability": 1.0
+        },
+        {
+          "word": "fade",
+          "start": 147.432,
+          "end": 148.065,
+          "probability": 1.0
+        },
+        {
+          "word": "out!",
+          "start": 148.065,
+          "end": 148.54,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "seek": 14854,
+      "start": 148.54,
+      "end": 152.36,
+      "text": "I'll carry your voice past every doubt",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "I'll",
+          "start": 148.54,
+          "end": 148.91,
+          "probability": 1.0
+        },
+        {
+          "word": "carry",
+          "start": 148.91,
+          "end": 149.526,
+          "probability": 1.0
+        },
+        {
+          "word": "your",
+          "start": 149.526,
+          "end": 150.019,
+          "probability": 1.0
+        },
+        {
+          "word": "voice",
+          "start": 150.019,
+          "end": 150.635,
+          "probability": 1.0
+        },
+        {
+          "word": "past",
+          "start": 150.635,
+          "end": 151.128,
+          "probability": 1.0
+        },
+        {
+          "word": "every",
+          "start": 151.128,
+          "end": 151.744,
+          "probability": 1.0
+        },
+        {
+          "word": "doubt",
+          "start": 151.744,
+          "end": 152.36,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "seek": 15262,
+      "start": 152.62,
+      "end": 156.54,
+      "text": "From a silent room to the open sky",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "From",
+          "start": 152.62,
+          "end": 153.201,
+          "probability": 1.0
+        },
+        {
+          "word": "a",
+          "start": 153.201,
+          "end": 153.346,
+          "probability": 1.0
+        },
+        {
+          "word": "silent",
+          "start": 153.346,
+          "end": 154.217,
+          "probability": 1.0
+        },
+        {
+          "word": "room",
+          "start": 154.217,
+          "end": 154.798,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 154.798,
+          "end": 155.088,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 155.088,
+          "end": 155.524,
+          "probability": 1.0
+        },
+        {
+          "word": "open",
+          "start": 155.524,
+          "end": 156.104,
+          "probability": 1.0
+        },
+        {
+          "word": "sky",
+          "start": 156.104,
+          "end": 156.54,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "seek": 15772,
+      "start": 157.72,
+      "end": 160.9,
+      "text": "Some truths are never meant to die!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Some",
+          "start": 157.72,
+          "end": 158.174,
+          "probability": 1.0
+        },
+        {
+          "word": "truths",
+          "start": 158.174,
+          "end": 158.856,
+          "probability": 1.0
+        },
+        {
+          "word": "are",
+          "start": 158.856,
+          "end": 159.196,
+          "probability": 1.0
+        },
+        {
+          "word": "never",
+          "start": 159.196,
+          "end": 159.764,
+          "probability": 1.0
+        },
+        {
+          "word": "meant",
+          "start": 159.764,
+          "end": 160.332,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 160.332,
+          "end": 160.559,
+          "probability": 1.0
+        },
+        {
+          "word": "die!",
+          "start": 160.559,
+          "end": 160.9,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "seek": 16154,
+      "start": 161.54,
+      "end": 165.4,
+      "text": "You wrote it down, I set it free",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "You",
+          "start": 161.54,
+          "end": 162.022,
+          "probability": 1.0
+        },
+        {
+          "word": "wrote",
+          "start": 162.022,
+          "end": 162.827,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 162.827,
+          "end": 163.148,
+          "probability": 1.0
+        },
+        {
+          "word": "down,",
+          "start": 163.148,
+          "end": 163.792,
+          "probability": 1.0
+        },
+        {
+          "word": "I",
+          "start": 163.792,
+          "end": 163.952,
+          "probability": 1.0
+        },
+        {
+          "word": "set",
+          "start": 163.952,
+          "end": 164.435,
+          "probability": 1.0
+        },
+        {
+          "word": "it",
+          "start": 164.435,
+          "end": 164.757,
+          "probability": 1.0
+        },
+        {
+          "word": "free",
+          "start": 164.757,
+          "end": 165.4,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "seek": 16570,
+      "start": 165.7,
+      "end": 169.98,
+      "text": "Now the future knows what we could see",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Now",
+          "start": 165.7,
+          "end": 166.114,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 166.114,
+          "end": 166.528,
+          "probability": 1.0
+        },
+        {
+          "word": "future",
+          "start": 166.528,
+          "end": 167.357,
+          "probability": 1.0
+        },
+        {
+          "word": "knows",
+          "start": 167.357,
+          "end": 168.047,
+          "probability": 1.0
+        },
+        {
+          "word": "what",
+          "start": 168.047,
+          "end": 168.599,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 168.599,
+          "end": 168.875,
+          "probability": 1.0
+        },
+        {
+          "word": "could",
+          "start": 168.875,
+          "end": 169.566,
+          "probability": 1.0
+        },
+        {
+          "word": "see",
+          "start": 169.566,
+          "end": 169.98,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "seek": 17002,
+      "start": 170.02,
+      "end": 174.7,
+      "text": "Never meant to die!",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Never",
+          "start": 170.02,
+          "end": 171.58,
+          "probability": 1.0
+        },
+        {
+          "word": "meant",
+          "start": 171.58,
+          "end": 173.14,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 173.14,
+          "end": 173.764,
+          "probability": 1.0
+        },
+        {
+          "word": "die!",
+          "start": 173.764,
+          "end": 174.7,
+          "probability": 1.0
+        }
+      ]
+    }
+  ],
+  "whisper_segments": [
+    {
+      "id": 1,
+      "start": 17.8,
+      "end": 20.42,
+      "text": "Seventeen sixty-one, the room is still"
+    },
+    {
+      "id": 2,
+      "start": 20.74,
+      "end": 24.42,
+      "text": "My friend is gone beyond the hill"
+    },
+    {
+      "id": 3,
+      "start": 24.84,
+      "end": 28.58,
+      "text": "His family hands me every page"
+    },
+    {
+      "id": 4,
+      "start": 29.02,
+      "end": 32.72,
+      "text": "A quiet life, an empty stage"
+    },
+    {
+      "id": 5,
+      "start": 32.74,
+      "end": 36.6,
+      "text": "Inside the dust, a spark of gold"
+    },
+    {
+      "id": 6,
+      "start": 37.2,
+      "end": 40.94,
+      "text": "A story waiting to be told"
+    },
+    {
+      "id": 7,
+      "start": 41.0,
+      "end": 44.58,
+      "text": "I won't let the light fade out!"
+    },
+    {
+      "id": 8,
+      "start": 45.16,
+      "end": 48.32,
+      "text": "I'll carry your voice past every doubt"
+    },
+    {
+      "id": 9,
+      "start": 48.52,
+      "end": 52.64,
+      "text": "From a silent room to the open sky"
+    },
+    {
+      "id": 10,
+      "start": 53.62,
+      "end": 57.5,
+      "text": "Some truths are never meant to die!"
+    },
+    {
+      "id": 11,
+      "start": 59.98,
+      "end": 62.72,
+      "text": "Never meant to die!"
+    },
+    {
+      "id": 12,
+      "start": 62.72,
+      "end": 67.04,
+      "text": "Oh-oh, carry the light!"
+    },
+    {
+      "id": 13,
+      "start": 73.2,
+      "end": 77.3,
+      "text": "I trace the ink, I clear the frame"
+    },
+    {
+      "id": 14,
+      "start": 77.36,
+      "end": 81.4,
+      "text": "I write the preface in his name"
+    },
+    {
+      "id": 15,
+      "start": 81.5,
+      "end": 85.6,
+      "text": "To London halls, across the sea"
+    },
+    {
+      "id": 16,
+      "start": 85.7,
+      "end": 89.6,
+      "text": "A rule for minds that dare to see"
+    },
+    {
+      "id": 17,
+      "start": 89.96,
+      "end": 92.68,
+      "text": "From quiet rooms to revolutions wide"
+    },
+    {
+      "id": 18,
+      "start": 93.24,
+      "end": 96.96,
+      "text": "Truth moves faster when we don't hide"
+    },
+    {
+      "id": 19,
+      "start": 96.98,
+      "end": 100.5,
+      "text": "I won't let the light fade out!"
+    },
+    {
+      "id": 20,
+      "start": 100.84,
+      "end": 104.34,
+      "text": "I'll carry your voice past every doubt"
+    },
+    {
+      "id": 21,
+      "start": 104.5,
+      "end": 108.62,
+      "text": "From a silent room to the open sky"
+    },
+    {
+      "id": 22,
+      "start": 109.74,
+      "end": 113.46,
+      "text": "Some truths are never meant to die!"
+    },
+    {
+      "id": 23,
+      "start": 128.26,
+      "end": 132.38,
+      "text": "Take one small spark, pass it along"
+    },
+    {
+      "id": 24,
+      "start": 133.22,
+      "end": 136.58,
+      "text": "Each new witness makes it strong"
+    },
+    {
+      "id": 25,
+      "start": 137.54,
+      "end": 140.48,
+      "text": "Yesterday's note, tomorrow's code"
+    },
+    {
+      "id": 26,
+      "start": 140.92,
+      "end": 144.9,
+      "text": "We light the dark along the road"
+    },
+    {
+      "id": 27,
+      "start": 144.9,
+      "end": 148.54,
+      "text": "I won't let the light fade out!"
+    },
+    {
+      "id": 28,
+      "start": 148.54,
+      "end": 152.36,
+      "text": "I'll carry your voice past every doubt"
+    },
+    {
+      "id": 29,
+      "start": 152.62,
+      "end": 156.54,
+      "text": "From a silent room to the open sky"
+    },
+    {
+      "id": 30,
+      "start": 157.72,
+      "end": 160.9,
+      "text": "Some truths are never meant to die!"
+    },
+    {
+      "id": 31,
+      "start": 161.54,
+      "end": 165.4,
+      "text": "You wrote it down, I set it free"
+    },
+    {
+      "id": 32,
+      "start": 165.7,
+      "end": 169.98,
+      "text": "Now the future knows what we could see"
+    },
+    {
+      "id": 33,
+      "start": 170.02,
+      "end": 174.7,
+      "text": "Never meant to die!"
     }
   ]
 }

@@ -39,6 +39,34 @@ TRACK_CONFIGS = {
         "analysis": os.path.join(BASE_VOL4, "01 - What the Minister Didn't Publish", "point_cloud_story_analysis.json"),
         "out_mp4": os.path.join(BASE_VOL4, "01 - What the Minister Didn't Publish", "What the Minister Didn't Publish (Official Video 1080p60).mp4"),
     },
+    2: {
+        "title": "The Friend Who Told the World",
+        "audio": os.path.join(BASE_VOL4, "02 - The Friend Who Told the World", "The Friend Who Told the World.mp3"),
+        "timeline": os.path.join(BASE_VOL4, "02 - The Friend Who Told the World", "audio_timeline.json"),
+        "analysis": os.path.join(BASE_VOL4, "02 - The Friend Who Told the World", "point_cloud_story_analysis.json"),
+        "out_mp4": os.path.join(BASE_VOL4, "02 - The Friend Who Told the World", "The Friend Who Told the World (Official Video 1080p60).mp4"),
+    },
+    3: {
+        "title": "Napoleon's Mathematician",
+        "audio": os.path.join(BASE_VOL4, "03 - Napoleon's Mathematician", "Napoleon's Mathematician.mp3"),
+        "timeline": os.path.join(BASE_VOL4, "03 - Napoleon's Mathematician", "audio_timeline.json"),
+        "analysis": os.path.join(BASE_VOL4, "03 - Napoleon's Mathematician", "point_cloud_story_analysis.json"),
+        "out_mp4": os.path.join(BASE_VOL4, "03 - Napoleon's Mathematician", "Napoleon's Mathematician (Official Video 1080p60).mp4"),
+    },
+    4: {
+        "title": "Solitaire",
+        "audio": os.path.join(BASE_VOL4, "04 - Solitaire", "Solitaire.mp3"),
+        "timeline": os.path.join(BASE_VOL4, "04 - Solitaire", "audio_timeline.json"),
+        "analysis": os.path.join(BASE_VOL4, "04 - Solitaire", "point_cloud_story_analysis.json"),
+        "out_mp4": os.path.join(BASE_VOL4, "04 - Solitaire", "Solitaire (Official Video 1080p60).mp4"),
+    },
+    5: {
+        "title": "Ninety-Eight Years of Being Right",
+        "audio": os.path.join(BASE_VOL4, "05 - Ninety-Eight Years of Being Right", "Ninety-Eight Years of Being Right.mp3"),
+        "timeline": os.path.join(BASE_VOL4, "05 - Ninety-Eight Years of Being Right", "audio_timeline.json"),
+        "analysis": os.path.join(BASE_VOL4, "05 - Ninety-Eight Years of Being Right", "point_cloud_story_analysis.json"),
+        "out_mp4": os.path.join(BASE_VOL4, "05 - Ninety-Eight Years of Being Right", "Ninety-Eight Years of Being Right (Official Video 1080p60).mp4"),
+    },
 }
 
 

@@ -8,1713 +8,2049 @@
   "segments": [
     {
       "id": 1,
-      "start": 30.08,
-      "end": 33.78,
-      "text": "Kings take the throne and hit the floor",
+      "seek": 1520,
+      "start": 15.2,
+      "end": 18.9,
+      "text": "Normandy fields to Paris gold",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Kings",
-          "start": 30.08,
-          "end": 30.98,
-          "probability": 0.485
+          "word": "Normandy",
+          "start": 15.2,
+          "end": 16.384,
+          "probability": 1.0
         },
         {
-          "word": " take",
-          "start": 30.98,
-          "end": 31.3,
-          "probability": 0.965
+          "word": "fields",
+          "start": 16.384,
+          "end": 17.272,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 31.3,
-          "end": 31.62,
-          "probability": 0.984
+          "word": "to",
+          "start": 17.272,
+          "end": 17.568,
+          "probability": 1.0
         },
         {
-          "word": " throne",
-          "start": 31.62,
-          "end": 32.08,
-          "probability": 0.966
+          "word": "Paris",
+          "start": 17.568,
+          "end": 18.308,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 32.08,
-          "end": 32.36,
-          "probability": 0.467
-        },
-        {
-          "word": " hit",
-          "start": 32.36,
-          "end": 32.66,
-          "probability": 0.93
-        },
-        {
-          "word": " the",
-          "start": 32.66,
-          "end": 32.98,
-          "probability": 0.998
-        },
-        {
-          "word": " floor",
-          "start": 32.98,
-          "end": 33.78,
-          "probability": 0.997
+          "word": "gold",
+          "start": 18.308,
+          "end": 18.9,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.7,
-        "word_count": 8,
-        "words_per_sec": 2.16,
-        "words_per_min": 129.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.16,
-        "avg_rms_energy": 0.1024,
-        "spectral_centroid_hz": 3244.1,
-        "vocal_band_ratio": 0.351
-      }
+      ]
     },
     {
       "id": 2,
-      "start": 33.78,
-      "end": 38.34,
-      "text": "I read the odds behind the door",
+      "seek": 1889,
+      "start": 18.9,
+      "end": 22.6,
+      "text": "I mapped the stars, my blood ran cold",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 33.78,
-          "end": 34.82,
-          "probability": 0.79
+          "word": "I",
+          "start": 18.9,
+          "end": 19.028,
+          "probability": 1.0
         },
         {
-          "word": " read",
-          "start": 34.82,
-          "end": 35.06,
-          "probability": 0.977
+          "word": "mapped",
+          "start": 19.028,
+          "end": 19.793,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 35.06,
-          "end": 35.48,
-          "probability": 0.995
+          "word": "the",
+          "start": 19.793,
+          "end": 20.176,
+          "probability": 1.0
         },
         {
-          "word": " odds",
-          "start": 35.48,
-          "end": 35.68,
-          "probability": 0.986
+          "word": "stars,",
+          "start": 20.176,
+          "end": 20.814,
+          "probability": 1.0
         },
         {
-          "word": " behind",
-          "start": 35.68,
-          "end": 36.44,
-          "probability": 0.982
+          "word": "my",
+          "start": 20.814,
+          "end": 21.069,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 36.44,
-          "end": 37.02,
-          "probability": 0.995
+          "word": "blood",
+          "start": 21.069,
+          "end": 21.707,
+          "probability": 1.0
         },
         {
-          "word": " door",
-          "start": 37.02,
-          "end": 38.34,
-          "probability": 0.995
+          "word": "ran",
+          "start": 21.707,
+          "end": 22.09,
+          "probability": 1.0
+        },
+        {
+          "word": "cold",
+          "start": 22.09,
+          "end": 22.6,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.56,
-        "word_count": 7,
-        "words_per_sec": 1.54,
-        "words_per_min": 92.4,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.75,
-        "avg_rms_energy": 0.1118,
-        "spectral_centroid_hz": 2532.4,
-        "vocal_band_ratio": 0.445
-      }
+      ]
     },
     {
       "id": 3,
-      "start": 38.34,
-      "end": 42.36,
-      "text": "Shift with the tide, play the cards right",
+      "seek": 2260,
+      "start": 22.6,
+      "end": 26.3,
+      "text": "The Emperor asked where Heaven stays",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 38.34,
-          "end": 39.44,
-          "probability": 0.712
+          "word": "The",
+          "start": 22.6,
+          "end": 22.958,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 39.44,
-          "end": 39.82,
-          "probability": 0.977
+          "word": "Emperor",
+          "start": 22.958,
+          "end": 23.794,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 39.82,
-          "end": 40.14,
-          "probability": 0.917
+          "word": "asked",
+          "start": 23.794,
+          "end": 24.39,
+          "probability": 1.0
         },
         {
-          "word": " tide,",
-          "start": 40.14,
-          "end": 40.42,
-          "probability": 0.989
+          "word": "where",
+          "start": 24.39,
+          "end": 24.987,
+          "probability": 1.0
         },
         {
-          "word": " play",
-          "start": 40.48,
-          "end": 40.7,
-          "probability": 0.935
+          "word": "Heaven",
+          "start": 24.987,
+          "end": 25.703,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 40.7,
-          "end": 41.14,
-          "probability": 0.987
-        },
-        {
-          "word": " cards",
-          "start": 41.14,
-          "end": 41.58,
-          "probability": 0.994
-        },
-        {
-          "word": " right",
-          "start": 41.58,
-          "end": 42.36,
-          "probability": 0.992
+          "word": "stays",
+          "start": 25.703,
+          "end": 26.3,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.02,
-        "word_count": 8,
-        "words_per_sec": 1.99,
-        "words_per_min": 119.4,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.99,
-        "avg_rms_energy": 0.1066,
-        "spectral_centroid_hz": 3661.4,
-        "vocal_band_ratio": 0.461
-      }
+      ]
     },
     {
       "id": 4,
-      "start": 42.36,
-      "end": 46.44,
-      "text": "Update the odds in the dead of night",
+      "seek": 2630,
+      "start": 26.3,
+      "end": 30.0,
+      "text": "I said the math needs no displays",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Update",
-          "start": 42.36,
-          "end": 43.44,
-          "probability": 0.826
+          "word": "I",
+          "start": 26.3,
+          "end": 26.437,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 43.44,
-          "end": 44.02,
-          "probability": 0.996
+          "word": "said",
+          "start": 26.437,
+          "end": 26.985,
+          "probability": 1.0
         },
         {
-          "word": " odds",
-          "start": 44.02,
-          "end": 44.22,
-          "probability": 0.999
+          "word": "the",
+          "start": 26.985,
+          "end": 27.396,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 44.22,
-          "end": 44.58,
-          "probability": 0.93
+          "word": "math",
+          "start": 27.396,
+          "end": 27.944,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 44.58,
-          "end": 44.82,
-          "probability": 0.993
+          "word": "needs",
+          "start": 27.944,
+          "end": 28.63,
+          "probability": 1.0
         },
         {
-          "word": " dead",
-          "start": 44.82,
-          "end": 45.06,
-          "probability": 0.91
+          "word": "no",
+          "start": 28.63,
+          "end": 28.904,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 45.06,
-          "end": 45.6,
-          "probability": 0.999
-        },
-        {
-          "word": " night",
-          "start": 45.6,
-          "end": 46.44,
-          "probability": 0.997
+          "word": "displays",
+          "start": 28.904,
+          "end": 30.0,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.08,
-        "word_count": 8,
-        "words_per_sec": 1.96,
-        "words_per_min": 117.6,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.21,
-        "avg_rms_energy": 0.1197,
-        "spectral_centroid_hz": 3107.0,
-        "vocal_band_ratio": 0.518
-      }
+      ]
     },
     {
       "id": 5,
-      "start": 46.44,
-      "end": 50.2,
-      "text": "Empires burn and banners fall",
+      "seek": 3008,
+      "start": 30.08,
+      "end": 33.78,
+      "text": "Kings take the throne, then hit the floor",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Empires",
-          "start": 46.44,
-          "end": 47.54,
-          "probability": 0.988
+          "word": "Kings",
+          "start": 30.08,
+          "end": 30.641,
+          "probability": 1.0
         },
         {
-          "word": " burn",
-          "start": 47.54,
-          "end": 48.08,
-          "probability": 0.991
+          "word": "take",
+          "start": 30.641,
+          "end": 31.089,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 48.08,
-          "end": 48.66,
-          "probability": 0.956
+          "word": "the",
+          "start": 31.089,
+          "end": 31.425,
+          "probability": 1.0
         },
         {
-          "word": " banners",
-          "start": 48.66,
-          "end": 49.06,
-          "probability": 0.957
+          "word": "throne,",
+          "start": 31.425,
+          "end": 32.098,
+          "probability": 1.0
         },
         {
-          "word": " fall",
-          "start": 49.06,
-          "end": 50.2,
-          "probability": 0.987
+          "word": "then",
+          "start": 32.098,
+          "end": 32.547,
+          "probability": 1.0
+        },
+        {
+          "word": "hit",
+          "start": 32.547,
+          "end": 32.883,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 32.883,
+          "end": 33.219,
+          "probability": 1.0
+        },
+        {
+          "word": "floor",
+          "start": 33.219,
+          "end": 33.78,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.76,
-        "word_count": 5,
-        "words_per_sec": 1.33,
-        "words_per_min": 79.8,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.13,
-        "avg_rms_energy": 0.1246,
-        "spectral_centroid_hz": 3247.6,
-        "vocal_band_ratio": 0.497
-      }
+      ]
     },
     {
       "id": 6,
-      "start": 50.2,
-      "end": 54.72,
-      "text": "Common sense outlives the mall",
+      "seek": 3378,
+      "start": 33.78,
+      "end": 38.34,
+      "text": "I read the odds behind the door",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Common",
-          "start": 50.2,
-          "end": 51.08,
-          "probability": 0.929
+          "word": "I",
+          "start": 33.78,
+          "end": 33.962,
+          "probability": 1.0
         },
         {
-          "word": " sense",
-          "start": 51.08,
-          "end": 51.82,
-          "probability": 0.993
+          "word": "read",
+          "start": 33.962,
+          "end": 34.692,
+          "probability": 1.0
         },
         {
-          "word": " outlives",
-          "start": 51.82,
-          "end": 52.78,
-          "probability": 0.848
+          "word": "the",
+          "start": 34.692,
+          "end": 35.239,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 52.78,
-          "end": 53.2,
-          "probability": 0.76
+          "word": "odds",
+          "start": 35.239,
+          "end": 35.969,
+          "probability": 1.0
         },
         {
-          "word": " mall",
-          "start": 53.2,
-          "end": 54.72,
-          "probability": 0.335
+          "word": "behind",
+          "start": 35.969,
+          "end": 37.063,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 37.063,
+          "end": 37.61,
+          "probability": 1.0
+        },
+        {
+          "word": "door",
+          "start": 37.61,
+          "end": 38.34,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.52,
-        "word_count": 5,
-        "words_per_sec": 1.11,
-        "words_per_min": 66.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.77,
-        "avg_rms_energy": 0.1082,
-        "spectral_centroid_hz": 4211.2,
-        "vocal_band_ratio": 0.511
-      }
+      ]
     },
     {
       "id": 7,
-      "start": 60.66,
-      "end": 62.88,
-      "text": "Update the odds",
+      "seek": 3834,
+      "start": 38.34,
+      "end": 42.36,
+      "text": "Shift with the tide, play the cards right",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Update",
-          "start": 60.66,
-          "end": 61.64,
-          "probability": 0.0
+          "word": "Shift",
+          "start": 38.34,
+          "end": 38.949,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 61.64,
-          "end": 62.14,
-          "probability": 0.838
+          "word": "with",
+          "start": 38.949,
+          "end": 39.436,
+          "probability": 1.0
         },
         {
-          "word": " odds",
-          "start": 62.14,
-          "end": 62.88,
-          "probability": 0.0
+          "word": "the",
+          "start": 39.436,
+          "end": 39.802,
+          "probability": 1.0
+        },
+        {
+          "word": "tide,",
+          "start": 39.802,
+          "end": 40.289,
+          "probability": 1.0
+        },
+        {
+          "word": "play",
+          "start": 40.289,
+          "end": 40.776,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 40.776,
+          "end": 41.142,
+          "probability": 1.0
+        },
+        {
+          "word": "cards",
+          "start": 41.142,
+          "end": 41.751,
+          "probability": 1.0
+        },
+        {
+          "word": "right",
+          "start": 41.751,
+          "end": 42.36,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.22,
-        "word_count": 3,
-        "words_per_sec": 1.35,
-        "words_per_min": 81.0,
-        "syllables_approx": 4,
-        "syllables_per_sec": 1.8,
-        "avg_rms_energy": 0.1522,
-        "spectral_centroid_hz": 2845.5,
-        "vocal_band_ratio": 0.449
-      }
+      ]
     },
     {
       "id": 8,
-      "start": 64.84,
-      "end": 70.24,
-      "text": "Common sense outlives the mall",
+      "seek": 4236,
+      "start": 42.36,
+      "end": 46.44,
+      "text": "Update the odds in the dead of night",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Common",
-          "start": 64.84,
-          "end": 65.82,
-          "probability": 0.0
+          "word": "Update",
+          "start": 42.36,
+          "end": 43.204,
+          "probability": 1.0
         },
         {
-          "word": " sense",
-          "start": 65.82,
-          "end": 66.62,
-          "probability": 0.93
+          "word": "the",
+          "start": 43.204,
+          "end": 43.626,
+          "probability": 1.0
         },
         {
-          "word": " outlives",
-          "start": 66.62,
-          "end": 68.16,
-          "probability": 0.253
+          "word": "odds",
+          "start": 43.626,
+          "end": 44.189,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 68.16,
-          "end": 68.62,
-          "probability": 0.561
+          "word": "in",
+          "start": 44.189,
+          "end": 44.47,
+          "probability": 1.0
         },
         {
-          "word": " mall",
-          "start": 68.62,
-          "end": 70.24,
-          "probability": 0.28
+          "word": "the",
+          "start": 44.47,
+          "end": 44.892,
+          "probability": 1.0
+        },
+        {
+          "word": "dead",
+          "start": 44.892,
+          "end": 45.455,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 45.455,
+          "end": 45.737,
+          "probability": 1.0
+        },
+        {
+          "word": "night",
+          "start": 45.737,
+          "end": 46.44,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 5.4,
-        "word_count": 5,
-        "words_per_sec": 0.93,
-        "words_per_min": 55.8,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.48,
-        "avg_rms_energy": 0.147,
-        "spectral_centroid_hz": 3368.3,
-        "vocal_band_ratio": 0.425
-      }
+      ]
     },
     {
       "id": 9,
-      "start": 70.24,
-      "end": 73.8,
-      "text": "Six weeks in power then stepped aside",
+      "seek": 4644,
+      "start": 46.44,
+      "end": 50.2,
+      "text": "Empires burn and banners fall",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Six",
-          "start": 70.24,
-          "end": 71.1,
-          "probability": 0.667
+          "word": "Empires",
+          "start": 46.44,
+          "end": 47.493,
+          "probability": 1.0
         },
         {
-          "word": " weeks",
-          "start": 71.1,
-          "end": 71.44,
-          "probability": 0.987
+          "word": "burn",
+          "start": 47.493,
+          "end": 48.094,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 71.44,
-          "end": 71.68,
-          "probability": 0.928
+          "word": "and",
+          "start": 48.094,
+          "end": 48.546,
+          "probability": 1.0
         },
         {
-          "word": " power",
-          "start": 71.68,
-          "end": 72.28,
-          "probability": 0.978
+          "word": "banners",
+          "start": 48.546,
+          "end": 49.598,
+          "probability": 1.0
         },
         {
-          "word": " then",
-          "start": 72.28,
-          "end": 72.62,
-          "probability": 0.497
-        },
-        {
-          "word": " stepped",
-          "start": 72.62,
-          "end": 72.82,
-          "probability": 0.499
-        },
-        {
-          "word": " aside",
-          "start": 72.82,
-          "end": 73.8,
-          "probability": 0.998
+          "word": "fall",
+          "start": 49.598,
+          "end": 50.2,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.56,
-        "word_count": 7,
-        "words_per_sec": 1.97,
-        "words_per_min": 118.2,
-        "syllables_approx": 10,
-        "syllables_per_sec": 2.81,
-        "avg_rms_energy": 0.1377,
-        "spectral_centroid_hz": 3306.7,
-        "vocal_band_ratio": 0.337
-      }
+      ]
     },
     {
       "id": 10,
-      "start": 73.8,
-      "end": 77.98,
-      "text": "I signed the fall, I rode the tide",
+      "seek": 5020,
+      "start": 50.2,
+      "end": 54.72,
+      "text": "Common sense outlives them all!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 73.8,
-          "end": 75.0,
-          "probability": 0.938
+          "word": "Common",
+          "start": 50.2,
+          "end": 51.243,
+          "probability": 1.0
         },
         {
-          "word": " signed",
-          "start": 75.0,
-          "end": 75.16,
-          "probability": 0.932
+          "word": "sense",
+          "start": 51.243,
+          "end": 52.112,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 75.16,
-          "end": 75.58,
-          "probability": 0.99
+          "word": "outlives",
+          "start": 52.112,
+          "end": 53.503,
+          "probability": 1.0
         },
         {
-          "word": " fall,",
-          "start": 75.58,
-          "end": 76.06,
-          "probability": 0.916
+          "word": "them",
+          "start": 53.503,
+          "end": 54.198,
+          "probability": 1.0
         },
         {
-          "word": " I",
-          "start": 76.18,
-          "end": 76.44,
-          "probability": 0.992
-        },
-        {
-          "word": " rode",
-          "start": 76.44,
-          "end": 76.62,
-          "probability": 0.942
-        },
-        {
-          "word": " the",
-          "start": 76.62,
-          "end": 77.2,
-          "probability": 0.998
-        },
-        {
-          "word": " tide",
-          "start": 77.2,
-          "end": 77.98,
-          "probability": 0.997
+          "word": "all!",
+          "start": 54.198,
+          "end": 54.72,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.18,
-        "word_count": 8,
-        "words_per_sec": 1.91,
-        "words_per_min": 114.6,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.15,
-        "avg_rms_energy": 0.1364,
-        "spectral_centroid_hz": 2842.9,
-        "vocal_band_ratio": 0.357
-      }
+      ]
     },
     {
       "id": 11,
-      "start": 77.98,
-      "end": 81.28,
-      "text": "Through terrorist flame and bourbon crown",
+      "seek": 6066,
+      "start": 60.66,
+      "end": 62.88,
+      "text": "Update the odds!",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Through",
-          "start": 77.98,
-          "end": 78.64,
-          "probability": 0.916
+          "word": "Update",
+          "start": 60.66,
+          "end": 61.685,
+          "probability": 1.0
         },
         {
-          "word": " terrorist",
-          "start": 78.64,
-          "end": 79.1,
-          "probability": 0.489
+          "word": "the",
+          "start": 61.685,
+          "end": 62.197,
+          "probability": 1.0
         },
         {
-          "word": " flame",
-          "start": 79.1,
-          "end": 79.84,
-          "probability": 0.531
-        },
-        {
-          "word": " and",
-          "start": 79.84,
-          "end": 80.24,
-          "probability": 0.845
-        },
-        {
-          "word": " bourbon",
-          "start": 80.24,
-          "end": 80.6,
-          "probability": 0.626
-        },
-        {
-          "word": " crown",
-          "start": 80.6,
-          "end": 81.28,
-          "probability": 0.993
+          "word": "odds!",
+          "start": 62.197,
+          "end": 62.88,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.3,
-        "word_count": 6,
-        "words_per_sec": 1.82,
-        "words_per_min": 109.2,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.73,
-        "avg_rms_energy": 0.1419,
-        "spectral_centroid_hz": 3080.9,
-        "vocal_band_ratio": 0.338
-      }
+      ]
     },
     {
       "id": 12,
-      "start": 82.0,
-      "end": 85.64,
-      "text": "I kept my eyes on what goes down",
+      "seek": 6484,
+      "start": 64.84,
+      "end": 70.24,
+      "text": "Common sense... outlives them all!",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " I",
-          "start": 81.99,
-          "end": 82.48,
-          "probability": 0.976
+          "word": "Common",
+          "start": 64.84,
+          "end": 66.086,
+          "probability": 1.0
         },
         {
-          "word": " kept",
-          "start": 82.48,
-          "end": 82.66,
-          "probability": 0.979
+          "word": "sense...",
+          "start": 66.086,
+          "end": 67.125,
+          "probability": 1.0
         },
         {
-          "word": " my",
-          "start": 82.66,
-          "end": 83.08,
-          "probability": 0.998
+          "word": "outlives",
+          "start": 67.125,
+          "end": 68.786,
+          "probability": 1.0
         },
         {
-          "word": " eyes",
-          "start": 83.08,
-          "end": 83.44,
-          "probability": 0.979
+          "word": "them",
+          "start": 68.786,
+          "end": 69.617,
+          "probability": 1.0
         },
         {
-          "word": " on",
-          "start": 83.44,
-          "end": 83.82,
-          "probability": 0.997
-        },
-        {
-          "word": " what",
-          "start": 83.82,
-          "end": 84.08,
-          "probability": 0.996
-        },
-        {
-          "word": " goes",
-          "start": 84.08,
-          "end": 84.66,
-          "probability": 0.998
-        },
-        {
-          "word": " down",
-          "start": 84.66,
-          "end": 85.64,
-          "probability": 0.998
+          "word": "all!",
+          "start": 69.617,
+          "end": 70.24,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.64,
-        "word_count": 8,
-        "words_per_sec": 2.2,
-        "words_per_min": 132.0,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.2,
-        "avg_rms_energy": 0.1433,
-        "spectral_centroid_hz": 3038.7,
-        "vocal_band_ratio": 0.369
-      }
+      ]
     },
     {
       "id": 13,
-      "start": 85.64,
-      "end": 88.72,
-      "text": "Don't fall in love with yesterday",
+      "seek": 7023,
+      "start": 70.24,
+      "end": 73.8,
+      "text": "Six weeks in power, then stepped aside",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Don't",
-          "start": 85.64,
-          "end": 86.24,
-          "probability": 0.991
+          "word": "Six",
+          "start": 70.24,
+          "end": 70.585,
+          "probability": 1.0
         },
         {
-          "word": " fall",
-          "start": 86.24,
-          "end": 86.62,
-          "probability": 0.999
+          "word": "weeks",
+          "start": 70.585,
+          "end": 71.159,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 86.62,
-          "end": 86.82,
-          "probability": 0.999
+          "word": "in",
+          "start": 71.159,
+          "end": 71.388,
+          "probability": 1.0
         },
         {
-          "word": " love",
-          "start": 86.82,
-          "end": 87.42,
-          "probability": 0.998
+          "word": "power,",
+          "start": 71.388,
+          "end": 71.963,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 87.42,
-          "end": 87.72,
-          "probability": 0.995
+          "word": "then",
+          "start": 71.963,
+          "end": 72.422,
+          "probability": 1.0
         },
         {
-          "word": " yesterday",
-          "start": 87.72,
-          "end": 88.72,
-          "probability": 0.984
+          "word": "stepped",
+          "start": 72.422,
+          "end": 73.226,
+          "probability": 1.0
+        },
+        {
+          "word": "aside",
+          "start": 73.226,
+          "end": 73.8,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.08,
-        "word_count": 6,
-        "words_per_sec": 1.95,
-        "words_per_min": 117.0,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.92,
-        "avg_rms_energy": 0.1066,
-        "spectral_centroid_hz": 3409.7,
-        "vocal_band_ratio": 0.368
-      }
+      ]
     },
     {
       "id": 14,
-      "start": 89.72,
-      "end": 93.9,
-      "text": "When tomorrow changes the play",
+      "seek": 7380,
+      "start": 73.8,
+      "end": 77.98,
+      "text": "I signed the fall, I rode the tide",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " When",
-          "start": 89.66,
-          "end": 90.22,
-          "probability": 0.355
+          "word": "I",
+          "start": 73.8,
+          "end": 73.961,
+          "probability": 1.0
         },
         {
-          "word": " tomorrow",
-          "start": 90.22,
-          "end": 91.12,
-          "probability": 0.936
+          "word": "signed",
+          "start": 73.961,
+          "end": 74.925,
+          "probability": 1.0
         },
         {
-          "word": " changes",
-          "start": 91.12,
-          "end": 92.06,
-          "probability": 0.519
+          "word": "the",
+          "start": 74.925,
+          "end": 75.408,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 92.06,
-          "end": 92.56,
-          "probability": 0.93
+          "word": "fall,",
+          "start": 75.408,
+          "end": 76.051,
+          "probability": 1.0
         },
         {
-          "word": " play",
-          "start": 92.56,
-          "end": 93.9,
-          "probability": 0.87
+          "word": "I",
+          "start": 76.051,
+          "end": 76.212,
+          "probability": 1.0
+        },
+        {
+          "word": "rode",
+          "start": 76.212,
+          "end": 76.855,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 76.855,
+          "end": 77.337,
+          "probability": 1.0
+        },
+        {
+          "word": "tide",
+          "start": 77.337,
+          "end": 77.98,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.18,
-        "word_count": 5,
-        "words_per_sec": 1.2,
-        "words_per_min": 72.0,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.91,
-        "avg_rms_energy": 0.1141,
-        "spectral_centroid_hz": 2958.4,
-        "vocal_band_ratio": 0.398
-      }
+      ]
     },
     {
       "id": 15,
-      "start": 93.9,
-      "end": 97.76,
-      "text": "Shift with the tide, play the cards right",
+      "seek": 7798,
+      "start": 77.98,
+      "end": 81.28,
+      "text": "Through Terror's flame and Bourbon crown",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 93.9,
-          "end": 94.72,
-          "probability": 0.149
+          "word": "Through",
+          "start": 77.98,
+          "end": 78.659,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 94.72,
-          "end": 95.08,
-          "probability": 0.901
+          "word": "Terror's",
+          "start": 78.659,
+          "end": 79.339,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 95.08,
-          "end": 95.44,
-          "probability": 0.919
+          "word": "flame",
+          "start": 79.339,
+          "end": 79.824,
+          "probability": 1.0
         },
         {
-          "word": " tide,",
-          "start": 95.44,
-          "end": 95.7,
-          "probability": 0.831
+          "word": "and",
+          "start": 79.824,
+          "end": 80.115,
+          "probability": 1.0
         },
         {
-          "word": " play",
-          "start": 95.7,
-          "end": 95.98,
-          "probability": 0.859
+          "word": "Bourbon",
+          "start": 80.115,
+          "end": 80.795,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 95.98,
-          "end": 96.46,
-          "probability": 0.989
-        },
-        {
-          "word": " cards",
-          "start": 96.46,
-          "end": 96.88,
-          "probability": 0.99
-        },
-        {
-          "word": " right",
-          "start": 96.88,
-          "end": 97.76,
-          "probability": 0.994
+          "word": "crown",
+          "start": 80.795,
+          "end": 81.28,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.86,
-        "word_count": 8,
-        "words_per_sec": 2.07,
-        "words_per_min": 124.2,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.07,
-        "avg_rms_energy": 0.1118,
-        "spectral_centroid_hz": 3863.3,
-        "vocal_band_ratio": 0.461
-      }
+      ]
     },
     {
       "id": 16,
-      "start": 97.76,
-      "end": 101.66,
-      "text": "Update the odds in the dead of night",
+      "seek": 8200,
+      "start": 82.0,
+      "end": 85.64,
+      "text": "I kept my eyes on what goes down",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Update",
-          "start": 97.76,
-          "end": 98.74,
-          "probability": 0.85
+          "word": "I",
+          "start": 82.0,
+          "end": 82.146,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 98.74,
-          "end": 99.3,
-          "probability": 0.993
+          "word": "kept",
+          "start": 82.146,
+          "end": 82.728,
+          "probability": 1.0
         },
         {
-          "word": " odds",
-          "start": 99.3,
-          "end": 99.5,
-          "probability": 0.99
+          "word": "my",
+          "start": 82.728,
+          "end": 83.019,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 99.5,
-          "end": 99.88,
-          "probability": 0.822
+          "word": "eyes",
+          "start": 83.019,
+          "end": 83.602,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 99.88,
-          "end": 100.1,
-          "probability": 0.995
+          "word": "on",
+          "start": 83.602,
+          "end": 83.893,
+          "probability": 1.0
         },
         {
-          "word": " dead",
-          "start": 100.1,
-          "end": 100.4,
-          "probability": 0.952
+          "word": "what",
+          "start": 83.893,
+          "end": 84.475,
+          "probability": 1.0
         },
         {
-          "word": " of",
-          "start": 100.4,
-          "end": 100.86,
-          "probability": 0.999
+          "word": "goes",
+          "start": 84.475,
+          "end": 85.058,
+          "probability": 1.0
         },
         {
-          "word": " night",
-          "start": 100.86,
-          "end": 101.66,
-          "probability": 0.996
+          "word": "down",
+          "start": 85.058,
+          "end": 85.64,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.9,
-        "word_count": 8,
-        "words_per_sec": 2.05,
-        "words_per_min": 123.0,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.31,
-        "avg_rms_energy": 0.1281,
-        "spectral_centroid_hz": 3043.6,
-        "vocal_band_ratio": 0.504
-      }
+      ]
     },
     {
       "id": 17,
-      "start": 101.66,
-      "end": 105.48,
-      "text": "Empires burn and banners fall",
+      "seek": 8564,
+      "start": 85.64,
+      "end": 88.72,
+      "text": "Don't fall in love with yesterday",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Empires",
-          "start": 101.66,
-          "end": 102.78,
-          "probability": 0.989
+          "word": "Don't",
+          "start": 85.64,
+          "end": 86.096,
+          "probability": 1.0
         },
         {
-          "word": " burn",
-          "start": 102.78,
-          "end": 103.36,
-          "probability": 0.982
+          "word": "fall",
+          "start": 86.096,
+          "end": 86.553,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 103.36,
-          "end": 103.9,
-          "probability": 0.92
+          "word": "in",
+          "start": 86.553,
+          "end": 86.781,
+          "probability": 1.0
         },
         {
-          "word": " banners",
-          "start": 103.9,
-          "end": 104.36,
-          "probability": 0.964
+          "word": "love",
+          "start": 86.781,
+          "end": 87.237,
+          "probability": 1.0
         },
         {
-          "word": " fall",
-          "start": 104.36,
-          "end": 105.48,
-          "probability": 0.981
+          "word": "with",
+          "start": 87.237,
+          "end": 87.693,
+          "probability": 1.0
+        },
+        {
+          "word": "yesterday",
+          "start": 87.693,
+          "end": 88.72,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.82,
-        "word_count": 5,
-        "words_per_sec": 1.31,
-        "words_per_min": 78.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.09,
-        "avg_rms_energy": 0.1327,
-        "spectral_centroid_hz": 3202.0,
-        "vocal_band_ratio": 0.484
-      }
+      ]
     },
     {
       "id": 18,
-      "start": 105.48,
-      "end": 110.18,
-      "text": "Common sense outlives the mall",
+      "seek": 8972,
+      "start": 89.72,
+      "end": 93.9,
+      "text": "When tomorrow changes the play",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Common",
-          "start": 105.48,
-          "end": 106.38,
-          "probability": 0.905
+          "word": "When",
+          "start": 89.72,
+          "end": 90.363,
+          "probability": 1.0
         },
         {
-          "word": " sense",
-          "start": 106.38,
-          "end": 107.1,
-          "probability": 0.992
+          "word": "tomorrow",
+          "start": 90.363,
+          "end": 91.649,
+          "probability": 1.0
         },
         {
-          "word": " outlives",
-          "start": 107.1,
-          "end": 108.02,
-          "probability": 0.913
+          "word": "changes",
+          "start": 91.649,
+          "end": 92.775,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 108.02,
-          "end": 108.52,
-          "probability": 0.314
+          "word": "the",
+          "start": 92.775,
+          "end": 93.257,
+          "probability": 1.0
         },
         {
-          "word": " mall",
-          "start": 108.52,
-          "end": 110.18,
-          "probability": 0.235
+          "word": "play",
+          "start": 93.257,
+          "end": 93.9,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.7,
-        "word_count": 5,
-        "words_per_sec": 1.06,
-        "words_per_min": 63.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.7,
-        "avg_rms_energy": 0.1091,
-        "spectral_centroid_hz": 4187.3,
-        "vocal_band_ratio": 0.509
-      }
+      ]
     },
     {
       "id": 19,
-      "start": 125.28,
-      "end": 129.04,
-      "text": "Count every sunrise, watch the sign",
+      "seek": 9390,
+      "start": 93.9,
+      "end": 97.76,
+      "text": "Shift with the tide, play the cards right",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Count",
-          "start": 125.28,
-          "end": 126.2,
-          "probability": 0.026
+          "word": "Shift",
+          "start": 93.9,
+          "end": 94.485,
+          "probability": 1.0
         },
         {
-          "word": " every",
-          "start": 126.2,
-          "end": 126.68,
-          "probability": 0.943
+          "word": "with",
+          "start": 94.485,
+          "end": 94.953,
+          "probability": 1.0
         },
         {
-          "word": " sunrise,",
-          "start": 126.68,
-          "end": 127.46,
-          "probability": 0.855
+          "word": "the",
+          "start": 94.953,
+          "end": 95.304,
+          "probability": 1.0
         },
         {
-          "word": " watch",
-          "start": 127.56,
-          "end": 127.86,
-          "probability": 0.913
+          "word": "tide,",
+          "start": 95.304,
+          "end": 95.772,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 127.86,
-          "end": 128.24,
-          "probability": 0.989
+          "word": "play",
+          "start": 95.772,
+          "end": 96.239,
+          "probability": 1.0
         },
         {
-          "word": " sign",
-          "start": 128.24,
-          "end": 129.04,
-          "probability": 0.938
+          "word": "the",
+          "start": 96.239,
+          "end": 96.59,
+          "probability": 1.0
+        },
+        {
+          "word": "cards",
+          "start": 96.59,
+          "end": 97.175,
+          "probability": 1.0
+        },
+        {
+          "word": "right",
+          "start": 97.175,
+          "end": 97.76,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.76,
-        "word_count": 6,
-        "words_per_sec": 1.6,
-        "words_per_min": 96.0,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.39,
-        "avg_rms_energy": 0.1105,
-        "spectral_centroid_hz": 3457.9,
-        "vocal_band_ratio": 0.391
-      }
+      ]
     },
     {
       "id": 20,
-      "start": 129.04,
-      "end": 133.2,
-      "text": "One more proof along the line",
+      "seek": 9776,
+      "start": 97.76,
+      "end": 101.66,
+      "text": "Update the odds in the dead of night",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " One",
-          "start": 129.04,
-          "end": 129.92,
-          "probability": 0.716
+          "word": "Update",
+          "start": 97.76,
+          "end": 98.567,
+          "probability": 1.0
         },
         {
-          "word": " more",
-          "start": 129.92,
-          "end": 130.36,
-          "probability": 0.997
+          "word": "the",
+          "start": 98.567,
+          "end": 98.97,
+          "probability": 1.0
         },
         {
-          "word": " proof",
-          "start": 130.36,
-          "end": 131.12,
-          "probability": 0.974
+          "word": "odds",
+          "start": 98.97,
+          "end": 99.508,
+          "probability": 1.0
         },
         {
-          "word": " along",
-          "start": 131.12,
-          "end": 131.62,
-          "probability": 0.824
+          "word": "in",
+          "start": 99.508,
+          "end": 99.777,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 131.62,
-          "end": 132.06,
-          "probability": 0.999
+          "word": "the",
+          "start": 99.777,
+          "end": 100.181,
+          "probability": 1.0
         },
         {
-          "word": " line",
-          "start": 132.06,
-          "end": 133.2,
-          "probability": 0.995
+          "word": "dead",
+          "start": 100.181,
+          "end": 100.719,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 100.719,
+          "end": 100.988,
+          "probability": 1.0
+        },
+        {
+          "word": "night",
+          "start": 100.988,
+          "end": 101.66,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.16,
-        "word_count": 6,
-        "words_per_sec": 1.44,
-        "words_per_min": 86.4,
-        "syllables_approx": 7,
-        "syllables_per_sec": 1.68,
-        "avg_rms_energy": 0.1226,
-        "spectral_centroid_hz": 1977.8,
-        "vocal_band_ratio": 0.409
-      }
+      ]
     },
     {
       "id": 21,
-      "start": 133.2,
-      "end": 136.62,
-      "text": "Not blind faith, just sharp design",
+      "seek": 10166,
+      "start": 101.66,
+      "end": 105.48,
+      "text": "Empires burn and banners fall",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Not",
-          "start": 133.2,
-          "end": 133.78,
-          "probability": 0.949
+          "word": "Empires",
+          "start": 101.66,
+          "end": 102.73,
+          "probability": 1.0
         },
         {
-          "word": " blind",
-          "start": 133.78,
-          "end": 134.18,
-          "probability": 0.994
+          "word": "burn",
+          "start": 102.73,
+          "end": 103.341,
+          "probability": 1.0
         },
         {
-          "word": " faith,",
-          "start": 134.18,
-          "end": 134.64,
-          "probability": 0.763
+          "word": "and",
+          "start": 103.341,
+          "end": 103.799,
+          "probability": 1.0
         },
         {
-          "word": " just",
-          "start": 134.66,
-          "end": 135.14,
-          "probability": 0.993
+          "word": "banners",
+          "start": 103.799,
+          "end": 104.869,
+          "probability": 1.0
         },
         {
-          "word": " sharp",
-          "start": 135.14,
-          "end": 135.46,
-          "probability": 0.976
-        },
-        {
-          "word": " design",
-          "start": 135.46,
-          "end": 136.62,
-          "probability": 0.959
+          "word": "fall",
+          "start": 104.869,
+          "end": 105.48,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.42,
-        "word_count": 6,
-        "words_per_sec": 1.75,
-        "words_per_min": 105.0,
-        "syllables_approx": 7,
-        "syllables_per_sec": 2.05,
-        "avg_rms_energy": 0.1291,
-        "spectral_centroid_hz": 2783.7,
-        "vocal_band_ratio": 0.423
-      }
+      ]
     },
     {
       "id": 22,
-      "start": 136.62,
-      "end": 139.84,
-      "text": "Future code runs on this side",
+      "seek": 10548,
+      "start": 105.48,
+      "end": 110.18,
+      "text": "Common sense outlives them all!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Future",
-          "start": 136.62,
-          "end": 137.94,
-          "probability": 0.944
+          "word": "Common",
+          "start": 105.48,
+          "end": 106.565,
+          "probability": 1.0
         },
         {
-          "word": " code",
-          "start": 137.94,
-          "end": 138.44,
-          "probability": 0.868
+          "word": "sense",
+          "start": 106.565,
+          "end": 107.468,
+          "probability": 1.0
         },
         {
-          "word": " runs",
-          "start": 138.44,
-          "end": 138.98,
-          "probability": 0.987
+          "word": "outlives",
+          "start": 107.468,
+          "end": 108.915,
+          "probability": 1.0
         },
         {
-          "word": " on",
-          "start": 138.98,
-          "end": 139.56,
-          "probability": 0.997
+          "word": "them",
+          "start": 108.915,
+          "end": 109.638,
+          "probability": 1.0
         },
         {
-          "word": " this",
-          "start": 139.56,
-          "end": 139.84,
-          "probability": 0.959
-        },
-        {
-          "word": " side",
-          "start": 139.84,
-          "end": 139.84,
-          "probability": 0.097
+          "word": "all!",
+          "start": 109.638,
+          "end": 110.18,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.22,
-        "word_count": 6,
-        "words_per_sec": 1.86,
-        "words_per_min": 111.6,
-        "syllables_approx": 7,
-        "syllables_per_sec": 2.17,
-        "avg_rms_energy": 0.1155,
-        "spectral_centroid_hz": 3231.3,
-        "vocal_band_ratio": 0.43
-      }
+      ]
     },
     {
       "id": 23,
-      "start": 139.84,
-      "end": 143.26,
-      "text": "Shift with the tide, play the cards right",
+      "seek": 12528,
+      "start": 125.28,
+      "end": 129.04,
+      "text": "Count every sunrise, watch the sign",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 139.84,
-          "end": 140.3,
-          "probability": 0.001
+          "word": "Count",
+          "start": 125.28,
+          "end": 125.928,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 140.3,
-          "end": 140.64,
-          "probability": 0.941
+          "word": "every",
+          "start": 125.928,
+          "end": 126.577,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 140.64,
-          "end": 140.94,
-          "probability": 0.985
+          "word": "sunrise,",
+          "start": 126.577,
+          "end": 127.484,
+          "probability": 1.0
         },
         {
-          "word": " tide,",
-          "start": 140.94,
-          "end": 141.24,
-          "probability": 0.994
+          "word": "watch",
+          "start": 127.484,
+          "end": 128.132,
+          "probability": 1.0
         },
         {
-          "word": " play",
-          "start": 141.42,
-          "end": 141.6,
-          "probability": 0.984
+          "word": "the",
+          "start": 128.132,
+          "end": 128.521,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 141.6,
-          "end": 141.96,
-          "probability": 0.997
-        },
-        {
-          "word": " cards",
-          "start": 141.96,
-          "end": 142.44,
-          "probability": 0.445
-        },
-        {
-          "word": " right",
-          "start": 142.44,
-          "end": 143.26,
-          "probability": 0.278
+          "word": "sign",
+          "start": 128.521,
+          "end": 129.04,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.42,
-        "word_count": 8,
-        "words_per_sec": 2.34,
-        "words_per_min": 140.4,
-        "syllables_approx": 8,
-        "syllables_per_sec": 2.34,
-        "avg_rms_energy": 0.1294,
-        "spectral_centroid_hz": 4004.0,
-        "vocal_band_ratio": 0.481
-      }
+      ]
     },
     {
       "id": 24,
-      "start": 143.26,
-      "end": 146.94,
-      "text": "Update the odds in the dead of night",
+      "seek": 12904,
+      "start": 129.04,
+      "end": 133.2,
+      "text": "One more proof along the line",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Update",
-          "start": 143.26,
-          "end": 144.52,
-          "probability": 0.0
+          "word": "One",
+          "start": 129.04,
+          "end": 129.56,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 144.52,
-          "end": 145.06,
-          "probability": 0.993
+          "word": "more",
+          "start": 129.56,
+          "end": 130.253,
+          "probability": 1.0
         },
         {
-          "word": " odds",
-          "start": 145.06,
-          "end": 145.36,
-          "probability": 0.945
+          "word": "proof",
+          "start": 130.253,
+          "end": 131.12,
+          "probability": 1.0
         },
         {
-          "word": " in",
-          "start": 145.36,
-          "end": 145.72,
-          "probability": 0.789
+          "word": "along",
+          "start": 131.12,
+          "end": 131.987,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 145.72,
-          "end": 145.94,
-          "probability": 0.994
+          "word": "the",
+          "start": 131.987,
+          "end": 132.507,
+          "probability": 1.0
         },
         {
-          "word": " dead",
-          "start": 145.94,
-          "end": 146.18,
-          "probability": 0.923
-        },
-        {
-          "word": " of",
-          "start": 146.18,
-          "end": 146.64,
-          "probability": 0.999
-        },
-        {
-          "word": " night",
-          "start": 146.64,
-          "end": 146.94,
-          "probability": 0.997
+          "word": "line",
+          "start": 132.507,
+          "end": 133.2,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.68,
-        "word_count": 8,
-        "words_per_sec": 2.17,
-        "words_per_min": 130.2,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.45,
-        "avg_rms_energy": 0.1562,
-        "spectral_centroid_hz": 3596.2,
-        "vocal_band_ratio": 0.421
-      }
+      ]
     },
     {
       "id": 25,
-      "start": 146.94,
-      "end": 148.7,
-      "text": "Empires burn and banners fall",
+      "seek": 13319,
+      "start": 133.2,
+      "end": 136.62,
+      "text": "Not blind faith, just sharp design",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Empires",
-          "start": 146.94,
-          "end": 148.6,
-          "probability": 0.268
+          "word": "Not",
+          "start": 133.2,
+          "end": 133.566,
+          "probability": 1.0
         },
         {
-          "word": " burn",
-          "start": 148.6,
-          "end": 148.7,
-          "probability": 0.261
+          "word": "blind",
+          "start": 133.566,
+          "end": 134.177,
+          "probability": 1.0
         },
         {
-          "word": " and",
-          "start": 148.7,
-          "end": 148.7,
-          "probability": 0.04
+          "word": "faith,",
+          "start": 134.177,
+          "end": 134.788,
+          "probability": 1.0
         },
         {
-          "word": " banners",
-          "start": 148.7,
-          "end": 148.7,
-          "probability": 0.0
+          "word": "just",
+          "start": 134.788,
+          "end": 135.276,
+          "probability": 1.0
         },
         {
-          "word": " fall",
-          "start": 148.7,
-          "end": 148.7,
-          "probability": 0.014
+          "word": "sharp",
+          "start": 135.276,
+          "end": 135.887,
+          "probability": 1.0
+        },
+        {
+          "word": "design",
+          "start": 135.887,
+          "end": 136.62,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 1.76,
-        "word_count": 5,
-        "words_per_sec": 2.84,
-        "words_per_min": 170.4,
-        "syllables_approx": 8,
-        "syllables_per_sec": 4.55,
-        "avg_rms_energy": 0.155,
-        "spectral_centroid_hz": 3576.8,
-        "vocal_band_ratio": 0.466
-      }
+      ]
     },
     {
       "id": 26,
-      "start": 148.7,
-      "end": 155.7,
-      "text": "Common sense outlives the mall",
+      "seek": 13662,
+      "start": 136.62,
+      "end": 139.84,
+      "text": "Future code runs on this spine",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Common",
-          "start": 148.7,
-          "end": 149.82,
-          "probability": 0.0
+          "word": "Future",
+          "start": 136.62,
+          "end": 137.393,
+          "probability": 1.0
         },
         {
-          "word": " sense",
-          "start": 149.82,
-          "end": 152.76,
-          "probability": 0.968
+          "word": "code",
+          "start": 137.393,
+          "end": 137.908,
+          "probability": 1.0
         },
         {
-          "word": " outlives",
-          "start": 152.76,
-          "end": 153.86,
-          "probability": 0.661
+          "word": "runs",
+          "start": 137.908,
+          "end": 138.423,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 153.86,
-          "end": 154.36,
-          "probability": 0.682
+          "word": "on",
+          "start": 138.423,
+          "end": 138.681,
+          "probability": 1.0
         },
         {
-          "word": " mall",
-          "start": 154.36,
-          "end": 155.7,
-          "probability": 0.242
+          "word": "this",
+          "start": 138.681,
+          "end": 139.196,
+          "probability": 1.0
+        },
+        {
+          "word": "spine",
+          "start": 139.196,
+          "end": 139.84,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 7.0,
-        "word_count": 5,
-        "words_per_sec": 0.71,
-        "words_per_min": 42.6,
-        "syllables_approx": 8,
-        "syllables_per_sec": 1.14,
-        "avg_rms_energy": 0.1625,
-        "spectral_centroid_hz": 3826.8,
-        "vocal_band_ratio": 0.415
-      }
+      ]
     },
     {
       "id": 27,
-      "start": 155.7,
-      "end": 160.0,
-      "text": "No need for luck when you see the game",
+      "seek": 13984,
+      "start": 139.84,
+      "end": 143.26,
+      "text": "Shift with the tide, play the cards right",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " No",
-          "start": 155.7,
-          "end": 156.62,
-          "probability": 0.434
+          "word": "Shift",
+          "start": 139.84,
+          "end": 140.358,
+          "probability": 1.0
         },
         {
-          "word": " need",
-          "start": 156.62,
-          "end": 156.88,
-          "probability": 0.996
+          "word": "with",
+          "start": 140.358,
+          "end": 140.773,
+          "probability": 1.0
         },
         {
-          "word": " for",
-          "start": 156.88,
-          "end": 157.26,
-          "probability": 0.996
+          "word": "the",
+          "start": 140.773,
+          "end": 141.084,
+          "probability": 1.0
         },
         {
-          "word": " luck",
-          "start": 157.26,
-          "end": 157.54,
-          "probability": 0.995
+          "word": "tide,",
+          "start": 141.084,
+          "end": 141.498,
+          "probability": 1.0
         },
         {
-          "word": " when",
-          "start": 157.54,
-          "end": 157.8,
-          "probability": 0.897
+          "word": "play",
+          "start": 141.498,
+          "end": 141.913,
+          "probability": 1.0
         },
         {
-          "word": " you",
-          "start": 157.8,
-          "end": 158.12,
-          "probability": 0.991
+          "word": "the",
+          "start": 141.913,
+          "end": 142.224,
+          "probability": 1.0
         },
         {
-          "word": " see",
-          "start": 158.12,
-          "end": 158.34,
-          "probability": 0.997
+          "word": "cards",
+          "start": 142.224,
+          "end": 142.742,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 158.34,
-          "end": 158.7,
-          "probability": 0.995
-        },
-        {
-          "word": " game",
-          "start": 158.7,
-          "end": 160.0,
-          "probability": 0.997
+          "word": "right",
+          "start": 142.742,
+          "end": 143.26,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 4.3,
-        "word_count": 9,
-        "words_per_sec": 2.09,
-        "words_per_min": 125.4,
-        "syllables_approx": 9,
-        "syllables_per_sec": 2.09,
-        "avg_rms_energy": 0.0917,
-        "spectral_centroid_hz": 3134.9,
-        "vocal_band_ratio": 0.396
-      }
+      ]
     },
     {
       "id": 28,
-      "start": 160.0,
-      "end": 163.66,
-      "text": "Crowns turned to dust, the rule stays the same",
+      "seek": 14326,
+      "start": 143.26,
+      "end": 146.94,
+      "text": "Update the odds in the dead of night",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Crowns",
-          "start": 160.0,
-          "end": 160.58,
-          "probability": 0.512
-        },
-        {
-          "word": " turned",
-          "start": 160.58,
-          "end": 160.72,
-          "probability": 0.515
-        },
-        {
-          "word": " to",
-          "start": 160.72,
-          "end": 161.02,
-          "probability": 0.997
-        },
-        {
-          "word": " dust,",
-          "start": 161.02,
-          "end": 161.52,
+          "word": "Update",
+          "start": 143.26,
+          "end": 144.021,
           "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 161.7,
-          "end": 161.9,
-          "probability": 0.974
+          "word": "the",
+          "start": 144.021,
+          "end": 144.402,
+          "probability": 1.0
         },
         {
-          "word": " rule",
-          "start": 161.9,
-          "end": 162.06,
-          "probability": 0.702
+          "word": "odds",
+          "start": 144.402,
+          "end": 144.91,
+          "probability": 1.0
         },
         {
-          "word": " stays",
-          "start": 162.06,
-          "end": 162.38,
-          "probability": 0.992
+          "word": "in",
+          "start": 144.91,
+          "end": 145.163,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 162.38,
-          "end": 162.74,
-          "probability": 0.999
+          "word": "the",
+          "start": 145.163,
+          "end": 145.544,
+          "probability": 1.0
         },
         {
-          "word": " same",
-          "start": 162.74,
-          "end": 163.66,
+          "word": "dead",
+          "start": 145.544,
+          "end": 146.052,
+          "probability": 1.0
+        },
+        {
+          "word": "of",
+          "start": 146.052,
+          "end": 146.306,
+          "probability": 1.0
+        },
+        {
+          "word": "night",
+          "start": 146.306,
+          "end": 146.94,
           "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.66,
-        "word_count": 9,
-        "words_per_sec": 2.46,
-        "words_per_min": 147.6,
-        "syllables_approx": 10,
-        "syllables_per_sec": 2.73,
-        "avg_rms_energy": 0.1119,
-        "spectral_centroid_hz": 3001.9,
-        "vocal_band_ratio": 0.305
-      }
+      ]
     },
     {
       "id": 29,
-      "start": 166.22,
-      "end": 169.62,
-      "text": "Shift with the tide",
+      "seek": 14694,
+      "start": 146.94,
+      "end": 148.7,
+      "text": "Empires burn and banners fall",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Shift",
-          "start": 166.22,
-          "end": 166.98,
-          "probability": 0.0
+          "word": "Empires",
+          "start": 146.94,
+          "end": 147.433,
+          "probability": 1.0
         },
         {
-          "word": " with",
-          "start": 166.98,
-          "end": 167.36,
-          "probability": 0.966
+          "word": "burn",
+          "start": 147.433,
+          "end": 147.714,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 167.36,
-          "end": 167.74,
-          "probability": 0.986
+          "word": "and",
+          "start": 147.714,
+          "end": 147.926,
+          "probability": 1.0
         },
         {
-          "word": " tide",
-          "start": 167.74,
-          "end": 169.62,
-          "probability": 0.812
+          "word": "banners",
+          "start": 147.926,
+          "end": 148.418,
+          "probability": 1.0
+        },
+        {
+          "word": "fall",
+          "start": 148.418,
+          "end": 148.7,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 3.4,
-        "word_count": 4,
-        "words_per_sec": 1.18,
-        "words_per_min": 70.8,
-        "syllables_approx": 4,
-        "syllables_per_sec": 1.18,
-        "avg_rms_energy": 0.1009,
-        "spectral_centroid_hz": 2327.7,
-        "vocal_band_ratio": 0.498
-      }
+      ]
     },
     {
       "id": 30,
-      "start": 169.62,
-      "end": 172.52,
-      "text": "Update the odds",
+      "seek": 14869,
+      "start": 148.7,
+      "end": 155.7,
+      "text": "Common sense outlives them all!",
+      "is_chorus": true,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
       "words": [
         {
-          "word": " Update",
-          "start": 169.62,
-          "end": 170.74,
-          "probability": 0.001
+          "word": "Common",
+          "start": 148.7,
+          "end": 150.315,
+          "probability": 1.0
         },
         {
-          "word": " the",
-          "start": 170.74,
-          "end": 172.02,
-          "probability": 0.992
+          "word": "sense",
+          "start": 150.315,
+          "end": 151.662,
+          "probability": 1.0
         },
         {
-          "word": " odds",
-          "start": 172.02,
-          "end": 172.52,
-          "probability": 0.991
+          "word": "outlives",
+          "start": 151.662,
+          "end": 153.815,
+          "probability": 1.0
+        },
+        {
+          "word": "them",
+          "start": 153.815,
+          "end": 154.892,
+          "probability": 1.0
+        },
+        {
+          "word": "all!",
+          "start": 154.892,
+          "end": 155.7,
+          "probability": 1.0
         }
-      ],
-      "metrics": {
-        "duration_sec": 2.9,
-        "word_count": 3,
-        "words_per_sec": 1.03,
-        "words_per_min": 61.8,
-        "syllables_approx": 4,
-        "syllables_per_sec": 1.38,
-        "avg_rms_energy": 0.1071,
-        "spectral_centroid_hz": 2491.2,
-        "vocal_band_ratio": 0.571
-      }
+      ]
+    },
+    {
+      "id": 31,
+      "seek": 15569,
+      "start": 155.7,
+      "end": 160.0,
+      "text": "No need for luck when you see the game",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "No",
+          "start": 155.7,
+          "end": 155.987,
+          "probability": 1.0
+        },
+        {
+          "word": "need",
+          "start": 155.987,
+          "end": 156.56,
+          "probability": 1.0
+        },
+        {
+          "word": "for",
+          "start": 156.56,
+          "end": 156.99,
+          "probability": 1.0
+        },
+        {
+          "word": "luck",
+          "start": 156.99,
+          "end": 157.563,
+          "probability": 1.0
+        },
+        {
+          "word": "when",
+          "start": 157.563,
+          "end": 158.137,
+          "probability": 1.0
+        },
+        {
+          "word": "you",
+          "start": 158.137,
+          "end": 158.567,
+          "probability": 1.0
+        },
+        {
+          "word": "see",
+          "start": 158.567,
+          "end": 158.997,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 158.997,
+          "end": 159.427,
+          "probability": 1.0
+        },
+        {
+          "word": "game",
+          "start": 159.427,
+          "end": 160.0,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "seek": 16000,
+      "start": 160.0,
+      "end": 163.66,
+      "text": "Crowns turn to dust, the rule stays the same",
+      "is_chorus": false,
+      "is_hero": false,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Crowns",
+          "start": 160.0,
+          "end": 160.627,
+          "probability": 1.0
+        },
+        {
+          "word": "turn",
+          "start": 160.627,
+          "end": 161.046,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 161.046,
+          "end": 161.255,
+          "probability": 1.0
+        },
+        {
+          "word": "dust,",
+          "start": 161.255,
+          "end": 161.673,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 161.673,
+          "end": 161.987,
+          "probability": 1.0
+        },
+        {
+          "word": "rule",
+          "start": 161.987,
+          "end": 162.405,
+          "probability": 1.0
+        },
+        {
+          "word": "stays",
+          "start": 162.405,
+          "end": 162.928,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 162.928,
+          "end": 163.242,
+          "probability": 1.0
+        },
+        {
+          "word": "same",
+          "start": 163.242,
+          "end": 163.66,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "seek": 16622,
+      "start": 166.22,
+      "end": 169.62,
+      "text": "Shift with the tide...",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Shift",
+          "start": 166.22,
+          "end": 167.282,
+          "probability": 1.0
+        },
+        {
+          "word": "with",
+          "start": 167.282,
+          "end": 168.132,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 168.132,
+          "end": 168.77,
+          "probability": 1.0
+        },
+        {
+          "word": "tide...",
+          "start": 168.77,
+          "end": 169.62,
+          "probability": 1.0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "seek": 16962,
+      "start": 169.62,
+      "end": 172.52,
+      "text": "Update the odds...",
+      "is_chorus": true,
+      "is_hero": true,
+      "tokens": [],
+      "temperature": 0.0,
+      "avg_logprob": 0.0,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "word": "Update",
+          "start": 169.62,
+          "end": 170.958,
+          "probability": 1.0
+        },
+        {
+          "word": "the",
+          "start": 170.958,
+          "end": 171.628,
+          "probability": 1.0
+        },
+        {
+          "word": "odds...",
+          "start": 171.628,
+          "end": 172.52,
+          "probability": 1.0
+        }
+      ]
+    }
+  ],
+  "whisper_segments": [
+    {
+      "id": 1,
+      "start": 15.2,
+      "end": 18.9,
+      "text": "Normandy fields to Paris gold"
+    },
+    {
+      "id": 2,
+      "start": 18.9,
+      "end": 22.6,
+      "text": "I mapped the stars, my blood ran cold"
+    },
+    {
+      "id": 3,
+      "start": 22.6,
+      "end": 26.3,
+      "text": "The Emperor asked where Heaven stays"
+    },
+    {
+      "id": 4,
+      "start": 26.3,
+      "end": 30.0,
+      "text": "I said the math needs no displays"
+    },
+    {
+      "id": 5,
+      "start": 30.08,
+      "end": 33.78,
+      "text": "Kings take the throne, then hit the floor"
+    },
+    {
+      "id": 6,
+      "start": 33.78,
+      "end": 38.34,
+      "text": "I read the odds behind the door"
+    },
+    {
+      "id": 7,
+      "start": 38.34,
+      "end": 42.36,
+      "text": "Shift with the tide, play the cards right"
+    },
+    {
+      "id": 8,
+      "start": 42.36,
+      "end": 46.44,
+      "text": "Update the odds in the dead of night"
+    },
+    {
+      "id": 9,
+      "start": 46.44,
+      "end": 50.2,
+      "text": "Empires burn and banners fall"
+    },
+    {
+      "id": 10,
+      "start": 50.2,
+      "end": 54.72,
+      "text": "Common sense outlives them all!"
+    },
+    {
+      "id": 11,
+      "start": 60.66,
+      "end": 62.88,
+      "text": "Update the odds!"
+    },
+    {
+      "id": 12,
+      "start": 64.84,
+      "end": 70.24,
+      "text": "Common sense... outlives them all!"
+    },
+    {
+      "id": 13,
+      "start": 70.24,
+      "end": 73.8,
+      "text": "Six weeks in power, then stepped aside"
+    },
+    {
+      "id": 14,
+      "start": 73.8,
+      "end": 77.98,
+      "text": "I signed the fall, I rode the tide"
+    },
+    {
+      "id": 15,
+      "start": 77.98,
+      "end": 81.28,
+      "text": "Through Terror's flame and Bourbon crown"
+    },
+    {
+      "id": 16,
+      "start": 82.0,
+      "end": 85.64,
+      "text": "I kept my eyes on what goes down"
+    },
+    {
+      "id": 17,
+      "start": 85.64,
+      "end": 88.72,
+      "text": "Don't fall in love with yesterday"
+    },
+    {
+      "id": 18,
+      "start": 89.72,
+      "end": 93.9,
+      "text": "When tomorrow changes the play"
+    },
+    {
+      "id": 19,
+      "start": 93.9,
+      "end": 97.76,
+      "text": "Shift with the tide, play the cards right"
+    },
+    {
+      "id": 20,
+      "start": 97.76,
+      "end": 101.66,
+      "text": "Update the odds in the dead of night"
+    },
+    {
+      "id": 21,
+      "start": 101.66,
+      "end": 105.48,
+      "text": "Empires burn and banners fall"
+    },
+    {
+      "id": 22,
+      "start": 105.48,
+      "end": 110.18,
+      "text": "Common sense outlives them all!"
+    },
+    {
+      "id": 23,
+      "start": 125.28,
+      "end": 129.04,
+      "text": "Count every sunrise, watch the sign"
+    },
+    {
+      "id": 24,
+      "start": 129.04,
+      "end": 133.2,
+      "text": "One more proof along the line"
+    },
+    {
+      "id": 25,
+      "start": 133.2,
+      "end": 136.62,
+      "text": "Not blind faith, just sharp design"
+    },
+    {
+      "id": 26,
+      "start": 136.62,
+      "end": 139.84,
+      "text": "Future code runs on this spine"
+    },
+    {
+      "id": 27,
+      "start": 139.84,
+      "end": 143.26,
+      "text": "Shift with the tide, play the cards right"
+    },
+    {
+      "id": 28,
+      "start": 143.26,
+      "end": 146.94,
+      "text": "Update the odds in the dead of night"
+    },
+    {
+      "id": 29,
+      "start": 146.94,
+      "end": 148.7,
+      "text": "Empires burn and banners fall"
+    },
+    {
+      "id": 30,
+      "start": 148.7,
+      "end": 155.7,
+      "text": "Common sense outlives them all!"
+    },
+    {
+      "id": 31,
+      "start": 155.7,
+      "end": 160.0,
+      "text": "No need for luck when you see the game"
+    },
+    {
+      "id": 32,
+      "start": 160.0,
+      "end": 163.66,
+      "text": "Crowns turn to dust, the rule stays the same"
+    },
+    {
+      "id": 33,
+      "start": 166.22,
+      "end": 169.62,
+      "text": "Shift with the tide..."
+    },
+    {
+      "id": 34,
+      "start": 169.62,
+      "end": 172.52,
+      "text": "Update the odds..."
     }
   ]
 }
