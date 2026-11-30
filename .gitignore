@@ -9,6 +9,9 @@ GEMINI_API_KEY.txt
 HUGGING_FACE_TOKEN.txt
 *.key
 *.token
+*client_secret*.json
+_tools/youtube/youtube_token.json
+*_oauth*.json
 
 # Python Virtual Environments & Bytecode Cache
 .venv/
