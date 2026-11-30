@@ -30,7 +30,7 @@ Are the exclusive artistic and intellectual property of **Rishav Saigal**.
 The bespoke engineering algorithms in `_research/` and the production video engines (`_tools/videogen/`, `_tools/coverart/`), invented by **Rishav Saigal**, including:
 - The **1-Million Dot Pure Black & White ModernGL GPU Engine** (Numba parallel JIT, offscreen disc point sprites, 32-bit `prand3` integer hashing).
 - Morphological laser-cut typographic micro-dilation shielding algorithms.
-- Bespoke 3D parametric coordinate models (Galton scatter, Quetelet scales, Nightingale coxcomb rose, Cox sigmoid ribbon, Box-Cox response surfaces, and ROC confusion matrix boundaries).
+- Bespoke 3D parametric coordinate models (Vol 3: Galton scatter, Quetelet scales, Nightingale coxcomb rose, Cox sigmoid ribbon, Box-Cox response surfaces, ROC confusion matrix; Vol 4: 30-sculpture Bayesian point-cloud atlas in `point_cloud_atlas_vol4.py`).
 - Acoustic multi-modal telemetry pipelines (`telemetry_generator.py`).
 - Benchmark shootout analyses in `_research/video_shootout_06/`.
 
@@ -44,7 +44,7 @@ Are made **source-available** under the following conditions:
 
 ## 3. Specialized Agent Skills & Directorial Tradecraft (Studio Tradecraft)
 
-The bespoke agent instructions and automated frameworks in `.agents/skills/` (including `point-cloud-video-director`, `point-cloud-cover-artist`, `lyrics-creator`, `cinematic-music-video-director`, `article-writer`, `analytics-planner`, `youtube-optimizer`, and `python-manim`) embody proprietary creative methodology, prompting architectures, and studio tradecraft invented by **Rishav Saigal**.
+The bespoke agent instructions and automated frameworks in `.agents/skills/` (`analytics-planner`, `lyrics-creator`, `point-cloud-video-director`, `point-cloud-cover-artist`, `youtube-optimizer`, `youtube-uploader`, and `article-writer`) embody proprietary creative methodology, prompting architectures, and studio tradecraft invented by **Rishav Saigal**.
 - **Attribution Requirement:** Educational review, study, or adaptation of these agent skills must explicitly credit **Rishav Saigal** (`https://github.com/Rishav1996`).
 - **Commercial Usage:** Commercial automated deployment, integration into commercial agent harnesses, or white-label resale of these directorial workflows requires prior written authorization and profit-sharing with **Rishav Saigal**.
 

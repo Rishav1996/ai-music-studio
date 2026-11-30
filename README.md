@@ -11,8 +11,8 @@
 <p align="center">
   <a href="https://www.youtube.com/@AlgorhythmChronicles"><img src="https://img.shields.io/badge/YouTube-%40AlgorhythmChronicles-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel"></a>
   <a href="https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/"><img src="https://img.shields.io/badge/LinkedIn-Algorhythm%20Chronicles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Newsletter"></a>
-  <a href="https://github.com/Rishav1996/ai-music-studio/releases/tag/vol3-the-pattern-seekers"><img src="https://img.shields.io/badge/Release-Vol%203%20Live-success?style=for-the-badge" alt="Latest Release"></a>
-  <img src="https://img.shields.io/badge/Released%20Tracks-18%20%2F%20180-blue?style=for-the-badge" alt="Tracks Released">
+  <a href="https://github.com/Rishav1996/ai-music-studio/releases/tag/vol4-the-bayesian-mind"><img src="https://img.shields.io/badge/Release-Vol%204%20Live-success?style=for-the-badge" alt="Latest Release"></a>
+  <img src="https://img.shields.io/badge/Released%20Tracks-23%20%2F%20180-blue?style=for-the-badge" alt="Tracks Released">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-Multi--Tier%20Studio-blueviolet?style=for-the-badge" alt="License"></a>
 </p>
 
@@ -28,33 +28,54 @@ Every track is an original musical piece anchored in historical biography, accom
 
 ---
 
-## 🚀 The 7-Phase Production Pipeline
+## 🚀 The 9-Phase Sequential Production Pipeline
 
-Every track and volume produced in the studio follows a disciplined, repeatable 7-phase engineering and creative pipeline:
+Every track and volume produced in the studio follows a strict, repeatable 9-phase engineering and creative pipeline codified in [`.agents/AGENTS.md`](.agents/AGENTS.md) and chained across 7 modular studio skills:
 
 ```mermaid
 flowchart LR
-    P1["1. Lyrics & Pedagogy<br><i>Formula-to-Flow</i>"] --> P2["2. AI Music Generation<br><i>Google Flow Music</i>"]
-    P2 --> P3["3. Acoustic Telemetry<br><i>Whisper & Librosa</i>"]
-    P3 --> P4["4. Cover Art & Themes<br><i>1M-Dot B&W Engine</i>"]
-    P4 --> P5["5. Video Production<br><i>ModernGL / Manim</i>"]
-    P5 --> P6["6. YouTube Launch<br><i>SEO & Timestamps</i>"]
-    P6 --> P7["7. Newsletter Launch<br><i>LinkedIn Deep-Dive</i>"]
+    P0["0. Analytics<br><i>YouTube Brief</i>"] --> P1["1. Lyrics<br><i>Musical-First</i>"]
+    P1 --> P2["2. Composition<br><i>Flow Music</i>"]
+    P2 --> P3["3. Alignment<br><i>Whisper & Librosa</i>"]
+    P3 --> P4["4. Storyboard<br><i>30 Sculptures</i>"]
+    P4 --> P5["5. 4K Covers<br><i>1M-Dot Binary</i>"]
+    P5 --> P6["6. 1080p60 Video<br><i>ModernGL + QA</i>"]
+    P6 --> P7["7. SEO & Audit<br><i>8-Pillar Gate</i>"]
+    P7 --> P8["8. YouTube Live<br><i>Volume Playlist</i>"]
+    P8 --> P9["9. Editorial<br><i>LinkedIn & Git</i>"]
 ```
 
-1. **Phase 1 — Biographical Script Writing:** Translates historical lives and mathematical equations into singable lyrics using our strict **5-Genre Palette** (EDM, Pop, Rock, R&B/Soul, Country) and **Formula-to-Flow** pedagogical songwriting.
-2. **Phase 2 — AI Music Composition:** Master audio composition generated via **Google Flow Music**.
-3. **Phase 3 — Acoustic Telemetry & Profiling:** Batch audio transcription with **Faster-Whisper** (millisecond word/sentence timestamps) and **Librosa** (4/4 beat grids, tempo BPM, RMS energy dynamics, spectral centroids) compiled into `audio_timeline.json`.
-4. **Phase 4 — 1-Million Dot Pure Black & White Visual Art:** Local GPU rendering of 1,000,000 discrete black particles on a pure white canvas (`#FFFFFF` on `#000000`, zero grayscale) with 3D parametric mathematical sculptures and kinetic typographic shielding.
-5. **Phase 5 — High-Performance Video Production:** Frame-accurate animated music videos produced in **Full HD 1080p60** via hardware-accelerated **ModernGL Python GPU** or modular **Python Manim CE**, validated with mandatory post-generation visual QA (Zero-Overlap & Glyph Integrity Standard).
-6. **Phase 6 — YouTube Launch Packages:** High-CTR metadata packages with chapter timestamps, keyword-rich narratives (avoiding unsafe angled brackets), and targeted search tags.
-7. **Phase 7 — LinkedIn Newsletter Publications:** Master volume-level biographical and conceptual articles published in the *Algorhythm Chronicles* newsletter.
+0. **Phase 0 — Analytics & Volume Brief *(Optional)*:** Ingests YouTube Studio metrics via `_tools/analytics/` to inform genre and pacing choices (`analytics-planner`).
+1. **Phase 1 — Biographical Script Writing:** Translates historical lives and statistical intuition into danceable, musical-first lyrics using our **5-Genre Palette** (EDM, Pop, Rock, R&B/Soul, Country) and **Groove-to-Flow** storytelling (`lyrics-creator`).
+2. **Phase 2 — AI Music Composition:** Master audio generated via **Google Flow Music**.
+3. **Phase 3 — Audio Transcription & Ground-Truth Alignment:** Millisecond word-level transcription with **Faster-Whisper** and acoustic profiling with **Librosa** (BPM, 4/4 beat grid, RMS energy), locked 100% verbatim to `LYRICS.md` in `audio_timeline.json` (`point-cloud-video-director`).
+4. **Phase 4 — 30-Sculpture Storyboard Planning:** Beat-quantized storyboard (`point_cloud_story_analysis.json`) mapping every lyric slot continuously across 30 distinct 3D point-cloud sculptures with `0` non-chorus repeats (`point-cloud-video-director`).
+5. **Phase 5 — 4K Binary Cover Art & Posters:** GPU rendering of 1,000,000 discrete `#000000` dots on a `#FFFFFF` canvas (strictly `{0, 255}` binary, zero grayscale) in `3840×2160` (`<= 2 MB` YouTube thumbnail), `3000×3000` square, and `2400×3400` vertical poster formats (`point-cloud-cover-artist`).
+6. **Phase 6 — 1M-Dot Video Render, Web Copy & 16-Frame QA:** Hardware-accelerated **ModernGL + Numba + FFmpeg NVENC** `1080p60` master (`>= 35 Mbps`), `[Web 320kbps].mp4` (`+faststart`) distribution copy, and mandatory 16-frame pixel & visual inspection (`point-cloud-video-director`).
+7. **Phase 7 — YouTube Metadata & 8-Pillar Pre-Upload Audit:** High-CTR `YOUTUBE_METADATA.md` (`youtube-optimizer`) verified by [`_tools/qa/audit_volume.py`](_tools/qa/audit_volume.py) across all 8 pillars including `upload_youtube.py --dry-run` (`youtube-uploader`).
+8. **Phase 8 — YouTube Upload & Separate Volume Playlist:** Resumable OAuth upload via YouTube Data API v3 (`_tools/youtube/upload_youtube.py`) with 4K thumbnails into each Volume's dedicated playlist (`youtube-uploader`).
+9. **Phase 9 — Volume Banner, LinkedIn Editorial & Git Closeout:** Unified pure B&W Volume banner (`point-cloud-cover-artist`), *Algorhythm Chronicles* LinkedIn Newsletter (`ARTICLE.md`) + Launch Post (`LINKEDIN_POST.md`) (`article-writer`), and `STATUS.md` / `CHANGELOG.md` release commit.
 
 ---
 
 ## 🎵 Released Discography & Master Hubs
 
-As of **October 2026**, **18 tracks across 3 volumes** are fully produced, QA-certified, and officially released:
+As of **November 2026**, **23 tracks across 4 volumes** are fully produced, QA-certified, and officially released:
+
+### Volume 4: "The Bayesian Mind" *(Released: November 30, 2026)*
+*How a secret desk-drawer theorem taught humanity—and artificial intelligence—to update its beliefs in the face of uncertainty.*
+* 📺 **Master YouTube Playlist:** [Watch Volume 4 on YouTube](https://www.youtube.com/playlist?list=PLBDjY_pE6Dxw)
+* 📰 **Master LinkedIn Article:** [Read "The Bayesian Mind" on LinkedIn](https://www.linkedin.com/pulse/algorhythm-chronicles-volume-4-bayesian-mind-rishav-saigal-emm5f/)
+
+| Track | Title | Historical Subject | Core Statistical Concept | Official Music Video | Streaming Audio |
+|:---:|:---|:---|:---|:---:|:---:|
+| **01** | **What the Minister Didn't Publish** | Thomas Bayes | Bayes' Theorem, Prior & Posterior Updating | [Watch on YouTube](https://youtu.be/lWm3rBysDyc) | [Flow Music](https://www.flowmusic.app/song/2e19b65a-09ba-491c-b951-baeccd5b5092) |
+| **02** | **The Friend Who Told the World** | Richard Price | Posthumous Publication, Inverse Probability | [Watch on YouTube](https://youtu.be/U4SNg1Trvuc) | [Flow Music](https://www.flowmusic.app/song/94bc8494-4b0f-48b1-9d6f-c0dc95cf8e11) |
+| **03** | **Napoleon's Mathematician** | Pierre-Simon Laplace | Rule of Succession, Celestial Mechanics & Probability | [Watch on YouTube](https://youtu.be/5KQRa7K_ebs) | [Flow Music](https://www.flowmusic.app/song/07d58122-55cb-417f-bdbe-5cefcf4fe6f2) |
+| **04** | **Solitaire** | Stanislaw Ulam & John von Neumann | Monte Carlo Simulation, Random Sampling | [Watch on YouTube](https://youtu.be/GE-tXyxMH0k) | [Flow Music](https://www.flowmusic.app/song/524b2b49-f42d-4b4b-9e6d-7c8153d60e21) |
+| **05** | **Ninety-Eight Years of Being Right** | Dennis Lindley | Cromwell's Rule, Subjective Bayesian Inference | [Watch on YouTube](https://youtu.be/MkZYFHOcVLc) | [Flow Music](https://www.flowmusic.app/song/30eefabd-1bfb-419e-a02e-f41e4e0d32fa) |
+
+---
 
 ### Volume 3: "The Pattern Seekers" *(Released: October 31, 2026)*
 *The human drive to find order in overwhelming chaos, disease, and society.*
@@ -107,7 +128,7 @@ The master catalog encompasses 12 dedicated historical series spanning 180 plann
 
 | Series | Scope & Theme | Volumes | Tracks | Status |
 |:---|:---|:---:|:---:|:---:|
-| **1. The Statistics Series** | Probability, inference, patterns, Bayesian thought, time & dimensions | 6 | 32 | **18 Released**, 14 Planned |
+| **1. The Statistics Series** | Probability, inference, patterns, Bayesian thought, time & dimensions | 6 | 33 | **23 Released**, 10 Planned |
 | **2. The Causal Inference Series** | Confounding, counterfactuals, DAGs, instrumental variables, do-calculus | 4 | 10 | Planned |
 | **3. The Computer Vision Series** | Biological vision, feature detection, CNNs, ViT, semantic segmentation | 4 | 10 | Planned |
 | **4. The Deep Learning Series** | Perceptrons, backprop, vanishing gradients, autoencoders, scaling | 6 | 15 | Planned |
@@ -130,16 +151,19 @@ AI Music Studio/
 │   ├── Vol 1 - The Foundation/
 │   ├── Vol 2 - The Inference Engine/
 │   ├── Vol 3 - The Pattern Seekers/
+│   ├── Vol 4 - The Bayesian Mind/
 │   └── SERIES_PLAN.md               # Master production catalog for the series
 ├── _brand/                          # Channel visual assets (logos, banners, watermarks)
 ├── _tools/                          # Production engineering tools
 │   ├── coverart/                    # 1-Million Dot Pure B&W Cover & Poster Engine
-│   ├── videogen/                    # ModernGL GPU Video Renderer & Typography Engine
+│   ├── videogen/                    # ModernGL GPU Video Renderer, 30-Shape Atlas & Alignment
+│   ├── qa/                          # 8-Pillar Pre-Upload Volume Sanity Auditor (audit_volume.py)
+│   ├── youtube/                     # YouTube Data API v3 Channel Auditor & Resumable Uploader
 │   ├── analytics/                   # YouTube Studio metrics ingest & planning toolkit
-│   └── transcribe_and_profile.py   # Faster-Whisper + Librosa acoustic pipeline
+│   └── transcribe_and_profile.py    # Faster-Whisper + Librosa acoustic pipeline
 ├── .agents/                         # Authoritative agent rules, skills, and guidelines
-│   ├── AGENTS.md                    # Core operating manual & non-negotiable guidelines
-│   └── skills/                      # Specialized production skills (lyrics, video, cover art)
+│   ├── AGENTS.md                    # 9-Phase Sequential Pipeline & operating manual
+│   └── skills/                      # 7 chained production skills (Phase 0 -> Phase 9)
 ├── STATUS.md                        # Global release tracking dashboard
 └── CHANGELOG.md                     # Keep-a-Changelog release history
 ```
@@ -150,7 +174,7 @@ The repository follows a strict 3-tier promotion hierarchy:
 * **`release`**: Dedicated exclusively to active track and volume production.
 * **`main`**: The certified production trunk. Promoted sequentially via:
   1. `research` ➔ `release`: Merged when new techniques are fully tested and certified.
-  2. `release` ➔ `main`: Merged when an entire volume completes all 7 phases.
+  2. `release` ➔ `main`: Merged when an entire volume completes all 9 phases.
 
 ---
 
@@ -161,8 +185,8 @@ This repository operates under a structured **Multi-Tier Studio Licensing Agreem
 | Tier | Category & Assets | License Model |
 |:---:|:---|:---|
 | **Tier 1: Creative IP & Brand** | Lossless audio (`.wav`, `.mp3`), lyric manuscripts (`LYRICS.md`), official videos (`.mp4`), 1M-Dot 4K artwork & posters, master 180-track catalog (`SERIES_PLAN.md`), and brand assets (`_brand/`). | **Strictly All Rights Reserved** (Proprietary). No commercial re-selling, streaming re-uploads (Spotify, Apple Music, YouTube), or unauthorized broadcasting. |
-| **Tier 2: Research & GPU Engines** | 1-Million Dot Pure B&W ModernGL/Numba GPU video engine, 32-bit `prand3` hashing, laser-cut typographic shielding, and `_research/` benchmark shootouts. | **Source-Available Non-Commercial Research License**. Free for academic study, personal education, and inspection with attribution. Commercial production requires an express license or profit-sharing agreement. |
-| **Tier 3: Custom Agent Skills** | Bespoke studio agent skills (`point-cloud-video-director`, `lyrics-creator`, `cinematic-music-video-director`, `article-writer`, `analytics-planner`, `youtube-optimizer`). | **Studio Tradecraft**. Educational review permitted with attribution to Rishav Saigal / Algorhythm Chronicles. |
+| **Tier 2: Research & GPU Engines** | 1-Million Dot Pure B&W ModernGL/Numba GPU video engine, 30-sculpture 3D atlases, 32-bit `prand3` hashing, laser-cut typographic shielding, and `_research/` benchmark shootouts. | **Source-Available Non-Commercial Research License**. Free for academic study, personal education, and inspection with attribution. Commercial production requires an express license or profit-sharing agreement. |
+| **Tier 3: Custom Agent Skills** | Bespoke studio agent skills (`analytics-planner`, `lyrics-creator`, `point-cloud-video-director`, `point-cloud-cover-artist`, `youtube-optimizer`, `youtube-uploader`, `article-writer`). | **Studio Tradecraft**. Educational review permitted with attribution to Rishav Saigal / Algorhythm Chronicles. |
 | **Tier 4: General Tools** | Baseline CLI utilities and analytics helpers in `_tools/analytics/`. | **MIT License** (Permissive Open Source). |
 
 ---

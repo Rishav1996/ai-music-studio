@@ -9,7 +9,14 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 > Changes staged but not yet officially released.
 
+---
+
+## [4.0.0] - 2026-11-30
+
 ### Added
+- **Volume 4 Release Promotion & Documentation Sync (`main` + `vol4-the-bayesian-mind`)**:
+  - Updated [`README.md`](./README.md) with Volume 4 (*The Bayesian Mind*) discography hub (all 5 YouTube & Flow Music links, playlist `PLBDjY_pE6Dxw`, LinkedIn Newsletter link), `23 / 180` track progress, `Vol 4 Live` release badge, and the 9-Phase Sequential Production Pipeline diagram.
+  - Updated [`LICENSE.md`](./LICENSE.md) to reflect the 30-sculpture Volume 4 point-cloud atlas and the 7 active studio skills.
 - **Skill Pruning, 9-Phase Sequential Pipeline Lock-In & Reusable Volume Auditor ([`_tools/qa/audit_volume.py`](./_tools/qa/audit_volume.py))**:
   - Removed 17 redundant/unused workspace skills from `.agents/skills/` (all 12 `remotion-*` skills, `cinematic-music-video-director`, `kinetic-lyric-director`, `music-video-director`, `python-manim`, and `video-pipeline-runner`) and cleared stale entries in [`skills-lock.json`](./skills-lock.json), leaving exactly 7 active skills.
   - Added standardized `## Pipeline Position & Handoff` blocks (Phase, Entry Gate, Exit Gate, Next Phase Handoff) to all 7 active `SKILL.md` files (`analytics-planner`, `lyrics-creator`, `point-cloud-video-director`, `point-cloud-cover-artist`, `youtube-optimizer`, `youtube-uploader`, `article-writer`) and locked the proven Vol 3 / Vol 4 9-Phase Sequential Volume Production Pipeline into [`.agents/AGENTS.md`](./.agents/AGENTS.md).
