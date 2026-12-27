@@ -32,7 +32,7 @@ It powers **Algorhythm Chronicles** across [YouTube](https://www.youtube.com/@al
 
 ## 🚀 The 9-Phase Sequential Production Pipeline
 
-Every volume follows a strict, repeatable 9-phase engineering and creative pipeline codified in [`.agents/AGENTS.md`](.agents/AGENTS.md) and orchestrated across **8 modular agent skills** (enforced by [`.agents/rules/skill-first-gate.md`](.agents/rules/skill-first-gate.md)):
+Every volume follows a strict, repeatable 9-phase engineering and creative pipeline codified in [`.agents/AGENTS.md`](.agents/AGENTS.md) and orchestrated across **11 modular agent skills** (8 core production-phase gates + 3 open-source distribution, Boost-QA, and DOI archival skills — enforced by [`.agents/rules/skill-first-gate.md`](.agents/rules/skill-first-gate.md)):
 
 ```mermaid
 flowchart LR
@@ -172,6 +172,9 @@ python _tools/hyperframes/extract_audio_features.py "<track.mp3>" assets/audio_f
 # Phase 7: Run 8-Pillar Volume Sanity Auditor
 python _tools/qa/audit_volume.py --vol-dir "The Statistics Series/Vol 4 - The Bayesian Mind" --playlist-title "Statistics | Vol 4 - The Bayesian Mind" --vol-tag TheBayesianMind
 
+# OSS Distribution: Run 8-Pillar Medium Article Editorial Gate
+python _tools/qa/audit_medium_article.py docs/MEDIUM_ARTICLE.md
+
 # Phase 8: Audit YouTube channel metadata (requires GOOGLE_CLOUD_API in .env)
 python _tools/youtube/audit_channel.py
 ```
@@ -194,16 +197,17 @@ ai-music-studio/
 │   ├── hyperframes/                    # WebGL2 1M-Dot 3D Story Engine + GSAP rig + QA verifier
 │   ├── coverart/                       # 1-Million Dot Pure B&W 4K Cover & Poster Engine
 │   ├── videogen/                       # ModernGL GPU Renderer, 30-Shape Atlases & Lyric Alignment
-│   ├── qa/                             # 8-Pillar Pre-Upload Volume Sanity Auditor (audit_volume.py)
+│   ├── qa/                             # 8-Pillar Volume & Medium Article Auditors (audit_volume.py, audit_medium_article.py)
 │   ├── youtube/                        # YouTube Data API v3 Channel Auditor & Resumable Uploader
 │   ├── analytics/                      # YouTube Studio CSV analytics & planning toolkit
 │   └── transcribe_and_profile.py       # Faster-Whisper + Librosa acoustic pipeline
-├── .agents/                            # Agent operating rules & 8 chained studio skills (MIT)
+├── .agents/                            # Agent operating rules & 11 modular studio skills (MIT)
 │   ├── AGENTS.md                       # 9-Phase Sequential Production Pipeline
 │   ├── rules/                          # Skill-first gate & branching rules
 │   └── skills/                         # analytics-planner, lyrics-creator, audio-aligner,
 │                                       # lyrics-to-hyperframes-video, point-cloud-cover-artist,
-│                                       # youtube-optimizer, youtube-uploader, article-writer
+│                                       # youtube-optimizer, youtube-uploader, article-writer,
+│                                       # medium-tech-writer, medium-editorial-gate, doi-research-publisher
 ├── STATUS.md                           # Published release dashboard (24 live tracks)
 ├── CHANGELOG.md                        # Keep-a-Changelog release history
 ├── LICENSE                             # MIT License (code, engines, skills)
@@ -228,7 +232,7 @@ This project uses a clean **Dual License** so engineers can freely build with th
 
 - **Engineering Story (Towards AI / Medium Draft):** [Stop Prompting AI. Give It Skills (`docs/MEDIUM_ARTICLE.md`)](docs/MEDIUM_ARTICLE.md)
 - **Scholarly Software Dossier & Zenodo DOI Runbook:** [Research DOI Application (`docs/RESEARCH_DOI_APPLICATION.md`)](docs/RESEARCH_DOI_APPLICATION.md)
-- **Machine-Readable Citation Metadata:** [`CITATION.cff`](CITATION.cff) (use GitHub's **"Cite this repository"** button) & [`.zenodo.json`](.zenodo.json) *(Zenodo Concept DOI badge will be embedded upon public release archival)*.
+- **Machine-Readable Citation Metadata:** [`CITATION.cff`](CITATION.cff) (use GitHub's **"Cite this repository"** button) & [`.zenodo.json`](.zenodo.json) — permanent Zenodo DOI: [`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525).
 
 ---
 

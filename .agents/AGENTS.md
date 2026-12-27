@@ -45,7 +45,7 @@ Every track and volume follows this strict sequential order. **Always read the m
 | **7** | YouTube Metadata & 8-Pillar Audit | [`youtube-optimizer`](skills/youtube-optimizer/SKILL.md) + [`youtube-uploader`](skills/youtube-uploader/SKILL.md) | `YOUTUBE_METADATA.md` + `_tools/qa/audit_volume.py` `100%` PASS (`--dry-run`) |
 | **8** | YouTube Upload & Separate Playlist | [`youtube-uploader`](skills/youtube-uploader/SKILL.md) | Live `public` videos + 4K thumbnails in Volume's own playlist |
 | **9** | Volume Banner, Editorial & Release Closeout | [`point-cloud-cover-artist`](skills/point-cloud-cover-artist/SKILL.md) + [`article-writer`](skills/article-writer/SKILL.md) | Volume banner + `ARTICLE.md` + `LINKEDIN_POST.md` + `STATUS.md`/`CHANGELOG.md` |
-| **OSS** | Medium Tech Evangelism & Zenodo DOI Archival | [`medium-tech-writer`](skills/medium-tech-writer/SKILL.md) + [`doi-research-publisher`](skills/doi-research-publisher/SKILL.md) | Towards AI Medium draft (`docs/MEDIUM_ARTICLE.md`) + `CITATION.cff` / `.zenodo.json` / DOI dossier |
+| **OSS** | Medium Tech Evangelism, Boost Gate & Zenodo DOI | [`medium-tech-writer`](skills/medium-tech-writer/SKILL.md) + [`medium-editorial-gate`](skills/medium-editorial-gate/SKILL.md) + [`doi-research-publisher`](skills/doi-research-publisher/SKILL.md) | Boost-certified Towards AI Medium draft (`docs/MEDIUM_ARTICLE.md`) + `CITATION.cff` / `.zenodo.json` / DOI dossier |
 
 ### Phase Gate Summary
 - **Phase 1 (`lyrics-creator`):** Approved 5-genre palette only (EDM, Pop, Rock, R&B/Soul, Country); 5–9 syllables/line, 4–6 lines/verse, zero prose intros, mandatory `[Drop]` / `[Dance Break]`, verified historical facts only.

@@ -16,8 +16,8 @@ description: >-
 
 - **Phase:** Open-Source Distribution & Technical Evangelism (Post-Release / Companion to `Phase 9`).
 - **Entry Gate:** Verified open-source repository release on `main` (`v1.0.0-oss`), live YouTube showcase URLs (`@algorythmchronicles`), and real empirical engineering results/friction points from the codebase.
-- **Exit Gate:** `docs/MEDIUM_ARTICLE.md` passing every Towards AI & Medium Boost gate (`>= 850` words / `5+ min` read, Title + Subtitle without ALL-CAPS or trailing periods, author-credited image captions + Alt Text, descriptive link labels, numbered `[1]`–`[N]` references, `< 10%` quoted text, `5` exact Medium tags, and AI-policy compliance checklist).
-- **Next Phase Handoff:** User reviews/personalizes voice and submits as an **unpublished Medium draft** to **Towards AI** (`... → Submit to publication → Towards AI`).
+- **Exit Gate:** `docs/MEDIUM_ARTICLE.md` passing every Towards AI & Medium Boost gate (`>= 850` words / `5+ min` read, Title + Subtitle without ALL-CAPS or trailing periods, author-credited image captions + Alt Text, descriptive link labels, numbered `[1]`–`[N]` references, `< 10%` quoted text, `5` exact Medium tags, and AI-policy compliance checklist) **AND** passing `.agents/skills/medium-editorial-gate/SKILL.md` (`_tools/qa/audit_medium_article.py` `0 FAILED / 0 WARN` + Independent Boost Curator `VERDICT: BOOST READY (PASS)` with `>= 8.5/10` across all 6 pillars).
+- **Next Phase Handoff:** Run `medium-editorial-gate` first; only after `BOOST READY (PASS)` does the user review/personalize voice and submit as an **unpublished Medium draft** to **Towards AI** (`... → Submit to publication → Towards AI`).
 
 ---
 
