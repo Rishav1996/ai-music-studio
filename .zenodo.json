@@ -33,7 +33,7 @@
       "identifier": "https://www.youtube.com/@algorythmchronicles",
       "relation": "isDocumentedBy",
       "scheme": "url",
-      "resource_type": "audiovisual"
+      "resource_type": "video"
     }
   ],
   "language": "eng"

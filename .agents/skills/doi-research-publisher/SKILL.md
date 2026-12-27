@@ -55,3 +55,4 @@ description: >-
 - Parse `.zenodo.json` with Python `json.loads()` → assert `upload_type == "software"`, `license == "mit"`, `"version" not in data`, non-empty `creators`, `keywords`, `related_identifiers`.
 - Validate `CITATION.cff` contains `cff-version: 1.2.0`, `message`, `title`, `authors`, `version`, `license`, `repository-code`, `abstract`, and `keywords`.
 - Verify zero placeholder DOIs are presented as live links before Zenodo mints the real ID.
+- In `.zenodo.json` `related_identifiers`, only use valid Zenodo InvenioRDM `resource_type` vocabulary IDs (`"video"`, `"audio"`, `"software"`, `"dataset"`, `"other"`) — never DataCite-only strings like `"audiovisual"`, which trigger Zenodo's `"A reference in your repository's metadata, such as a funder or award ID, was not recognized."` webhook error.
