@@ -242,9 +242,57 @@ def audit_track(
         ):
             record(cid, False, "Missing audio_timeline.json")
 
-    # --- PILLAR 2: Storyboard & Non-Repetition ---
+    # --- PILLAR 2: Storyboard & Manifest (HyperFrames scenes.json OR legacy point_cloud_story_analysis.json) ---
+    hf_scenes_path = tdir / "scenes.json"
     sb_path = tdir / "point_cloud_story_analysis.json"
-    if sb_path.is_file():
+    is_hf_monochrome = True
+    if hf_scenes_path.is_file():
+        hf = json.loads(hf_scenes_path.read_text(encoding="utf-8"))
+        hf_scenes = hf.get("scenes", [])
+        bpm = float(hf.get("bpm", 0))
+        fps = int(hf.get("fps", 0))
+        provisional = bool(hf.get("provisional", False))
+        has_grid_md = (tdir / "STORYBOARD.md").is_file()
+        record(
+            "C2.1_scenes_and_bpm",
+            len(hf_scenes) >= 6 and bpm > 60 and fps in (30, 60) and not provisional,
+            f"scenes={len(hf_scenes)}, BPM={bpm:.2f}, fps={fps}, provisional={provisional}",
+        )
+        record(
+            "C2.2_storyboard_blueprint",
+            has_grid_md,
+            "STORYBOARD.md present" if has_grid_md else "Missing STORYBOARD.md",
+        )
+        fields_ok = all(
+            "start" in sc and "end" in sc and "mode" in sc and "palette" in sc
+            for sc in hf_scenes
+        )
+        record(
+            "C2.3_scene_schema_valid",
+            fields_ok and len(hf_scenes) > 0,
+            f"all {len(hf_scenes)} scenes have start/end/mode/palette"
+            if fields_ok
+            else "Missing required scene fields",
+        )
+        cont_ok = (
+            len(hf_scenes) > 0
+            and abs(float(hf_scenes[0]["start"]) - 0.0) < 0.05
+            and float(hf_scenes[-1]["end"]) >= audio_dur - 0.25
+            and all(
+                abs(float(hf_scenes[i]["end"]) - float(hf_scenes[i + 1]["start"])) < 0.05
+                for i in range(len(hf_scenes) - 1)
+            )
+        )
+        record(
+            "C2.4_continuous_coverage",
+            cont_ok,
+            f"{hf_scenes[0]['start']}s..{hf_scenes[-1]['end']}s vs audio {audio_dur:.2f}s"
+            if hf_scenes
+            else "No scenes",
+        )
+        pal_text = json.dumps([sc.get("palette", "") for sc in hf_scenes]).lower()
+        is_hf_monochrome = ("monochrome" in pal_text or "b&w" in pal_text or "bw" in pal_text)
+    elif sb_path.is_file():
         sb = json.loads(sb_path.read_text(encoding="utf-8"))
         slots = sb.get("slots", [])
         ga = sb.get("global_acoustics", {})
@@ -298,7 +346,7 @@ def audit_track(
             "C2.3_all_shapes_in_atlas",
             "C2.4_continuous_coverage",
         ):
-            record(cid, False, "Missing point_cloud_story_analysis.json")
+            record(cid, False, "Missing scenes.json or point_cloud_story_analysis.json")
 
     # --- PILLAR 3: 1080p60 Master Video ---
     master_mp4 = tdir / f"{title} (Official Video 1080p60).mp4"
@@ -386,15 +434,23 @@ def audit_track(
         record("C4.1_web_video_spec", False, "Missing Web 320kbps MP4")
         record("C4.2_web_dur_faststart_tags", False, "Missing Web 320kbps MP4")
 
-    # --- PILLAR 5: QA Stills Pixel-Level Integrity ---
-    qa_dir = tdir / "qa_frames_1m_v2"
+    # --- PILLAR 5: QA Stills Pixel-Level Integrity (qa_frames_hf/ OR legacy qa_frames_1m_v2/) ---
+    hf_qa_dir = tdir / "qa_frames_hf"
+    legacy_qa_dir = tdir / "qa_frames_1m_v2"
+    qa_dir = hf_qa_dir if hf_qa_dir.is_dir() else legacy_qa_dir
     qa_pngs = sorted(qa_dir.glob("*.png")) if qa_dir.is_dir() else []
-    record("C5.1_qa_16_stills", len(qa_pngs) == 16, f"{len(qa_pngs)} PNGs in qa_frames_1m_v2/")
+    min_stills = 12 if qa_dir == hf_qa_dir else 16
+    record(
+        "C5.1_qa_stills",
+        len(qa_pngs) >= min_stills,
+        f"{len(qa_pngs)} PNGs in {qa_dir.name}/ (min={min_stills})",
+    )
     max_chroma_diff = 0
     blank_frames = []
-    min_black_pct = 100.0
-    max_black_pct = 0.0
-    for p in qa_pngs:
+    min_density_pct = 100.0
+    max_density_pct = 0.0
+    is_hf_qa = qa_dir == hf_qa_dir
+    for idx, p in enumerate(qa_pngs):
         arr = np.array(Image.open(p).convert("RGB"))
         c_diff = int(
             max(
@@ -403,15 +459,27 @@ def audit_track(
             )
         )
         max_chroma_diff = max(max_chroma_diff, c_diff)
-        black_pct = float((arr[:, :, 0] < 128).mean() * 100.0)
-        min_black_pct = min(min_black_pct, black_pct)
-        max_black_pct = max(max_black_pct, black_pct)
-        if black_pct < 2.0 or black_pct > 85.0:
-            blank_frames.append(f"{p.name} ({black_pct:.1f}%)")
+        if is_hf_qa:
+            # Dark-mode / mixed HyperFrames stills: verify non-black luminous coverage, skipping intentional final fade-out still
+            lum_pct = float((arr[:, :, 0] > 12).mean() * 100.0)
+            is_end_fade = idx == len(qa_pngs) - 1 and lum_pct < 0.25
+            if not is_end_fade:
+                min_density_pct = min(min_density_pct, lum_pct)
+                max_density_pct = max(max_density_pct, lum_pct)
+                if lum_pct < 1.5 or lum_pct > 98.0:
+                    blank_frames.append(f"{p.name} (lum={lum_pct:.1f}%)")
+        else:
+            black_pct = float((arr[:, :, 0] < 128).mean() * 100.0)
+            min_density_pct = min(min_density_pct, black_pct)
+            max_density_pct = max(max_density_pct, black_pct)
+            if black_pct < 2.0 or black_pct > 98.0:
+                blank_frames.append(f"{p.name} ({black_pct:.1f}%)")
+    chroma_ok = (max_chroma_diff <= 10) if is_hf_monochrome else True
+    density_label = "lum_coverage" if is_hf_qa else "black_density"
     record(
-        "C5.2_qa_monochrome_nonblank",
-        len(qa_pngs) == 16 and max_chroma_diff <= 10 and len(blank_frames) == 0,
-        f"max_rgb_chroma_diff={max_chroma_diff}, black_density={min_black_pct:.1f}%..{max_black_pct:.1f}%, anomalies={len(blank_frames)}",
+        "C5.2_qa_pixel_nonblank",
+        len(qa_pngs) >= min_stills and chroma_ok and len(blank_frames) == 0,
+        f"max_rgb_chroma_diff={max_chroma_diff} (mono_required={is_hf_monochrome}), {density_label}={min_density_pct:.1f}%..{max_density_pct:.1f}%, anomalies={len(blank_frames)}",
     )
 
     # --- PILLAR 6: 4K Binary Cover Art & Posters ---

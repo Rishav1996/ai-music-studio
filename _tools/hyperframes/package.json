@@ -1,0 +1,11 @@
+{
+  "name": "ai-music-studio-hyperframes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic WebGL2 1,000,000-dot 3D story film engine & GSAP rig for HeyGen HyperFrames",
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "hyperframes": "latest"
+  }
+}

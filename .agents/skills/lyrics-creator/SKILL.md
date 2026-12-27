@@ -9,7 +9,7 @@ description: Framework for writing dynamically adapted, structured, and rhythmic
 - **Phase:** `Phase 1` (Script & Lyrics Writing)
 - **Entry Gate:** Explicit user request for target track/volume + verified entry in `SERIES_PLAN.md` (and optional `Phase 0` analytics brief)
 - **Exit Gate:** `LYRICS.md` written using the approved 5-genre palette and musical-first standard
-- **Next Phase Handoff:** `Phase 2` (User generates audio in Google Flow Music & shares `.mp3`/`.wav` + Flow Music URL) → `Phase 3` [`point-cloud-video-director`](../point-cloud-video-director/SKILL.md)
+- **Next Phase Handoff:** `Phase 2` (User generates audio in Google Flow Music & shares `.mp3`/`.wav` + Flow Music URL) → `Phase 3` (`audio_timeline.json`) → `Phase 4` [`lyrics-to-hyperframes-video`](../lyrics-to-hyperframes-video/SKILL.md) *(or optional Phase 4A provisional storyboard directly from `LYRICS.md`)*
 
 This skill establishes a repeatable, advanced songwriting framework for writing song lyrics that blend historical biography, deep human emotion, and rigorous mathematical teaching, optimized for AI music generation.
 
@@ -17,7 +17,7 @@ This skill establishes a repeatable, advanced songwriting framework for writing 
 
 ## 1. The Dynamic Adaptation Principle
 
-Before writing any lyrics, the agent **MUST** locate the target track in the project's master plan (e.g., [SERIES_PLAN.md](file:///e:/Workspace/AI%20Music%20Studio/The%20Statistics%20Series/SERIES_PLAN.md)). The lyric script must be custom-tailored to the target track's unique parameters:
+Before writing any lyrics, the agent **MUST** locate the target track in the project's master plan (e.g., [`SERIES_PLAN.md`](../../../The%20Statistics%20Series/SERIES_PLAN.md)). The lyric script must be custom-tailored to the target track's unique parameters:
 
 *   **Historical Fidelity**: Draw story beats *only* from the target track's *Verified Biography* and the `Fact Corrections` table. Never invent or hallucinate historical details.
 *   **Genre-Driven Structure**: Adapt the musical structure to match the target *Genre Blend*:

@@ -5,6 +5,7 @@
 # Secrets & Credentials — NEVER commit
 .env
 *.env
+!.env.example
 GEMINI_API_KEY.txt
 HUGGING_FACE_TOKEN.txt
 *.key
@@ -19,35 +20,42 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Local Experimental R&D Scratch (Excluded from public open-source trunk)
+_research/
+
 # Python Manim Intermediate Render & Build Caches
 **/media/
 media/
 **/_manim_build/
 
-# Node.js Dependencies
+# Node.js Dependencies & HyperFrames Build/Cache Artifacts
 **/node_modules/
+**/.hf-cache/
+**/.hyperframes/
+**/hyperframes/assets/audio_features.json
+**/hyperframes/assets/story_bundle.js
+**/hyperframes/assets/gsap.min.js
 
 # IDE, OS & Session Scratch Files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-.remember/tmp/
+.remember/
 
 # Videogen Generated Intermediates (regenerable keyframes, clips, scenes)
 **/_video_gen/
 **/qa_frames_*/
 **/outputs_1m_dot_monochrome/
+**/_test_covers/
 
 # Analytics Toolkit Generated Data & Exports
 _tools/analytics/exports/
 _tools/analytics/raw/
 _tools/analytics/reports/
 
-# Master Audio & Video Binary Files (Option A: Keep Git lightweight and performant)
-# All audio/video files remain permanently stored locally in track directories.
+# Master Audio & Video Binary Files (Keep Git lightweight; streamed via YouTube & Flow Music)
 *.mp4
 *.wav
 *.m4a
 *.mp3
-**/_test_covers/

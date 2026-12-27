@@ -9,7 +9,8 @@ from pathlib import Path
 from transcribe_and_profile import analyze_audio_track
 
 
-BASE = Path(r"e:\Workspace\AI Music Studio\The Statistics Series\Vol 4 - The Bayesian Mind")
+REPO_ROOT = Path(__file__).resolve().parents[1]
+BASE = REPO_ROOT / "The Statistics Series" / "Vol 4 - The Bayesian Mind"
 
 TRACKS = [
     {

@@ -1,0 +1,218 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #000000;
+  color: #FFFFFF;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#cinema-root {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  background: #000000;
+}
+
+#webgl-layer {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  display: block;
+}
+
+/* Protective obsidian scrims: lower-third for lyrics + subtle top-edge band for IMAX HUD legibility */
+#lyric-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.0) 11%),
+    linear-gradient(to top, rgba(0, 0, 0, 0.90) 0%, rgba(0, 0, 0, 0.62) 22%, rgba(0, 0, 0, 0.0) 44%);
+  pointer-events: none;
+  z-index: 6;
+}
+
+#title-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 12;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.title-kicker {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 32px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 24px;
+}
+
+.title-main {
+  font-size: 96px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+  text-shadow: 0 12px 48px rgba(0, 0, 0, 0.95);
+  max-width: 1520px;
+}
+
+.title-sub {
+  font-size: 36px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.82);
+  margin-top: 22px;
+}
+
+#typography-stage {
+  position: absolute;
+  inset: 0;
+  width: 1920px;
+  height: 1080px;
+  perspective: 1400px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.shot {
+  position: absolute;
+  inset: 0;
+  padding: 150px 150px 168px 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.shot.monumental_center {
+  align-items: center;
+  text-align: center;
+}
+
+.shot.masked_blade_rise {
+  align-items: flex-start;
+  text-align: left;
+  padding-left: 160px;
+}
+
+.shot.hero_macro_slam {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.shot.hero_macro_slam .phrase-row.hero-lead .word {
+  font-size: 74px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.shot.hero_macro_slam .phrase-row.hero-climax .word.climax {
+  font-size: 118px;
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.phrase-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  max-width: 1520px;
+}
+
+.shot.monumental_center .phrase-row,
+.shot.hero_macro_slam .phrase-row {
+  justify-content: center;
+}
+
+.word-clip {
+  overflow: visible;
+  display: inline-block;
+  padding: 16px 10px;
+}
+
+.shot.masked_blade_rise .word-clip {
+  overflow: hidden;
+  padding: 16px 8px;
+}
+
+.word {
+  display: inline-block;
+  font-size: 76px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #FFFFFF;
+  text-shadow: 0 6px 28px rgba(0, 0, 0, 0.96), 0 0 18px rgba(0, 0, 0, 0.9);
+  will-change: transform, opacity;
+}
+
+.shot.masked_blade_rise .word {
+  font-size: 70px;
+}
+
+.shot.hero_macro_slam .word {
+  font-size: 92px;
+}
+
+.shot.hero_macro_slam .word.climax {
+  font-size: 116px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.blade-rule {
+  width: 380px;
+  height: 3px;
+  background: #FFFFFF;
+  margin-top: 10px;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+/* Nolan-style IMAX 2.39:1 -> 16:9 Pure Black Scope Mattes */
+.imax-matte {
+  position: absolute;
+  left: 0;
+  width: 1920px;
+  height: 138px;
+  background: #000000;
+  z-index: 40;
+  pointer-events: none;
+}
+
+#matte-top { top: 0; transform-origin: top center; }
+#matte-bottom { bottom: 0; transform-origin: bottom center; }
+
+.cinema-hud {
+  position: absolute;
+  top: 28px;
+  left: 56px;
+  right: 56px;
+  display: flex;
+  justify-content: space-between;
+  font-family: "Courier New", monospace;
+  font-size: 16px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.56);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.98), 0 0 6px rgba(0, 0, 0, 0.95);
+  z-index: 50;
+  pointer-events: none;
+}

@@ -1,4 +1,8 @@
-gradio_client
-huggingface_hub
-pillow
-librosa
+# 1-Million Dot GPU Video Renderer & Audio Telemetry
+numpy>=1.26.0
+scipy>=1.11.0
+pillow>=10.0.0
+moderngl>=5.10.0
+numba>=0.59.0
+librosa>=0.10.1
+faster-whisper>=1.0.0

@@ -6,8 +6,9 @@ Extracts test frames across key narrative sections from each Volume 3 video.
 import os
 import subprocess
 
-BASE_VOL3 = r"The Statistics Series/Vol 3 - The Pattern Seekers"
-QA_OUT_DIR = r"C:\Users\risha\.gemini\antigravity\brain\8e7e0b74-9850-4df8-8e12-b1a2f4b56760"
+BASE_VOL3 = os.path.join("The Statistics Series", "Vol 3 - The Pattern Seekers")
+QA_OUT_DIR = os.path.join(BASE_VOL3, "qa_frames_verify")
+os.makedirs(QA_OUT_DIR, exist_ok=True)
 
 VIDEOS = [
     ("Track01", os.path.join(BASE_VOL3, "01 - Regression to Mediocrity", "Regression to Mediocrity (Official Video 1080p60) [Web 320kbps].mp4"), [15.0, 50.0, 100.0, 155.0]),

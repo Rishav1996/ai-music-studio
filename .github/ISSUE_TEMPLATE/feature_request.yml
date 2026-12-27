@@ -1,0 +1,26 @@
+name: Feature Request
+description: Propose a new 3D sculpture, HyperFrames shader, QA check, or pipeline enhancement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Feature Description
+      description: What problem does this solve or what capability does it add?
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - "_tools/hyperframes/ (WebGL2 + GSAP)"
+        - "_tools/coverart/ (1M-Dot Binary Covers)"
+        - "_tools/videogen/ (ModernGL GPU Engine)"
+        - "_tools/qa/ (Volume Sanity Auditor)"
+        - "_tools/youtube/ (YouTube Data API v3)"
+        - ".agents/skills/ (Agent Skills)"
+        - "Documentation"
+    validations:
+      required: true

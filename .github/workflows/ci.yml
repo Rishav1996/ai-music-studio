@@ -1,0 +1,111 @@
+name: Repository Quality & Hygiene CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile-check all Python tools
+        run: python -m compileall -q -x "(\.venv|node_modules)" _tools
+
+      - name: Secret, media & hardcoded-path hygiene check
+        run: |
+          python - << 'EOF'
+          import re
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          tracked = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
+          errors = []
+
+          forbidden_ext = (".mp4", ".mp3", ".wav", ".m4a", ".key", ".token")
+          for f in tracked:
+              low = f.lower()
+              if low.endswith(forbidden_ext):
+                  errors.append(f"Forbidden binary/secret file tracked: {f}")
+              if low == ".env" or "client_secret" in low or low.endswith("youtube_token.json"):
+                  errors.append(f"Forbidden credential file tracked: {f}")
+
+          path_re = re.compile(r"(?:[A-Za-z]:\\+Users\\+|[A-Za-z]:\\+Workspace\\+|file:///E:/Workspace)", re.I)
+          secret_re = re.compile(r"AIza[0-9A-Za-z\-_]{35}|ghp_[0-9A-Za-z]{36}|sk-[0-9A-Za-z]{32,}")
+
+          for f in tracked:
+              p = Path(f)
+              if p.suffix.lower() not in {".py", ".js", ".mjs", ".css", ".html", ".json", ".md", ".yml", ".yaml", ".txt"}:
+                  continue
+              if f == ".github/workflows/ci.yml":
+                  continue
+              txt = p.read_text(encoding="utf-8", errors="ignore")
+              if path_re.search(txt):
+                  errors.append(f"Hardcoded local path found in {f}")
+              if secret_re.search(txt):
+                  errors.append(f"Potential secret token found in {f}")
+
+          if errors:
+              for e in errors:
+                  print("FAIL:", e)
+              sys.exit(1)
+          print(f"HYGIENE_PASS: {len(tracked)} tracked files verified clean.")
+          EOF
+
+      - name: Validate JSON manifests & Markdown relative links
+        run: |
+          python - << 'EOF'
+          import json
+          import re
+          import sys
+          import urllib.parse
+          from pathlib import Path
+
+          errors = []
+
+          # 1. Validate all JSON files in published series & tools
+          for p in sorted(Path(".").rglob("*.json")):
+              if ".git" in p.parts or "node_modules" in p.parts:
+                  continue
+              try:
+                  json.loads(p.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  errors.append(f"Invalid JSON {p}: {exc}")
+
+          # 2. Validate relative Markdown links in core root docs
+          link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+          for doc in ["README.md", "STATUS.md", "CLAUDE.md", "CONTRIBUTING.md", "CONTENT_LICENSE.md", ".agents/AGENTS.md"]:
+              dp = Path(doc)
+              if not dp.is_file():
+                  errors.append(f"Missing core doc: {doc}")
+                  continue
+              txt = dp.read_text(encoding="utf-8")
+              for raw_target in link_re.findall(txt):
+                  if raw_target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  target = urllib.parse.unquote(raw_target.split("#")[0])
+                  resolved = (dp.parent / target).resolve()
+                  if not resolved.exists():
+                      errors.append(f"Broken relative link in {doc}: {raw_target}")
+
+          # 3. Verify .agents/AGENTS.md stays under 24KB context limit
+          agents_size = Path(".agents/AGENTS.md").stat().st_size
+          if agents_size >= 24000:
+              errors.append(f".agents/AGENTS.md exceeds 24KB ({agents_size} bytes)")
+
+          if errors:
+              for e in errors:
+                  print("FAIL:", e)
+              sys.exit(1)
+          print(f"DOCS_AND_JSON_PASS: .agents/AGENTS.md={agents_size} bytes, all JSON & links valid.")
+          EOF

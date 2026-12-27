@@ -7,13 +7,13 @@ description: Specialized framework and GPU execution pipeline for creating high-
 
 ## Pipeline Position & Handoff
 - **Phase:** `Phase 5` (Per-Track 4K Cover Art & Posters) & `Phase 9A` (Volume-Level Article Banner & Unified Posters)
-- **Entry Gate:** `Phase 4` storyboard complete (distinct sculpture motif selected per track from the 30-sculpture atlas)
+- **Entry Gate:** `Phase 4` storyboard complete (`STORYBOARD.md` + `scenes.json` hero motif selected per track)
 - **Exit Gate:** Strictly binary `[0, 255]` `Cover (16x9 4K).png` (`3840x2160`, `<= 2 MB`), `Cover (1x1 Square).png` (`3000x3000`), and `Poster (Vertical Fine Art).png` (`2400x3400`) visually verified via `read_file`
-- **Next Phase Handoff:** After `Phase 5` → `Phase 6` [`point-cloud-video-director`](../point-cloud-video-director/SKILL.md); after `Phase 9A` → `Phase 9B` [`article-writer`](../article-writer/SKILL.md)
+- **Next Phase Handoff:** After `Phase 5` → `Phase 6` [`lyrics-to-hyperframes-video`](../lyrics-to-hyperframes-video/SKILL.md); after `Phase 9A` → `Phase 9B` [`article-writer`](../article-writer/SKILL.md)
 
 The **Point Cloud Cover Artist** skill provides a production framework and high-performance Python GPU pipeline for creating high-resolution, master-grade, 1-million dot pure black-and-white cover art, YouTube thumbnails, streaming album artwork, and fine-art posters.
 
-This visual identity unifies all track releases and album volumes with the avant-garde mathematical aesthetic established in the `point-cloud-video-director` music video engine.
+This visual identity unifies all track releases and album volumes with the avant-garde mathematical aesthetic of the studio's music videos.
 
 ---
 

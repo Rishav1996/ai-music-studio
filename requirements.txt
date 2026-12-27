@@ -1,0 +1,16 @@
+# AI Music Studio — Unified Python Dependencies (Python 3.11+)
+# Core scientific & audio alignment (Phase 3)
+numpy>=1.26.0
+scipy>=1.11.0
+librosa>=0.10.1
+faster-whisper>=1.0.0
+
+# 1-Million Dot GPU Cover Art & Video Rendering (Phases 5 & 6)
+pillow>=10.0.0
+moderngl>=5.10.0
+numba>=0.59.0
+
+# YouTube Data API v3 Audit & Resumable Uploader (Phases 7 & 8)
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth-httplib2>=0.1.1
