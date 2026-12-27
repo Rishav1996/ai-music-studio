@@ -34,11 +34,13 @@ description: >-
    - **No ALL-CAPS**, **no trailing period** on the title, **no misleading clickbait** — promise concrete engineering value backed by real artifacts.
 4. **Context-First Opening (No Early Lists or Code):**
    - Never jump straight into bullet points or code. Open with a 2–3 paragraph practitioner story establishing the real-world pain point and stakes.
-5. **Images, Captions & Accessibility:**
-   - Use **author-owned visuals only** (custom architecture diagrams, procedural GPU/WebGL2 renders, or `_brand/banner.png`) — never generic stock art.
+5. **Images, Captions & Accessibility (No Raw Mermaid Blocks!):**
+   - **Never leave raw ```` ```mermaid ```` code blocks** inside a Medium article body (Medium does not render Mermaid natively). Render crisp high-DPI (`2400×1350`) programmatic PNG architecture diagrams and visual showcases into `docs/images/` and visually inspect every PNG via `read_file` before shipping to verify zero typos, zero clipped text, and gallery-grade spacing.
+   - Use **author-owned visuals only** (programmatic Python diagrams, real published covers, or a text-free AI editorial hero) — never generic stock art.
    - Every visual MUST include:
-     - **Caption with explicit credit** directly beneath (`Image by author — ...`; if any image is AI-generated, explicitly label it as AI-generated in the caption).
+     - **Caption with explicit credit** directly beneath (`Image by author (programmatic architecture diagram) — ...`; any AI-generated visual MUST be explicitly labeled `Image by author (AI-generated editorial illustration)` per Towards AI/Medium rules).
      - **Descriptive Alt Text** (`Alt text: ...`).
+   - **Full Published Continuity:** When narrating the studio's evolution, accurately cover and link every published volume (`Vol 1`, `Vol 2`, `Vol 3`, `Vol 4`).
 6. **Code, Citations & Descriptive Links:**
    - Include at most `0–1` tiny illustrative snippet (`<= 12` lines) formatted for Medium's native code block (`Ctrl+Alt+6` / `Cmd+Option+6`) — never screenshots of code.
    - Use **descriptive hyperlink labels** everywhere (never `"click here"` or raw URLs).
