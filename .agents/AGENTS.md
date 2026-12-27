@@ -17,7 +17,7 @@
 | **HeyGen HyperFrames (`_tools/hyperframes/`)** | Multi-level narrative storyboarding (`STORYBOARD.md` + `scenes.json`) and deterministic `1080p60` WebGL2 1M-dot + GSAP music videos (Phases 4 & 6) |
 | **ModernGL + Numba (`_tools/coverart/`, `_tools/videogen/`)** | Pure monochrome binary (`#FFFFFF` / `#000000`) 1-million-dot 4K cover art (`3840x2160`, `3000x3000`, `2400x3400`), Volume banners, and Vol 3–4 30-sculpture GPU video renderers (Phases 5, 6 & 9A) |
 | **FFmpeg 7+ (NVENC)** | `1080p60` master post-mux (`320kbps` AAC `48kHz` + global tags) and `[Web 320kbps].mp4` (`+faststart`) transcoding (Phase 6) |
-| **Volume & Editorial Auditors (`_tools/qa/audit_volume.py`, `_tools/qa/audit_medium_article.py`)** | Automated 8-pillar pre-upload volume QA gate (`116` checks) and 8-pillar Medium Boost editorial linter (`26` checks) (Phase 7B & OSS) |
+| **Volume & Editorial Auditors (`_tools/qa/audit_volume.py`, `_tools/qa/audit_medium_article.py`)** | Automated 8-pillar pre-upload volume QA gate (`116` checks) and 10-pillar Towards AI anti-decline editorial linter (`28` checks) (Phase 7B & OSS) |
 | **YouTube Data API v3 (`_tools/youtube/`)** | Channel audit, resumable OAuth video upload, 4K thumbnail attachment, and separate Volume playlists on `@algorythmchronicles` (Phase 8) |
 | **LinkedIn Editorial (`article-writer`)** | Volume-level deep-dive newsletter (`ARTICLE.md`) + launch post (`LINKEDIN_POST.md`) (Phase 9B) |
 
@@ -45,7 +45,7 @@ Every track and volume follows this strict sequential order. **Always read the m
 | **7** | YouTube Metadata & 8-Pillar Audit | [`youtube-optimizer`](skills/youtube-optimizer/SKILL.md) + [`youtube-uploader`](skills/youtube-uploader/SKILL.md) | `YOUTUBE_METADATA.md` + `_tools/qa/audit_volume.py` `100%` PASS (`--dry-run`) |
 | **8** | YouTube Upload & Separate Playlist | [`youtube-uploader`](skills/youtube-uploader/SKILL.md) | Live `public` videos + 4K thumbnails in Volume's own playlist |
 | **9** | Volume Banner, Editorial & Release Closeout | [`point-cloud-cover-artist`](skills/point-cloud-cover-artist/SKILL.md) + [`article-writer`](skills/article-writer/SKILL.md) | Volume banner + `ARTICLE.md` + `LINKEDIN_POST.md` + `STATUS.md`/`CHANGELOG.md` |
-| **OSS** | Medium Tech Evangelism, Boost Gate & Zenodo DOI | [`medium-tech-writer`](skills/medium-tech-writer/SKILL.md) + [`medium-editorial-gate`](skills/medium-editorial-gate/SKILL.md) + [`doi-research-publisher`](skills/doi-research-publisher/SKILL.md) | Boost-certified Towards AI Medium draft (`docs/MEDIUM_ARTICLE.md`) + `CITATION.cff` / `.zenodo.json` / DOI dossier |
+| **OSS** | Medium Tech Evangelism, Boost Gate & Zenodo DOI | [`medium-tech-writer`](skills/medium-tech-writer/SKILL.md) + [`medium-editorial-gate`](skills/medium-editorial-gate/SKILL.md) + [`doi-research-publisher`](skills/doi-research-publisher/SKILL.md) | Boost-certified Towards AI Medium draft (`docs/MEDIUM_ARTICLE.md`) + `CITATION.cff` / `.zenodo.json` |
 
 ### Phase Gate Summary
 - **Phase 1 (`lyrics-creator`):** Approved 5-genre palette only (EDM, Pop, Rock, R&B/Soul, Country); 5–9 syllables/line, 4–6 lines/verse, zero prose intros, mandatory `[Drop]` / `[Dance Break]`, verified historical facts only.

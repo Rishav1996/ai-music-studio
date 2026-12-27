@@ -3,9 +3,9 @@ name: doi-research-publisher
 description: >-
   Prepare GitHub repositories for permanent scholarly DOI minting via Zenodo,
   DataCite, OpenAIRE, and Google Scholar by authoring CITATION.cff (v1.2.0),
-  conflict-free .zenodo.json metadata, and a reproducible research software
-  dossier. Use when preparing an open-source release for Zenodo DOI archival,
-  academic citation, or JOSS/arXiv software publication.
+  conflict-free .zenodo.json metadata, and README BibTeX citation blocks. Use
+  when preparing an open-source release for Zenodo DOI archival or academic
+  citation.
 ---
 
 # DOI Research Software Publisher (`doi-research-publisher`)
@@ -16,7 +16,7 @@ description: >-
 
 - **Phase:** Scholarly Software Archival & Research Citation Release (Post-Open-Source Release on `main`).
 - **Entry Gate:** Clean public-ready open-source `main` branch with OSI-approved root `LICENSE`, verified CI (`verify_oss_release.py` / `.github/workflows/ci.yml`), and clean SemVer tag (`v1.0.0-oss` or `v1.0.0`).
-- **Exit Gate:** Validated `CITATION.cff` (`v1.2.0`), conflict-free `.zenodo.json` (no duplicate `version` field), `docs/RESEARCH_DOI_APPLICATION.md` (abstract, statement of need, contributions, empirical validation, Zenodo minting runbook, BibTeX), and `README.md` Citation section ready for the minted Concept DOI badge.
+- **Exit Gate:** Validated `CITATION.cff` (`v1.2.0`), conflict-free `.zenodo.json` (no duplicate `version` field), and `README.md` Citation & BibTeX section updated with the minted Concept DOI badge.
 - **Next Phase Handoff:** User flips repo **Public** → enables Zenodo webhook (`zenodo.org/account/settings/github/`) → publishes GitHub Release → pastes minted **Concept DOI** back into `README.md` and `CITATION.cff`.
 
 ---

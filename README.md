@@ -157,7 +157,7 @@ ai-music-studio/
 │                                       # lyrics-to-hyperframes-video, point-cloud-cover-artist,
 │                                       # youtube-optimizer, youtube-uploader, article-writer,
 │                                       # medium-tech-writer, medium-editorial-gate, doi-research-publisher
-├── docs/                               # Certified Medium architecture story, 4 custom PNG visuals & DOI dossier
+├── docs/                               # Certified Towards AI / Medium architecture story & 5 engineering PNG visuals
 ├── CITATION.cff & .zenodo.json         # Machine-readable Zenodo DOI citation metadata (10.5281/zenodo.25677525)
 ├── STATUS.md & CHANGELOG.md            # Live 24-track release dashboard & Keep-a-Changelog history
 └── LICENSE & CONTENT_LICENSE.md        # Dual license (MIT code + All Rights Reserved creative IP)
@@ -245,8 +245,7 @@ ai-music-studio/
 ## 📚 Research Citation & Deep-Dive
 
 - **Engineering Story (Towards AI / Medium Boost-Certified Draft):** [Skill-First Gates: Preventing Multi-Agent Drift in Production GenAI (`docs/MEDIUM_ARTICLE.md`)](docs/MEDIUM_ARTICLE.md)
-- **Scholarly Software Dossier:** [Research Software DOI Dossier (`docs/RESEARCH_DOI_APPLICATION.md`)](docs/RESEARCH_DOI_APPLICATION.md)
-- **Machine-Readable Metadata:** [`CITATION.cff`](CITATION.cff) (use GitHub's **"Cite this repository"** widget) & [`.zenodo.json`](.zenodo.json) — Zenodo DOI: [`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525)
+- **Machine-Readable Citation Metadata:** [`CITATION.cff`](CITATION.cff) (use GitHub's **"Cite this repository"** widget) & [`.zenodo.json`](.zenodo.json) — Zenodo DOI: [`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525)
 
 ```bibtex
 @software{saigal_2026_ai_music_studio,

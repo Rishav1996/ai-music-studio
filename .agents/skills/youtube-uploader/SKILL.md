@@ -33,7 +33,7 @@ cmd /c "python _tools\youtube\audit_channel.py --summary"
 Confirm existing Volume playlists and verify the target Volume playlist is **separate** from previous volumes (e.g. `Statistics | Vol 4 - The Bayesian Mind`, never Vol 3 `PLRUVgOZPsbf8`).
 
 ### Step 2 — Verify `YOUTUBE_METADATA.md` Parity
-Each track's `YOUTUBE_METADATA.md` must match the live channel standard documented in `_tools/youtube/YOUTUBE_CHANNEL_FORMAT_AUDIT.md`:
+Each track's `YOUTUBE_METADATA.md` must match the live channel standard verified via `audit_channel.py --summary` and `STATUS.md`:
 - **Title (`<= 100` chars):** `[Track Name] – [Subject & Concept] (Official [Genre])`
 - **Category & Locale:** `categoryId="10"` (Music), `defaultLanguage="en-IN"`, `defaultAudioLanguage="en-IN"`, `madeForKids=False`, `license="youtube"`.
 - **Description:** `🚀` hook → narrative/math paragraph → `⏱️ TIMESTAMPS:` → `🎵` real Flow Music URL (zero placeholders) → `🛠️ CREDITS & PRODUCTION:` → `© 2026 Rishav Saigal...` → `15` CamelCase `#Hashtags` (`0` `<` or `>` characters).
