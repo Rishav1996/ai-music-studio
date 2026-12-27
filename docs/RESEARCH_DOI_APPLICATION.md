@@ -4,7 +4,7 @@
 > **Author:** Rishav Saigal ([GitHub](https://github.com/Rishav1996) · [LinkedIn](https://www.linkedin.com/in/rishavsaigal/))  
 > **Target Archive:** Zenodo (DataCite DOI · OpenAIRE · Google Scholar indexed)  
 > **Minted DOI:** [![DOI](https://zenodo.org/badge/github/1436371064.svg)](https://doi.org/10.5281/zenodo.25677525) (`10.5281/zenodo.25677525`)  
-> **Target Release Tag:** `v1.0.0-oss`  
+> **Archived Release Tag:** `v1.0.0-oss` *(Live on GitHub & Zenodo)*  
 > **Code License:** MIT (`LICENSE`) · **Creative Corpus License:** All Rights Reserved (`CONTENT_LICENSE.md`)
 
 ---
@@ -30,8 +30,8 @@ Practitioners and researchers building multi-stage generative AI pipelines—com
 
 ## 3. Core Technical Contributions
 
-1. **Skill-First Execution Hard Gate (`.agents/rules/skill-first-gate.md` & `.agents/skills/`):**
-   A declarative routing invariant prohibiting agents from executing repeatable engineering or creative phases without an approved, contract-bound `SKILL.md` (explicit Entry Gate, Procedure, Exit Gate, and Handoff). Production pitfalls discovered during execution are persisted directly into skill references, creating a self-hardening agentic operating system.
+1. **Skill-First Execution Hard Gate (`.agents/rules/skill-first-gate.md` & `11` Skills in `.agents/skills/`):**
+   A declarative routing invariant prohibiting agents from executing repeatable engineering or creative phases without an approved, contract-bound `SKILL.md` (explicit Entry Gate, Procedure, Exit Gate, and Handoff). Production pitfalls discovered during execution are persisted directly into skill references, creating a self-hardening agentic operating system across `8` core production phases plus `3` open-source publishing, editorial-QA (`medium-editorial-gate`), and archival skills.
 2. **Monotonic Audio-Phase Integration & 1-Million-Dot Procedural Rendering (`_tools/hyperframes/`, `_tools/videogen/`, `_tools/coverart/`):**
    Bakes 60 FPS 5-band FFT telemetry (`sub_bass`, `low_mid`, `vocal_mid`, `high_shimmer`, `flux`) together with strictly monotonic cumulative phase integrals ($\Phi(t) = \sum (v_0 + k \cdot E_k)\,\Delta t$) into deterministic JSON. Drives 1,000,000 procedural 3D points via deterministic 32-bit PCG hashing (`gl_VertexID` in WebGL2 / `@njit` ModernGL) with true 6-DOF `mat4` camera choreography and pure binary `{0, 255}` 4K cover synthesis.
 3. **Adversarial Independent AI Video Director QA Loop:**
@@ -49,23 +49,18 @@ Practitioners and researchers building multi-stage generative AI pipelines—com
 
 ---
 
-## 5. Five-Step Zenodo DOI Minting Runbook
+## 5. Archival Status & Future Version-Bump Runbook
 
-> **Important Zenodo Rule:** Zenodo only mints DOIs for **new GitHub Releases published AFTER the repository is Public and enabled in Zenodo**. Never pre-reserve a DOI in `.zenodo.json`.
+- **Status:** ✅ **`v1.0.0-oss` is archived on Zenodo** under permanent DOI **[`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525)** and wired into [`README.md`](../README.md), [`CITATION.cff`](../CITATION.cff), and [`docs/MEDIUM_ARTICLE.md`](MEDIUM_ARTICLE.md).
 
-1. **Flip Repository to Public:** In GitHub → `Settings → General → Danger Zone`, change `Rishav1996/ai-music-studio` visibility to **Public**.
-2. **Connect GitHub to Zenodo:** Log in to [zenodo.org](https://zenodo.org/) using your GitHub account (and link your **ORCID iD** under Zenodo Account Settings if you have one).
-3. **Enable Repository Webhook:** Visit [`https://zenodo.org/account/settings/github/`](https://zenodo.org/account/settings/github/), click **Sync now**, and toggle **`Rishav1996/ai-music-studio`** to **ON**.
-4. **Publish the GitHub Release (`v1.0.0-oss`):** Go to GitHub → **Releases → Draft a new release**, choose existing tag **`v1.0.0-oss`**, title it `AI Music Studio v1.0.0-oss — Open-Source Public Release`, and click **Publish release**. Within 1–3 minutes, Zenodo snapshots the repository, ingests `CITATION.cff` + `.zenodo.json`, and mints **both**:
-   - **Concept DOI** (`10.5281/zenodo.XXXXXXX`) — *umbrella DOI always resolving to the latest version (use this everywhere so citations aggregate!)*
-   - **Version DOI** (`10.5281/zenodo.YYYYYYY`) — *immutable DOI pinned to `v1.0.0-oss`.*
-5. **Embed Live Concept DOI Badge:** Copy the minted **Concept DOI** from Zenodo and add it to:
-   - `README.md` top badge strip (`[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)`)
-   - `CITATION.cff` (`doi: 10.5281/zenodo.XXXXXXX`) for all future releases.
+### Minting Future Version DOIs (`v1.1.0`, `v2.0.0`, …)
+1. Never put a `"version"` key inside [`.zenodo.json`](../.zenodo.json) (Zenodo pulls version automatically from the GitHub Release tag) and only use valid Zenodo InvenioRDM `resource_type` vocabulary IDs (`"software"`, `"video"`, `"audio"`, `"dataset"`, `"other"`).
+2. Update `version` and `date-released` in [`CITATION.cff`](../CITATION.cff) (keep the umbrella Concept DOI intact so citations aggregate across versions).
+3. Push the annotated Git tag and publish a new GitHub Release — Zenodo's active GitHub webhook automatically archives the new snapshot and mints a fresh Version DOI under the same Concept DOI.
 
 ---
 
-## 6. BibTeX Template (Populate Concept DOI After Step 4)
+## 6. Copy-Paste BibTeX Citation
 
 ```bibtex
 @software{saigal_2026_ai_music_studio,
@@ -75,11 +70,11 @@ Practitioners and researchers building multi-stage generative AI pipelines—com
   year         = 2026,
   publisher    = {Zenodo},
   version      = {v1.0.0-oss},
-  doi          = {10.5281/zenodo.XXXXXXX},
-  url          = {https://github.com/Rishav1996/ai-music-studio}
+  doi          = {10.5281/zenodo.25677525},
+  url          = {https://doi.org/10.5281/zenodo.25677525}
 }
 ```
 
-### Optional Next-Step Academic Venues (After Zenodo DOI Mints)
-- **JOSS (Journal of Open Source Software):** Short `~1,000`-word `paper.md` referencing this Zenodo DOI and automated test suite.
-- **arXiv (`cs.SE` / `cs.MA` / `cs.SD`):** Architecture & empirical case-study preprint citing the Zenodo Concept DOI.
+### Optional Next-Step Academic Venues
+- **JOSS (Journal of Open Source Software):** Short `~1,000`-word `paper.md` referencing DOI `10.5281/zenodo.25677525` and automated test suite.
+- **arXiv (`cs.SE` / `cs.MA` / `cs.SD`):** Architecture & empirical case-study preprint citing the Zenodo DOI.

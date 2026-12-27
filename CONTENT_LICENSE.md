@@ -17,7 +17,7 @@ While all source code, GPU/WebGL2 rendering engines (`_tools/`), QA/YouTube util
 
 ## Permitted vs. Prohibited Use
 
-- **Permitted:** Personal listening, classroom/educational playback, academic study, and sharing direct links to the official [YouTube (`@algorythmchronicles`)](https://www.youtube.com/@algorythmchronicles), [Flow Music](https://www.flowmusic.app), and [LinkedIn Newsletter](https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/) releases with attribution to **Rishav Saigal**.
+- **Permitted:** Personal listening, classroom/educational playback, academic study (cite via [`CITATION.cff`](CITATION.cff) / Zenodo DOI [`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525)), and sharing direct links to the official [YouTube (`@algorythmchronicles`)](https://www.youtube.com/@algorythmchronicles), [Flow Music](https://www.flowmusic.app), and [LinkedIn Newsletter](https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/) releases with attribution to **Rishav Saigal**.
 - **Prohibited Without Written Permission:** Re-uploading audio/video masters to streaming services (Spotify, Apple Music, YouTube, Content ID), reselling cover art/posters, commercial broadcasting, or claiming the Algorhythm Chronicles brand identity.
 
 ---

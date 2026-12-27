@@ -17,7 +17,7 @@
 | **HeyGen HyperFrames (`_tools/hyperframes/`)** | Multi-level narrative storyboarding (`STORYBOARD.md` + `scenes.json`) and deterministic `1080p60` WebGL2 1M-dot + GSAP music videos (Phases 4 & 6) |
 | **ModernGL + Numba (`_tools/coverart/`, `_tools/videogen/`)** | Pure monochrome binary (`#FFFFFF` / `#000000`) 1-million-dot 4K cover art (`3840x2160`, `3000x3000`, `2400x3400`), Volume banners, and Vol 3–4 30-sculpture GPU video renderers (Phases 5, 6 & 9A) |
 | **FFmpeg 7+ (NVENC)** | `1080p60` master post-mux (`320kbps` AAC `48kHz` + global tags) and `[Web 320kbps].mp4` (`+faststart`) transcoding (Phase 6) |
-| **Volume Sanity Auditor (`_tools/qa/audit_volume.py`)** | Automated 8-pillar pre-upload QA gate checking audio, lyrics, storyboards, videos, QA stills, 4K binary covers, YouTube `--dry-run`, and git secret hygiene (Phase 7B) |
+| **Volume & Editorial Auditors (`_tools/qa/audit_volume.py`, `_tools/qa/audit_medium_article.py`)** | Automated 8-pillar pre-upload volume QA gate (`116` checks) and 8-pillar Medium Boost editorial linter (`26` checks) (Phase 7B & OSS) |
 | **YouTube Data API v3 (`_tools/youtube/`)** | Channel audit, resumable OAuth video upload, 4K thumbnail attachment, and separate Volume playlists on `@algorythmchronicles` (Phase 8) |
 | **LinkedIn Editorial (`article-writer`)** | Volume-level deep-dive newsletter (`ARTICLE.md`) + launch post (`LINKEDIN_POST.md`) (Phase 9B) |
 

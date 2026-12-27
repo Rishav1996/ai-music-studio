@@ -8,9 +8,9 @@ plan** plus a **lyrics brief** that feeds the `lyrics-creator` skill (AGENTS.md 
 The toolkit produces the *brief*, not the final lyrics — songwriting stays with the agent
 + skill, and per-song consent (AGENTS.md rule 7) is preserved.
 
-> **Why CSV, not the API?** The channel's Google account is enrolled in Google's Advanced
-> Protection Program, which blocks OAuth to non-Google apps (`Error 400: policy_enforced`).
-> The live-API route was removed. CSV export needs no Google sign-in and gives the same data.
+> **Why CSV, not OAuth?** CSV export from YouTube Studio requires zero OAuth setup (important for accounts enrolled in Google's Advanced Protection Program or local offline analysis) while delivering the full per-video and traffic-source telemetry.
+
+See [`.agents/skills/analytics-planner/SKILL.md`](../../.agents/skills/analytics-planner/SKILL.md) for the full Phase 0 workflow contract.
 
 ## Pipeline
 
@@ -38,8 +38,7 @@ uv run python import_csv.py
 uv run python analyze.py
 uv run python plan.py
 ```
-If `uv run` ever stalls on a network sync, use `.venv\Scripts\python.exe import_csv.py`
-(and same for the others), or add `uv run --offline`.
+If `uv run` ever stalls on a network sync, invoke your virtualenv Python directly (Windows: `.venv\Scripts\python.exe import_csv.py`; macOS/Linux: `.venv/bin/python import_csv.py`), or pass `uv run --offline`.
 
 **3. Read the outputs** in `reports/` and hand the latest `_lyrics_brief.md` to the agent
 for the next track.

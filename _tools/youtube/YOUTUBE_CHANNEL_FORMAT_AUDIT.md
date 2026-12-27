@@ -1,7 +1,7 @@
 # YouTube Channel Format Audit — Algorhythm Chronicles (`@algorythmchronicles`)
 
-> Live YouTube Data API v3 audit snapshot captured via `GOOGLE_CLOUD_API`.  
-> Purpose: Reference blueprint ensuring all **Volume 4** uploads match the exact **Volume 3** production standard while organizing Volume 4 inside its own separate playlist.
+> Live YouTube Data API v3 format reference captured via `GOOGLE_CLOUD_API`.  
+> Purpose: Reference blueprint documenting the **Volume 3 & Volume 4** production upload standard and separate-playlist structure across `@algorythmchronicles`.
 
 ---
 
@@ -13,24 +13,24 @@
 | **Custom Handle** | `@algorythmchronicles` |
 | **Channel ID** | `UCh2FmsvvhBsu8L0HsJgh9-A` |
 | **Uploads Playlist ID** | `UUh2FmsvvhBsu8L0HsJgh9-A` |
-| **Channel Statistics (Snapshot)** | `19` uploaded videos · `3` public playlists · `117` subscribers · `2,042` views |
+| **Published Catalog Status** | `24` public videos · `4` public Volume playlists (see [`STATUS.md`](../../STATUS.md) for the live 24-track catalog) |
 
 ---
 
 ## 2. Playlists (Separate Playlist Per Volume)
 
-Each volume of **The Statistics Series** lives in its own dedicated playlist:
+Each volume of **The Statistics Series** lives in its own dedicated public playlist:
 
 | Playlist ID | Title | Items | Privacy | Description Standard |
 |---|---|---|---|---|
-| `PLAqWZ4W7rmLA` | `Statistics \| Vol 1 - The Foundation` | `6` | `public` | Empty |
-| `PLYWuAKp82teY` | `Statistics \| Vol 2 - The Inference Engine` | `6` | `public` | Empty |
-| `PLRUVgOZPsbf8` | `Statistics \| Vol 3 - The Pattern Seekers` | `6` | `public` | Rich multi-section overview: 🚀 Hook → Volume Narrative → `🎵 TRACKLIST & NARRATIVE CHAPTERS:` → `🎬 VISUAL & PRODUCTION CREDITS:` → `📰 DEEP-DIVE NEWSLETTER:` (`https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838`) |
-| **Target Vol 4 Playlist** | **`Statistics \| Vol 4 - The Bayesian Mind`** | `0 -> 5` | Matches upload (`unlisted` then `public`) | **Separate playlist** following Vol 3's rich template for Vol 4 Tracks 01–05 |
+| `PLAqWZ4W7rmLA` | `Statistics \| Vol 1 - The Foundation` | `6` | `public` | Published Volume 1 playlist |
+| `PLYWuAKp82teY` | `Statistics \| Vol 2 - The Inference Engine` | `6` | `public` | Published Volume 2 playlist |
+| `PLRUVgOZPsbf8` | `Statistics \| Vol 3 - The Pattern Seekers` | `6` | `public` | Rich multi-section overview: 🚀 Hook → Volume Narrative → `🎵 TRACKLIST & NARRATIVE CHAPTERS:` → `🎬 VISUAL & PRODUCTION CREDITS:` → `📰 DEEP-DIVE NEWSLETTER:` |
+| `PLBDjY_pE6Dxw` | `Statistics \| Vol 4 - The Bayesian Mind` | `5` | `public` | Separate playlist matching Vol 3's rich format standard for Vol 4 Tracks 01–05 |
 
 ---
 
-## 3. Complete Inventory of Previously Uploaded Videos (`19`)
+## 3. Historical Pre-Vol-4 Baseline Inventory (`19` Videos Captured Prior to Vol 4 Launch)
 
 | # | Video ID | Published | Cat | Lang / Audio | Tags | Title |
 | :-: | :--- | :--- | :-: | :--- | :-: | :--- |

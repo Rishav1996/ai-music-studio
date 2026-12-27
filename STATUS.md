@@ -51,9 +51,11 @@ This dashboard tracks all **24 published releases** across **Algorhythm Chronicl
 
 ---
 
-## 🎨 Channel Branding Status
+## 🎨 Channels & Open-Source Distribution Status
 
-| Platform | Channel / Publication | Handle / Link | Status |
+| Platform | Channel / Archive | Handle / Link | Status |
 | :--- | :--- | :--- | :---: |
 | **YouTube** | Algorhythm Chronicles | [`@algorythmchronicles`](https://www.youtube.com/@algorythmchronicles) | ✅ Live |
 | **LinkedIn** | Algorhythm Chronicles Newsletter | [Newsletter](https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/) | ✅ Live |
+| **GitHub** | Open-Source Repository (`v1.0.0-oss`) | [`Rishav1996/ai-music-studio`](https://github.com/Rishav1996/ai-music-studio) · [Discussions](https://github.com/Rishav1996/ai-music-studio/discussions) | ✅ Live |
+| **Zenodo** | Research Software Archive (DOI) | [`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525) | ✅ Minted |
