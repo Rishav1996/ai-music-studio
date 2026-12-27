@@ -12,6 +12,7 @@ authors:
     given-names: Rishav
 version: "1.0.0-oss"
 date-released: "2026-12-27"
+doi: "10.5281/zenodo.25677525"
 license: MIT
 repository-code: "https://github.com/Rishav1996/ai-music-studio"
 url: "https://www.youtube.com/@algorythmchronicles"

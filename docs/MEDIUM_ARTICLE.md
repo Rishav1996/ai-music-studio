@@ -170,3 +170,4 @@ If you are wrestling with multi-step GenAI drift in your own projects, try addin
 4. [ModernGL — High-Performance OpenGL Rendering for Python](https://moderngl.readthedocs.io/)
 5. [HeyGen — HyperFrames: Programmatic Deterministic HTML/WebGL Video Composition](https://github.com/heygen-com/hyperframes)
 6. [Towards AI — Official Medium Story Submission Guidelines](https://pub.towardsai.net/submit-your-medium-story-to-towards-ai-a4fa7e8b141d)
+7. [Zenodo Research Software Archive — AI Music Studio `v1.0.0-oss` (DOI: `10.5281/zenodo.25677525`)](https://doi.org/10.5281/zenodo.25677525)

@@ -12,6 +12,7 @@
   <a href="https://www.youtube.com/@algorythmchronicles"><img src="https://img.shields.io/badge/YouTube-%40algorythmchronicles-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel"></a>
   <a href="https://www.linkedin.com/newsletters/algorhythm-chronicles-7215951838848143360/"><img src="https://img.shields.io/badge/LinkedIn-Algorhythm%20Chronicles-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Newsletter"></a>
   <a href="https://github.com/Rishav1996/ai-music-studio/releases"><img src="https://img.shields.io/badge/Published-24%20Tracks%20%C2%B7%204%20Volumes-success?style=for-the-badge" alt="Published Releases"></a>
+  <a href="https://doi.org/10.5281/zenodo.25677525"><img src="https://zenodo.org/badge/github/1436371064.svg" alt="DOI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Code%20License-MIT-blue?style=for-the-badge" alt="MIT Code License"></a>
   <a href="CONTENT_LICENSE.md"><img src="https://img.shields.io/badge/Creative%20IP-All%20Rights%20Reserved-blueviolet?style=for-the-badge" alt="Creative IP License"></a>
   <a href="https://github.com/sponsors/Rishav1996/"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a>

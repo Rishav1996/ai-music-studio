@@ -3,6 +3,7 @@
 > **Software Title:** *AI Music Studio (Algorhythm Chronicles): A Skill-Gated Agentic Architecture for Deterministic Multimodal Generative Media Production*  
 > **Author:** Rishav Saigal ([GitHub](https://github.com/Rishav1996) · [LinkedIn](https://www.linkedin.com/in/rishavsaigal/))  
 > **Target Archive:** Zenodo (DataCite DOI · OpenAIRE · Google Scholar indexed)  
+> **Minted DOI:** [![DOI](https://zenodo.org/badge/github/1436371064.svg)](https://doi.org/10.5281/zenodo.25677525) (`10.5281/zenodo.25677525`)  
 > **Target Release Tag:** `v1.0.0-oss`  
 > **Code License:** MIT (`LICENSE`) · **Creative Corpus License:** All Rights Reserved (`CONTENT_LICENSE.md`)
 
