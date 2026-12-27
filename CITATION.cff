@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: >-
+  If you use AI Music Studio's agentic skill architecture, 1-million-dot GPU
+  rendering engines, HyperFrames WebGL2 pipeline, or 8-pillar QA auditor in
+  your research or software, please cite it using the metadata below.
+title: >-
+  AI Music Studio (Algorhythm Chronicles): A Skill-Gated Agentic Architecture
+  for Deterministic Multimodal Generative Media Production
+type: software
+authors:
+  - family-names: Saigal
+    given-names: Rishav
+version: "1.0.0-oss"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/Rishav1996/ai-music-studio"
+url: "https://www.youtube.com/@algorythmchronicles"
+abstract: >-
+  AI Music Studio is an open-source, skill-gated agentic engineering framework
+  and deterministic GPU/WebGL2 rendering suite powering Algorhythm Chronicles.
+  It combines a mandatory Skill-First Execution Hard Gate across modular agent
+  skills, Faster-Whisper and Librosa verbatim ground-truth lyric alignment,
+  60 FPS monotonic audio-phase integration, 1,000,000-dot procedural ModernGL
+  and HeyGen HyperFrames WebGL2 3D rendering, an independent adversarial AI
+  Video Director QA loop, and an automated 8-pillar pre-publication verifier
+  validated across 24 live public statistics-education music videos.
+keywords:
+  - agentic-ai
+  - generative-media
+  - skill-orchestration
+  - deterministic-rendering
+  - webgl2
+  - moderngl
+  - point-cloud
+  - hyperframes
+  - music-video-generation
+  - statistics-education
+  - open-source-software

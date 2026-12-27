@@ -1,0 +1,40 @@
+{
+  "title": "AI Music Studio (Algorhythm Chronicles): A Skill-Gated Agentic Architecture for Deterministic Multimodal Generative Media Production",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Saigal, Rishav"
+    }
+  ],
+  "description": "<p><strong>AI Music Studio (Algorhythm Chronicles)</strong> is an open-source, skill-gated agentic software architecture and deterministic GPU/WebGL2 rendering suite for producing verifiable multimodal educational music videos.</p><h3>Key Technical Capabilities</h3><ul><li><strong>Skill-First Execution Hard Gate:</strong> Modular <code>.agents/skills/</code> architecture across 9 sequential production phases with explicit entry/exit contracts that prevent ad-hoc LLM workflow drift.</li><li><strong>Deterministic 1,000,000-Dot Procedural Rendering:</strong> Hardware-accelerated ModernGL/Numba and HeyGen HyperFrames WebGL2 3D point-cloud engines driven by 32-bit PCG hashing and pre-baked 60 FPS monotonic audio-phase integrals (zero frame jitter, zero unseeded randomness).</li><li><strong>Verbatim Ground-Truth Audio Alignment:</strong> Faster-Whisper and Librosa acoustic profiling locked 100% verbatim to lyrical manuscripts with zero hallucinations.</li><li><strong>Adversarial AI Director QA &amp; 8-Pillar Release Auditor:</strong> Independent multi-pillar visual Director review paired with an automated 116-check pre-upload sanity verifier (<code>_tools/qa/audit_volume.py</code>).</li></ul><h3>Technical Stack</h3><p>Python 3.11+, ModernGL, Numba, Librosa, Faster-Whisper, FFmpeg (NVENC), Node.js 20+, HeyGen HyperFrames, WebGL2 (GLSL ES 3.00), GSAP 3, and YouTube Data API v3.</p><h3>Repository &amp; Published Corpus</h3><p>Source code (MIT License): <a href=\"https://github.com/Rishav1996/ai-music-studio\">https://github.com/Rishav1996/ai-music-studio</a><br>Published 24-track audiovisual corpus: <a href=\"https://www.youtube.com/@algorythmchronicles\">https://www.youtube.com/@algorythmchronicles</a></p>",
+  "keywords": [
+    "agentic AI",
+    "generative media",
+    "skill-based orchestration",
+    "deterministic rendering",
+    "WebGL2",
+    "ModernGL",
+    "point cloud rendering",
+    "HeyGen HyperFrames",
+    "music video synthesis",
+    "statistics education",
+    "open-source software"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Rishav1996/ai-music-studio",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.youtube.com/@algorythmchronicles",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "audiovisual"
+    }
+  ],
+  "language": "eng"
+}

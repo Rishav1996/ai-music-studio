@@ -14,6 +14,10 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **Promoted HyperFrames 1M-Dot 3D Engine ([`_tools/hyperframes/`](./_tools/hyperframes/README.md)) & Phase 3 Skill ([`audio-aligner`](./.agents/skills/audio-aligner/SKILL.md)):**
   - Promoted the Director-certified WebGL2 1,000,000-dot 3D story engine (`bw_million_dot_engine.js`), manifest-driven GSAP rig (`story_rig.js`), craft-gate CSS (`cinema.css`), 60fps monotonic FFT extractor (`extract_audio_features.py`), and dark-mode QA still verifier (`verify_qa_stills.py`) into `_tools/hyperframes/`.
   - Promoted [`lyrics-to-hyperframes-video`](./.agents/skills/lyrics-to-hyperframes-video/SKILL.md), [`.agents/rules/skill-first-gate.md`](./.agents/rules/skill-first-gate.md), and the dark-mode Pillar 5 upgrade in [`_tools/qa/audit_volume.py`](./_tools/qa/audit_volume.py) onto `main`, and added Phase 3 [`audio-aligner`](./.agents/skills/audio-aligner/SKILL.md) for 100% automated pipeline skill coverage.
+- **Towards AI Medium Architecture Skill, Article & Zenodo DOI Research Package:**
+  - Created and registered [`.agents/skills/medium-tech-writer/SKILL.md`](./.agents/skills/medium-tech-writer/SKILL.md) (calibrated to Towards AI's official Medium submission guidelines & Medium Boost criteria) and [`.agents/skills/doi-research-publisher/SKILL.md`](./.agents/skills/doi-research-publisher/SKILL.md) (calibrated to Zenodo, DataCite, OpenAIRE & Google Scholar software DOI standards).
+  - Authored [`docs/MEDIUM_ARTICLE.md`](./docs/MEDIUM_ARTICLE.md) (Boost-ready `~1,000`-word Agentic Skills + GenAI architecture teaser driving discovery to GitHub & YouTube) and the complete Zenodo DOI archival package ([`CITATION.cff`](./CITATION.cff), conflict-free [`.zenodo.json`](./.zenodo.json), and [`docs/RESEARCH_DOI_APPLICATION.md`](./docs/RESEARCH_DOI_APPLICATION.md)).
+  - Removed legacy `vol3-the-pattern-seekers` GitHub Release and old `vol3`/`vol4` volume tags so `v1.0.0-oss` is the sole clean open-source release tag ready for Zenodo DOI minting.
 
 ### Changed
 - **Published-Only Documentation & Live Link Verification (`README.md`, `STATUS.md`, `SERIES_PLAN.md`, `AGENTS.md`):**

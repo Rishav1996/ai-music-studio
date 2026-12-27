@@ -223,6 +223,14 @@ This project uses a clean **Dual License** so engineers can freely build with th
 
 ---
 
+## 📚 Research Citation & Architecture Deep-Dive
+
+- **Engineering Story (Towards AI / Medium Draft):** [Stop Prompting AI. Give It Skills (`docs/MEDIUM_ARTICLE.md`)](docs/MEDIUM_ARTICLE.md)
+- **Scholarly Software Dossier & Zenodo DOI Runbook:** [Research DOI Application (`docs/RESEARCH_DOI_APPLICATION.md`)](docs/RESEARCH_DOI_APPLICATION.md)
+- **Machine-Readable Citation Metadata:** [`CITATION.cff`](CITATION.cff) (use GitHub's **"Cite this repository"** button) & [`.zenodo.json`](.zenodo.json) *(Zenodo Concept DOI badge will be embedded upon public release archival)*.
+
+---
+
 ## 💖 Support & Credits
 
 If the 1-million-dot GPU engines, HyperFrames shaders, agent skills, or statistical songs inspired or helped your own work, consider supporting ongoing independent research and music production:

@@ -24,6 +24,8 @@ Before starting any studio production, creative, QA, publishing, or editorial ta
 | **Phase 7A — YouTube SEO & Metadata** | `youtube-optimizer` | Keyword research and authoring `YOUTUBE_METADATA.md` (title, description, chapters, tags). |
 | **Phase 7B & 8 — Pre-Upload Audit & YouTube Publishing** | `youtube-uploader` | Auditing `@AlgorhythmChronicles`, running `_tools/qa/audit_volume.py` / `--dry-run`, uploading videos + 4K thumbnails, and managing separate Volume playlists. |
 | **Phase 9B — LinkedIn Newsletter & Launch Post** | `article-writer` | Writing `ARTICLE.md` (*Algorhythm Chronicles* newsletter) and `LINKEDIN_POST.md`. |
+| **Distribution — Medium Architecture Articles (Towards AI)** | `medium-tech-writer` | Drafting Towards AI / Medium Boost-ready engineering articles on Agentic Skills, GenAI pipelines, and open-source architecture. |
+| **Research — Zenodo & GitHub Software DOI Packaging** | `doi-research-publisher` | Authoring `CITATION.cff`, `.zenodo.json`, scholarly software dossiers (`RESEARCH_DOI_APPLICATION.md`), and Zenodo DOI release archival. |
 
 ---
 
