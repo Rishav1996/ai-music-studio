@@ -43,7 +43,7 @@ Instead of chaining brittle mega-prompts, the studio enforces a **Skill-First Ex
 
 - **11 Modular Agent Skills** (`8` core production phases + `3` open-source editorial, Boost-QA, and DOI archival skills) with strict Entry/Exit contracts.
 - **Deterministic 1-Million-Dot Cinema:** ModernGL/Numba (`_tools/videogen/`) and HeyGen HyperFrames WebGL2 (`_tools/hyperframes/`) driven by 60 FPS monotonic audio-phase integrals and pure `{0, 255}` binary 4K cover synthesis (`_tools/coverart/`).
-- **Adversarial & Automated Verification:** Independent AI Video Director & Medium Boost Curator gates paired with deterministic 8-pillar auditors (`_tools/qa/audit_volume.py` — `116/116` checks; `_tools/qa/audit_medium_article.py` — `26/26` checks).
+- **Adversarial & Automated Verification:** Independent AI Video Director & Towards AI Gatekeeper checks paired with deterministic auditors (`_tools/qa/audit_volume.py` — `116/116` checks; `_tools/qa/audit_medium_article.py` — `28/28` checks).
 - **24 Live Published Releases & Permanent DOI:** Archived on Zenodo ([`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525)) with `24/24` verified YouTube and Flow Music links.
 
 > **Lightweight Git Repository Note:** Raw binary audio/video masters (`.wav`, `.mp3`, `.mp4`) are git-ignored to keep cloning fast. Every published track's `1080p60` music video and original audio can be streamed directly via the discography links below.
@@ -123,7 +123,7 @@ python _tools/qa/audit_volume.py --vol-dir "The Statistics Series/Vol 4 - The Ba
 # Phase 8: Audit YouTube channel metadata (requires GOOGLE_CLOUD_API in .env)
 python _tools/youtube/audit_channel.py
 
-# OSS Distribution: Run 8-Pillar Medium Article Editorial Gate & Python compile check
+# OSS Distribution: Run 10-Pillar Towards AI Anti-Decline Gate & Python compile check
 python _tools/qa/audit_medium_article.py docs/MEDIUM_ARTICLE.md
 python -m compileall -q -x "(\.venv|node_modules)" _tools
 ```
@@ -244,7 +244,7 @@ ai-music-studio/
 
 ## 📚 Research Citation & Deep-Dive
 
-- **Engineering Story (Towards AI / Medium Boost-Certified Draft):** [Stop Prompting AI. Give It Skills (`docs/MEDIUM_ARTICLE.md`)](docs/MEDIUM_ARTICLE.md)
+- **Engineering Story (Towards AI / Medium Boost-Certified Draft):** [Skill-First Gates: Preventing Multi-Agent Drift in Production GenAI (`docs/MEDIUM_ARTICLE.md`)](docs/MEDIUM_ARTICLE.md)
 - **Scholarly Software Dossier:** [Research Software DOI Dossier (`docs/RESEARCH_DOI_APPLICATION.md`)](docs/RESEARCH_DOI_APPLICATION.md)
 - **Machine-Readable Metadata:** [`CITATION.cff`](CITATION.cff) (use GitHub's **"Cite this repository"** widget) & [`.zenodo.json`](.zenodo.json) — Zenodo DOI: [`10.5281/zenodo.25677525`](https://doi.org/10.5281/zenodo.25677525)
 

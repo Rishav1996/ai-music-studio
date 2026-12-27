@@ -1,66 +1,69 @@
 ---
 name: medium-tech-writer
 description: >-
-  Framework for writing high-curiosity, Boost-ready Medium engineering and
-  architecture articles compliant with Towards AI's official Medium submission
-  guidelines (pub.towardsai.net). Use when drafting technical Medium articles
-  about Agentic AI, Generative AI pipelines, or open-source studio architecture
-  designed to drive GitHub stars and YouTube channel discovery.
+  Framework for writing hands-on, Boost-ready Medium AI engineering articles
+  strictly compliant with Towards AI's official Medium submission guidelines
+  (pub.towardsai.net). Enforces real runnable code, empirical failure logs,
+  low self-promotion ratios, engineering diagrams/plots (no AI abstract heroes),
+  and Medium AI-policy compliance.
 ---
 
-# Medium Technical & Architecture Writer (`medium-tech-writer`)
+# Medium AI Engineering Writer (`medium-tech-writer` v2)
 
-> Calibrated to **Towards AI's official Medium submission guidelines** (`pub.towardsai.net/submit-your-medium-story-to-towards-ai-a4fa7e8b141d`) and **Medium Boost quality criteria**.
+> Calibrated strictly to **Towards AI's official editorial guidelines** (`pub.towardsai.net/submit-your-medium-story-to-towards-ai-a4fa7e8b141d` & `towardsai.com`) and **Medium Boost Quality Guidelines**, incorporating real lessons from Towards AI editorial reviews.
 
 ## Pipeline Position & Handoff
 
 - **Phase:** Open-Source Distribution & Technical Evangelism (Post-Release / Companion to `Phase 9`).
-- **Entry Gate:** Verified open-source repository release on `main` (`v1.0.0-oss`), live YouTube showcase URLs (`@algorythmchronicles`), and real empirical engineering results/friction points from the codebase.
-- **Exit Gate:** `docs/MEDIUM_ARTICLE.md` passing every Towards AI & Medium Boost gate (`>= 850` words / `5+ min` read, Title + Subtitle without ALL-CAPS or trailing periods, author-credited image captions + Alt Text, descriptive link labels, numbered `[1]`–`[N]` references, `< 10%` quoted text, `5` exact Medium tags, and AI-policy compliance checklist) **AND** passing `.agents/skills/medium-editorial-gate/SKILL.md` (`_tools/qa/audit_medium_article.py` `0 FAILED / 0 WARN` + Independent Boost Curator `VERDICT: BOOST READY (PASS)` with `>= 8.5/10` across all 6 pillars).
-- **Next Phase Handoff:** Run `medium-editorial-gate` first; only after `BOOST READY (PASS)` does the user review/personalize voice and submit as an **unpublished Medium draft** to **Towards AI** (`... → Submit to publication → Towards AI`).
+- **Entry Gate:** Verified open-source repository release on `main` (`v1.0.0-oss`), real runnable code modules in `_tools/` and `.agents/`, and empirical failure logs/metrics.
+- **Exit Gate:** `docs/MEDIUM_ARTICLE.md` passing `.agents/skills/medium-editorial-gate/SKILL.md` (**Stage 1:** `_tools/qa/audit_medium_article.py` `0 FAILED, 0 WARN` across all 10 anti-decline pillars **AND** **Stage 2:** Independent Towards AI Gatekeeper & Boost Curator `VERDICT: BOOST READY (PASS)` with `>= 8.8/10` on every pillar).
+- **Next Phase Handoff:** Author completes a personal voice edit + Grammarly check, confirms Medium profile completeness (real name, photo, bio), and submits as a fresh **unpublished Medium draft** to **Towards AI**.
 
 ---
 
-## 1. Medium Boost & Towards AI Core Invariants
+## 1. Non-Negotiable Towards AI Anti-Decline Rules (Learned From Real Rejections)
 
-1. **Firsthand Authority ("Anti-Write-Around" Rule):**
-   - Never summarize generic docs or write "What is X?" primers.
-   - Anchor every article in **real engineering friction you actually built and debugged** — concrete failure modes, rejected iterations, verified benchmarks, and trade-offs.
-2. **Lean Intrigue + High Read Ratio (`950–1,200` words · `5 min` read):**
-   - Clear Towards AI's **`>= 850`-word / `5-minute` read** floor so editors do not reject the piece as thin, while staying intentionally concise and architectural (zero 100-line code dumps) so readers click straight into the GitHub repository and YouTube channel to explore the full implementation.
-   - Short `2–3` sentence paragraphs, bold key metrics, callout quotes, and crisp H2/H3 section rhythm for mobile & desktop skimmability.
-3. **Title & Subtitle Discipline:**
-   - Provide **1 selected Lead Title + Subtitle** plus **4 strong alternate titles**.
-   - **No ALL-CAPS**, **no trailing period** on the title, **no misleading clickbait** — promise concrete engineering value backed by real artifacts.
-4. **Context-First Opening (No Early Lists or Code):**
-   - Never jump straight into bullet points or code. Open with a 2–3 paragraph practitioner story establishing the real-world pain point and stakes.
-5. **Images, Captions & Accessibility (No Raw Mermaid Blocks!):**
-   - **Never leave raw ```` ```mermaid ```` code blocks** inside a Medium article body (Medium does not render Mermaid natively). Render crisp high-DPI (`2400×1350`) programmatic PNG architecture diagrams and visual showcases into `docs/images/` and visually inspect every PNG via `read_file` before shipping to verify zero typos, zero clipped text, and gallery-grade spacing.
-   - Use **author-owned visuals only** (programmatic Python diagrams, real published covers, or a text-free AI editorial hero) — never generic stock art.
-   - Every visual MUST include:
-     - **Caption with explicit credit** directly beneath (`Image by author (programmatic architecture diagram) — ...`; any AI-generated visual MUST be explicitly labeled `Image by author (AI-generated editorial illustration)` per Towards AI/Medium rules).
-     - **Descriptive Alt Text** (`Alt text: ...`).
-   - **Full Published Continuity:** When narrating the studio's evolution, accurately cover and link every published volume (`Vol 1`, `Vol 2`, `Vol 3`, `Vol 4`).
-6. **Code, Citations & Descriptive Links:**
-   - Include at most `0–1` tiny illustrative snippet (`<= 12` lines) formatted for Medium's native code block (`Ctrl+Alt+6` / `Cmd+Option+6`) — never screenshots of code.
-   - Use **descriptive hyperlink labels** everywhere (never `"click here"` or raw URLs).
-   - Cite factual claims and tools with **numbered inline bracket references (`[1]`, `[2]`, ...)** linked to a `## References` section (`< 10%` quoted text).
-7. **Medium & Towards AI Content Policy:**
-   - Zero profanity; zero crypto, NFT, stock-market, or trading topics.
-   - **Unpublished Medium draft only:** Never publish the article on a personal blog before submitting to Towards AI.
-   - **AI Disclosure Rule:** Unedited AI-generated prose is ineligible for Medium's Partner Program paywall and Boost distribution. The author should review and personalize the draft in their own voice; if AI-generated text remains directly in the published story, disclose it explicitly within the **first two paragraphs** per Medium/Towards AI rules.
+1. **AI Engineering Substance Over Teaser Brochures (Real Code Is Mandatory):**
+   - **Never** write a high-level "overview" that withholds implementation details to funnel readers to GitHub or YouTube. Towards AI editors immediately decline teaser brochures as lacking technical depth.
+   - Include **2–4 real, verified, runnable code blocks (`30–85` total code lines)** extracted directly from the live repository (Python, GLSL/JS, YAML/Markdown skill contracts, CLI verification output) with clear explanations of *why* the naive version fails and *how* the production code fixes it.
+   - Format every code snippet cleanly for Medium's native code blocks (`Ctrl+Alt+6` / `Cmd+Option+6`) — never screenshots of code.
+2. **Strict Anti-Promotion & Outbound-Link Ceiling ("Give More Than You Get"):**
+   - Towards AI rejects articles that read like **YouTube channel funnels, album catalogs, or covert product/project PR**.
+   - **Hard cap:** Maximum **`4` total author/project self-links** in the entire body (e.g., `1` GitHub repo link, `1` Zenodo DOI link, at most `1` YouTube link as a brief example of rendered output, and optionally `1` GitHub Discussions/README link). **Never** add a multi-link `"Watch Track 1 / 2 / 3 / 4"` showcase section or repeat the same repo/YouTube link 3+ times.
+   - Lead with transferable **AI engineering patterns** (agent contracts, ASR ground-truth alignment, deterministic simulation/rendering math, adversarial LLM-as-a-Judge QA) — keep project/music context concise and strictly in service of the engineering lesson.
+3. **Engineering Visuals Only (No AI-Generated Abstract Hero Art or Album Collages):**
+   - Putting an **AI-generated abstract illustration** at the top of a Medium draft triggers instant AI-slop suspicion from human editors before they read sentence 1.
+   - Use **author-built technical diagrams, quantitative plots, and QA evaluation charts** (`docs/images/`, width `>= 1200 px`, inspected via `read_file`) — **zero raw ```` ```mermaid ```` blocks**.
+   - Every visual MUST have a descriptive **Alt Text** (`>= 30` chars) and an immediately following `*Image by author (...): ...*` caption.
+4. **Grounded Engineering Title & Subtitle (Zero Clickbait Bro-Copy):**
+   - H1 Title: **`<= 78` characters**, concrete and technical, no ALL-CAPS non-acronyms, no trailing period, and **no LinkedIn/clickbait imperative formulas** (`"Stop Prompting..."`, `"You're Using AI Wrong"`, `"This Changes Everything"`).
+   - H2 Subtitle: **`<= 125` characters**, explaining the concrete engineering takeaway — **never** mention `"YouTube releases"` or promotional counts in the subtitle.
+5. **Authentic Practitioner Voice (Anti-AI Cadence & Zero Slop):**
+   - Em-dash ceiling: **`<= 4` per 1,000 words**; zero banned LLM clichés (`"delve"`, `"unapologetically"`, `"tapestry"`, `"game-changer"`, `"seamless"`, `"payoff compounds"`).
+   - Avoid robotic LLM structural symmetry: no consecutive staccato 1-line dramatic declarations, no repeated `"Instead of X, I built Y"` / `"On paper... In reality..."` antithesis loops, and no uniform template paragraphs.
+   - Ground claims in concrete production evidence: exact failure strings, real numerical deltas (`193 kbps -> 320 kbps`, `6.8/10 -> 9.5/10`, `116/116`), real file paths, and honest engineering limitations.
+6. **Towards AI Length, Citations & Medium Paste Safety:**
+   - Target **`1,250–1,850` body prose words** (`6–9 min` read — comfortably clearing Towards AI's `>= 850`-word / `5+ min` floor with enough depth for real code walkthroughs).
+   - Every inline `[N]` citation maps 1:1 to a descriptive link in `## References` (`< 10%` quoted text).
+   - **Medium Paste Hygiene:** Never put backticks inside Markdown link labels (e.g., `` [`v1.0.0-oss`] `` breaks on Medium paste) and avoid Markdown tables in the article body (Medium does not render Markdown tables natively!).
+7. **Medium & Towards AI Policy Compliance:**
+   - Zero financial/crypto/NFT/stock-trading topics; zero profanity.
+   - **Unpublished Medium draft only** (never reposted from a personal blog).
+   - **Author Profile Gate:** Medium profile MUST have real full name, profile picture, and completed bio.
+   - **AI Disclosure & Paywall Rule:** Unedited AI-generated prose is **barred from the Medium Partner Program paywall** and declined by Towards AI. Author MUST edit/personalize the draft in their own voice (and run Grammarly); if any AI-drafted text remains directly in the submission, disclose it explicitly within the **first two paragraphs** and keep Partner Program metering **OFF**.
 
 ---
 
-## 2. Standard Article Structure
+## 2. Standard Towards AI Engineering Article Structure
 
-1. **Publishing Metadata Pack (Do Not Paste Into Medium Body):** Lead Title, Subtitle, 4 Alternate Titles, SEO Title (`<= 60` chars), SEO Description (`140–160` chars), `5` Exact Medium Tags, Hero Visual + Alt Text/Caption, AI-Policy Disclosure Note, and 5-Step Towards AI Submission Checklist.
-2. **Article Body (Ready to Paste Into Medium Draft):**
+1. **Publishing Metadata Pack (HTML Comment — Do Not Paste Into Medium Body):** Lead Title + 3 Technical Alternates, Subtitle, SEO Title (`<= 60` chars), SEO Meta Description (`135–160` chars), `5` Exact Medium Tags, Image Upload Pack (paths, captions, Alt Text), **Medium Formatting & Profile Pre-Flight Checklist** (Title/Subtitle styles, native code blocks, Grammarly check, AI disclosure/paywall check, contributor form check).
+2. **Article Body (Medium-Paste-Ready):**
    - **H1 Title** + **H2 Subtitle**
-   - **Hero Visual** (`caption` + `alt text`)
-   - **Context-First Hook** (real production pain point + stakes)
-   - **High-Level Architecture Overview** + **Custom Visual Diagram** (`Image by author` + `alt text`)
-   - **3 Stealable Agentic Architecture Patterns** (brief, concrete, showing real bugs solved & metrics — leaving code deep-dives for GitHub)
-   - **See & Hear What the Pipeline Built** (dual curiosity CTA with descriptive links to GitHub repo & 2–3 curated YouTube releases on `@algorythmchronicles`)
-   - **Short Nuanced Takeaway / Limitations** (Boost curators value honest trade-offs)
+   - **Hero Visual:** Clean programmatic **Engineering Architecture Diagram** (`docs/images/02_architecture_9phase_pipeline.png`)
+   - **Context-First Engineering Problem Statement** (concrete failure mode & why naive LLM orchestration fails in production — zero lists/code in first 2 paragraphs)
+   - **Pattern 1 — Skill-First Execution Hard Gate** (real `SKILL.md` / rule contract structure + why 4-part contracts beat long system prompts)
+   - **Pattern 2 — Ground-Truth ASR Alignment & Monotonic Audio-Phase Integration** (real Whisper failure quotes + real Python `np.cumsum()` phase-integral code + quantitative engineering plot comparing broken `t * energy` vs. monotonic integral + real GLSL 32-bit PCG hash)
+   - **Pattern 3 — Adversarial LLM-as-a-Judge Director + Deterministic 8-Pillar Verification** (real Python `check_moov_front` / pixel-gate snippet + empirical Round 1 `6.8/10` → Round 2 `9.5/10` visual diagram + `116/116` audit breakdown)
+   - **Honest Trade-Offs & When Not to Use This Architecture** (concrete engineering costs & failure boundaries)
+   - **Reproducibility & Open-Source Reference** (restrained, non-promotional closing with `1` GitHub link, `1` Zenodo DOI citation, and at most `1` YouTube link)
    - **References (`[1]`–`[N]`)**
